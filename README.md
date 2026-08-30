@@ -1,6 +1,6 @@
 # daily-verse-json
 
-Content for **Daily Bible Verse**. The Flutter app reads raw GitHub URLs.
+Public-domain Scripture for **Daily Bible Verse**. The Flutter app reads raw GitHub URLs.
 
 ## Layout
 
@@ -12,8 +12,6 @@ data/{locale}/verses/{slug}.json
 
 **Locales:** `en es pt fr de it pl nl ro sv nb da cs hu el`
 
-Category names and `home.json` / `categories.json` are localized. Category verse bodies for non-English locales currently reuse English public-domain text so URLs do not 404; replace those bodies with a licensed translation per language before store release.
-
 **URL**
 
 `https://raw.githubusercontent.com/Shontosh/daily-verse-json/main/data/{locale}/verses/{file}.json`
@@ -22,8 +20,32 @@ Category names and `home.json` / `categories.json` are localized. Category verse
 
 `peace` `love` `hope` `faith` `healing` `psalm` `proverbs` `morning` `evening` `strength` `wisdom` `gratitude` `christmas` `easter` `birthday` `new-year`
 
-Legacy `data/verses/` was removed on purpose.
+About **2,200 unique verses per language** (~33,000 total). Daily pool is **285** verses (rotates by day of year).
 
-## License
+## Translations (public domain)
 
-Use a public-domain or clearly licensed text **per locale**. Do not copy NIV across all languages.
+| Locale | Text | Why it is shippable |
+|---|---|---|
+| en | World English Bible | Public domain |
+| es | Reina-Valera 1909 | Public domain |
+| pt | Almeida 1819 / Bíblia Livre | Public domain |
+| fr | Louis Segond 1910 | Public domain |
+| de | Luther 1912 | Public domain |
+| it | Diodati 1649 | Public domain |
+| pl | Biblia Gdańska | Public domain |
+| nl | De Heilige Schrift 1917 | Public domain |
+| ro | Cornilescu 1924 | Public domain |
+| sv | Bibeln 1917 | Public domain |
+| nb | Norsk Bibel 1930 | Public domain |
+| da | Dansk Bibel 1931 | Public domain |
+| cs | Bible kralická | Public domain |
+| hu | Károli | Public domain |
+| el | Vamvas 1850 | Public domain |
+
+Do **not** replace these with NIV, ESV, NVI, RVR1960, or other copyrighted texts.
+
+Rebuild from source Bibles (cached under `scripts/.cache/`, not committed):
+
+```bash
+python3 scripts/build_multilingual.py
+```

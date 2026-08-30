@@ -6,504 +6,316 @@
     "category": "Gyógyulás",
     "verses": [
       {
-        "verse": "He heals the brokenhearted and binds up their wounds.",
-        "reference": "Psalm 147:3"
+        "verse": "Meggyógyítja a megtört szívűeket, és bekötözi sebeiket.",
+        "reference": "Zsoltárok 147:3"
       },
       {
-        "verse": "By His stripes, we are healed.",
-        "reference": "Isaiah 53:5"
+        "verse": "És ő megsebesíttetett bűneinkért, megrontatott a mi vétkeinkért, békességünknek büntetése rajta van, és az ő sebeivel gyógyulánk meg.",
+        "reference": "Ézsaiás 53:5"
       },
       {
-        "verse": "I am the Lord who heals you.",
-        "reference": "Exodus 15:26"
+        "verse": "És monda: Ha a te Uradnak Istenednek szavára hűségesen hallgatsz és azt cselekeszed, a mi kedves az ő szemei előtt és figyelmezel az ő parancsolataira és megtartod minden rendelését: egyet sem bocsátok reád ama betegségek közül, a melyeket Égyiptomra bocsátottam, mert én vagyok az Úr, a te gyógyítód.",
+        "reference": "2 Mózes 15:26"
       },
       {
-        "verse": "The prayer of faith will save the sick, and the Lord will raise them up.",
-        "reference": "James 5:15"
+        "verse": "És a hitből való imádság megtartja a beteget, és az Úr felsegíti őt. És ha bűnt követett is el, megbocsáttatik néki.",
+        "reference": "Jakab 5:15"
       },
       {
-        "verse": "He sent His word and healed them.",
-        "reference": "Psalm 107:20"
+        "verse": "Kibocsátá az ő szavát és meggyógyítá őket, és kimenté őket az ő vermeikből.",
+        "reference": "Zsoltárok 107:20"
       },
       {
-        "verse": "Your faith has made you well.",
-        "reference": "Matthew 9:22"
+        "verse": "Jézus pedig megfordulván és reá tekintvén, monda: Bízzál leányom; a te hited megtartott téged. És meggyógyult az asszony abban az órában.",
+        "reference": "Máté 9:22"
       },
       {
-        "verse": "He forgives all your sins and heals all your diseases.",
-        "reference": "Psalm 103:3"
+        "verse": "A ki megbocsátja minden bűnödet, meggyógyítja minden betegségedet.",
+        "reference": "Zsoltárok 103:3"
       },
       {
-        "verse": "I will restore health to you and heal your wounds.",
-        "reference": "Jeremiah 30:17"
+        "verse": "Mert orvosságot adok néked, és kigyógyítlak a te sérülésedből, azt mondja az Úr. Mert számkivetettnek hívtak téged, Sion; nincs, a ki tudakozódjék felőle.",
+        "reference": "Jeremiás 30:17"
       },
       {
-        "verse": "Jesus went about healing every disease.",
-        "reference": "Matthew 4:23"
+        "verse": "És bejárá Jézus az egész Galileát, tanítva azok zsinagógáiban, és hirdetve az Isten országának evangyéliomát, és gyógyítva a nép között minden betegséget és minden erőtlenséget.",
+        "reference": "Máté 4:23"
       },
       {
-        "verse": "The Sun of Righteousness shall arise with healing in His wings.",
-        "reference": "Malachi 4:2"
+        "verse": "És feltámad néktek, a kik félitek az én nevemet, az igazságnak napja, és gyógyulás lesz az ő szárnyai alatt, és kimentek és ugrándoztok, mint a hízlalt tulkok.",
+        "reference": "Malakiás 4:2"
       },
       {
-        "verse": "Is anyone among you sick? Let them call the elders to pray.",
-        "reference": "James 5:14"
+        "verse": "Beteg-é valaki köztetek? Hívja magához a gyülekezet véneit, és imádkozzanak felette, megkenvén őt olajjal az Úrnak nevében.",
+        "reference": "Jakab 5:14"
       },
       {
-        "verse": "My God shall supply all your needs.",
-        "reference": "Philippians 4:19"
+        "verse": "Az én Istenem pedig be fogja tölteni minden szükségeteket az Ő gazdagsága szerint dicsőségesen a Krisztus Jézusban.",
+        "reference": "Filippi 4:19"
       },
       {
-        "verse": "You shall serve the Lord your God, and He will bless your bread and your water, and I will take sickness away from you.",
-        "reference": "Exodus 23:25"
+        "verse": "És szolgáljátok az Urat a ti Istenteket, akkor megáldja a te kenyeredet és vizedet; és eltávolítom ti közűletek a nyavalyát.",
+        "reference": "2 Mózes 23:25"
       },
       {
-        "verse": "The Lord sustains them on their sickbed and restores them.",
-        "reference": "Psalm 41:3"
+        "verse": "Az Úr megőrzi azt és élteti azt; boldog lesz e földön, és nem adhatod oda ellenségei kivánságának.",
+        "reference": "Zsoltárok 41:3"
       },
       {
-        "verse": "Heal me, O Lord, and I shall be healed.",
-        "reference": "Jeremiah 17:14"
+        "verse": "Gyógyíts meg engem Uram, hogy meggyógyuljak, szabadíts meg engem, hogy megszabaduljak, mert te vagy az én dicsekedésem!",
+        "reference": "Jeremiás 17:14"
       },
       {
-        "verse": "No weapon formed against you shall prosper.",
-        "reference": "Isaiah 54:17"
+        "verse": "Egy ellened készült fegyver sem lesz jó szerencsés, és minden nyelvet, mely ellened perbe száll, kárhoztatsz: ez az Úr szolgáinak öröksége, és az ő igazságuk, mely tőlem van, így szól az Úr.",
+        "reference": "Ézsaiás 54:17"
       },
       {
-        "verse": "The Lord is close to the brokenhearted.",
-        "reference": "Psalm 34:18"
+        "verse": "Ha igazak kiáltnak, az Úr meghallgatja, és minden bajukból kimenti őket.",
+        "reference": "Zsoltárok 34:18"
       },
       {
-        "verse": "I will give you rest.",
-        "reference": "Matthew 11:28"
+        "verse": "Jőjjetek én hozzám mindnyájan, a kik megfáradtatok és megterheltettetek, és én megnyugosztlak titeket.",
+        "reference": "Máté 11:28"
       },
       {
-        "verse": "Do not fear, for I am with you.",
-        "reference": "Isaiah 41:10"
+        "verse": "Ne félj, mert én veled vagyok; ne csüggedj, mert én vagyok Istened; megerősítelek, sőt megsegítlek, és igazságom jobbjával támogatlak.",
+        "reference": "Ézsaiás 41:10"
       },
       {
-        "verse": "A cheerful heart is good medicine.",
-        "reference": "Proverbs 17:22"
+        "verse": "A vidám elme jó orvosságul szolgál; a szomorú lélek pedig megszáraztja a csontokat.",
+        "reference": "Példabeszédek 17:22"
       },
       {
-        "verse": "God will wipe away every tear.",
-        "reference": "Revelation 21:4"
+        "verse": "És az Isten eltöröl minden könyet az ő szemeikről; és a halál nem lesz többé; sem gyász, sem kiáltás, sem fájdalom nem lesz többé, mert az elsők elmúltak.",
+        "reference": "Jelenések 21:4"
       },
       {
-        "verse": "The Lord is my strength and my shield.",
-        "reference": "Psalm 28:7"
+        "verse": "Az Úr az én erőm és paizsom, ő benne bízott szívem és megsegíttettem; örvend szívem és énekemmel dicsérem őt.",
+        "reference": "Zsoltárok 28:7"
       },
       {
-        "verse": "Those who hope in the Lord will renew their strength.",
-        "reference": "Isaiah 40:31"
+        "verse": "De a kik az Úrban bíznak, erejök megújul, szárnyra kelnek, mint a saskeselyűk, futnak és nem lankadnak meg, járnak és nem fáradnak el!",
+        "reference": "Ézsaiás 40:31"
       },
       {
-        "verse": "Peace I leave with you; My peace I give to you.",
-        "reference": "John 14:27"
+        "verse": "Békességet hagyok néktek; az én békességemet adom néktek: nem úgy adom én néktek, a mint a világ adja. Ne nyugtalankodjék a ti szívetek, se ne féljen!",
+        "reference": "János 14:27"
       },
       {
-        "verse": "Cast all your anxiety on Him because He cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Minden gondotokat ő reá vessétek, mert néki gondja van reátok.",
+        "reference": "1 Péter 5:7"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Dávid zsoltára. Az Úr az én pásztorom; nem szűkölködöm.",
+        "reference": "Zsoltárok 23:1"
       },
       {
-        "verse": "He restores my soul.",
-        "reference": "Psalm 23:3"
+        "verse": "Lelkemet megvidámítja, az igazság ösvényein vezet engem az ő nevéért.",
+        "reference": "Zsoltárok 23:3"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast.",
-        "reference": "Isaiah 26:3"
+        "verse": "Kinek szíve reád támaszkodik, megőrzöd azt teljes békében, mivel Te benned bízik;",
+        "reference": "Ézsaiás 26:3"
       },
       {
-        "verse": "Come to Me, all who are weary, and I will give you rest.",
-        "reference": "Matthew 11:28"
+        "verse": "Az Úr hadakozik ti érettetek; ti pedig veszteg legyetek.",
+        "reference": "2 Mózes 14:14"
       },
       {
-        "verse": "The Lord will fight for you; you need only to be still.",
-        "reference": "Exodus 14:14"
+        "verse": "Mindenre van erőm a Krisztusban, a ki engem megerősít.",
+        "reference": "Filippi 4:13"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Semmi felől ne aggódjatok, hanem imádságotokban és könyörgéstekben minden alkalommal hálaadással tárjátok fel kívánságaitokat az Isten előtt.",
+        "reference": "Filippi 4:6"
       },
       {
-        "verse": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.",
-        "reference": "Philippians 4:6"
+        "verse": "Dávidé. Az Úr az én világosságom és üdvösségem: kitől féljek? Az Úr az én életemnek erőssége: kitől remegjek?",
+        "reference": "Zsoltárok 27:1"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear?",
-        "reference": "Psalm 27:1"
+        "verse": "Bizodalmad legyen az Úrban teljes elmédből; a magad értelmére pedig ne támaszkodjál.",
+        "reference": "Példabeszédek 3:5"
       },
       {
-        "verse": "Trust in the Lord with all your heart and lean not on your own understanding.",
-        "reference": "Proverbs 3:5"
+        "verse": "Jó az Úr, erősség a szorongatás idején, és ő ismeri a benne bízókat.",
+        "reference": "Náhum 1:7"
       },
       {
-        "verse": "The Lord is good, a refuge in times of trouble.",
-        "reference": "Nahum 1:7"
+        "verse": "Avagy nem parancsoltam-é meg néked: légy bátor és erős? Ne félj, és ne rettegj, mert veled lesz az Úr, a te Istened mindenben, a miben jársz.",
+        "reference": "Józsué 1:9"
       },
       {
-        "verse": "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "És monda: Szeretlek Uram, én erősségem!",
+        "reference": "Zsoltárok 18:2"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Mert nem félelemnek lelkét adott nékünk az Isten; hanem erőnek és szeretetnek és józanságnak lelkét.",
+        "reference": "2 Timóteus 1:7"
       },
       {
-        "verse": "For God has not given us a spirit of fear, but of power and of love and of a sound mind.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Erősségem és énekem az Úr, és ő lőn nékem szabadulásul.",
+        "reference": "Zsoltárok 118:14"
       },
       {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "De hű az Úr, a ki megerősít titeket és megőriz a gonosztól.",
+        "reference": "2 Thesszalonika 3:3"
       },
       {
-        "verse": "But the Lord is faithful, and He will strengthen you and protect you from the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Közel van az Úr minden őt hívóhoz; mindenkihez, a ki hűséggel hívja őt.",
+        "reference": "Zsoltárok 145:18"
       },
       {
-        "verse": "The Lord is near to all who call on Him.",
-        "reference": "Psalm 145:18"
+        "verse": "Erős torony az Úrnak neve, ahhoz folyamodik az igaz, és bátorságos lészen.",
+        "reference": "Példabeszédek 18:10"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Erőt ad a megfáradottnak, és az erőtlen erejét megsokasítja.",
+        "reference": "Ézsaiás 40:29"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
+        "verse": "Az Úr megtámogat minden elesendőt, és felegyenesít minden meggörnyedtet.",
+        "reference": "Zsoltárok 145:14"
       },
       {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14"
+        "verse": "Sokan mondják az én lelkem felől: Nincs számára segítség Istennél, Szela.",
+        "reference": "Zsoltárok 3:3"
       },
       {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3"
+        "verse": "Erősségem az Úr és énekem, szabadítómmá lőn nekem; ez az én Istenem, őt dicsérem, atyámnak Istene, őt magasztalom.",
+        "reference": "2 Mózes 15:2"
       },
       {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2"
+        "verse": "A vajnál simább az ő szája, pedig szívében háborúság van; lágyabbak beszédei az olajnál, pedig éles szablyák azok.",
+        "reference": "Zsoltárok 55:22"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
+        "verse": "Áldjad én lelkem az Urat, és el ne feledkezzél semmi jótéteményéről. A ki megbocsátja minden bűnödet, meggyógyítja minden betegségedet.",
+        "reference": "Zsoltárok 103:2-3"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
+        "verse": "Akkor felhasad, mint hajnal a te világosságod, és meggyógyulásod gyorsan kivirágzik, és igazságod előtted jár; az Úr dicsősége követ.",
+        "reference": "Ézsaiás 58:8"
       },
       {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22"
+        "verse": "Ímé, én hozok néki kötést és orvosságot, és meggyógyítom őket, és megmutatom nékik a békesség és hűség kincseit.",
+        "reference": "Jeremiás 33:6"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
+        "verse": "Az est beálltával pedig vivének hozzá sok ördöngőst, és egy szóval kiűzé a tisztátalan lelkeket, és meggyógyít vala minden beteget; Hogy beteljesedjék, a mit Ésaiás próféta mondott, így szólván: Ő vette el a mi erőtlenségünket, és ő hordozta a mi betegségünket.",
+        "reference": "Máté 8:16-17"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
+        "verse": "És körüljárja vala Jézus a városokat mind, és a falvakat, tanítván azoknak zsinagógáiban, és hirdetvén az Isten országának evangyéliomát, és gyógyítván mindenféle betegséget és mindenféle erőtelenséget a nép között.",
+        "reference": "Máté 9:35"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
+        "verse": "És előszólítván tizenkét tanítványát, hatalmat ada nékik a tisztátalan lelkek felett, hogy kiűzzék azokat, és gyógyítsanak minden betegséget és minden erőtelenséget.",
+        "reference": "Máté 10:1"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
+        "verse": "Ő pedig monda néki: Leányom, a te hited megtartott téged. Eredj el békével, és gyógyulj meg a te bajodból.",
+        "reference": "Márk 5:34"
       },
       {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
+        "verse": "Az Úrnak lelke van én rajtam, mivelhogy felkent engem, hogy a szegényeknek az evangyéliomot hirdessem, elküldött, hogy a töredelmes szívűeket meggyógyítsam, hogy a foglyoknak szabadulást hirdessek és a vakok szemeinek megnyilását, hogy szabadon bocsássam a lesujtottakat,",
+        "reference": "Lukács 4:18"
       },
       {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
+        "verse": "És az egész sokaság igyekezik vala őt illetni: mert erő származék belőle, és mindeneket meggyógyíta.",
+        "reference": "Lukács 6:19"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
+        "verse": "A sokaság pedig ezt megtudván, követé őt: és ő örömmel fogadván őket, szóla nékik az Isten országáról, és a kiknek gyógyulásra volt szükségök, azokat meggyógyítá.",
+        "reference": "Lukács 9:11"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
+        "verse": "Monda néki Jézus: Kelj fel, vedd fel a te nyoszolyádat, és járj! És azonnal meggyógyula az ember, és felvevé nyoszolyáját, és jár vala. Aznap pedig szombat vala.",
+        "reference": "János 5:8-9"
       },
       {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
+        "verse": "Péter pedig monda: Ezüstöm és aranyam nincsen nékem; hanem a mim van, azt adom néked: a názáreti Jézus Krisztus nevében, kelj fel és járj!",
+        "reference": "Apostolok cselekedetei 3:6"
       },
       {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
+        "verse": "A názáreti Jézust, mint kené fel őt az Isten Szent Lélekkel és hatalommal, ki széjjeljárt jót tévén és meggyógyítván mindeneket, kik az ördög hatalma alatt voltak; mert az Isten vala ő vele.",
+        "reference": "Apostolok cselekedetei 10:38"
       },
       {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
+        "verse": "Beteg-é valaki köztetek? Hívja magához a gyülekezet véneit, és imádkozzanak felette, megkenvén őt olajjal az Úrnak nevében. És a hitből való imádság megtartja a beteget, és az Úr felsegíti őt. És ha bűnt követett is el, megbocsáttatik néki.",
+        "reference": "Jakab 5:14-15"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
+        "verse": "Szeretett barátom, kívánom, hogy mindenben jól legyen dolgod, és légy egészséges, a mint jó dolga van a lelkednek.",
+        "reference": "3 János 1:2"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
+        "verse": "És távol tart az Úr te tőled minden betegséget, és Égyiptomnak minden gonosz nyavalyáját, a melyeket ismersz; nem veti azokat te reád, hanem mind azokra, a kik gyűlölnek téged.",
+        "reference": "5 Mózes 7:15"
       },
       {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
+        "verse": "Menj vissza és mondd meg Ezékiásnak, az én népem fejedelmének: Azt mondja az Úr, Dávidnak, a te atyádnak Istene: Meghallgattam a te imádságodat, láttam a te könyhullatásidat, ímé én meggyógyítlak téged, harmadnapra felmégy az Úr házába;",
+        "reference": "2 Királyok 20:5"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
+        "verse": "Magasztallak Uram, hogy felemeltél engem, és nem engedted, hogy ellenségeim örüljenek rajtam.",
+        "reference": "Zsoltárok 30:2"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
+        "verse": "Fiam, az én szavaimra figyelmezz, az én beszédimre hajtsad füledet. Ne távozzanak el a te szemeidtől, tartsd meg ezeket a te elmédben. Mert életök ezek azoknak, a kik megnyerik, és egész testöknek egészség.",
+        "reference": "Példabeszédek 4:20-22"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
+        "verse": "Oh Uram! ezek által él minden! és ezekben van teljességgel lelkem élete. Te meggyógyítasz és éltetsz engemet!",
+        "reference": "Ézsaiás 38:16"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
+        "verse": "Jertek, térjünk vissza az Úrhoz, mert ő szaggatott meg és ő gyógyít meg minket; megsebesített, de bekötöz minket!",
+        "reference": "Hóseás 6:1"
       },
       {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
+        "verse": "És ímé eljövén egy bélpoklos, leborula előtte, mondván: Uram, ha akarod, megtisztíthatsz engem. És kinyújtván kezét, megilleté őt Jézus, mondván: Akarom, tisztulj meg. És azonnal eltisztult annak poklossága.",
+        "reference": "Máté 8:2-3"
       },
       {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
+        "verse": "És kimenvén Jézus, láta nagy sokaságot, és megszáná őket, és azoknak betegeit meggyógyítá.",
+        "reference": "Máté 14:14"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
+        "verse": "És meggyógyíta sokakat, a kik különféle betegségekben sínlődnek vala; és sok ördögöt kiűze, és nem hagyja vala szólni az ördögöket, mivelhogy őt ismerék.",
+        "reference": "Márk 1:34"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
+        "verse": "Kígyókat vesznek föl; és ha valami halálost isznak, meg nem árt nékik: betegekre vetik kezeiket, és meggyógyulnak.",
+        "reference": "Márk 16:18"
       },
       {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
+        "verse": "És ő monda néki: Bízzál leányom, a te hited megtartott téged; eredj el békességgel!",
+        "reference": "Lukács 8:48"
       },
       {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
+        "verse": "És mikor őket látta, monda nékik: Elmenvén mutassátok meg magatokat a papoknak. És lőn, hogy míg odamenének, megtisztulának. Egy pedig ő közülök, mikor látta, hogy meggyógyult, visszatére, dicsőítvén az Istent nagy szóval;",
+        "reference": "Lukács 17:14-15"
       },
       {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
+        "verse": "Monda néki Jézus: Én vagyok a feltámadás és az élet: a ki hisz én bennem, ha meghal is, él; És a ki csak él és hisz én bennem, soha meg nem hal. Hiszed-é ezt?",
+        "reference": "János 11:25-26"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
+        "verse": "A te kezedet kinyújtván gyógyításra; és hogy jelek és csodák történjenek a te szent Fiadnak, a Jézusnak neve által.",
+        "reference": "Apostolok cselekedetei 4:30"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
+        "verse": "És a szomszéd városok sokasága is Jeruzsálembe gyűlt, hozva betegeket és tisztátalan lelkektől gyötretteket: kik mind meggyógyulának.",
+        "reference": "Apostolok cselekedetei 5:16"
       },
       {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
+        "verse": "Egynek hit ugyanazon Lélek által; másnak pedig gyógyítás ajándékai azon egy Lélek által;",
+        "reference": "1 Korinthus 12:9"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
-      },
-      {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
-      },
-      {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
-      },
-      {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
-      },
-      {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
-      },
-      {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
-      },
-      {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
-      },
-      {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
-      },
-      {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
-      },
-      {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
-      },
-      {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
-      },
-      {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
-      },
-      {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:14"
+        "verse": "Uram, ne feddj meg engem haragodban, és ne ostorozz engem búsulásodban.",
+        "reference": "Zsoltárok 6:2"
       }
     ]
   },

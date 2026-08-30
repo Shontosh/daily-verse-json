@@ -1,907 +1,367 @@
-
 {
   "status": "success",
-  "message": "homepage data",
+  "message": "Birthday verses",
   "meta": {},
-  "data":
-  {
-  "category": "Birthday",
-  "verses": [
-    {
-      "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-      "reference": "Jeremiah 29:11"
-    },
-    {
-      "verse": "The Lord bless you and keep you; the Lord make his face to shine upon you and be gracious to you.",
-      "reference": "Numbers 6:24-25"
-    },
-    {
-      "verse": "May he give you the desire of your heart and make all your plans succeed.",
-      "reference": "Psalm 20:4"
-    },
-    {
-      "verse": "This is the day that the Lord has made; let us rejoice and be glad in it.",
-      "reference": "Psalm 118:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-      "reference": "Psalm 37:4"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
-      "reference": "Proverbs 3:5"
-    },
-    {
-      "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles.",
-      "reference": "Isaiah 40:31"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "I can do all things through him who strengthens me.",
-      "reference": "Philippians 4:13"
-    },
-    {
-      "verse": "And we know that for those who love God all things work together for good.",
-      "reference": "Romans 8:28"
-    },
-    {
-      "verse": "The Lord will fight for you; you need only to be still.",
-      "reference": "Exodus 14:14"
-    },
-    {
-      "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness.",
-      "reference": "Galatians 5:22"
-    },
-    {
-      "verse": "Be strong and courageous. Do not fear or be in dread of them, for it is the Lord your God who goes with you.",
-      "reference": "Deuteronomy 31:6"
-    },
-    {
-      "verse": "The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness.",
-      "reference": "Zephaniah 3:17"
-    },
-    {
-      "verse": "Cast all your anxieties on him, because he cares for you.",
-      "reference": "1 Peter 5:7"
-    },
-    {
-      "verse": "Every good gift and every perfect gift is from above.",
-      "reference": "James 1:17"
-    },
-    {
-      "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end.",
-      "reference": "Lamentations 3:22"
-    },
-    {
-      "verse": "Rejoice in the Lord always; again I will say, rejoice.",
-      "reference": "Philippians 4:4"
-    },
-    {
-      "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-      "reference": "Matthew 6:33"
-    },
-    {
-      "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-      "reference": "John 3:16"
-    },
-    {
-      "verse": "Fear not, for I am with you; be not dismayed, for I am your God.",
-      "reference": "Isaiah 41:10"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-      "reference": "Psalm 39:7"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-      "reference": "Psalm 3:3"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "He who began a good work in you will bring it to completion.",
-      "reference": "Philippians 1:6"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "For nothing will be impossible with God.",
-      "reference": "Luke 1:37"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation.",
-      "reference": "Micah 7:7"
-    },
-    {
-      "verse": "You make known to me the path of life; in your presence there is fullness of joy.",
-      "reference": "Psalm 16:11"
-    },
-    {
-      "verse": "The Lord upholds all who are falling and raises up all who are bowed down.",
-      "reference": "Psalm 145:14"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous man runs into it and is safe.",
-      "reference": "Proverbs 18:10"
-    },
-    {
-      "verse": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
-      "reference": "Philippians 4:19"
-    },
-    {
-      "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor.",
-      "reference": "Psalm 84:11"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "Be still, and know that I am God.",
-      "reference": "Psalm 46:10"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "For you formed my inward parts; you knitted me together in my mother's womb.",
-      "reference": "Psalm 139:13"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "Give thanks to the Lord, for he is good, for his steadfast love endures forever.",
-      "reference": "Psalm 136:1"
-    },
-    {
-      "verse": "The Lord preserves all who love him.",
-      "reference": "Psalm 145:20"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you.",
-      "reference": "2 Thessalonians 3:3"
-    },
-    {
-      "verse": "Great peace have those who love your law; nothing can make them stumble.",
-      "reference": "Psalm 119:165"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "Blessed is the man who trusts in the Lord, whose trust is the Lord.",
-      "reference": "Jeremiah 17:7"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "But the Lord is the true God; he is the living God and the everlasting King.",
-      "reference": "Jeremiah 10:10"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-      "reference": "Psalm 145:8"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "The Lord is near to all who call on him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-      "reference": "Hebrews 13:6"
-    },
-    {
-      "verse": "The Lord is faithful in all his words and kind in all his works.",
-      "reference": "Psalm 145:13"
-    },
-    {
-      "verse": "The Lord is my strength and my song, and he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-      "reference": "Psalm 145:9"
-    },
-    {
-      "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-      "reference": "Lamentations 3:24"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "The Lord is my light and my salvation; whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "The Lord is my rock and my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    }]},
+  "data": {
+    "category": "Birthday",
+    "verses": [
+      {
+        "verse": "For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.",
+        "reference": "Jeremiah 29:11"
+      },
+      {
+        "verse": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you.",
+        "reference": "Numbers 6:24-25"
+      },
+      {
+        "verse": "May he grant you your heart’s desire, and fulfill all your counsel.",
+        "reference": "Psalm 20:4"
+      },
+      {
+        "verse": "This is the day that the LORD has made. We will rejoice and be glad in it!",
+        "reference": "Psalm 118:24"
+      },
+      {
+        "verse": "The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.",
+        "reference": "Psalm 28:7"
+      },
+      {
+        "verse": "Also delight yourself in the LORD, and he will give you the desires of your heart.",
+        "reference": "Psalm 37:4"
+      },
+      {
+        "verse": "A Psalm by David. The LORD is my shepherd; I shall lack nothing.",
+        "reference": "Psalm 23:1"
+      },
+      {
+        "verse": "Trust in the LORD with all your heart, and don’t lean on your own understanding.",
+        "reference": "Proverbs 3:5"
+      },
+      {
+        "verse": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+        "reference": "Isaiah 40:31"
+      },
+      {
+        "verse": "By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+        "reference": "Psalm 27:1"
+      },
+      {
+        "verse": "I can do all things through Christ who strengthens me.",
+        "reference": "Philippians 4:13"
+      },
+      {
+        "verse": "We know that all things work together for good for those who love God, for those who are called according to his purpose.",
+        "reference": "Romans 8:28"
+      },
+      {
+        "verse": "The LORD will fight for you, and you shall be still.”",
+        "reference": "Exodus 14:14"
+      },
+      {
+        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith,",
+        "reference": "Galatians 5:22"
+      },
+      {
+        "verse": "Be strong and courageous. Don’t be afraid or scared of them, for the LORD your God himself is who goes with you. He will not fail you nor forsake you.”",
+        "reference": "Deuteronomy 31:6"
+      },
+      {
+        "verse": "The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+        "reference": "Zephaniah 3:17"
+      },
+      {
+        "verse": "casting all your worries on him, because he cares for you.",
+        "reference": "1 Peter 5:7"
+      },
+      {
+        "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+        "reference": "James 1:17"
+      },
+      {
+        "verse": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail.",
+        "reference": "Lamentations 3:22"
+      },
+      {
+        "verse": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+        "reference": "Philippians 4:4"
+      },
+      {
+        "verse": "But seek first God’s Kingdom and his righteousness; and all these things will be given to you as well.",
+        "reference": "Matthew 6:33"
+      },
+      {
+        "verse": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+        "reference": "John 3:16"
+      },
+      {
+        "verse": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+        "reference": "Isaiah 41:10"
+      },
+      {
+        "verse": "The LORD is near to all those who call on him, to all who call on him in truth.",
+        "reference": "Psalm 145:18"
+      },
+      {
+        "verse": "Now, Lord, what do I wait for? My hope is in you.",
+        "reference": "Psalm 39:7"
+      },
+      {
+        "verse": "The LORD is good, a stronghold in the day of trouble; and he knows those who take refuge in him.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "But you, LORD, are a shield around me, my glory, and the one who lifts up my head.",
+        "reference": "Psalm 3:3"
+      },
+      {
+        "verse": "The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+        "reference": "Psalm 18:2"
+      },
+      {
+        "verse": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+        "reference": "Philippians 1:6"
+      },
+      {
+        "verse": "The LORD is gracious, merciful, slow to anger, and of great loving kindness.",
+        "reference": "Psalm 145:8"
+      },
+      {
+        "verse": "For nothing spoken by God is impossible.”",
+        "reference": "Luke 1:37"
+      },
+      {
+        "verse": "“The LORD is my portion,” says my soul. “Therefore I will hope in him.”",
+        "reference": "Lamentations 3:24"
+      },
+      {
+        "verse": "But as for me, I will look to the LORD. I will wait for the God of my salvation. My God will hear me.",
+        "reference": "Micah 7:7"
+      },
+      {
+        "verse": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+        "reference": "Psalm 16:11"
+      },
+      {
+        "verse": "The LORD upholds all who fall, and raises up all those who are bowed down.",
+        "reference": "Psalm 145:14"
+      },
+      {
+        "verse": "The LORD’s name is a strong tower: the righteous run to him, and are safe.",
+        "reference": "Proverbs 18:10"
+      },
+      {
+        "verse": "My God will supply every need of yours according to his riches in glory in Christ Jesus.",
+        "reference": "Philippians 4:19"
+      },
+      {
+        "verse": "For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly.",
+        "reference": "Psalm 84:11"
+      },
+      {
+        "verse": "The LORD is my strength and song. He has become my salvation.",
+        "reference": "Psalm 118:14"
+      },
+      {
+        "verse": "“Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.”",
+        "reference": "Psalm 46:10"
+      },
+      {
+        "verse": "Your kingdom is an everlasting kingdom. Your dominion endures throughout all generations. The LORD is faithful in all his words, and loving in all his deeds.",
+        "reference": "Psalm 145:13"
+      },
+      {
+        "verse": "For you formed my inmost being. You knit me together in my mother’s womb.",
+        "reference": "Psalm 139:13"
+      },
+      {
+        "verse": "So that with good courage we say, “The Lord is my helper. I will not fear. What can man do to me?”",
+        "reference": "Hebrews 13:6"
+      },
+      {
+        "verse": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+        "reference": "Psalm 136:1"
+      },
+      {
+        "verse": "The LORD preserves all those who love him, but he will destroy all the wicked.",
+        "reference": "Psalm 145:20"
+      },
+      {
+        "verse": "But the Lord is faithful, who will establish you and guard you from the evil one.",
+        "reference": "2 Thessalonians 3:3"
+      },
+      {
+        "verse": "Those who love your law have great peace. Nothing causes them to stumble.",
+        "reference": "Psalm 119:165"
+      },
+      {
+        "verse": "The LORD is good to all. His tender mercies are over all his works.",
+        "reference": "Psalm 145:9"
+      },
+      {
+        "verse": "“Blessed is the man who trusts in the LORD, and whose confidence is in the LORD.",
+        "reference": "Jeremiah 17:7"
+      },
+      {
+        "verse": "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.",
+        "reference": "Psalm 34:18"
+      },
+      {
+        "verse": "But the LORD is the true God. He is the living God, and an everlasting King. At his wrath, the earth trembles. The nations aren’t able to withstand his indignation.",
+        "reference": "Jeremiah 10:10"
+      },
+      {
+        "verse": "So teach us to count our days, that we may gain a heart of wisdom.",
+        "reference": "Psalm 90:12"
+      },
+      {
+        "verse": "I will satisfy him with long life, and show him my salvation.”",
+        "reference": "Psalm 91:16"
+      },
+      {
+        "verse": "May the LORD bless you out of Zion, and may you see the good of Jerusalem all the days of your life. Yes, may you see your children’s children. Peace be upon Israel.",
+        "reference": "Psalm 128:5-6"
+      },
+      {
+        "verse": "For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+        "reference": "Psalm 139:13-14"
+      },
+      {
+        "verse": "My son, don’t forget my teaching, but let your heart keep my commandments, for they will add to you length of days, years of life, and peace.",
+        "reference": "Proverbs 3:1-2"
+      },
+      {
+        "verse": "Listen, my son, and receive my sayings. The years of your life will be many.",
+        "reference": "Proverbs 4:10"
+      },
+      {
+        "verse": "For by me your days will be multiplied. The years of your life will be increased.",
+        "reference": "Proverbs 9:11"
+      },
+      {
+        "verse": "The fear of the LORD prolongs days, but the years of the wicked shall be shortened.",
+        "reference": "Proverbs 10:27"
+      },
+      {
+        "verse": "Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.",
+        "reference": "Isaiah 46:4"
+      },
+      {
+        "verse": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+        "reference": "Lamentations 3:22-23"
+      },
+      {
+        "verse": "Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
+        "reference": "Matthew 5:16"
+      },
+      {
+        "verse": "You will have joy and gladness, and many will rejoice at his birth.",
+        "reference": "Luke 1:14"
+      },
+      {
+        "verse": "The thief only comes to steal, kill, and destroy. I came that they may have life, and may have it abundantly.",
+        "reference": "John 10:10"
+      },
+      {
+        "verse": "But as it is written, “Things which an eye didn’t see, and an ear didn’t hear, which didn’t enter into the heart of man, these God has prepared for those who love him.”",
+        "reference": "1 Corinthians 2:9"
+      },
+      {
+        "verse": "And God is able to make all grace abound to you, that you, always having all sufficiency in everything, may abound to every good work.",
+        "reference": "2 Corinthians 9:8"
+      },
+      {
+        "verse": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
+        "reference": "Ephesians 2:10"
+      },
+      {
+        "verse": "I thank my God whenever I remember you,",
+        "reference": "Philippians 1:3"
+      },
+      {
+        "verse": "that you may walk worthily of the Lord, to please him in all respects, bearing fruit in every good work and increasing in the knowledge of God,",
+        "reference": "Colossians 1:10"
+      },
+      {
+        "verse": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+        "reference": "3 John 1:2"
+      },
+      {
+        "verse": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+        "reference": "Numbers 6:24-26"
+      },
+      {
+        "verse": "May the LORD, the God of your fathers, make you a thousand times as many as you are and bless you, as he has promised you!",
+        "reference": "Deuteronomy 1:11"
+      },
+      {
+        "verse": "I prayed for this child, and the LORD has given me my petition which I asked of him.",
+        "reference": "1 Samuel 1:27"
+      },
+      {
+        "verse": "Jabez called on the God of Israel, saying, “Oh that you would bless me indeed, and enlarge my border! May your hand be with me, and may you keep me from evil, that I may not cause pain!” God granted him that which he requested.",
+        "reference": "1 Chronicles 4:10"
+      },
+      {
+        "verse": "Though your beginning was small, yet your latter end would greatly increase.",
+        "reference": "Job 8:7"
+      },
+      {
+        "verse": "He asked life of you and you gave it to him, even length of days forever and ever.",
+        "reference": "Psalm 21:4"
+      },
+      {
+        "verse": "Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in the LORD’s house forever.",
+        "reference": "Psalm 23:6"
+      },
+      {
+        "verse": "How precious is your loving kindness, God! The children of men take refuge under the shadow of your wings. They shall be abundantly satisfied with the abundance of your house. You will make them drink of the river of your pleasures.",
+        "reference": "Psalm 36:7-8"
+      },
+      {
+        "verse": "You crown the year with your bounty. Your carts overflow with abundance.",
+        "reference": "Psalm 65:11"
+      },
+      {
+        "verse": "Yes, even when I am old and gray-haired, God, don’t forsake me, until I have declared your strength to the next generation, your might to everyone who is to come.",
+        "reference": "Psalm 71:18"
+      },
+      {
+        "verse": "The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon. They are planted in the LORD’s house. They will flourish in our God’s courts. They will still produce fruit in old age. They will be full of sap and green,",
+        "reference": "Psalm 92:12-14"
+      },
+      {
+        "verse": "Gray hair is a crown of glory. It is attained by a life of righteousness.",
+        "reference": "Proverbs 16:31"
+      },
+      {
+        "verse": "Also that every man should eat and drink, and enjoy good in all his labor, is the gift of God.",
+        "reference": "Ecclesiastes 3:13"
+      },
+      {
+        "verse": "and the LORD will guide you continually, satisfy your soul in dry places, and make your bones strong. You will be like a watered garden, and like a spring of water whose waters don’t fail.",
+        "reference": "Isaiah 58:11"
+      },
+      {
+        "verse": "“Blessed is the man who trusts in the LORD, and whose confidence is in the LORD. For he will be as a tree planted by the waters, who spreads out its roots by the river, and will not fear when heat comes, but its leaf will be green, and will not be concerned in the year of drought. It won’t cease from yielding fruit.",
+        "reference": "Jeremiah 17:7-8"
+      },
+      {
+        "verse": "“Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom.",
+        "reference": "Luke 12:32"
+      },
+      {
+        "verse": "I have spoken these things to you, that my joy may remain in you, and that your joy may be made full.",
+        "reference": "John 15:11"
+      },
+      {
+        "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+        "reference": "Romans 15:13"
+      },
+      {
+        "verse": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us,",
+        "reference": "Ephesians 3:20"
+      }
+    ]
+  },
   "error": []
 }

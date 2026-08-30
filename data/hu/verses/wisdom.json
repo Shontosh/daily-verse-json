@@ -6,840 +6,436 @@
     "category": "Bölcsesség",
     "verses": [
       {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
+        "verse": "A bölcseségnek kezdete az Úrnak félelme; és a Szentnek ismerete az eszesség.",
+        "reference": "Példabeszédek 9:10"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
-        "reference": "Proverbs 3:5"
+        "verse": "Bizodalmad legyen az Úrban teljes elmédből; a magad értelmére pedig ne támaszkodjál.",
+        "reference": "Példabeszédek 3:5"
       },
       {
-        "verse": "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him.",
-        "reference": "James 1:5"
+        "verse": "Ha pedig valakinek közületek nincsen bölcsessége, kérje Istentől, a ki mindenkinek készségesen és szemrehányás nélkül adja; és megadatik néki.",
+        "reference": "Jakab 1:5"
       },
       {
-        "verse": "The beginning of wisdom is this: Get wisdom, and whatever you get, get insight.",
-        "reference": "Proverbs 4:7"
+        "verse": "A bölcseség kezdete ez: szerezz bölcseséget, és minden keresményedből szerezz értelmet.",
+        "reference": "Példabeszédek 4:7"
       },
       {
-        "verse": "How much better to get wisdom than gold! To get understanding is to be chosen rather than silver.",
-        "reference": "Proverbs 16:16"
+        "verse": "Szerzeni bölcseséget, oh menynyivel jobb az aranynál; és szerzeni eszességet, kivánatosb az ezüstnél!",
+        "reference": "Példabeszédek 16:16"
       },
       {
-        "verse": "The fear of the Lord is instruction in wisdom, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Az Úrnak félelme a bölcseségnek tudománya, és a tisztességnek előtte jár az alázatosság.",
+        "reference": "Példabeszédek 15:33"
       },
       {
-        "verse": "Be not wise in your own eyes; fear the Lord, and turn away from evil.",
-        "reference": "Proverbs 3:7"
+        "verse": "Ne légy bölcs a te magad ítélete szerint; féld az Urat, és távozzál el a gonosztól.",
+        "reference": "Példabeszédek 3:7"
       },
       {
-        "verse": "Whoever walks with the wise becomes wise, but the companion of fools will suffer harm.",
-        "reference": "Proverbs 13:20"
+        "verse": "A ki jár a bölcsekkel, bölcs lesz; a ki pedig magát társul adja a bolondokhoz, megromol.",
+        "reference": "Példabeszédek 13:20"
       },
       {
-        "verse": "A wise man is full of strength, and a man of knowledge enhances his might.",
-        "reference": "Proverbs 24:5"
+        "verse": "A bölcs férfiú erős, és a tudós ember nagy erejű.",
+        "reference": "Példabeszédek 24:5"
       },
       {
-        "verse": "The wise of heart will receive commandments, but a babbling fool will come to ruin.",
-        "reference": "Proverbs 10:8"
+        "verse": "A bölcs elméjű beveszi a parancsolatokat; a bolond ajkú pedig elveszti magát.",
+        "reference": "Példabeszédek 10:8"
       },
       {
-        "verse": "The way of a fool is right in his own eyes, but a wise man listens to advice.",
-        "reference": "Proverbs 12:15"
+        "verse": "A bolondnak haragja azon napon megismertetik; elfedezi pedig a szidalmat az eszes ember.",
+        "reference": "Példabeszédek 12:15"
       },
       {
-        "verse": "Do you see a man who is wise in his own eyes? There is more hope for a fool than for him.",
-        "reference": "Proverbs 26:12"
+        "verse": "Láttál-é oly embert, a ki a maga szemei előtt bölcs? A bolond felől jobb reménységed legyen, hogynem mint a felől!",
+        "reference": "Példabeszédek 26:12"
       },
       {
-        "verse": "The wise will inherit honor, but fools get disgrace.",
-        "reference": "Proverbs 3:35"
+        "verse": "A bölcsek tisztességet örökölnek; a bolondok pedig gyalázatot aratnak.",
+        "reference": "Példabeszédek 3:35"
       },
       {
-        "verse": "A fool gives full vent to his spirit, but a wise man quietly holds it back.",
-        "reference": "Proverbs 29:11"
+        "verse": "Az ő egész indulatját előmutatja a bolond; de a bölcs végre megcsendesíti azt.",
+        "reference": "Példabeszédek 29:11"
       },
       {
-        "verse": "The heart of the wise makes his speech judicious and adds persuasiveness to his lips.",
-        "reference": "Proverbs 16:23"
+        "verse": "A bölcsnek elméje értelmesen igazgatja az ő száját, és az ő ajkain öregbíti a tudományt.",
+        "reference": "Példabeszédek 16:23"
       },
       {
-        "verse": "The wise lay up knowledge, but the mouth of a fool brings ruin near.",
-        "reference": "Proverbs 10:14"
+        "verse": "A bölcsek tudományt rejtegetnek; a bolondnak szája pedig közeli romlás.",
+        "reference": "Példabeszédek 10:14"
       },
       {
-        "verse": "The wisdom of the prudent is to discern his way, but the folly of fools is deceiving.",
-        "reference": "Proverbs 14:8"
+        "verse": "Az eszesnek bölcsesége az ő útának megértése; a bolondoknak pedig bolondsága csalás.",
+        "reference": "Példabeszédek 14:8"
       },
       {
-        "verse": "The wise woman builds her house, but the foolish tears it down with her own hands.",
-        "reference": "Proverbs 14:1"
+        "verse": "A bölcs asszony építi a maga házát; a bolond pedig önkezével rontja el azt.",
+        "reference": "Példabeszédek 14:1"
       },
       {
-        "verse": "The wise will be called understanding, and sweetness of speech increases persuasiveness.",
-        "reference": "Proverbs 16:21"
+        "verse": "A ki elméjében bölcs, hívatik értelmesnek; a beszédnek pedig édessége neveli a tudományt.",
+        "reference": "Példabeszédek 16:21"
       },
       {
-        "verse": "A wise son makes a glad father, but a foolish son is a sorrow to his mother.",
-        "reference": "Proverbs 10:1"
+        "verse": "Salamon bölcs mondásai. A bölcs fiú örvendezteti az ő atyját; a bolond fiú pedig szomorúsága az ő anyjának.",
+        "reference": "Példabeszédek 10:1"
       },
       {
-        "verse": "The wise fear the Lord and shun evil, but a fool is hotheaded and yet feels secure.",
-        "reference": "Proverbs 14:16"
+        "verse": "A bölcs félvén, eltávozik a gonosztól; a bolond pedig dühöngő és elbizakodott.",
+        "reference": "Példabeszédek 14:16"
       },
       {
-        "verse": "The tongue of the wise commends knowledge, but the mouths of fools pour out folly.",
-        "reference": "Proverbs 15:2"
+        "verse": "A bölcsek nyelve beszél jó tudományt: a tudatlanoknak száján pedig bolondság buzog ki.",
+        "reference": "Példabeszédek 15:2"
       },
       {
-        "verse": "The lips of the wise spread knowledge; not so the hearts of fools.",
-        "reference": "Proverbs 15:7"
+        "verse": "A bölcseknek ajkaik hintegetnek tudományt; a bolondoknak pedig elméje nem helyes.",
+        "reference": "Példabeszédek 15:7"
       },
       {
-        "verse": "The wise in heart are called discerning, and gracious words promote instruction.",
-        "reference": "Proverbs 16:21"
+        "verse": "A haragra késedelmes bővelkedik értelemmel; a ki pedig elméjében hirtelenkedő, bolondságot szerez az.",
+        "reference": "Példabeszédek 14:29"
       },
       {
-        "verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-        "reference": "Proverbs 14:29"
+        "verse": "Még a bolond is, amikor hallgat, bölcsnek ítéltetik; mikor ajkait bezárja, eszesnek.",
+        "reference": "Példabeszédek 17:28"
       },
       {
-        "verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-        "reference": "Proverbs 17:28"
+        "verse": "Kivánatos kincs és kenet van a bölcsnek házában; a bolond ember pedig eltékozolja azt.",
+        "reference": "Példabeszédek 21:20"
       },
       {
-        "verse": "The wise store up choice food and olive oil, but fools gulp theirs down.",
-        "reference": "Proverbs 21:20"
+        "verse": "Bölcseség által építtetik a ház, és értelemmel erősíttetik meg.",
+        "reference": "Példabeszédek 24:3"
       },
       {
-        "verse": "The wise prevail through great power, and those who have knowledge muster their strength.",
-        "reference": "Proverbs 24:5"
+        "verse": "Szétszórja a gonoszokat a bölcs király, és fordít reájok kereket.",
+        "reference": "Példabeszédek 20:26"
       },
       {
-        "verse": "By wisdom a house is built, and through understanding it is established.",
-        "reference": "Proverbs 24:3"
+        "verse": "A gyorsaknak keze uralkodik; a rest pedig adófizető lesz.",
+        "reference": "Példabeszédek 12:23"
       },
       {
-        "verse": "A wise king winnows out the wicked; he drives the threshing wheel over them.",
-        "reference": "Proverbs 20:26"
+        "verse": "Az igaznak ajkai sokakat legeltetnek; a bolondok pedig esztelenségökben halnak meg.",
+        "reference": "Példabeszédek 10:21"
       },
       {
-        "verse": "The wise in heart accept commands, but a chattering fool comes to ruin.",
-        "reference": "Proverbs 10:8"
+        "verse": "Bizodalmad legyen az Úrban teljes elmédből; a magad értelmére pedig ne támaszkodjál. Minden te útaidban megismered őt; akkor ő igazgatja a te útaidat.",
+        "reference": "Példabeszédek 3:5-6"
       },
       {
-        "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-        "reference": "Proverbs 14:1"
+        "verse": "Mert jobb a bölcseség a drágagyöngyöknél; és semmi gyönyörűségek ehhez egyenlők nem lehetnek.",
+        "reference": "Példabeszédek 8:11"
       },
       {
-        "verse": "The wise store up knowledge, but the mouth of a fool invites ruin.",
-        "reference": "Proverbs 10:14"
+        "verse": "Tisztesség az embernek elmaradni a versengéstől; valaki pedig bolond, patvarkodik.",
+        "reference": "Példabeszédek 20:3"
       },
       {
-        "verse": "The wise inherit honor, but fools get only shame.",
-        "reference": "Proverbs 3:35"
+        "verse": "A ki felel valamit, míg meg nem hallja, ez bolondság és gyalázatos rá nézve.",
+        "reference": "Példabeszédek 18:13"
       },
       {
-        "verse": "The wise don’t make a show of their knowledge, but fools broadcast their foolishness.",
-        "reference": "Proverbs 12:23"
+        "verse": "Mert a bölcseségnek árnyéka alatt, és a gazdagságnak árnyéka alatt egyformán nyugszik az ember! de a tudomány hasznosb, mivelhogy a bölcseség életet ád az ő urainak.",
+        "reference": "Prédikátor 7:12"
       },
       {
-        "verse": "The wise don’t engage in empty chatter; what they say helps others grow.",
-        "reference": "Proverbs 10:21"
+        "verse": "Van egy gonosz, a melyet láttam a nap alatt, mintha tévedés volna, a mely a fejedelemtől származik.",
+        "reference": "Prédikátor 10:2"
       },
       {
-        "verse": "A wise person’s heart guides their mouth and brings forth wise words.",
-        "reference": "Proverbs 16:23"
+        "verse": "És azonfelül, hogy a prédikátor bölcs volt, még a népet is tudományra tanította, és fontolgatott, és tudakozott, és írt sok bölcs mondást.",
+        "reference": "Prédikátor 12:11"
       },
       {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "A bölcseség megerősíti a bölcset inkább, mint tíz hatalmas, a kik a városban vannak.",
+        "reference": "Prédikátor 7:19"
       },
       {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "Kicsoda hasonló a bölcshöz, és ki tudja a dolgok magyarázatát? Az embernek bölcsesége megvilágosítja az ő orczáját; és az ő ábrázatjának erőssége megváltozik.",
+        "reference": "Prédikátor 8:1"
       },
       {
-        "verse": "The wise listen to advice, but fools insist on their own way.",
-        "reference": "Proverbs 12:15"
+        "verse": "A jó ember jóakaratot nyer az Úrtól; de a gonosz embert kárhoztatja ő.",
+        "reference": "Példabeszédek 12:1"
       },
       {
-        "verse": "Wisdom brings strength; knowledge gives power.",
-        "reference": "Proverbs 24:5"
+        "verse": "Minden eszes cselekszik bölcseséggel; a bolond pedig kijelenti az ő bolondságát.",
+        "reference": "Példabeszédek 13:16"
       },
       {
-        "verse": "A wise person avoids quarrels, but a fool is quick to argue.",
-        "reference": "Proverbs 20:3"
+        "verse": "A bölcs fiú enged atyja intésének; de a csúfoló semmi dorgálásnak helyt nem ád.",
+        "reference": "Példabeszédek 13:1"
       },
       {
-        "verse": "The wise don’t answer before listening, but fools rush in with words.",
-        "reference": "Proverbs 18:13"
+        "verse": "Az eszesnek elméje keresi a tudományt; a tudatlanok szája pedig legel bolondságot.",
+        "reference": "Példabeszédek 15:14"
       },
       {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
+        "verse": "A ki bízik az ő gazdagságában, elesik; de mint a fa ága, az igazak kivirágoznak.",
+        "reference": "Példabeszédek 11:28"
       },
       {
-        "verse": "A wise person’s heart directs them toward righteousness, but a fool’s heart leads to sin.",
-        "reference": "Ecclesiastes 10:2"
+        "verse": "Az eszesek ajkain bölcseség találtatik; a vessző pedig a bolond hátának való.",
+        "reference": "Példabeszédek 10:13"
       },
       {
-        "verse": "The words of the wise are like goads, their collected sayings like firmly embedded nails.",
-        "reference": "Ecclesiastes 12:11"
+        "verse": "Hiábavalók lesznek a gondolatok, mikor nincs tanács; de a tanácsosok sokaságában előmennek.",
+        "reference": "Példabeszédek 15:22"
       },
       {
-        "verse": "Wisdom makes one wise person more powerful than ten rulers in a city.",
-        "reference": "Ecclesiastes 7:19"
+        "verse": "Miképen játék a bolondnak bűnt cselekedni, azonképen az eszes férfiúnak bölcsen cselekedni.",
+        "reference": "Példabeszédek 10:23"
       },
       {
-        "verse": "Wisdom brightens a person’s face and changes its hard appearance.",
-        "reference": "Ecclesiastes 8:1"
+        "verse": "A bolondnak munkája elfárasztja őt, mert a városba sem tud menni.",
+        "reference": "Prédikátor 10:12"
       },
       {
-        "verse": "Whoever loves discipline loves knowledge, but whoever hates correction is stupid.",
-        "reference": "Proverbs 12:1"
+        "verse": "Ne mondd: bosszút állok rajta! Várjad az Urat, és megszabadít téged!",
+        "reference": "Példabeszédek 20:22"
       },
       {
-        "verse": "The wise don’t flaunt their wisdom, but fools expose their folly.",
-        "reference": "Proverbs 13:16"
+        "verse": "Akkor én azt mondám: jobb a bölcseség az erősségnél; de a szegénynek bölcsesége útálatos, és az ő beszédit nem hallgatják meg. A bölcseknek nyugodt beszédét inkább meghallgatják, mint a bolondok közt uralkodónak kiáltását. Jobb a bölcsesség a hadakozó szerszámoknál; és egy bűnös sok jót veszt el. A megholt legyek a patikáriusnak kenetit megbüdösítik, megerjesztik; azonképen hathatósabb a bölcseségnél, tisztességnél egy kicsiny balgatagság. A bölcs embernek szíve az ő jobbkezénél van; a bolondnak pedig szíve balkezénél. A bolond, mikor az úton jár is, az ő elméje hiányos, és mindennek hirdeti, hogy ő bolond.",
+        "reference": "Prédikátor 9:18"
       },
       {
-        "verse": "A wise son heeds his father’s instruction, but a mocker does not respond to rebukes.",
-        "reference": "Proverbs 13:1"
+        "verse": "Életnek fája ez azoknak, a kik megragadják, és a kik megtartják boldogok!",
+        "reference": "Példabeszédek 3:18"
       },
       {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
+        "verse": "A ki igazán szól, megjelenti az igazságot, a hamis bizonyság pedig az álnokságot.",
+        "reference": "Példabeszédek 12:16"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Ne felelj meg a bolondnak az ő bolondsága szerint, hogy ne légy te is ő hozzá hasonlatos;",
+        "reference": "Példabeszédek 26:4"
       },
       {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
+        "verse": "Magas a bolondnak a bölcseség; a kapuban nem nyitja meg az ő száját.",
+        "reference": "Példabeszédek 24:7"
       },
       {
-        "verse": "A wise person seeks knowledge, but the mouth of a fool feeds on folly.",
-        "reference": "Proverbs 15:14"
+        "verse": "Minden te útaidban megismered őt; akkor ő igazgatja a te útaidat.",
+        "reference": "Példabeszédek 3:6"
       },
       {
-        "verse": "The wise don’t trust in wealth but in the Lord who gives all things.",
-        "reference": "Proverbs 11:28"
+        "verse": "Ilyennek ismerd a bölcseséget a te lelkedre nézve: ha azt megtalálod, akkor lesz jó véged, és a te reménységed el nem vész!",
+        "reference": "Példabeszédek 24:14"
       },
       {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "Ne irígykedjék a te szíved a bűnösökre; hanem az Úr félelmében légy egész napon;",
+        "reference": "Példabeszédek 23:17"
       },
       {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
+        "verse": "Mert jobb ennek megszerzése az ezüstnek megszerzésénél, és a kiásott aranynál ennek jövedelme.",
+        "reference": "Példabeszédek 3:14"
       },
       {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
+        "verse": "Ne tarts barátságot a haragossal, és a dühösködővel ne menj;",
+        "reference": "Példabeszédek 22:24"
       },
       {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
+        "verse": "Napoknak hosszúsága van jobbjában, baljában gazdagság és tisztesség.",
+        "reference": "Példabeszédek 3:16"
       },
       {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
+        "verse": "Az igaznak elméje meggondolja, mit szóljon; az istenteleneknek pedig szája ontja a gonoszt.",
+        "reference": "Példabeszédek 15:28"
       },
       {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
+        "verse": "Életnek kútfeje az értelem annak, a ki bírja azt; de a bolondok fenyítéke bolondságuk.",
+        "reference": "Példabeszédek 16:22"
       },
       {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
+        "verse": "Készen áll a ló az ütközetnek napjára; de az Úré a megtartás!",
+        "reference": "Példabeszédek 21:31"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "Igen sok mézet enni nem jó; hát a magunk dicsőségét keresni dicsőség?",
+        "reference": "Példabeszédek 25:27"
       },
       {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
+        "verse": "A ki elvonja magát az erkölcsi tanítástól, megútálja az ő lelkét; a ki pedig hallgatja a feddést, értelmet szerez.",
+        "reference": "Példabeszédek 15:32"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Az igazaknak valóságos jót rejteget, paizst a tökéletesen járóknak,",
+        "reference": "Példabeszédek 2:7"
       },
       {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
+        "verse": "Nem örül a hamisságnak, de együtt örül az igazsággal;",
+        "reference": "1 Korinthus 13:6"
       },
       {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
+        "verse": "Eljött az embernek Fia, a ki eszik és iszik, és ezt mondják: Ímé a nagy étü és részeges ember, a vámszedők és bűnösök barátja! És igazoltaték a bölcseség az ő fiaitól.",
+        "reference": "Máté 11:19"
       },
       {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
+        "verse": "Hogy a ti hitetek ne emberek bölcseségén, hanem Istennek erején nyugodjék.",
+        "reference": "1 Korinthus 2:5"
       },
       {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
+        "verse": "Tudniillik, hogy egy kicsiny város volt, és abban kevés ember volt, és eljött az ellen hatalmas király, és azt körülvette, és az ellen nagy erősségeket épített.",
+        "reference": "Prédikátor 9:16"
       },
       {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
+        "verse": "Ne dicsekedjél a holnapi nappal; mert nem tudod, mit hoz a nap tereád.",
+        "reference": "Példabeszédek 27:1"
       },
       {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
+        "verse": "Ő nála van a bölcseség és hatalom, övé a tanács és az értelem.",
+        "reference": "Jób 12:13"
       },
       {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
+        "verse": "Az embernek pedig mondá: Ímé az Úrnak félelme: az a bölcseség, és az értelem: a gonosztól való eltávozás.",
+        "reference": "Jób 28:28"
       },
       {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
+        "verse": "Kijövetele az ég egyik szélétől s forgása a másik széléig; és nincs semmi, a mi elrejtőzhetnék hevétől.",
+        "reference": "Zsoltárok 19:7"
       },
       {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
+        "verse": "Egyedül te ellened vétkeztem, és cselekedtem azt, a mi gonosz a te szemeid előtt; hogy igaz légy beszédedben, és tiszta ítéletedben.",
+        "reference": "Zsoltárok 51:6"
       },
       {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
+        "verse": "Taníts minket úgy számlálni napjainkat, hogy bölcs szívhez jussunk.",
+        "reference": "Zsoltárok 90:12"
       },
       {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "A bölcseség kezdete az Úrnak félelme; jó belátása van mindenkinek, a ki ezt gyakorolja; annak dicsérete megmarad mindvégig.",
+        "reference": "Zsoltárok 111:10"
       },
       {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
+        "verse": "Az Úrnak félelme feje a bölcseségnek; a bölcseséget és erkölcsi tanítást a bolondok megútálják.",
+        "reference": "Példabeszédek 1:7"
       },
       {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
+        "verse": "Mert az Úr ád bölcseséget, az ő szájából tudomány és értelem származik.",
+        "reference": "Példabeszédek 2:6"
       },
       {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
+        "verse": "Boldog ember, a ki megnyerte a bölcseséget, és az ember, a ki értelmet szerez. Mert jobb ennek megszerzése az ezüstnek megszerzésénél, és a kiásott aranynál ennek jövedelme.",
+        "reference": "Példabeszédek 3:13-14"
       },
       {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
+        "verse": "Szerezz bölcseséget, szerezz eszességet; ne felejtkezzél el, se el ne hajolj az én számnak beszéditől. Ne hagyd el azt, és megtart téged; szeresd azt, és megőriz téged. A bölcseség kezdete ez: szerezz bölcseséget, és minden keresményedből szerezz értelmet.",
+        "reference": "Példabeszédek 4:5-7"
       },
       {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
+        "verse": "Kevélység jő: gyalázat jő; az alázatosoknál pedig bölcseség van.",
+        "reference": "Példabeszédek 11:2"
       },
       {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
+        "verse": "Csak háborúság lesz a kevélységből: azoknál pedig, a kik a tanácsot beveszik, bölcseség van.",
+        "reference": "Példabeszédek 13:10"
       },
       {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
+        "verse": "A ki megtartóztatja beszédét, az tudós ember, és a ki higgadt lelkű, az értelmes férfiú.",
+        "reference": "Példabeszédek 17:27"
       },
       {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
+        "verse": "Az eszesnek elméje tudományt szerez, és a bölcseknek füle tudományt keres.",
+        "reference": "Példabeszédek 18:15"
       },
       {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
+        "verse": "Engedj a tanácsnak, és vedd be az erkölcsi oktatást; hogy bölcs légy végre.",
+        "reference": "Példabeszédek 19:20"
       },
       {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
+        "verse": "Bölcseség által építtetik a ház, és értelemmel erősíttetik meg. És tudomány által telnek meg a kamarák minden drága és gyönyörűséges marhával.",
+        "reference": "Példabeszédek 24:3-4"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Mert kicsoda ehetnék és élhetne gyönyörűségére rajtam kivül? Mert az embernek, a ki jó az ő szemei előtt, adott Isten bölcseséget és tudományt és örömöt; a bűnösnek pedig adott foglalatosságot az egybegyűjtésre és az egybehordásra, hogy adja annak, a ki jó az Isten előtt. Ez is hiábavalóság és az elmének gyötrelme!",
+        "reference": "Prédikátor 2:26"
       },
       {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "A kin az Úrnak lelke megnyugoszik: bölcseségnek és értelemnek lelke, tanácsnak és hatalomnak lelke, az Úr ismeretének és félelmének lelke.",
+        "reference": "Ézsaiás 11:2"
       },
       {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "És békés lesz a te időd, gazdag boldogságban, bölcseségben és tudományban; az Úr félelme lesz kincse.",
+        "reference": "Ézsaiás 33:6"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "És ő változtatja meg az időket és az időknek részeit; dönt királyokat és tesz királyokat; ád bölcseséget a bölcseknek és tudományt az értelmeseknek.",
+        "reference": "Dániel 2:21"
       },
       {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
+        "verse": "Valaki azért hallja én tőlem e beszédeket, és megcselekszi azokat, hasonlítom azt a bölcs emberhez, a ki a kősziklára építette az ő házát:",
+        "reference": "Máté 7:24"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Jézus pedig gyarapodék bölcsességben és testének állapotjában, és az Isten és emberek előtt való kedvességben.",
+        "reference": "Lukács 2:52"
       },
       {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
+        "verse": "Mert én adok néktek szájat és bölcseséget, melynek ellene nem szólhatnak, sem ellene nem állhatnak mind azok, a kik magokat ellenetekbe vetik.",
+        "reference": "Lukács 21:15"
       },
       {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "Óh Isten gazdagságának, bölcseségének és tudományának mélysége! Mely igen kikutathatatlanok az ő ítéletei s kinyomozhatatlanok az ő útai!",
+        "reference": "Róma 11:33"
       },
       {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
+        "verse": "Mert az Isten bolondsága bölcsebb az embereknél, és az Isten erőtelensége erősebb az embereknél.",
+        "reference": "1 Korinthus 1:25"
       },
       {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
+        "verse": "Tőle vagytok pedig ti a Krisztus Jézusban, ki bölcseségül lőn nékünk Istentől, és igazságul, szentségül és váltságul:",
+        "reference": "1 Korinthus 1:30"
       },
       {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
+        "verse": "Bölcseséget pedig a tökéletesek között szólunk; ámde nem e világnak, sem e világ veszendő fejedelmeinek bölcseségét; Hanem Istennek titkon való bölcseségét szóljuk, azt az elrejtetett, melyet öröktől fogva elrendelt az Isten a mi dicsőségünkre;",
+        "reference": "1 Korinthus 2:6-7"
       },
       {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
+        "verse": "Senki se csalja meg magát. Ha valaki azt hiszi, hogy bölcs ti köztetek e világon, bolond legyen, hogy bölcscsé lehessen. Mert e világ bölcsesége bolondság az Isten előtt. Mert meg van írva: Megfogja a bölcseket az ő csalárdságukban.",
+        "reference": "1 Korinthus 3:18-19"
       },
       {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
+        "verse": "Hogy a mi Urunk Jézus Krisztusnak Istene, a dicsőségnek Atyja adjon néktek bölcseségnek és kijelentésnek Lelkét az Ő megismerésében;",
+        "reference": "Efézus 1:17"
       },
       {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
+        "verse": "Meglássátok annakokáért, hogy mimódon okkal járjatok, nem mint bolondok, hanem mint bölcsek: Áron is megvegyétek az alkalmatosságot, mert a napok gonoszok. Annakokáért ne legyetek esztelenek, hanem megértsétek, mi legyen az Úrnak akaratja.",
+        "reference": "Efézus 5:15-17"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "Azért mi is, a mely naptól fogva ezeket hallottuk, nem szűnünk meg érettetek imádkozni, és kérni, hogy betöltessetek az Isten akaratának megismerésével minden lelki bölcseségben és értelemben,",
+        "reference": "Kolossé 1:9"
       },
       {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
+        "verse": "A melyben van a bölcsességnek és ismeretnek minden kincse elrejtve.",
+        "reference": "Kolossé 2:3"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "A Krisztusnak beszéde lakozzék ti bennetek gazdagon, minden bölcsességben; tanítván és intvén egymást zsoltárokkal, dícséretekkel, lelki énekekkel, hálával zengedezvén a ti szívetekben az Úrnak.",
+        "reference": "Kolossé 3:16"
       },
       {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
+        "verse": "Bölcsen viseljétek magatokat a kívül valók irányában, a jó alkalmatosságot áron is megváltván.",
+        "reference": "Kolossé 4:5"
       },
       {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
+        "verse": "És hogy gyermekségedtől fogva tudod a szent írásokat, melyek téged bölcscsé tehetnek az idvességre a Krisztus Jézusban való hit által.",
+        "reference": "2 Timóteus 3:15"
       },
       {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
+        "verse": "Kicsoda köztetek bölcs és okos? Mutassa meg az ő jó életéből az ő cselekedeteit bölcsességnek szelídségével.",
+        "reference": "Jakab 3:13"
       },
       {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
-      },
-      {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
-      },
-      {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
-      },
-      {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
-      },
-      {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
-      },
-      {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
-      },
-      {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
-      },
-      {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
-      },
-      {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
-      },
-      {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
-      },
-      {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
-      },
-      {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
-      },
-      {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
-      },
-      {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
-      },
-      {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
-      },
-      {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
-      },
-      {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
-      },
-      {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
-      },
-      {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "A felülről való bölcsesség pedig először is tiszta, azután békeszerető, méltányos, engedelmes, irgalmassággal és jó gyümölcsökkel teljes, nem kételkedő és nem képmutató.",
+        "reference": "Jakab 3:17"
       }
     ]
   },

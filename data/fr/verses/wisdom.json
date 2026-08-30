@@ -6,840 +6,436 @@
     "category": "Sagesse",
     "verses": [
       {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
+        "verse": "Le commencement de la sagesse, c'est la crainte de l'Eternel; Et la science des saints, c'est l'intelligence.",
+        "reference": "Proverbes 9:10"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
-        "reference": "Proverbs 3:5"
+        "verse": "Confie-toi en l'Eternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse;",
+        "reference": "Proverbes 3:5"
       },
       {
-        "verse": "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him.",
-        "reference": "James 1:5"
+        "verse": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
+        "reference": "Jacques 1:5"
       },
       {
-        "verse": "The beginning of wisdom is this: Get wisdom, and whatever you get, get insight.",
-        "reference": "Proverbs 4:7"
+        "verse": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence.",
+        "reference": "Proverbes 4:7"
       },
       {
-        "verse": "How much better to get wisdom than gold! To get understanding is to be chosen rather than silver.",
-        "reference": "Proverbs 16:16"
+        "verse": "Combien acquérir la sagesse vaut mieux que l'or! Combien acquérir l'intelligence est préférable à l'argent!",
+        "reference": "Proverbes 16:16"
       },
       {
-        "verse": "The fear of the Lord is instruction in wisdom, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "La crainte de l'Eternel enseigne la sagesse, Et l'humilité précède la gloire.",
+        "reference": "Proverbes 15:33"
       },
       {
-        "verse": "Be not wise in your own eyes; fear the Lord, and turn away from evil.",
-        "reference": "Proverbs 3:7"
+        "verse": "Ne sois point sage à tes propres yeux, Crains l'Eternel, et détourne-toi du mal:",
+        "reference": "Proverbes 3:7"
       },
       {
-        "verse": "Whoever walks with the wise becomes wise, but the companion of fools will suffer harm.",
-        "reference": "Proverbs 13:20"
+        "verse": "Celui qui fréquente les sages devient sage, Mais celui qui se plaît avec les insensés s'en trouve mal.",
+        "reference": "Proverbes 13:20"
       },
       {
-        "verse": "A wise man is full of strength, and a man of knowledge enhances his might.",
-        "reference": "Proverbs 24:5"
+        "verse": "Un homme sage est plein de force, Et celui qui a de la science affermit sa vigueur;",
+        "reference": "Proverbes 24:5"
       },
       {
-        "verse": "The wise of heart will receive commandments, but a babbling fool will come to ruin.",
-        "reference": "Proverbs 10:8"
+        "verse": "Celui qui est sage de coeur reçoit les préceptes, Mais celui qui est insensé des lèvres court à sa perte.",
+        "reference": "Proverbes 10:8"
       },
       {
-        "verse": "The way of a fool is right in his own eyes, but a wise man listens to advice.",
-        "reference": "Proverbs 12:15"
+        "verse": "La voie de l'insensé est droite à ses yeux, Mais celui qui écoute les conseils est sage.",
+        "reference": "Proverbes 12:15"
       },
       {
-        "verse": "Do you see a man who is wise in his own eyes? There is more hope for a fool than for him.",
-        "reference": "Proverbs 26:12"
+        "verse": "Si tu vois un homme qui se croit sage, Il y a plus à espérer d'un insensé que de lui.",
+        "reference": "Proverbes 26:12"
       },
       {
-        "verse": "The wise will inherit honor, but fools get disgrace.",
-        "reference": "Proverbs 3:35"
+        "verse": "Les sages hériteront la gloire, Mais les insensés ont la honte en partage.",
+        "reference": "Proverbes 3:35"
       },
       {
-        "verse": "A fool gives full vent to his spirit, but a wise man quietly holds it back.",
-        "reference": "Proverbs 29:11"
+        "verse": "L'insensé met en dehors toute sa passion, Mais le sage la contient.",
+        "reference": "Proverbes 29:11"
       },
       {
-        "verse": "The heart of the wise makes his speech judicious and adds persuasiveness to his lips.",
-        "reference": "Proverbs 16:23"
+        "verse": "Celui qui est sage de coeur manifeste la sagesse par sa bouche, Et l'accroissement de son savoir paraît sur ses lèvres.",
+        "reference": "Proverbes 16:23"
       },
       {
-        "verse": "The wise lay up knowledge, but the mouth of a fool brings ruin near.",
-        "reference": "Proverbs 10:14"
+        "verse": "Les sages tiennent la science en réserve, Mais la bouche de l'insensé est une ruine prochaine.",
+        "reference": "Proverbes 10:14"
       },
       {
-        "verse": "The wisdom of the prudent is to discern his way, but the folly of fools is deceiving.",
-        "reference": "Proverbs 14:8"
+        "verse": "La sagesse de l'homme prudent, c'est l'intelligence de sa voie; La folie des insensés, c'est la tromperie.",
+        "reference": "Proverbes 14:8"
       },
       {
-        "verse": "The wise woman builds her house, but the foolish tears it down with her own hands.",
-        "reference": "Proverbs 14:1"
+        "verse": "La femme sage bâtit sa maison, Et la femme insensée la renverse de ses propres mains.",
+        "reference": "Proverbes 14:1"
       },
       {
-        "verse": "The wise will be called understanding, and sweetness of speech increases persuasiveness.",
-        "reference": "Proverbs 16:21"
+        "verse": "Celui qui est sage de coeur est appelé intelligent, Et la douceur des lèvres augmente le savoir.",
+        "reference": "Proverbes 16:21"
       },
       {
-        "verse": "A wise son makes a glad father, but a foolish son is a sorrow to his mother.",
-        "reference": "Proverbs 10:1"
+        "verse": "Proverbes de Salomon. Un fils sage fait la joie d'un père, Et un fils insensé le chagrin de sa mère.",
+        "reference": "Proverbes 10:1"
       },
       {
-        "verse": "The wise fear the Lord and shun evil, but a fool is hotheaded and yet feels secure.",
-        "reference": "Proverbs 14:16"
+        "verse": "Le sage a de la retenue et se détourne du mal, Mais l'insensé est arrogant et plein de sécurité.",
+        "reference": "Proverbes 14:16"
       },
       {
-        "verse": "The tongue of the wise commends knowledge, but the mouths of fools pour out folly.",
-        "reference": "Proverbs 15:2"
+        "verse": "La langue des sages rend la science aimable, Et la bouche des insensés répand la folie.",
+        "reference": "Proverbes 15:2"
       },
       {
-        "verse": "The lips of the wise spread knowledge; not so the hearts of fools.",
-        "reference": "Proverbs 15:7"
+        "verse": "Les lèvres des sages répandent la science, Mais le coeur des insensés n'est pas droit.",
+        "reference": "Proverbes 15:7"
       },
       {
-        "verse": "The wise in heart are called discerning, and gracious words promote instruction.",
-        "reference": "Proverbs 16:21"
+        "verse": "Celui qui est lent à la colère a une grande intelligence, Mais celui qui est prompt à s'emporter proclame sa folie.",
+        "reference": "Proverbes 14:29"
       },
       {
-        "verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-        "reference": "Proverbs 14:29"
+        "verse": "L'insensé même, quand il se tait, passe pour sage; Celui qui ferme ses lèvres est un homme intelligent.",
+        "reference": "Proverbes 17:28"
       },
       {
-        "verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-        "reference": "Proverbs 17:28"
+        "verse": "De précieux trésors et de l'huile sont dans la demeure du sage; Mais l'homme insensé les engloutit.",
+        "reference": "Proverbes 21:20"
       },
       {
-        "verse": "The wise store up choice food and olive oil, but fools gulp theirs down.",
-        "reference": "Proverbs 21:20"
+        "verse": "C'est par la sagesse qu'une maison s'élève, Et par l'intelligence qu'elle s'affermit;",
+        "reference": "Proverbes 24:3"
       },
       {
-        "verse": "The wise prevail through great power, and those who have knowledge muster their strength.",
-        "reference": "Proverbs 24:5"
+        "verse": "Un roi sage dissipe les méchants, Et fait passer sur eux la roue.",
+        "reference": "Proverbes 20:26"
       },
       {
-        "verse": "By wisdom a house is built, and through understanding it is established.",
-        "reference": "Proverbs 24:3"
+        "verse": "L'homme prudent cache sa science, Mais le coeur des insensés proclame la folie.",
+        "reference": "Proverbes 12:23"
       },
       {
-        "verse": "A wise king winnows out the wicked; he drives the threshing wheel over them.",
-        "reference": "Proverbs 20:26"
+        "verse": "Les lèvres du juste dirigent beaucoup d'hommes, Et les insensés meurent par défaut de raison.",
+        "reference": "Proverbes 10:21"
       },
       {
-        "verse": "The wise in heart accept commands, but a chattering fool comes to ruin.",
-        "reference": "Proverbs 10:8"
+        "verse": "Confie-toi en l'Eternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+        "reference": "Proverbes 3:5-6"
       },
       {
-        "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-        "reference": "Proverbs 14:1"
+        "verse": "Car la sagesse vaut mieux que les perles, Elle a plus de valeur que tous les objets de prix.",
+        "reference": "Proverbes 8:11"
       },
       {
-        "verse": "The wise store up knowledge, but the mouth of a fool invites ruin.",
-        "reference": "Proverbs 10:14"
+        "verse": "C'est une gloire pour l'homme de s'abstenir des querelles, Mais tout insensé se livre à l'emportement.",
+        "reference": "Proverbes 20:3"
       },
       {
-        "verse": "The wise inherit honor, but fools get only shame.",
-        "reference": "Proverbs 3:35"
+        "verse": "Celui qui répond avant d'avoir écouté Fait un acte de folie et s'attire la confusion.",
+        "reference": "Proverbes 18:13"
       },
       {
-        "verse": "The wise don’t make a show of their knowledge, but fools broadcast their foolishness.",
-        "reference": "Proverbs 12:23"
+        "verse": "Car à l'ombre de la sagesse on est abrité comme à l'ombre de l'argent; mais un avantage de la science, c'est que la sagesse fait vivre ceux qui la possèdent.",
+        "reference": "Ecclésiaste 7:12"
       },
       {
-        "verse": "The wise don’t engage in empty chatter; what they say helps others grow.",
-        "reference": "Proverbs 10:21"
+        "verse": "Le coeur du sage est à sa droite, et le coeur de l'insensé à sa gauche.",
+        "reference": "Ecclésiaste 10:2"
       },
       {
-        "verse": "A wise person’s heart guides their mouth and brings forth wise words.",
-        "reference": "Proverbs 16:23"
+        "verse": "Les paroles des sages sont comme des aiguillons; et, rassemblées en un recueil, elles sont comme des clous plantés, données par un seul maître.",
+        "reference": "Ecclésiaste 12:11"
       },
       {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "La sagesse rend le sage plus fort que dix chefs qui sont dans une ville.",
+        "reference": "Ecclésiaste 7:19"
       },
       {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "Qui est comme le sage, et qui connaît l'explication des choses? La sagesse d'un homme fait briller son visage, et la sévérité de sa face est changée.",
+        "reference": "Ecclésiaste 8:1"
       },
       {
-        "verse": "The wise listen to advice, but fools insist on their own way.",
-        "reference": "Proverbs 12:15"
+        "verse": "Celui qui aime la correction aime la science; Celui qui hait la réprimande est stupide.",
+        "reference": "Proverbes 12:1"
       },
       {
-        "verse": "Wisdom brings strength; knowledge gives power.",
-        "reference": "Proverbs 24:5"
+        "verse": "Tout homme prudent agit avec connaissance, Mais l'insensé fait étalage de folie.",
+        "reference": "Proverbes 13:16"
       },
       {
-        "verse": "A wise person avoids quarrels, but a fool is quick to argue.",
-        "reference": "Proverbs 20:3"
+        "verse": "Un fils sage écoute l'instruction de son père, Mais le moqueur n'écoute pas la réprimande.",
+        "reference": "Proverbes 13:1"
       },
       {
-        "verse": "The wise don’t answer before listening, but fools rush in with words.",
-        "reference": "Proverbs 18:13"
+        "verse": "Un coeur intelligent cherche la science, Mais la bouche des insensés se plaît à la folie.",
+        "reference": "Proverbes 15:14"
       },
       {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
+        "verse": "Celui qui se confie dans ses richesses tombera, Mais les justes verdiront comme le feuillage.",
+        "reference": "Proverbes 11:28"
       },
       {
-        "verse": "A wise person’s heart directs them toward righteousness, but a fool’s heart leads to sin.",
-        "reference": "Ecclesiastes 10:2"
+        "verse": "Sur les lèvres de l'homme intelligent se trouve la sagesse, Mais la verge est pour le dos de celui qui est dépourvu de sens.",
+        "reference": "Proverbes 10:13"
       },
       {
-        "verse": "The words of the wise are like goads, their collected sayings like firmly embedded nails.",
-        "reference": "Ecclesiastes 12:11"
+        "verse": "Les projets échouent, faute d'une assemblée qui délibère; Mais ils réussissent quand il y a de nombreux conseillers.",
+        "reference": "Proverbes 15:22"
       },
       {
-        "verse": "Wisdom makes one wise person more powerful than ten rulers in a city.",
-        "reference": "Ecclesiastes 7:19"
+        "verse": "Commettre le crime paraît un jeu à l'insensé, Mais la sagesse appartient à l'homme intelligent.",
+        "reference": "Proverbes 10:23"
       },
       {
-        "verse": "Wisdom brightens a person’s face and changes its hard appearance.",
-        "reference": "Ecclesiastes 8:1"
+        "verse": "Les paroles de la bouche du sage sont pleines de grâce; mais les lèvres de l'insensé causent sa perte.",
+        "reference": "Ecclésiaste 10:12"
       },
       {
-        "verse": "Whoever loves discipline loves knowledge, but whoever hates correction is stupid.",
-        "reference": "Proverbs 12:1"
+        "verse": "Ne dis pas: Je rendrai le mal. Espère en l'Eternel, et il te délivrera.",
+        "reference": "Proverbes 20:22"
       },
       {
-        "verse": "The wise don’t flaunt their wisdom, but fools expose their folly.",
-        "reference": "Proverbs 13:16"
+        "verse": "La sagesse vaut mieux que les instruments de guerre; mais un seul pécheur détruit beaucoup de bien.",
+        "reference": "Ecclésiaste 9:18"
       },
       {
-        "verse": "A wise son heeds his father’s instruction, but a mocker does not respond to rebukes.",
-        "reference": "Proverbs 13:1"
+        "verse": "Elle est un arbre de vie pour ceux qui la saisissent, Et ceux qui la possèdent sont heureux.",
+        "reference": "Proverbes 3:18"
       },
       {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
+        "verse": "L'insensé laisse voir à l'instant sa colère, Mais celui qui cache un outrage est un homme prudent.",
+        "reference": "Proverbes 12:16"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Ne réponds pas à l'insensé selon sa folie, De peur que tu ne lui ressembles toi-même.",
+        "reference": "Proverbes 26:4"
       },
       {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
+        "verse": "La sagesse est trop élevée pour l'insensé; Il n'ouvrira pas la bouche à la porte.",
+        "reference": "Proverbes 24:7"
       },
       {
-        "verse": "A wise person seeks knowledge, but the mouth of a fool feeds on folly.",
-        "reference": "Proverbs 15:14"
+        "verse": "Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+        "reference": "Proverbes 3:6"
       },
       {
-        "verse": "The wise don’t trust in wealth but in the Lord who gives all things.",
-        "reference": "Proverbs 11:28"
+        "verse": "De même, connais la sagesse pour ton âme; Si tu la trouves, il est un avenir, Et ton espérance ne sera pas anéantie.",
+        "reference": "Proverbes 24:14"
       },
       {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "Que ton coeur n'envie point les pécheurs, Mais qu'il ait toujours la crainte de l'Eternel;",
+        "reference": "Proverbes 23:17"
       },
       {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
+        "verse": "Car le gain qu'elle procure est préférable à celui de l'argent, Et le profit qu'on en tire vaut mieux que l'or;",
+        "reference": "Proverbes 3:14"
       },
       {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
+        "verse": "Ne fréquente pas l'homme colère, Ne va pas avec l'homme violent,",
+        "reference": "Proverbes 22:24"
       },
       {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
+        "verse": "Dans sa droite est une longue vie; Dans sa gauche, la richesse et la gloire.",
+        "reference": "Proverbes 3:16"
       },
       {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
+        "verse": "Le coeur du juste médite pour répondre, Mais la bouche des méchants répand des méchancetés.",
+        "reference": "Proverbes 15:28"
       },
       {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
+        "verse": "La sagesse est une source de vie pour celui qui la possède; Et le châtiment des insensés, c'est leur folie.",
+        "reference": "Proverbes 16:22"
       },
       {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
+        "verse": "Le cheval est équipé pour le jour de la bataille, Mais la délivrance appartient à l'Eternel.",
+        "reference": "Proverbes 21:31"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "Il n'est pas bon de manger beaucoup de miel, Mais rechercher la gloire des autres est un honneur.",
+        "reference": "Proverbes 25:27"
       },
       {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
+        "verse": "Celui qui rejette la correction méprise son âme, Mais celui qui écoute la réprimande acquiert l'intelligence.",
+        "reference": "Proverbes 15:32"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Il tient en réserve le salut pour les hommes droits, Un bouclier pour ceux qui marchent dans l'intégrité,",
+        "reference": "Proverbes 2:7"
       },
       {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
+        "verse": "elle ne se réjouit point de l'injustice, mais elle se réjouit de la vérité;",
+        "reference": "1 Corinthiens 13:6"
       },
       {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
+        "verse": "Le Fils de l'homme est venu, mangeant et buvant, et ils disent: C'est un mangeur et un buveur, un ami des publicains et des gens de mauvaise vie. Mais la sagesse a été justifiée par ses oeuvres.",
+        "reference": "Matthieu 11:19"
       },
       {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
+        "verse": "afin que votre foi fût fondée, non sur la sagesse des hommes, mais sur la puissance de Dieu.",
+        "reference": "1 Corinthiens 2:5"
       },
       {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
+        "verse": "Et j'ai dit: La sagesse vaut mieux que la force. Cependant la sagesse du pauvre est méprisée, et ses paroles ne sont pas écoutées.",
+        "reference": "Ecclésiaste 9:16"
       },
       {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
+        "verse": "Ne te vante pas du lendemain, Car tu ne sais pas ce qu'un jour peut enfanter.",
+        "reference": "Proverbes 27:1"
       },
       {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
+        "verse": "En Dieu résident la sagesse et la puissance. Le conseil et l'intelligence lui appartiennent.",
+        "reference": "Job 12:13"
       },
       {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
+        "verse": "Puis il dit à l'homme: Voici, la crainte du Seigneur, c'est la sagesse; S'éloigner du mal, c'est l'intelligence.",
+        "reference": "Job 28:28"
       },
       {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
+        "verse": "La loi de l'Eternel est parfaite, elle restaure l'âme; Le témoignage de l'Eternel est véritable, il rend sage l'ignorant.",
+        "reference": "Psaumes 19:7"
       },
       {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
+        "verse": "Mais tu veux que la vérité soit au fond du coeur: Fais donc pénétrer la sagesse au dedans de moi!",
+        "reference": "Psaumes 51:6"
       },
       {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
+        "verse": "Enseigne-nous à bien compter nos jours, Afin que nous appliquions notre coeur à la sagesse.",
+        "reference": "Psaumes 90:12"
       },
       {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "La crainte de l'Eternel est le commencement de la sagesse; Tous ceux qui l'observent ont une raison saine. Sa gloire subsiste à jamais.",
+        "reference": "Psaumes 111:10"
       },
       {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
+        "verse": "La crainte de l'Eternel est le commencement de la science; Les insensés méprisent la sagesse et l'instruction.",
+        "reference": "Proverbes 1:7"
       },
       {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
+        "verse": "Car l'Eternel donne la sagesse; De sa bouche sortent la connaissance et l'intelligence;",
+        "reference": "Proverbes 2:6"
       },
       {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
+        "verse": "Heureux l'homme qui a trouvé la sagesse, Et l'homme qui possède l'intelligence! Car le gain qu'elle procure est préférable à celui de l'argent, Et le profit qu'on en tire vaut mieux que l'or;",
+        "reference": "Proverbes 3:13-14"
       },
       {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
+        "verse": "Acquiers la sagesse, acquiers l'intelligence; N'oublie pas les paroles de ma bouche, et ne t'en détourne pas. Ne l'abandonne pas, et elle te gardera; Aime-la, et elle te protégera. Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence.",
+        "reference": "Proverbes 4:5-7"
       },
       {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
+        "verse": "Quand vient l'orgueil, vient aussi l'ignominie; Mais la sagesse est avec les humbles.",
+        "reference": "Proverbes 11:2"
       },
       {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
+        "verse": "C'est seulement par orgueil qu'on excite des querelles, Mais la sagesse est avec ceux qui écoutent les conseils.",
+        "reference": "Proverbes 13:10"
       },
       {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
+        "verse": "Celui qui retient ses paroles connaît la science, Et celui qui a l'esprit calme est un homme intelligent.",
+        "reference": "Proverbes 17:27"
       },
       {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
+        "verse": "Un coeur intelligent acquiert la science, Et l'oreille des sages cherche la science.",
+        "reference": "Proverbes 18:15"
       },
       {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
+        "verse": "Ecoute les conseils, et reçois l'instruction, Afin que tu sois sage dans la suite de ta vie.",
+        "reference": "Proverbes 19:20"
       },
       {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
+        "verse": "C'est par la sagesse qu'une maison s'élève, Et par l'intelligence qu'elle s'affermit; C'est par la science que les chambres se remplissent De tous les biens précieux et agréables.",
+        "reference": "Proverbes 24:3-4"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Car il donne à l'homme qui lui est agréable la sagesse, la science et la joie; mais il donne au pécheur le soin de recueillir et d'amasser, afin de donner à celui qui est agréable à Dieu. C'est encore là une vanité et la poursuite du vent.",
+        "reference": "Ecclésiaste 2:26"
       },
       {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "L'Esprit de l'Eternel reposera sur lui: Esprit de sagesse et d'intelligence, Esprit de conseil et de force, Esprit de connaissance et de crainte de l'Eternel.",
+        "reference": "Ésaïe 11:2"
       },
       {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Tes jours seront en sûreté; La sagesse et l'intelligence sont une source de salut; La crainte de l'Eternel, C'est là le trésor de Sion.",
+        "reference": "Ésaïe 33:6"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "C'est lui qui change les temps et les circonstances, qui renverse et qui établit les rois, qui donne la sagesse aux sages et la science à ceux qui ont de l'intelligence.",
+        "reference": "Daniel 2:21"
       },
       {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
+        "verse": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.",
+        "reference": "Matthieu 7:24"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes.",
+        "reference": "Luc 2:52"
       },
       {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
+        "verse": "car je vous donnerai une bouche et une sagesse à laquelle tous vos adversaires ne pourront résister ou contredire.",
+        "reference": "Luc 21:15"
       },
       {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "O profondeur de la richesse, de la sagesse et de la science de Dieu! Que ses jugements sont insondables, et ses voies incompréhensibles! Car",
+        "reference": "Romains 11:33"
       },
       {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
+        "verse": "Car la folie de Dieu est plus sage que les hommes, et la faiblesse de Dieu est plus forte que les hommes.",
+        "reference": "1 Corinthiens 1:25"
       },
       {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
+        "verse": "Or, c'est par lui que vous êtes en Jésus-Christ, lequel, de par Dieu, a été fait pour nous sagesse, justice et sanctification et rédemption,",
+        "reference": "1 Corinthiens 1:30"
       },
       {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
+        "verse": "Cependant, c'est une sagesse que nous prêchons parmi les parfaits, sagesse qui n'est pas de ce siècle, ni des chefs de ce siècle, qui vont être anéantis; nous prêchons la sagesse de Dieu, mystérieuse et cachée, que Dieu, avant les siècles, avait destinée pour notre gloire,",
+        "reference": "1 Corinthiens 2:6-7"
       },
       {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
+        "verse": "Que nul ne s'abuse lui-même: si quelqu'un parmi vous pense être sage selon ce siècle, qu'il devienne fou, afin de devenir sage. Car la sagesse de ce monde est une folie devant Dieu. Aussi est-il écrit: Il prend les sages dans leur ruse.",
+        "reference": "1 Corinthiens 3:18-19"
       },
       {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
+        "verse": "afin que le Dieu de notre Seigneur Jésus-Christ, le Père de gloire, vous donne un esprit de sagesse et de révélation, dans sa connaissance,",
+        "reference": "Éphésiens 1:17"
       },
       {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
+        "verse": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais. C'est pourquoi ne soyez pas inconsidérés, mais comprenez quelle est la volonté du Seigneur.",
+        "reference": "Éphésiens 5:15-17"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "C'est pour cela que nous aussi, depuis le jour où nous en avons été informés, nous ne cessons de prier Dieu pour vous, et de demander que vous soyez remplis de la connaissance de sa volonté, en toute sagesse et intelligence spirituelle,",
+        "reference": "Colossiens 1:9"
       },
       {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
+        "verse": "mystère dans lequel sont cachés tous les trésors de la sagesse et de la science.",
+        "reference": "Colossiens 2:3"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos coeurs sous l'inspiration de la grâce.",
+        "reference": "Colossiens 3:16"
       },
       {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
+        "verse": "Conduisez-vous avec sagesse envers ceux du dehors, et rachetez le temps.",
+        "reference": "Colossiens 4:5"
       },
       {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
+        "verse": "dès ton enfance, tu connais les saintes lettres, qui peuvent te rendre sage à salut par la foi en Jésus-Christ.",
+        "reference": "2 Timothée 3:15"
       },
       {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
+        "verse": "Lequel d'entre vous est sage et intelligent? Qu'il montre ses oeuvres par une bonne conduite avec la douceur de la sagesse.",
+        "reference": "Jacques 3:13"
       },
       {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
-      },
-      {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
-      },
-      {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
-      },
-      {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
-      },
-      {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
-      },
-      {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
-      },
-      {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
-      },
-      {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
-      },
-      {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
-      },
-      {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
-      },
-      {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
-      },
-      {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
-      },
-      {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
-      },
-      {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
-      },
-      {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
-      },
-      {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
-      },
-      {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
-      },
-      {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
-      },
-      {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "La sagesse d'en haut est premièrement pure, ensuite pacifique, modérée, conciliante, pleine de miséricorde et de bons fruits, exempte de duplicité, d'hypocrisie.",
+        "reference": "Jacques 3:17"
       }
     ]
   },

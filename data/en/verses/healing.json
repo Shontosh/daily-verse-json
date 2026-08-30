@@ -1,514 +1,323 @@
-
 {
   "status": "success",
-  "message": "homepage data",
+  "message": "Healing verses",
   "meta": {},
-  "data":
-  {
-  "category": "Healing",
-  "verses": [
-    {
-      "verse": "He heals the brokenhearted and binds up their wounds.",
-      "reference": "Psalm 147:3"
-    },
-    {
-      "verse": "By His stripes, we are healed.",
-      "reference": "Isaiah 53:5"
-    },
-    {
-      "verse": "I am the Lord who heals you.",
-      "reference": "Exodus 15:26"
-    },
-    {
-      "verse": "The prayer of faith will save the sick, and the Lord will raise them up.",
-      "reference": "James 5:15"
-    },
-    {
-      "verse": "He sent His word and healed them.",
-      "reference": "Psalm 107:20"
-    },
-    {
-      "verse": "Your faith has made you well.",
-      "reference": "Matthew 9:22"
-    },
-    {
-      "verse": "He forgives all your sins and heals all your diseases.",
-      "reference": "Psalm 103:3"
-    },
-    {
-      "verse": "I will restore health to you and heal your wounds.",
-      "reference": "Jeremiah 30:17"
-    },
-    {
-      "verse": "Jesus went about healing every disease.",
-      "reference": "Matthew 4:23"
-    },
-    {
-      "verse": "The Sun of Righteousness shall arise with healing in His wings.",
-      "reference": "Malachi 4:2"
-    },
-    {
-      "verse": "Is anyone among you sick? Let them call the elders to pray.",
-      "reference": "James 5:14"
-    },
-    {
-      "verse": "My God shall supply all your needs.",
-      "reference": "Philippians 4:19"
-    },
-    {
-      "verse": "You shall serve the Lord your God, and He will bless your bread and your water, and I will take sickness away from you.",
-      "reference": "Exodus 23:25"
-    },
-    {
-      "verse": "The Lord sustains them on their sickbed and restores them.",
-      "reference": "Psalm 41:3"
-    },
-    {
-      "verse": "Heal me, O Lord, and I shall be healed.",
-      "reference": "Jeremiah 17:14"
-    },
-    {
-      "verse": "No weapon formed against you shall prosper.",
-      "reference": "Isaiah 54:17"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted.",
-      "reference": "Psalm 34:18"
-    },
-    {
-      "verse": "I will give you rest.",
-      "reference": "Matthew 11:28"
-    },
-    {
-      "verse": "Do not fear, for I am with you.",
-      "reference": "Isaiah 41:10"
-    },
-    {
-      "verse": "A cheerful heart is good medicine.",
-      "reference": "Proverbs 17:22"
-    },
-    {
-      "verse": "God will wipe away every tear.",
-      "reference": "Revelation 21:4"
-    },
-    {
-      "verse": "The Lord is my strength and my shield.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "Those who hope in the Lord will renew their strength.",
-      "reference": "Isaiah 40:31"
-    },
-    {
-      "verse": "Peace I leave with you; My peace I give to you.",
-      "reference": "John 14:27"
-    },
-    {
-      "verse": "Cast all your anxiety on Him because He cares for you.",
-      "reference": "1 Peter 5:7"
-    },
-    {
-      "verse": "The Lord is my shepherd; I shall not want.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "He restores my soul.",
-      "reference": "Psalm 23:3"
-    },
-    {
-      "verse": "You will keep in perfect peace those whose minds are steadfast.",
-      "reference": "Isaiah 26:3"
-    },
-    {
-      "verse": "Come to Me, all who are weary, and I will give you rest.",
-      "reference": "Matthew 11:28"
-    },
-    {
-      "verse": "The Lord will fight for you; you need only to be still.",
-      "reference": "Exodus 14:14"
-    },
-    {
-      "verse": "I can do all things through Christ who strengthens me.",
-      "reference": "Philippians 4:13"
-    },
-    {
-      "verse": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.",
-      "reference": "Philippians 4:6"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "Trust in the Lord with all your heart and lean not on your own understanding.",
-      "reference": "Proverbs 3:5"
-    },
-    {
-      "verse": "The Lord is good, a refuge in times of trouble.",
-      "reference": "Nahum 1:7"
-    },
-    {
-      "verse": "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.",
-      "reference": "Joshua 1:9"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "For God has not given us a spirit of fear, but of power and of love and of a sound mind.",
-      "reference": "2 Timothy 1:7"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "But the Lord is faithful, and He will strengthen you and protect you from the evil one.",
-      "reference": "2 Thessalonians 3:3"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10"
-    },
-    {
-      "verse": "He gives strength to the weary and increases the power of the weak.",
-      "reference": "Isaiah 40:29"
-    },
-    {
-      "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-      "reference": "Psalm 145:14"
-    },
-    {
-      "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-      "reference": "Psalm 3:3"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; He has become my salvation.",
-      "reference": "Exodus 15:2"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-      "reference": "Psalm 34:18 (NIV)"
-    },
-    {
-      "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-      "reference": "Psalm 55:22"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-      "reference": "Nahum 1:7 (ESV)"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-      "reference": "2 Thessalonians 3:3 (ESV)"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14 (NIV)"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-      "reference": "Psalm 145:18 (NIV)"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10 (NIV)"
-    },
-    {
-      "verse": "He gives strength to the weary and increases the power of the weak.",
-      "reference": "Isaiah 40:29 (NIV)"
-    },
-    {
-      "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-      "reference": "Psalm 145:14 (NIV)"
-    },
-    {
-      "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-      "reference": "Psalm 3:3 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; He has become my salvation.",
-      "reference": "Exodus 15:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-      "reference": "Psalm 34:18 (NIV)"
-    },
-    {
-      "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-      "reference": "Psalm 55:22 (NIV)"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-      "reference": "Nahum 1:7 (ESV)"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-      "reference": "2 Thessalonians 3:3 (ESV)"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14 (NIV)"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-      "reference": "Psalm 145:18 (NIV)"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10 (NIV)"
-    },
-    {
-      "verse": "He gives strength to the weary and increases the power of the weak.",
-      "reference": "Isaiah 40:29 (NIV)"
-    },
-    {
-      "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-      "reference": "Psalm 145:14 (NIV)"
-    },
-    {
-      "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-      "reference": "Psalm 3:3 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; He has become my salvation.",
-      "reference": "Exodus 15:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-      "reference": "Psalm 34:18 (NIV)"
-    },
-    {
-      "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-      "reference": "Psalm 55:22 (NIV)"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-      "reference": "Nahum 1:7 (ESV)"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-      "reference": "2 Thessalonians 3:3 (ESV)"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14 (NIV)"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-      "reference": "Psalm 145:18 (NIV)"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10 (NIV)"
-    },
-    {
-      "verse": "He gives strength to the weary and increases the power of the weak.",
-      "reference": "Isaiah 40:29 (NIV)"
-    },
-    {
-      "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-      "reference": "Psalm 145:14 (NIV)"
-    },
-    {
-      "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-      "reference": "Psalm 3:3 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; He has become my salvation.",
-      "reference": "Exodus 15:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-      "reference": "Psalm 34:18 (NIV)"
-    },
-    {
-      "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-      "reference": "Psalm 55:22 (NIV)"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-      "reference": "Nahum 1:7 (ESV)"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-      "reference": "2 Thessalonians 3:3 (ESV)"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14 (NIV)"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-      "reference": "Psalm 145:18 (NIV)"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10 (NIV)"
-    },
-    {
-      "verse": "He gives strength to the weary and increases the power of the weak.",
-      "reference": "Isaiah 40:29 (NIV)"
-    },
-    {
-      "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-      "reference": "Psalm 145:14 (NIV)"
-    },
-    {
-      "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-      "reference": "Psalm 3:3 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; He has become my salvation.",
-      "reference": "Exodus 15:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-      "reference": "Psalm 34:18 (NIV)"
-    },
-    {
-      "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-      "reference": "Psalm 55:22 (NIV)"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-      "reference": "Nahum 1:7 (ESV)"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-      "reference": "2 Thessalonians 3:3 (ESV)"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14 (NIV)"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-      "reference": "Psalm 145:18 (NIV)"
-    },
-    {
-      "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10 (NIV)"
-    },
-    {
-      "verse": "He gives strength to the weary and increases the power of the weak.",
-      "reference": "Isaiah 40:29 (NIV)"
-    },
-    {
-      "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-      "reference": "Psalm 145:14 (NIV)"
-    },
-    {
-      "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-      "reference": "Psalm 3:3 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; He has become my salvation.",
-      "reference": "Exodus 15:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-      "reference": "Psalm 34:18 (NIV)"
-    },
-    {
-      "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-      "reference": "Psalm 55:22 (NIV)"
-    },
-    {
-      "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-      "reference": "Nahum 1:7 (ESV)"
-    },
-    {
-      "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-      "reference": "2 Thessalonians 3:3 (ESV)"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1 (NIV)"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2 (NIV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; He has become my salvation.",
-      "reference": "Psalm 118:14 (NIV)"
-    },
-    {
-      "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-      "reference": "Psalm 145:14"
-    }
-
-]
-},
+  "data": {
+    "category": "Healing",
+    "verses": [
+      {
+        "verse": "He heals the broken in heart, and binds up their wounds.",
+        "reference": "Psalm 147:3"
+      },
+      {
+        "verse": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.",
+        "reference": "Isaiah 53:5"
+      },
+      {
+        "verse": "He said, “If you will diligently listen to the LORD your God’s voice, and will do that which is right in his eyes, and will pay attention to his commandments, and keep all his statutes, I will put none of the diseases on you which I have put on the Egyptians; for I am the LORD who heals you.”",
+        "reference": "Exodus 15:26"
+      },
+      {
+        "verse": "and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.",
+        "reference": "James 5:15"
+      },
+      {
+        "verse": "He sends his word, and heals them, and delivers them from their graves.",
+        "reference": "Psalm 107:20"
+      },
+      {
+        "verse": "But Jesus, turning around and seeing her, said, “Daughter, cheer up! Your faith has made you well.” And the woman was made well from that hour.",
+        "reference": "Matthew 9:22"
+      },
+      {
+        "verse": "who forgives all your sins, who heals all your diseases,",
+        "reference": "Psalm 103:3"
+      },
+      {
+        "verse": "For I will restore health to you, and I will heal you of your wounds,” says the LORD, “because they have called you an outcast, saying, ‘It is Zion, whom no man seeks after.’”",
+        "reference": "Jeremiah 30:17"
+      },
+      {
+        "verse": "Jesus went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.",
+        "reference": "Matthew 4:23"
+      },
+      {
+        "verse": "But to you who fear my name shall the sun of righteousness arise with healing in its wings. You will go out and leap like calves of the stall.",
+        "reference": "Malachi 4:2"
+      },
+      {
+        "verse": "Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord;",
+        "reference": "James 5:14"
+      },
+      {
+        "verse": "My God will supply every need of yours according to his riches in glory in Christ Jesus.",
+        "reference": "Philippians 4:19"
+      },
+      {
+        "verse": "You shall serve the LORD your God, and he will bless your bread and your water, and I will take sickness away from among you.",
+        "reference": "Exodus 23:25"
+      },
+      {
+        "verse": "The LORD will sustain him on his sickbed, and restore him from his bed of illness.",
+        "reference": "Psalm 41:3"
+      },
+      {
+        "verse": "Heal me, O LORD, and I will be healed. Save me, and I will be saved; for you are my praise.",
+        "reference": "Jeremiah 17:14"
+      },
+      {
+        "verse": "No weapon that is formed against you will prevail; and you will condemn every tongue that rises against you in judgment. This is the heritage of the LORD’s servants, and their righteousness is of me,” says the LORD.",
+        "reference": "Isaiah 54:17"
+      },
+      {
+        "verse": "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.",
+        "reference": "Psalm 34:18"
+      },
+      {
+        "verse": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+        "reference": "Matthew 11:28"
+      },
+      {
+        "verse": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+        "reference": "Isaiah 41:10"
+      },
+      {
+        "verse": "A cheerful heart makes good medicine, but a crushed spirit dries up the bones.",
+        "reference": "Proverbs 17:22"
+      },
+      {
+        "verse": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more. The first things have passed away.”",
+        "reference": "Revelation 21:4"
+      },
+      {
+        "verse": "The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.",
+        "reference": "Psalm 28:7"
+      },
+      {
+        "verse": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+        "reference": "Isaiah 40:31"
+      },
+      {
+        "verse": "Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.",
+        "reference": "John 14:27"
+      },
+      {
+        "verse": "casting all your worries on him, because he cares for you.",
+        "reference": "1 Peter 5:7"
+      },
+      {
+        "verse": "A Psalm by David. The LORD is my shepherd; I shall lack nothing.",
+        "reference": "Psalm 23:1"
+      },
+      {
+        "verse": "He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+        "reference": "Psalm 23:3"
+      },
+      {
+        "verse": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
+        "reference": "Isaiah 26:3"
+      },
+      {
+        "verse": "The LORD will fight for you, and you shall be still.”",
+        "reference": "Exodus 14:14"
+      },
+      {
+        "verse": "I can do all things through Christ who strengthens me.",
+        "reference": "Philippians 4:13"
+      },
+      {
+        "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+        "reference": "Philippians 4:6"
+      },
+      {
+        "verse": "By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+        "reference": "Psalm 27:1"
+      },
+      {
+        "verse": "Trust in the LORD with all your heart, and don’t lean on your own understanding.",
+        "reference": "Proverbs 3:5"
+      },
+      {
+        "verse": "The LORD is good, a stronghold in the day of trouble; and he knows those who take refuge in him.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+        "reference": "Joshua 1:9"
+      },
+      {
+        "verse": "The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+        "reference": "Psalm 18:2"
+      },
+      {
+        "verse": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+        "reference": "2 Timothy 1:7"
+      },
+      {
+        "verse": "The LORD is my strength and song. He has become my salvation.",
+        "reference": "Psalm 118:14"
+      },
+      {
+        "verse": "But the Lord is faithful, who will establish you and guard you from the evil one.",
+        "reference": "2 Thessalonians 3:3"
+      },
+      {
+        "verse": "The LORD is near to all those who call on him, to all who call on him in truth.",
+        "reference": "Psalm 145:18"
+      },
+      {
+        "verse": "The LORD’s name is a strong tower: the righteous run to him, and are safe.",
+        "reference": "Proverbs 18:10"
+      },
+      {
+        "verse": "He gives power to the weak. He increases the strength of him who has no might.",
+        "reference": "Isaiah 40:29"
+      },
+      {
+        "verse": "The LORD upholds all who fall, and raises up all those who are bowed down.",
+        "reference": "Psalm 145:14"
+      },
+      {
+        "verse": "But you, LORD, are a shield around me, my glory, and the one who lifts up my head.",
+        "reference": "Psalm 3:3"
+      },
+      {
+        "verse": "The LORD is my strength and song. He has become my salvation. This is my God, and I will praise him; my father’s God, and I will exalt him.",
+        "reference": "Exodus 15:2"
+      },
+      {
+        "verse": "Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved.",
+        "reference": "Psalm 55:22"
+      },
+      {
+        "verse": "Praise the LORD, my soul, and don’t forget all his benefits, who forgives all your sins, who heals all your diseases,",
+        "reference": "Psalm 103:2-3"
+      },
+      {
+        "verse": "Then your light will break out as the morning, and your healing will appear quickly; then your righteousness shall go before you, and the LORD’s glory will be your rear guard.",
+        "reference": "Isaiah 58:8"
+      },
+      {
+        "verse": "behold, I will bring it health and healing, and I will cure them; and I will reveal to them abundance of peace and truth.",
+        "reference": "Jeremiah 33:6"
+      },
+      {
+        "verse": "When evening came, they brought to him many possessed with demons. He cast out the spirits with a word, and healed all who were sick, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”",
+        "reference": "Matthew 8:16-17"
+      },
+      {
+        "verse": "Jesus went about all the cities and the villages, teaching in their synagogues and preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.",
+        "reference": "Matthew 9:35"
+      },
+      {
+        "verse": "He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out, and to heal every disease and every sickness.",
+        "reference": "Matthew 10:1"
+      },
+      {
+        "verse": "He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease.”",
+        "reference": "Mark 5:34"
+      },
+      {
+        "verse": "“The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed,",
+        "reference": "Luke 4:18"
+      },
+      {
+        "verse": "All the multitude sought to touch him, for power came out of him and healed them all.",
+        "reference": "Luke 6:19"
+      },
+      {
+        "verse": "But the multitudes, perceiving it, followed him. He welcomed them, spoke to them of God’s Kingdom, and he cured those who needed healing.",
+        "reference": "Luke 9:11"
+      },
+      {
+        "verse": "Jesus said to him, “Arise, take up your mat, and walk.” Immediately, the man was made well, and took up his mat and walked. Now that day was a Sabbath.",
+        "reference": "John 5:8-9"
+      },
+      {
+        "verse": "But Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!”",
+        "reference": "Acts 3:6"
+      },
+      {
+        "verse": "how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him.",
+        "reference": "Acts 10:38"
+      },
+      {
+        "verse": "Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord; and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.",
+        "reference": "James 5:14-15"
+      },
+      {
+        "verse": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+        "reference": "3 John 1:2"
+      },
+      {
+        "verse": "The LORD will take away from you all sickness; and he will put none of the evil diseases of Egypt, which you know, on you, but will lay them on all those who hate you.",
+        "reference": "Deuteronomy 7:15"
+      },
+      {
+        "verse": "“Turn back, and tell Hezekiah the prince of my people, ‘The LORD, the God of David your father, says, “I have heard your prayer. I have seen your tears. Behold, I will heal you. On the third day, you will go up to the LORD’s house.",
+        "reference": "2 Kings 20:5"
+      },
+      {
+        "verse": "LORD my God, I cried to you, and you have healed me.",
+        "reference": "Psalm 30:2"
+      },
+      {
+        "verse": "My son, attend to my words. Turn your ear to my sayings. Let them not depart from your eyes. Keep them in the center of your heart. For they are life to those who find them, and health to their whole body.",
+        "reference": "Proverbs 4:20-22"
+      },
+      {
+        "verse": "Lord, men live by these things; and my spirit finds life in all of them. You restore me, and cause me to live.",
+        "reference": "Isaiah 38:16"
+      },
+      {
+        "verse": "“Come! Let’s return to the LORD; for he has torn us to pieces, and he will heal us; he has injured us, and he will bind up our wounds.",
+        "reference": "Hosea 6:1"
+      },
+      {
+        "verse": "Behold, a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.” Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed.",
+        "reference": "Matthew 8:2-3"
+      },
+      {
+        "verse": "Jesus went out, and he saw a great multitude. He had compassion on them and healed their sick.",
+        "reference": "Matthew 14:14"
+      },
+      {
+        "verse": "He healed many who were sick with various diseases and cast out many demons. He didn’t allow the demons to speak, because they knew him.",
+        "reference": "Mark 1:34"
+      },
+      {
+        "verse": "they will take up serpents; and if they drink any deadly thing, it will in no way hurt them; they will lay hands on the sick, and they will recover.”",
+        "reference": "Mark 16:18"
+      },
+      {
+        "verse": "He said to her, “Daughter, cheer up. Your faith has made you well. Go in peace.”",
+        "reference": "Luke 8:48"
+      },
+      {
+        "verse": "When he saw them, he said to them, “Go and show yourselves to the priests.” As they went, they were cleansed. One of them, when he saw that he was healed, turned back, glorifying God with a loud voice.",
+        "reference": "Luke 17:14-15"
+      },
+      {
+        "verse": "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies. Whoever lives and believes in me will never die. Do you believe this?”",
+        "reference": "John 11:25-26"
+      },
+      {
+        "verse": "while you stretch out your hand to heal; and that signs and wonders may be done through the name of your holy Servant Jesus.”",
+        "reference": "Acts 4:30"
+      },
+      {
+        "verse": "The multitude also came together from the cities around Jerusalem, bringing sick people and those who were tormented by unclean spirits; and they were all healed.",
+        "reference": "Acts 5:16"
+      },
+      {
+        "verse": "to another faith by the same Spirit, and to another gifts of healings by the same Spirit,",
+        "reference": "1 Corinthians 12:9"
+      },
+      {
+        "verse": "Have mercy on me, LORD, for I am faint. LORD, heal me, for my bones are troubled.",
+        "reference": "Psalm 6:2"
+      }
+    ]
+  },
   "error": []
 }

@@ -5,41 +5,1153 @@
   "data": {
     "attribution": "Biblia Gdańska (domena publiczna).",
     "daily_verse": {
-      "verse": "Bądź mężnym i mocnym. Nie bój się, bo Pan, Bóg twój, jest z tobą.",
+      "verse": "Azażemci nie rozkazał: Zmocnij się, i mężnie sobie poczynaj, nie lękaj się, a nie trwóż sobą, albowiem z tobą jest Pan, Bóg twój, we wszystkiem, do czegokolwiek się obrócisz?",
       "reference": "Jozuego 1:9"
     },
     "weekly_verse": {
       "verse": "Pan będzie walczył za was, a wy milczeć będziecie.",
-      "reference": "Wj 14:14"
+      "reference": "Wyjścia 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Bądź mężnym i mocnym. Nie bój się, bo Pan, Bóg twój, jest z tobą.",
+        "verse": "Azażemci nie rozkazał: Zmocnij się, i mężnie sobie poczynaj, nie lękaj się, a nie trwóż sobą, albowiem z tobą jest Pan, Bóg twój, we wszystkiem, do czegokolwiek się obrócisz?",
         "reference": "Jozuego 1:9"
       },
       {
         "verse": "Pan będzie walczył za was, a wy milczeć będziecie.",
-        "reference": "Wj 14:14"
+        "reference": "Wyjścia 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Psalm Dawidowy. Pan jest pasterzem moim, na niczem mi nie zejdzie.",
+        "reference": "Psalmów 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Wszystko mogę w Chrystusie, który mię posila.",
+        "reference": "Filipian 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Wszystko staranie wasze wrzuciwszy na niego, gdyż on ma pieczę o was.",
+        "reference": "1 Piotra 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Człowieka spolegającego na tobie zachowywasz w pokoju, w pokoju mówię: bo w tobie ufa.",
+        "reference": "Izajasza 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Bo Ja najlepiej wiem myśli, które myślę o was, mówi Pan: myśli o pokoju, a nie o utrapieniu, abym uczynił koniec pożądany biedom waszym.",
+        "reference": "Jeremiasza 29:11"
+      },
+      {
+        "verse": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby każdy, kto weń wierzy, nie zginął, ale miał żywot wieczny.",
+        "reference": "Jana 3:16"
+      },
+      {
+        "verse": "A wiemy, iż tym, którzy miłują Boga, wszystkie rzeczy dopomagają ku dobremu, to jest tym, którzy według postanowienia Bożego powołani są.",
+        "reference": "Rzymian 8:28"
+      },
+      {
+        "verse": "Przedniejszemu śpiewakowi z synów Korego, na Alamot pieśń.",
+        "reference": "Psalmów 46:1"
+      },
+      {
+        "verse": "Nie bój się! bom Ja z tobą. Nie lękaj się! bom Ja Bogiem twoim. Zmocnię cię, a dam ci pomoc, i podeprę cię prawicą sprawiedliwości swojej.",
+        "reference": "Izajasza 41:10"
+      },
+      {
+        "verse": "Pójdźcie do mnie wszyscy, którzyście spracowani i obciążeni, a Ja wam sprawię odpocznienie;",
+        "reference": "Mateusza 11:28"
+      },
+      {
+        "verse": "Nie troszczcie się o żadną rzecz, ale we wszystkiem przez modlitwę i prośbę z dziękowaniem żądności wasze niech będą znajome u Boga. A pokój Boży, który przewyższa wszelki rozum, będzie strzegł serc waszych i myśli waszych w Chrystusie Jezusie.",
+        "reference": "Filipian 4:6-7"
+      },
+      {
+        "verse": "Psalm Dawidowy. Pan jest światłością moją, i zbawieniem mojem, kogóż się bać będę? Pan jest mocą żywota mego, kogóż się mam lękać?",
+        "reference": "Psalmów 27:1"
+      },
+      {
+        "verse": "Pokój zostawuję wam, pokój on mój daję wam; nie jako daje świat, ja wam daję; niechże się nie trwoży serce wasze, ani się lęka.",
+        "reference": "Jana 14:27"
+      },
+      {
+        "verse": "A Bóg nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadziei przez moc Ducha Świętego.",
+        "reference": "Rzymian 15:13"
+      },
+      {
+        "verse": "Albowiem nie dał nam Bóg Ducha bojaźni, ale mocy i miłości, i zdrowego zmysłu.",
+        "reference": "2 Tymoteusza 1:7"
+      },
+      {
+        "verse": "Zatacza obóz Anioł Pański około tych, którzy się go boją, i wyrywa ich.",
+        "reference": "Psalmów 34:8"
+      },
+      {
+        "verse": "Ale którzy oczekują Pana, nabywają nowej siły; podnoszą się piórami jako orły, bieżą a nie spracują się, chodzą a nie ustawają.",
+        "reference": "Izajasza 40:31"
+      },
+      {
+        "verse": "Ufaj w Panu ze wszystkiego serca twego, a na rozumie twoim nie spolegaj. We wszystkich drogach twoich znaj go, a on prostować będzie ścieszki twoje.",
+        "reference": "Przypowieści 3:5-6"
+      },
+      {
+        "verse": "Ale szukajcie naprzód królestwa Bożego, i sprawiedliwości jego, a to wszystko będzie wam przydano.",
+        "reference": "Mateusza 6:33"
+      },
+      {
+        "verse": "Tomci wam powiedział, abyście we mnie pokój mieli. Na świecie ucisk mieć będziecie; ale ufajcie, jam zwyciężył świat.",
+        "reference": "Jana 16:33"
+      },
+      {
+        "verse": "Spuść na Pana drogę twoję, a ufaj w nim, a on wszystko uczyni;",
+        "reference": "Psalmów 37:5"
+      },
+      {
+        "verse": "Wielkie jest miłosierdzie Pańskie, żeśmy do szczętu nie zginęli; nie ustawają zaiste litości jego. Ale się na każdy poranek odnawiają; wielka jest prawda twoja.",
+        "reference": "Lamentacje 3:22-23"
+      },
+      {
+        "verse": "Jezus Chrystus wczoraj i dziś, tenże i na wieki.",
+        "reference": "Hebrajczyków 13:8"
+      },
+      {
+        "verse": "Wszelki datek dobry i wszelki dar doskonały z góry jest, zstępujący od Ojca światłości, u którego nie masz odmiany, ani zaćmienia na wstecz się wracającego.",
+        "reference": "Jakuba 1:17"
+      },
+      {
+        "verse": "Ten, który mieszka w ochronie Najwyższego, i w cieniu Wszechmocnego przebywać będzie; Rzecze Panu: Nadzieja moja i zamek mój, Bóg mój, w nim nadzieję mieć będę.",
+        "reference": "Psalmów 91:1-2"
+      },
+      {
+        "verse": "Gdy pójdziesz przez wody, będę z tobą, a jeźli przez rzeki, nie zaleją cię; pójdzieszli przez ogień, nie spalisz się, a płomień nie imie się ciebie.",
+        "reference": "Izajasza 43:2"
+      },
+      {
+        "verse": "Zmacniajcież się, a mężnie sobie poczynajcie, nie bójcie się, ani się lękajcie twarzy ich; albowiem Pan, Bóg twój, on idzie z tobą, nie odstąpi cię, ani cię opuści.",
+        "reference": "Powtórzonego Prawa 31:6"
+      },
+      {
+        "verse": "Pieśń stopni. Oczy moje podnoszę na góry, skądby mi pomoc przyszła. Pomoc moja jest od Pana, który stworzył niebo i ziemię.",
+        "reference": "Psalmów 121:1-2"
+      },
+      {
+        "verse": "Cóż tedy rzeczemy na to? Jeźli Bóg za nami, któż przeciwko nam?",
+        "reference": "Rzymian 8:31"
+      },
+      {
+        "verse": "Nie maszci bojaźni w miłości, ale miłość doskonała precz wyrzuca bojaźń: bo bojaźń ma udręczenie, a kto się boi, nie jest doskonały w miłości.",
+        "reference": "1 Jana 4:18"
+      },
+      {
+        "verse": "Ale owoc Ducha jest miłość, wesele, pokój, nieskwapliwość, dobrotliwość, dobroć, wiara, cichość, wstrzemięźliwość. Przeciwko takowym nie masz zakonu.",
+        "reference": "Galatów 5:22-23"
+      },
+      {
+        "verse": "Albowiem łaską jesteście zbawieni przez wiarę, i to nie jest z was, dar to Boży jest; Nie z uczynków, aby się kto nie chlubił.",
+        "reference": "Efezjan 2:8-9"
+      },
+      {
+        "verse": "Oznajmił ci człowiecze, co jest dobrego, i czegoż Pan chce po tobie; tylko abyś czynił sąd, a miłował miłosierdzie i pokornie chodził z Bogiem twoim.",
+        "reference": "Micheasza 6:8"
+      },
+      {
+        "verse": "Pan, Bóg twój, w pośrodku ciebie mocny zachowa cię, rozweseli się wielce nad tobą, przestanie na miłości swej przeciwko tobie, i rozweseli się nad tobą z śpiewaniem, mówiąc:",
+        "reference": "Sofoniasza 3:17"
+      },
+      {
+        "verse": "Wysławiam cię dlatego, że się zdumiewam strasznym i dziwnym sprawom twoim, a dusza moja zna je wybornie.",
+        "reference": "Psalmów 139:14"
+      },
+      {
+        "verse": "A choćby się i góry poruszyły, i pagórki się zachwiały: jednak miłosierdzie moje od ciebie nie odstąpi, a przymierze pokoju mego nie wzruszy się, mówi twój miłościwy Pan.",
+        "reference": "Izajasza 54:10"
+      },
+      {
+        "verse": "Zasię im rzekł Jezus, mówiąc: Jam jest światłość świata; kto mię naśladuje, nie będzie chodził w ciemności, ale będzie miał światłość żywota.",
+        "reference": "Jana 8:12"
+      },
+      {
+        "verse": "Wy jesteście światłość świata, nie może się miasto ukryć na górze leżące.",
+        "reference": "Mateusza 5:14"
+      },
+      {
+        "verse": "I od swawolnych zachowaj sługę twego, aby nie panowali nademną; tedy doskonałym będę, a będę oczyszczony od przestępstwa wielkiego. Niechże będą przyjemne słowa ust moich, i rozmyślanie serca mego przed obliczem twojem, Panie, skało moja, i odkupicielu mój!",
+        "reference": "Psalmów 19:14"
+      },
+      {
+        "verse": "A pokój Boży niech rząd prowadzi w sercach waszych, do któregoście też powołani w jedno ciało; a bądźcie wdzięcznymi.",
+        "reference": "Kolosan 3:15"
+      },
+      {
+        "verse": "Zawsze się radujcie. Bez przestanku się módlcie. Za wszystko dziękujcie; albowiem tać jest wola Boża w Chrystusie Jezusie przeciwko wam.",
+        "reference": "1 Tesaloniczan 5:16-18"
+      },
+      {
+        "verse": "A wiara jest gruntem tych rzeczy, których się spodziewamy i dowodem rzeczy niewidzialnych.",
+        "reference": "Hebrajczyków 11:1"
+      },
+      {
+        "verse": "Przybliżcie się ku Bogu, a przybliży się ku wam. Ochędóżcie ręce grzesznicy i oczyście serca, którzyście umysłu dwoistego,",
+        "reference": "Jakuba 4:8"
+      },
+      {
+        "verse": "Uniżajcież się tedy pod mocną ręką Bożą, aby was wywyższył czasu swego;",
+        "reference": "1 Piotra 5:6"
+      },
+      {
+        "verse": "I otrze Bóg wszelką łzę z oczów ich; a śmierci więcej nie będzie, ani smutku, ani krzyku, ani boleści nie będzie; albowiem pierwsze rzeczy pominęły.",
+        "reference": "Objawienie 21:4"
+      },
+      {
+        "verse": "Oznajmisz mi drogę żywota; obfitość wesela jest przed obliczem twojem, rozkoszy po prawicy twojej aż na wieki.",
+        "reference": "Psalmów 16:11"
+      },
+      {
+        "verse": "Szukajcie Pana, póki może być znaleziony; wzywajcie go, póki blisko jest.",
+        "reference": "Izajasza 55:6"
+      },
+      {
+        "verse": "A tak nagrodzę wam lata, które zjadła szarańcza, czerw, chrząszcze i gąsienice, wojsko moje wielkie, którem posyłał na was.",
+        "reference": "Joela 2:25"
+      },
+      {
+        "verse": "Dobry jest Pan, i posila w dzień uciśnienia, a zna tych, którzy ufają w nim;",
+        "reference": "Nahuma 1:7"
+      },
+      {
+        "verse": "Panujący Pan jest siłą moją, który czyni nogi moje, jako nogi łani, i po miejscach wysokich poprowadzi mię. Przedniejszemu nad śpiewakami na muzycznem naczyniu mojem.",
+        "reference": "Habakuka 3:19"
+      },
+      {
+        "verse": "Ucząc je przestrzegać wszystkiego, com wam przykazał. A oto Jam jest z wami po wszystkie dni, aż do skończenia świata. Amen.",
+        "reference": "Mateusza 28:20"
+      },
+      {
+        "verse": "Bo nie będzie niemożne u Boga żadne słowo.",
+        "reference": "Łukasza 1:37"
+      },
+      {
+        "verse": "Złodziej nie przychodzi, jedno żeby kradł, a zabijał i tracił; jam przyszedł, aby żywot miały, i obficie miały.",
+        "reference": "Jana 10:10"
+      },
+      {
+        "verse": "Ale przyjmiecie moc Ducha Świętego, który przyjdzie na was; i będziecie mi świadkami i w Jeruzalemie, i we wszystkiej Judzkiej ziemi, i w Samaryi, aż do ostatniego kraju ziemi.",
+        "reference": "Dzieje 1:8"
+      },
+      {
+        "verse": "A nie przypodobywajcie się temu światu, ale się przemieńcie przez odnowienie umysłu waszego na to, abyście doświadczyli, która jest wola Boża dobra, przyjemna i doskonała.",
+        "reference": "Rzymian 12:2"
+      },
+      {
+        "verse": "A teraz zostaje wiara, nadzieja, miłość, te trzy rzeczy; lecz z nich największa jest miłość.",
+        "reference": "1 Korintian 13:13"
+      },
+      {
+        "verse": "A tak jeźli kto jest w Chrystusie, nowem jest stworzeniem; stare rzeczy przeminęły, oto się wszystkie nowemi stały.",
+        "reference": "2 Korintian 5:17"
+      },
+      {
+        "verse": "A dobrze czyniąc nie słabiejmy; albowiem czasu swojego żąć będziemy nie ustawając.",
+        "reference": "Galatów 6:9"
+      },
+      {
+        "verse": "A temu, który może nade wszystko uczynić daleko obficiej niżeli prosimy albo myślimy, według onej mocy, która skuteczna jest w nas;",
+        "reference": "Efezjan 3:20"
+      },
+      {
+        "verse": "Pewien tego będąc, iż ten, który począł w was dobrą sprawę, dokona aż do dnia Jezusa Chrystusa.",
+        "reference": "Filipian 1:6"
+      },
+      {
+        "verse": "A wszystko, cokolwiek czynicie, z duszy czyńcie, jako Panu, a nie ludziom.",
+        "reference": "Kolosan 3:23"
+      },
+      {
+        "verse": "Wszystko Pismo od Boga jest natchnione i pożyteczne ku nauce, ku strofowaniu, ku naprawie, ku ćwiczeniu, które jest w sprawiedliwości;",
+        "reference": "2 Tymoteusza 3:16"
+      },
+      {
+        "verse": "Albowiem okazała się łaska Boża, zbawienna wszystkim ludziom,",
+        "reference": "Tytusa 2:11"
+      },
+      {
+        "verse": "Przystąpmyż tedy z ufnością do tronu łaski, abyśmy dostąpili miłosierdzia i łaskę znaleźli ku pomocy czasu przygodnego.",
+        "reference": "Hebrajczyków 4:16"
+      },
+      {
+        "verse": "A jeźli komu z was schodzi na mądrości, niech prosi u Boga, który ją szczerze wszystkim daje, a nie wymawia; i będzie mu dana.",
+        "reference": "Jakuba 1:5"
+      },
+      {
+        "verse": "Jeźlibyśmy wyznali grzechy nasze, wiernyć jest Bóg i sprawiedliwy, aby nam odpuścił grzechy i oczyścił nas od wszelkiej nieprawości.",
+        "reference": "1 Jana 1:9"
+      },
+      {
+        "verse": "Błogosławiony mąż, który nie chodzi w radzie niepobożnych, a na drodze grzesznych nie stoi, i na stolicy naśniewców nie siedzi; Ale w zakonie Pańskim jest kochanie jego, a w zakonie jego rozmyśla we dnie i w nocy.",
+        "reference": "Psalmów 1:1-2"
+      },
+      {
+        "verse": "I sposobisz większą radość w sercu mojem, niż oni miewają, gdy się im zboża ich i wina ich obficie zrodzą. W pokoju się i położę i zasnę, bo ty sam, Panie! czynisz, że bezpiecznie mieszkam.",
+        "reference": "Psalmów 4:8"
+      },
+      {
+        "verse": "Rozmiłuję się ciebie, Panie, mocy moja!",
+        "reference": "Psalmów 18:2"
+      },
+      {
+        "verse": "Panie! daj mi poznać drogi twe, ścieżek twoich naucz mię. Daj, abym chodził w prawdzie twojej, i naucz mię; boś ty jest Bóg zbawienia mego; ciebie oczekuję dnia każdego.",
+        "reference": "Psalmów 25:4-5"
+      },
+      {
+        "verse": "Dam ci rozum, i nauczę cię drogi, po której masz chodzić; dam ci radę, obróciwszy na cię oko moje.",
+        "reference": "Psalmów 32:8"
+      },
+      {
+        "verse": "Wielbijcie Pana ze mną, a wywyższajmy imię jego społecznie.",
+        "reference": "Psalmów 34:4"
+      },
+      {
+        "verse": "Przedniejszemu śpiewakowi psalm Dawidowy. Z żądością oczekiwałem Pana; a skłonił się ku mnie, i wysłuchał wołanie moje;",
+        "reference": "Psalmów 40:1-2"
+      },
+      {
+        "verse": "Daj mi słyszeć radość i wesele, a niech się rozradują kości moje, któreś pokruszył.",
+        "reference": "Psalmów 51:10"
+      },
+      {
+        "verse": "Gładsze niż masło były słowa ust jego, ale walka w sercu jego: a mię kciejsze słowa jego niż olej, wszakże były jako miecze dobyte:",
+        "reference": "Psalmów 55:22"
+      },
+      {
+        "verse": "Przedniejszemu śpiewakowi Jedytunowi psalm Dawidowy. Tylko na Boga spolega dusza moja, od niegoć jest zbawienie moje.",
+        "reference": "Psalmów 62:1-2"
+      },
+      {
+        "verse": "Choć ciało moje, i serce moje ustanie, jednak Bóg jest skałą serca mego, i działem moim na wieki.",
+        "reference": "Psalmów 73:26"
+      },
+      {
+        "verse": "Albowiem lepszy jest dzień w sieniach twoich, niż gdzie indziej tysiąc; obrałem sobie raczej w progu siedzieć w domu Boga swego, niżeli mieszkać w przybytkach niezbożników.",
+        "reference": "Psalmów 84:11"
+      },
+      {
+        "verse": "Nauczże nas obliczać dni naszych, abyśmy przywiedli serce do mądrości.",
+        "reference": "Psalmów 90:12"
+      },
+      {
+        "verse": "Wnijdźcież w bramy jego z wysławianiem, a do sieni jego z chwałami; wysławiajcież go, dobrorzeczcież imieniowi jego; Albowiem dobry jest Pan, na wieki trwa miłosierdzie jego, a od narodu aż do narodu prawda jego.",
+        "reference": "Psalmów 100:4-5"
+      },
+      {
+        "verse": "Psalm Dawidowy. Błogosław duszo moja Panu, i wszystkie wnętrzności moje imieniowi jego świętemu. Błogosławże duszo moja Panu, a nie zapominaj wszystkich dobrodziejstw jego.",
+        "reference": "Psalmów 103:1-2"
+      },
+      {
+        "verse": "Tenci to dzień, który uczynił Pan; rozweselmyż się, a rozradujmy się weń.",
+        "reference": "Psalmów 118:24"
+      },
+      {
+        "verse": "Słowo twe jest pochodnią nogą moim, a światłością ścieszce mojej.",
+        "reference": "Psalmów 119:105"
+      },
+      {
+        "verse": "Pieśń stopni dla Salomona. Jeźli Pan domu nie zbuduje, próżno pracują ci, którzy go budują; jeźli Pan nie będzie strzegł miasta, próżno czuje ten, który go strzeże.",
+        "reference": "Psalmów 127:1"
+      },
+      {
+        "verse": "Pieśń stopni Dawidowa. Oto jako rzecz dobra, i jako wdzięczna, gdy bracia zgodnie mieszkają.",
+        "reference": "Psalmów 133:1"
+      },
+      {
+        "verse": "Bliski jest Pan wszystkim, którzy go wzywają, wszystkim, którzy go wzywają w prawdzie.",
+        "reference": "Psalmów 145:18"
+      },
+      {
+        "verse": "Włóż na Pana sprawy twe, a będą utwierdzone zamysły twoje.",
+        "reference": "Przypowieści 16:3"
+      },
+      {
+        "verse": "Serce człowiecze rozrządza drogi swe; ale Pan sprawuje kroki jego.",
+        "reference": "Przypowieści 16:9"
+      },
+      {
+        "verse": "Imię Pańskie jest mocną wieżą; sprawiedliwy się do niej uciecze, a wywyższony będzie.",
+        "reference": "Przypowieści 18:10"
+      },
+      {
+        "verse": "Albowiem dziecię narodziło się nam, a syn dany jest nam; i będzie panowanie na ramieniu jego, a nazwią imię jego: Dziwny, Radny, Bóg mocny, Ojciec wieczności, Książę pokoju;",
+        "reference": "Izajasza 9:6"
+      },
+      {
+        "verse": "Oto Bóg zbawienie moje, ufać będę, a nie ulęknę się; albowiem Pan, Bóg mój, jest mocą moją, i pieśnią moją, i zbawieniem mojem.",
+        "reference": "Izajasza 12:2"
+      },
+      {
+        "verse": "Trawa usycha, kwiat opada; ale słowo Boga naszego trwa na wieki.",
+        "reference": "Izajasza 40:8"
+      },
+      {
+        "verse": "Bom ja Pan, Bóg twój, trzymam cię za prawicę twoję, a mówięć: Nie bój się! Ja cię wspomogę.",
+        "reference": "Izajasza 41:13"
+      },
+      {
+        "verse": "Wołaj do mnie, a ozwęć się i oznajmięć rzeczy wielkie i skryte, o których nie wiesz.",
+        "reference": "Jeremiasza 33:3"
+      },
+      {
+        "verse": "I dam wam serce nowe, a ducha nowego dam do wnętrzności waszych, i odejmę serce kamienne z ciała waszego, a dam wam serce mięsiste.",
+        "reference": "Ezechiela 36:26"
+      },
+      {
+        "verse": "A mówiąc Danijel rzekł: Niech będzie imię Boże błogosławione od wieku aż na wieki; albowiem mądrość i moc jego jest; On sam odmienia czasy i chwile; zrzuca królów i stanowi królów; daje mądrość mądrym, a umiejętnym rozum;",
+        "reference": "Daniela 2:20-21"
+      },
+      {
+        "verse": "Tedy poznawszy Pana starać się będziemy, abyśmy go więcej poznali; bo wyjście jego jako ranna zorza zgotowane jest, a przyjdzie nam jako deszcz na wiosnę i w jesieni na zimę.",
+        "reference": "Ozeasza 6:3"
+      },
+      {
+        "verse": "Ale sąd nawalnie popłynie, jako woda, a sprawiedliwość jako strumień gwałtowny.",
+        "reference": "Amosa 5:24"
+      },
+      {
+        "verse": "Tak niechaj świeci światłość wasza przed ludźmi, aby uczynki wasze dobre widzieli, a chwalili ojca waszego, który jest w niebiesiech.",
+        "reference": "Mateusza 5:16"
+      },
+      {
+        "verse": "Przetoż nie troszczcie się o jutrzejszy dzień: albowiem jutrzejszy dzień troskać się będzie o swoje potrzeby. Dosyćci ma dzień na swojem utrapieniu.",
+        "reference": "Mateusza 6:34"
+      },
+      {
+        "verse": "A Jezus spojrzawszy na nie, rzekł: U ludzić to niemożno, ale nie u Boga; albowiem u Boga wszystko jest możno.",
+        "reference": "Marka 10:27"
+      },
+      {
+        "verse": "I cobyście chcieli, aby wam ludzie czynili, tak i wy im czyńcie.",
+        "reference": "Łukasza 6:31"
+      },
+      {
+        "verse": "Lecz którzykolwiek go przyjęli, dał im tę moc, aby się stali synami Bożymi, to jest tym, którzy wierzą w imię jego.",
+        "reference": "Jana 1:12"
+      },
+      {
+        "verse": "I rzekł im Jezus: Jamci jest on chleb żywota; kto do mnie przychodzi, łaknąć nie będzie, a kto wierzy w mię, nigdy pragnąć nie będzie.",
+        "reference": "Jana 6:35"
+      },
+      {
+        "verse": "Jam jest winna macica, a wyście latorośle; kto mieszka we mnie, a ja w nim, ten przynosi wiele owocu; bo beze mnie nic uczynić nie możecie.",
+        "reference": "Jana 15:5"
+      },
+      {
+        "verse": "A oni rzekli: Wierz w Pana Jezusa Chrystusa, a będziesz zbawiony, ty i dom twój.",
+        "reference": "Dzieje 16:31"
+      },
+      {
+        "verse": "Lecz zaleca Bóg miłość swoję ku nam, że gdy jeszcze byliśmy grzesznymi, Chrystus za nas umarł.",
+        "reference": "Rzymian 5:8"
+      },
+      {
+        "verse": "Że jeźlibyś usty wyznał Pana Jezusa i uwierzyłbyś w sercu twojem, że go Bóg z martwych wzbudził, zbawiony będziesz.",
+        "reference": "Rzymian 10:9"
+      },
+      {
+        "verse": "Pokuszenie się was nie jęło, tylko ludzkie; ale wiernyć jest Bóg, który nie dopuści, abyście byli kuszeni nad możność waszę, ale uczyni z pokuszeniem i wyjście, abyście znosić mogli.",
+        "reference": "1 Korintian 10:13"
+      },
+      {
+        "verse": "Ale mi rzekł: Dosyć masz na łasce mojej; albowiem moc moja wykonywa się w słabości. Raczej się tedy więcej chlubić będę z krewkości moich, aby we mnie mieszkała moc Chrystusowa.",
+        "reference": "2 Korintian 12:9"
+      },
+      {
+        "verse": "A bądźcie jedni przeciwko drugim dobrotliwi, miłosierni, odpuszczając sobie, jako wam Bóg w Chrystusie odpuścił.",
+        "reference": "Efezjan 4:32"
+      },
+      {
+        "verse": "Nic nie czyniąc spornie, albo przez próżną chwałę, ale w pokorze jedni drugich mając za wyższych nad się. Nie upatrujcie każdy tylko, co jest jego, ale każdy też, co jest drugich.",
+        "reference": "Filipian 2:3-4"
+      },
+      {
+        "verse": "A on jest przed wszystkimi i wszystko w nim stoi.",
+        "reference": "Kolosan 1:17"
+      },
+      {
+        "verse": "A jestci wielki zysk pobożność z przestawaniem na swem;",
+        "reference": "1 Tymoteusza 6:6"
+      },
+      {
+        "verse": "Przetoż i my, mając tak wielki około siebie leżący obłok świadków, złożywszy wszelaki ciężar i grzech, który nas snadnie obstępuje, przez cierpliwość bieżmy w zawodzie, który nam jest wystawiony; Patrząc na Jezusa, wodza i dokończyciela wiary, który dla wystawionej sobie radości, podjął krzyż, wzgardziwszy sromotę, i usiadł na prawicy stolicy Bożej.",
+        "reference": "Hebrajczyków 12:1-2"
+      },
+      {
+        "verse": "Za największą radość miejcie, bracia moi! gdy w rozmaite pokusy wpadacie, Wiedząc, iż doświadczenie wiary waszej sprawuje cierpliwość;",
+        "reference": "Jakuba 1:2-3"
+      },
+      {
+        "verse": "Ale wy jesteście rodzajem wybranym, królewskim kapłaństwem, narodem świętym, ludem nabytym, abyście opowiadali cnoty tego, który was powołał z ciemności ku dziwnej swojej światłości.",
+        "reference": "1 Piotra 2:9"
+      },
+      {
+        "verse": "Najmilsi! miłujmyż jedni drugich, gdyż miłość jest z Boga; i każdy, co miłuje, z Boga jest narodzony i zna Boga. Kto nie miłuje, nie zna Boga; gdyż Bóg jest miłość.",
+        "reference": "1 Jana 4:7-8"
+      },
+      {
+        "verse": "Oto stoję u drzwi i kołaczę; jeźliby kto usłyszał głos mój i otworzył drzwi, wnijdę do niego i będę z nim wieczerzał, a on ze mną.",
+        "reference": "Objawienie 3:20"
+      },
+      {
+        "verse": "Na początku stworzył Bóg niebo i ziemię.",
+        "reference": "Rodzaju 1:1"
+      },
+      {
+        "verse": "Wyście złe myślili przeciwko mnie, ale Bóg obrócił to w dobre, chcąc uczynić to, co się dziś dzieje, aby zachował tak wielki lud.",
+        "reference": "Rodzaju 50:20"
+      },
+      {
+        "verse": "Niech ci błogosławi Pan, a niechaj cię strzeże; Niech rozjaśni Pan oblicze swoje nad tobą, a niech ci miłościw będzie; Niech obróci Pan twarz swoję ku tobie, a niechaj ci da pokój.",
+        "reference": "Liczb 6:24-26"
+      },
+      {
+        "verse": "Będziesz tedy miłował Pana, Boga twego, ze wszystkiego serca twego, i ze wszystkiej duszy twojej, i ze wszystkiej siły twojej;",
+        "reference": "Powtórzonego Prawa 6:5"
+      },
+      {
+        "verse": "A jeźli się wam zda źle służyć Panu, obierzcież sobie dziś, komu byście służyli, chociaż bogi, którym służyli ojcowie wasi, co byli za rzeką, chociaż bogi Amorejskie, w których wy ziemi mieszkacie; aleć ja i dom mój będziemy służyli Panu.",
+        "reference": "Jozuego 24:15"
+      },
+      {
+        "verse": "Lecz rzekł Pan do Samuela: Nie patrz na urodę jego, ani na wysokość wzrostu jego, gdyżem go odrzucił. Albowiem Ja nie patrzę na to, na co patrzy człowiek; bo człowiek patrzy na to, co jest przed oczyma, ale Pan patrzy na serce.",
+        "reference": "1 Samuela 16:7"
+      },
+      {
+        "verse": "Droga Boża jest doskonała, wyrok Pański nader czysty, tarczą jest wszystkim, którzy w nim ufają.",
+        "reference": "2 Samuela 22:31"
+      },
+      {
+        "verse": "Błogosławiony Pan, który dał odpocznienie ludowi swemu Izraelskiemu, według wszystkiego, co powiedział; nie chybiło żadne słowo ze wszystkich słów jego dobrych, które mówił przez Mojżesza, sługę swego.",
+        "reference": "1 Królewska 8:56"
+      },
+      {
+        "verse": "Wysłwiajcie Pana; albowiem dobry, bo na wieki trwa miłosierdzie jego.",
+        "reference": "1 Kronik 16:34"
+      },
+      {
+        "verse": "I rzekł im: Idźcież, jedzcie rzeczy tłuste a pijcie napój słodki, a posyłajcie cząstki tym, którzy sobie nic nie nagotowali; albowiem święty jest dzień Panu naszemu. Przetoż się nie frasujcie; albowiem wesele Pańskie jest siłą waszą,",
+        "reference": "Nehemiasza 8:10"
+      },
+      {
+        "verse": "Aczci ja wiem, iż Odkupiciel mój żyje, a iż w ostateczny dzień nad prochem stanie.",
+        "reference": "Hioba 19:25"
+      },
+      {
+        "verse": "Każda rzecz ma swój czas, i każde przedsięwzięcie ma swój czas pod niebem.",
+        "reference": "Kaznodziei 3:1"
+      },
+      {
+        "verse": "Potemem słyszał głos Pana mówiącego: Kogoż poślę? a kto nam pójdzie? Tedym rzekł: Otom ja, poślij mię.",
+        "reference": "Izajasza 6:8"
+      },
+      {
+        "verse": "Połknie śmierć w zwycięstwie, a Pan panujący otrze łzę z każdego oblicza, i pohańbienie ludu swego odejmie ze wszystkiej ziemi; bo Pan mówił.",
+        "reference": "Izajasza 25:8"
+      },
+      {
+        "verse": "Błogosławiony mąż, który ufa w Panu, a Pan jest nadzieją jego. Bo będzie jako drzewo wszczepione nad wodami, a nad strumieniem zapuszczające korzenie swoje, które nie czuje, gdy przychodzi gorącość, ale liść jego zostaje zielony, a roku suchego nie frasuje się, i nie przestaje przynosić owocu.",
+        "reference": "Jeremiasza 17:7-8"
+      },
+      {
+        "verse": "Bo im dam serce jedno, i ducha nowego dam do wnętrzności waszych, i odejmę sece kamienne z ciała ich, a dam im serce mięsiste,",
+        "reference": "Ezechiela 11:19"
+      },
+      {
+        "verse": "A on odpowiadając rzekł: Napisano: Nie samym chlebem człowiek żyć będzie, ale każdem słowem pochodzącem przez usta Boże.",
+        "reference": "Mateusza 4:4"
+      },
+      {
+        "verse": "Proście, a będzie wam dano, szukajcie, a znajdziecie; kołaczcie, a będzie wam otworzono.",
+        "reference": "Mateusza 7:7"
+      },
+      {
+        "verse": "Nie bój się, o maluczkie stadko! albowiem się upodobało Ojcu waszemu, dać wam królestwo.",
+        "reference": "Łukasza 12:32"
+      },
+      {
+        "verse": "I rzekł jej Jezus: Jam jest zmartwychwstanie i żywot; kto w mię wierzy, choćby też umarł, żyć będzie.",
+        "reference": "Jana 11:25"
+      },
+      {
+        "verse": "Rzekł mu Jezus: Jamci jest ta droga, i prawda, i żywot; żaden nie przychodzi do Ojca, tylko przez mię.",
+        "reference": "Jana 14:6"
+      },
+      {
+        "verse": "Albowiem wszyscy zgrzeszyli i nie dostaje im chwały Bożej. A bywają usprawiedliwieni darmo z łaski jego przez odkupienie, które się stało w Chrystusie Jezusie.",
+        "reference": "Rzymian 3:23-24"
+      },
+      {
+        "verse": "Albowiem zapłata za grzech jest śmierć; ale dar z łaski Bożej jest żywot wieczny, w Chrystusie Jezusie, Panu naszym.",
+        "reference": "Rzymian 6:23"
+      },
+      {
+        "verse": "Ale niech będą Bogu dzięki, który nam dał zwycięstwo przez Pana naszego Jezusa Chrystusa.",
+        "reference": "1 Korintian 15:57"
+      },
+      {
+        "verse": "Dlatego nie słabiejmy, ale choć się też nasz zewnętrzny człowiek kazi, wszakże on wewnętrzny się odnawia ode dnia do dnia. Albowiem ten króciuchny i lekki ucisk nasz nader zacnej chwały wieczną wagę nam sprawuje; Gdy nie patrzymy na rzeczy widzialne, ale na niewidzialne; albowiem rzeczy widzialne są doczesne, ale niewidzialne są wieczne.",
+        "reference": "2 Korintian 4:16-18"
+      },
+      {
+        "verse": "Z Chrystusem jestem ukrzyżowany, a żyję już nie ja, lecz żyje we mnie Chrystus; a to że teraz w ciele żyję, w wierze Syna Bożego żyję, który mię umiłował i wydał samego siebie za mię.",
+        "reference": "Galatów 2:20"
+      },
+      {
+        "verse": "Na ostatek, bracia moi! zmacniajcie się w Panu i w sile mocy jego;",
+        "reference": "Efezjan 6:10"
+      },
+      {
+        "verse": "A Bóg mój napełni wszelką potrzebę waszę według bogactwa swego, chwalebnie, w Chrystusie Jezusie.",
+        "reference": "Filipian 4:19"
+      },
+      {
+        "verse": "Przetoż jakoście przyjęli Pana Jezusa Chrystusa, tak w nim chodźcie, Będąc wkorzenieni i wybudowani na nim, i utwierdzeni w wierze, jakoście się nauczyli, obfitując w niej z dziękowaniem.",
+        "reference": "Kolosan 2:6-7"
+      },
+      {
+        "verse": "Wiernyż jest ten, który was powołał, który też to uczyni,",
+        "reference": "1 Tesaloniczan 5:24"
+      },
+      {
+        "verse": "Przetoż ty, synu mój! zmacniaj się w łasce, która jest w Chrystusie Jezusie;",
+        "reference": "2 Tymoteusza 2:1"
+      },
+      {
+        "verse": "I omyte ciało wodą czystą, trzymajmy wyznanie nadziei niechwiejące się; (boć wierny jest ten, który obiecał;)",
+        "reference": "Hebrajczyków 10:23"
+      },
+      {
+        "verse": "Wyznawajcie jedni przed drugimi upadki, a módlcie się za drugimi; abyście byli uzdrowieni. Wiele może uprzejma modlitwa sprawiedliwego.",
+        "reference": "Jakuba 5:16"
+      },
+      {
+        "verse": "Błogosławiony niech będzie Bóg i Ojciec Pana naszego, Jezusa Chrystusa, który według wielkiego miłosierdzia swego odrodził nas ku nadziei żywej przez zmartwychwstanie Jezusa Chrystusa od umarłych,",
+        "reference": "1 Piotra 1:3"
+      },
+      {
+        "verse": "Jako nam jego Boska moc wszystko, co do żywota i do pobożności należy, darowała przez poznanie tego, który nas powołał przez sławę i przez cnotę;",
+        "reference": "2 Piotra 1:3"
+      },
+      {
+        "verse": "A toć jest ufanie, które mamy do niego, iż jeźlibyśmy o co prosili według woli jego, słyszy nas.",
+        "reference": "1 Jana 5:14"
+      },
+      {
+        "verse": "A temu, który was może zachować od upadku i stawić przed oblicznością chwały swojej bez nagany z weselem, Samemu mądremu Bogu, Zbawicielowi naszemu, niech będzie chwała i wielmożność, moc i zwierzchność, i teraz i po wszystkie wieki. Amen.",
+        "reference": "Judy 1:24-25"
+      },
+      {
+        "verse": "Łaska Pana naszego, Jezusa Chrystusa, niech będzie z wami wszystkimi. Amen.",
+        "reference": "Objawienie 22:21"
+      },
+      {
+        "verse": "Choćbym też chodził w dolinie cienia śmierci, nie będę się bał złego, albowiemeś ty ze mną; laska twoja, i kij twój, te mię cieszą.",
+        "reference": "Psalmów 23:4"
+      },
+      {
+        "verse": "Oczekujże Pana, zmacniaj się, a on utwierdzi serce twoje; przetoż oczekuj Pana.",
+        "reference": "Psalmów 27:14"
+      },
+      {
+        "verse": "Który uśmierza wojny aż do kończyn ziemi, łuk kruszy, i oręże łamie, a wozy ogniem pali.",
+        "reference": "Psalmów 46:10"
+      },
+      {
+        "verse": "Albowiem tak mówi panujący Pan, Święty, Izraelski: Jeźli się nawrócicie i uspokoicie się, zachowani będziecie; w milczeniu i w nadziei będzie moc wasza. Ale nie chcecie;",
+        "reference": "Izajasza 30:15"
+      },
+      {
+        "verse": "I będzie pokój dzieło sprawiedliwości, a skutek sprawiedliwości odpocznienie i bezpieczność aż na wieki.",
+        "reference": "Izajasza 32:17"
+      },
+      {
+        "verse": "Błogosławieni pokój czyniący; albowiem oni synami Bożymi nazwani będą.",
+        "reference": "Mateusza 5:9"
+      },
+      {
+        "verse": "Przykazanie nowe daję wam, abyście się społecznie miłowali; jakom i ja was umiłował, abyście się i wy społecznie miłowali.",
+        "reference": "Jana 13:34"
+      },
+      {
+        "verse": "W nadziei się weselący, w ucisku cierpliwi, w modlitwie ustawiczni;",
+        "reference": "Rzymian 12:12"
+      },
+      {
+        "verse": "Wszystkie rzeczy wasze niech się dzieją w miłości.",
+        "reference": "1 Korintian 16:14"
+      },
+      {
+        "verse": "A mocen jest Bóg uczynić, aby obfitowała na was wszelka łaska, abyście mając we wszystkiem zawsze wszelaki dostatek, obfitowali ku wszelakiemu uczynkowi dobremu,",
+        "reference": "2 Korintian 9:8"
+      },
+      {
+        "verse": "A dalej mówiąc, bracia, cokolwiek jest prawdziwego, cokolwiek poczciwego, cokolwiek sprawiedliwego, cokolwiek czystego, cokolwiek przyjemnego, cokolwiek chwalebnego, jeźli która cnota i jeźli która chwała, o tem przemyślajcie.",
+        "reference": "Filipian 4:8"
+      },
+      {
+        "verse": "Słowo Chrystusowe niechaj mieszka w was obficie ze wszelką mądrością, nauczając i napominając samych siebie przez psalmy i hymny, i pieśni duchowne, wdzięcznie śpiewając w sercach waszych Panu.",
+        "reference": "Kolosan 3:16"
+      },
+      {
+        "verse": "Obcowanie wasze niech będzie bez łakomstwa, przestwając na tem, co macie; boć sam powiedział: Nie zaniecham cię, ani cię opuszczę:",
+        "reference": "Hebrajczyków 13:5"
+      },
+      {
+        "verse": "A bądźcie czynicielami słowa, a nie słuchaczami tylko, oszukiwającymi samych siebie.",
+        "reference": "Jakuba 1:22"
+      },
+      {
+        "verse": "Przetoż trzeźwymi bądźcie i czułymi ku modlitwom, a nade wszystko miejcie uprzejmą miłość jedni ku drugim; albowiem miłość zakryje mnóstwo grzechów.",
+        "reference": "1 Piotra 4:8"
+      },
+      {
+        "verse": "Dziateczki moje! nie miłujmy słowem ani językiem, ale uczynkiem i prawdą.",
+        "reference": "1 Jana 3:18"
+      },
+      {
+        "verse": "Albowiem Baranek, który jest w pośrodku stolicy, będzie ich pasł i poprowadzi ich do żywych źródeł wód, i otrze Bóg wszelką łzę z oczów ich.",
+        "reference": "Objawienie 7:17"
+      },
+      {
+        "verse": "Wołają sprawiedliwi, a Pan ich wysłuchiwa, i ze wszystkich trudności ich wybawia ich.",
+        "reference": "Psalmów 34:18"
+      },
+      {
+        "verse": "Kochaj się w Panu, a dać prośby serca twego,",
+        "reference": "Psalmów 37:4"
+      },
+      {
+        "verse": "Duch Panującego Pana jest nademną; przeto mię pomazał Pan, abym opowiadał Ewangeliję cichym, posłał mię, abym związał rany tych, którzy są skruszonego serca, abym zwiastował pojmanym wyzwolenie, a więźniom otworzenie ciemnicy;",
+        "reference": "Izajasza 61:1"
+      },
+      {
+        "verse": "Rzeczeszli: Zdawna mi się Pan ukazywał. I owszem, miłością wieczną umiłowałem cię, dlategoć ustawicznie miłosierdzie pokazuję;",
+        "reference": "Jeremiasza 31:3"
+      },
+      {
+        "verse": "A Jezus wejrzawszy na nie, rzekł im: U ludzić to nie można; lecz u Boga wszystko jest możebne.",
+        "reference": "Mateusza 19:26"
+      },
+      {
+        "verse": "I rzekł do nich Anioł: Nie bójcie się; bo oto zwiastuję wam radość wielką, która będzie wszystkiemu ludowi: Iż się wam dziś narodził zbawiciel, który jest Chrystus Pan, w mieście Dawidowem.",
+        "reference": "Łukasza 2:10-11"
+      },
+      {
+        "verse": "Większej miłości nad tę żaden nie ma, jedno gdyby kto duszę swoję położył za przyjacioły swoje.",
+        "reference": "Jana 15:13"
+      },
+      {
+        "verse": "I nie masz w żadnym innym zbawienia; albowiem nie masz żadnego imienia pod niebem, danego ludziom, przez które byśmy mogli być zbawieni.",
+        "reference": "Dzieje 4:12"
+      },
+      {
+        "verse": "Albowiem pewienem tego, iż ani śmierć, ani żywot, ani Aniołowie, ani księstwa, ani mocarstwa, ani teraźniejsze ani przyszłe rzeczy, Ani wysokość, ani głębokość, ani żadne insze stworzenie nie będzie nas mogło odłączyć od miłości Bożej, która jest w Jezusie Chrystusie, Panu naszym.",
+        "reference": "Rzymian 8:38-39"
+      },
+      {
+        "verse": "Aby wam dał według bogactwa chwały swej, żebyście byli mocą utwierdzeni przez Ducha jego w wewnętrznym człowieku; Aby Chrystus przez wiarę mieszkał w sercach waszych;",
+        "reference": "Efezjan 3:16-17"
+      },
+      {
+        "verse": "Bracia! jać o sobie nie rozumiem, żebym już uchwycił. Ale jedno czynię, że tego, co za mną jest, zapamiętywając, a do tego się, co przede mną jest, spiesząc, bieżę do kresu ku zakładowi powołania onego Bożego, które jest z góry w Chrystusie Jezusie.",
+        "reference": "Filipian 3:13-14"
+      },
+      {
+        "verse": "O tem, co jest w górze, myślcie, nie o tem, co jest na ziemi.",
+        "reference": "Kolosan 3:2"
+      },
+      {
+        "verse": "Żaden młodością twoją niech nie gardzi; ale bądź przykładem wiernych w mowie, w obcowaniu, w miłości, w duchu, w wierze, w czystości.",
+        "reference": "1 Tymoteusza 4:12"
+      },
+      {
+        "verse": "A bez wiary nie można podobać się Bogu; albowiem ten, co przystępuje do Boga, wierzyć musi, że jest Bóg, a że nagrodę daje tym, którzy go szukają.",
+        "reference": "Hebrajczyków 11:6"
+      },
+      {
+        "verse": "Ale mądrość, która jest z góry, najprzódci jest czysta, potem spokojna, mierna, powolna, pełna miłosierdzia i owoców dobrych, nieposądzająca, i nieobłudna.",
+        "reference": "Jakuba 3:17"
+      },
+      {
+        "verse": "Bądźcie zawsze gotowi ku daniu odpowiedzi każdemu domagającemu się od was rachunku o tej nadziei, która w was jest, z cichością i z bojaźnią, mając sumienie dobre;",
+        "reference": "1 Piotra 3:15"
+      },
+      {
+        "verse": "Ale rośćcie w łasce i w znajomości Pana naszego i Zbawiciela, Jezusa Chrystusa, któremu niech będzie chwała i teraz, i na czasy wieczne. Amen.",
+        "reference": "2 Piotra 3:18"
+      },
+      {
+        "verse": "Światci przemija i pożądliwość jego; ale kto czyni wolę Bożą, trwa na wieki.",
+        "reference": "1 Jana 2:17"
+      },
+      {
+        "verse": "I rzekł ten, który siedział na stolicy: Oto wszystko nowe czynię. I rzekł mi: Napisz: bo te słowa są wierne i prawdziwe.",
+        "reference": "Objawienie 21:5"
+      },
+      {
+        "verse": "Przedniejszemu śpiewakowi, na Halmutlabben pieśń Dawidowa.",
+        "reference": "Psalmów 9:1"
+      },
+      {
+        "verse": "Stawiałem Pana zawsze przed oczyma swemi; a iż on jest po prawicy mojej, nie będę wzruszony.",
+        "reference": "Psalmów 16:8"
+      },
+      {
+        "verse": "Albowiem ty lud utrapiony wybawisz, a oczy wyniosłe poniżysz.",
+        "reference": "Psalmów 18:28"
+      },
+      {
+        "verse": "Teraześmy poznali, iż Pan wybawił pomazańca swego, a iż go wysłuchał z nieba swego świętego przez zbawienną moc prawicy swojej.",
+        "reference": "Psalmów 20:7"
+      },
+      {
+        "verse": "Pan jest mocą moją i tarczą moją, w nim, nadzieję ma serce moje, a jestem poratowany; przetoż się rozweseliło serce moje, a pieśnią moją chwalić go będę.",
+        "reference": "Psalmów 28:7"
+      },
+      {
+        "verse": "Pan doda mocy ludowi swojemu; Pan będzie błogosławił ludowi swemu w pokoju.",
+        "reference": "Psalmów 29:11"
+      },
+      {
+        "verse": "Albowiem szczere jest słowo Pańskie, i wszystkie sprawy jego wierne.",
+        "reference": "Psalmów 33:4"
+      },
+      {
+        "verse": "Nieprawość rozmyśla na łożu swojem, stoi na drodze nie dobrej, a złego się nie waruje.",
+        "reference": "Psalmów 36:5"
+      },
+      {
+        "verse": "Jest jako rana w kościach moich, gdy mi urągają nieprzyjaciele moi, mówiąc do mnie na każdy dzień: Kędy jest Bóg twój? Przeczże się smucisz, duszo moja? a przecz sobą trwożysz we mnie? Czekaj na Boga; albowiem go jeszcze będę wysławiał, gdyż on jest wielkiem zbawieniem twarzy mojej, i Bogiem moim.",
+        "reference": "Psalmów 42:11"
+      },
+      {
+        "verse": "Psalm Dawidowy, gdy był na puszczy Judzkiej.",
+        "reference": "Psalmów 63:1"
+      },
+      {
+        "verse": "Ale teraz tak mówi Pan, który cię stworzył, o Jakóbie; i który cię uczynił, o Izraelu! Nie bój się, bom cię odkupił, a wezwałem cię imieniem twojem; mójeś ty.",
+        "reference": "Izajasza 43:1"
+      },
+      {
+        "verse": "Oto na dłoniach swoich wyrysowałem cię; mury twoje zawżdy są przedemną.",
+        "reference": "Izajasza 49:16"
+      },
+      {
+        "verse": "Boć zaiste myśli moje nie są jako myśli wasze, ani drogi wasze jako drogi moje, mówi Pan; Ale jako wyższe są niebiosa niż ziemia, tak przewyższają drogi moje drogi wasze, a myśli moje myśli wasze.",
+        "reference": "Izajasza 55:8-9"
+      },
+      {
+        "verse": "Ach panujący Panie!otoś ty uczynił niebo i ziemię mocą swoją wielką i ramianiem twoim wyciągnionem, nie jestci skryta przed tobą żadna rzecz;",
+        "reference": "Jeremiasza 32:17"
+      },
+      {
+        "verse": "A Jezus mu rzekł: Będziesz miłował Pana, Boga twego, ze wszystkiego serca twego, i ze wszystkiej duszy twojej i ze wszystkiej myśli twojej.",
+        "reference": "Mateusza 22:37"
+      },
+      {
+        "verse": "Przetoż będziesz miłował Pana, Boga twego, ze wszystkiego serca twego, i ze wszystkiej duszy twojej, i ze wszystkiej myśli twojej, i ze wszystkiej siły twojej; toć jest pierwsze przykazanie. A wtóre temu podobne to jest: Będziesz miłował bliźniego twego, jako samego siebie. Większego przykazania innego nad to nie masz.",
+        "reference": "Marka 12:30-31"
+      },
+      {
+        "verse": "I jać wam powiadam: Proście, a będzie wam dano; szukajcie, a znajdziecie; kołaczcie, a będzie wam otworzono.",
+        "reference": "Łukasza 11:9"
+      },
+      {
+        "verse": "Lecz kto by pił onę wodę, którą ja mu dam, nie będzie pragnął na wieki; ale ta woda, którą ja mu dam, stanie się w nim studnią wody wyskakującej ku żywotowi wiecznemu.",
+        "reference": "Jana 4:14"
+      },
+      {
+        "verse": "I stanie się, że ktobykolwiek wzywał imienia Pańskiego, zbawion będzie.",
+        "reference": "Dzieje 2:21"
+      },
+      {
+        "verse": "Przetoż teraz żadnego potępienia nie masz tym, który będąc w Chrystusie Jezusie nie według ciała chodzą, ale według Ducha.",
+        "reference": "Rzymian 8:1"
+      },
+      {
+        "verse": "Albowiem mowa o krzyżu tym, którzy giną, jest głupstwem; ale nam, którzy bywamy zbawieni, jest mocą Bożą.",
+        "reference": "1 Korintian 1:18"
+      },
+      {
+        "verse": "Błogosławiony niech będzie Bóg i Ojciec Pana naszego, Jezusa Chrystusa, Ojciec miłosierdzia a Bóg wszelkiej pociechy, Który nas cieszy w każdym ucisku naszym, abyśmy i my cieszyć mogli i tych, którzy są w jakimkolwiek ucisku, tąż pociechą, którą my sami pocieszeni bywamy od Boga.",
+        "reference": "2 Korintian 1:3-4"
+      },
+      {
+        "verse": "Jedni drugich brzemiona noście, a tak wypełniajcie zakon Chrystusowy.",
+        "reference": "Galatów 6:2"
+      },
+      {
+        "verse": "Bądźcież tedy naśladowcami Bożymi, jako dzieci miłe; A chodźcie w miłości, jako i Chrystus umiłował nas i wydał samego siebie na ofiarę i na zabicie Bogu ku wdzięcznej wonności.",
+        "reference": "Efezjan 5:1-2"
+      },
+      {
+        "verse": "Wszystko czyńcie bez szemrania i poswarków, Abyście byli bez nagany i szczeremi dziatkami Bożemi, nienaganionymi w pośrodku narodu złego i przewrotnego, między którymi świecicie jako światła na świecie.",
+        "reference": "Filipian 2:14-15"
+      },
+      {
+        "verse": "Gdyż sam Pan z okrzykiem, a głosem archanielskim i z trąbą Bożą zstąpi z nieba, a pomarli w Chrystusie powstaną najpierwej. Zatem my żywi, którzy pozostaniemy, wespół z nimi zachwyceni będziemy w obłokach naprzeciwko Panu na powietrze, a tak zawsze z Panem będziemy.",
+        "reference": "1 Tesaloniczan 4:16-17"
+      },
+      {
+        "verse": "Dobrym bój bojował, biegem wykonał, wiaręm zachował; Zatem odłożona mi jest korona sprawiedliwości, którą mi odda w on dzień Pan, sędzia sprawiedliwy, a nie tylko mnie, ale i wszystkim, którzy umiłowali sławne przyjście jego.",
+        "reference": "2 Tymoteusza 4:7-8"
+      },
+      {
+        "verse": "Tak abyśmy śmiele mówić mogli: Pan mi jest pomocnikiem, nie będę się bał, aby mi co miał uczynić człowiek.",
+        "reference": "Hebrajczyków 13:6"
+      },
+      {
+        "verse": "Uniżajcie się przed obliczem Pańskiem, a wywyższy was.",
+        "reference": "Jakuba 4:10"
+      },
+      {
+        "verse": "Trzeźwymi bądźcie, czujcie; albowiem przeciwnik wasz dyjabeł, jako lew ryczący obchodzi, szukając kogo by pożarł. Któremu dawajcie odpór, mocni będąc w wierze, wiedząc, iż się takoweż ucierpienia nad braterstwem waszem, które jest na świecie, wykonywają.",
+        "reference": "1 Piotra 5:8-9"
+      },
+      {
+        "verse": "I myśmy poznali i uwierzyli o miłości, którą Bóg ma ku nam. Bóg jest miłość; a kto mieszka w miłości, w Bogu mieszka, a Bóg w nim.",
+        "reference": "1 Jana 4:16"
+      },
+      {
+        "verse": "Jam jest Alfa i Omega, początek i koniec, mówi Pan, który jest i który był, i który przyjść ma, on Wszechmogący.",
+        "reference": "Objawienie 1:8"
+      },
+      {
+        "verse": "Boś ty, Panie! dobry i litościwy, i wielce miłosierny wszystkim, którzy cię wzywają.",
+        "reference": "Psalmów 86:5"
+      },
+      {
+        "verse": "W wielkości utrapienia mego, we wnętrznościach moich, pociechy twoje rozweselały duszę moję.",
+        "reference": "Psalmów 94:19"
+      },
+      {
+        "verse": "Słysząc złe nowiny, nie boi się; stateczne serce jego ufa w Panu.",
+        "reference": "Psalmów 112:7"
+      },
+      {
+        "verse": "Jeźli się układziesz, nie będziesz się lękał; a gdy się uspokoisz, wdzięczny będzie sen twój.",
+        "reference": "Przypowieści 3:24"
+      },
+      {
+        "verse": "Miejcie nadzieję w Panu aż na wieki; boć w Panu, w Panu jest skała wieczna.",
+        "reference": "Izajasza 26:4"
+      },
+      {
+        "verse": "Który dodaje spracowanemu siły, a tego, który nie ma żadnej siły, moc rozmnaża.",
+        "reference": "Izajasza 40:29"
+      },
+      {
+        "verse": "Aleć Ja wam powiadam: Miłujcie nieprzyjacioły wasze; błogosławcie tym, którzy was przeklinają; dobrze czyńcie tym, którzy was mają w nienawiści, i módlcie się za tymi, którzy wam złość wyrządzają i prześladują was;",
+        "reference": "Mateusza 5:44"
+      },
+      {
+        "verse": "Owszem miłujcie nieprzyjacioły wasze, i czyńcie im dobrze, i pożyczajcie, nic się stąd nie spodziewając, a będzie wielka zapłata wasza, i będziecie synami Najwyższego; albowiem on dobrotliwy jest przeciw niewdzięcznym i złym.",
+        "reference": "Łukasza 6:35"
+      },
+      {
+        "verse": "Zaprawdę, zaprawdę powiadam wam: Kto w mię wierzy, ma żywot wieczny.",
+        "reference": "Jana 6:47"
+      },
+      {
+        "verse": "Wszystkomci wam okazał, iż tak pracując, musimy podejmować słabe, a pamiętać na słowa Pana Jezusowe, że on rzekł: Szczęśliwsza jest rzecz dawać, niżeli brać.",
+        "reference": "Dzieje 20:35"
+      },
+      {
+        "verse": "Bo choć żyjemy, Panu żyjemy; choć umieramy, Panu umieramy; przetoż choć i żyjemy, choć i umieramy, Pańscy jesteśmy.",
+        "reference": "Rzymian 14:8"
+      },
+      {
+        "verse": "Miłość jest długo cierpliwa, dobrotliwa jest; miłość nie zajrzy, miłość nie jest rozpustna, nie nadyma się; Nie czyni nic nieprzystojnego, nie szuka swoich rzeczy, nie jest porywcza do gniewu, nie myśli złego; Nie raduje się z niesprawiedliwości, ale się raduje z prawdy; Wszystko okrywa, wszystkiemu wierzy, wszystkiego się spodziewa, wszystko cierpi.",
+        "reference": "1 Korintian 13:4-7"
+      },
+      {
+        "verse": "Aleć Pan jest tym Duchem; a gdzie jest ten Duch Pański, tam i wolność.",
+        "reference": "2 Korintian 3:17"
+      },
+      {
+        "verse": "Stójcie tedy w tej wolności, którą nas Chrystus wolnymi uczynił, a nie poddawajcie się znowu pod jarzmo niewoli.",
+        "reference": "Galatów 5:1"
+      },
+      {
+        "verse": "Ze wszelaką pokorą i cichością, i z nieskwapliwością, znosząc jedni drugich w miłości, Starając się, abyście zachowali jedność ducha w związce pokoju.",
+        "reference": "Efezjan 4:2-3"
+      },
+      {
+        "verse": "W modlitwach trwajcie, czując w nich z dziękowaniem,",
+        "reference": "Kolosan 4:2"
+      },
+      {
+        "verse": "Wierna jest ta mowa i wszelkiego przyjęcia godna, iż Chrystus Jezus przyszedł na świat, aby grzeszników zbawił, z których jam jest pierwszy.",
+        "reference": "1 Tymoteusza 1:15"
+      },
+      {
+        "verse": "Przetoż przyjmując królestwo nie chwiejące się, miejmy łaskę, przez którą służymy przyjemnie Bogu ze wstydem i z uczciwością.",
+        "reference": "Hebrajczyków 12:28"
+      },
+      {
+        "verse": "Bądźcież i wy cierpliwymi, a utwierdzajcie serca wasze; albowiem się przybliża przyjście Pańskie.",
+        "reference": "Jakuba 5:8"
+      },
+      {
+        "verse": "Którego nie widziawszy, miłujecie, którego teraz nie widząc, wszakże weń wierząc, weselicie się radością niewymowną i chwalebną,",
+        "reference": "1 Piotra 1:8"
+      },
+      {
+        "verse": "A toć jest świadectwo, iż nam Bóg dał żywot wieczny; a ten żywot jest w Synu jego. Kto ma Syna, ma żywot; kto nie ma Syna Bożego, nie ma żywota.",
+        "reference": "1 Jana 5:11-12"
+      },
+      {
+        "verse": "A Duch i oblubienica mówią: Przyjdź! A kto słyszy, niech rzecze: Przyjdź! A kto pragnie, niech przyjdzie; a kto chce, niech bierze wodę żywota darmo.",
+        "reference": "Objawienie 22:17"
+      },
+      {
+        "verse": "W sercu mojem składam wyroki twoje, abym nie zgrzeszył przeciwko tobie.",
+        "reference": "Psalmów 119:11"
+      },
+      {
+        "verse": "Toć pociecha moja w utrapieniu mojem, że mię wyrok twój ożywia.",
+        "reference": "Psalmów 119:50"
+      },
+      {
+        "verse": "Nad wszystko, czego ludzie strzegą, strzeż serca twego; bo z niego żywot pochodzi.",
+        "reference": "Przypowieści 4:23"
+      },
+      {
+        "verse": "Ale ci, którzy innych nauczają, świecić się będą jako światłość na niebie, a którzy wielu ku sprawiedliwości przywodzą, jako gwiazdy na wieki wieczne.",
+        "reference": "Daniela 12:3"
+      },
+      {
+        "verse": "Weźmijcie jarzmo moje na się, a uczcie się ode mnie, żem Ja cichy i pokornego serca; a znajdziecie odpocznienie duszom waszym; Albowiem jarzmo moje wdzięczne jest, a brzemię moje lekkie jest.",
+        "reference": "Mateusza 11:29-30"
+      },
+      {
+        "verse": "A on odpowiadając rzekł: Będziesz miłował Pana, Boga twego, ze wszystkiego serca twego, i ze wszystkiej duszy twojej, i ze wszystkiej siły twojej, i ze wszystkiej myśli twojej; a bliźniego twego, jako samego siebie.",
+        "reference": "Łukasza 10:27"
+      },
+      {
+        "verse": "A toć jest żywot wieczny, aby cię poznali samego prawdziwego Boga, i któregoś posłał, Jezusa Chrystusa.",
+        "reference": "Jana 17:3"
+      },
+      {
+        "verse": "Będąc tedy usprawiedliwieni z wiary, pokój mamy z Bogiem przez Pana naszego Jezusa Chrystusa;",
+        "reference": "Rzymian 5:1"
+      },
+      {
+        "verse": "A tak, bracia moi mili! bądźcie mocni, nieporuszeni, obfitujący w uczynku Pańskim zawsze, wiedząc, iż praca wasza nie jest nadaremna w Panu.",
+        "reference": "1 Korintian 15:58"
+      },
+      {
+        "verse": "Albowiem on tego, który nie znał grzechu, za nas grzechem uczynił, abyśmy się my stali sprawiedliwością Bożą w nim.",
+        "reference": "2 Korintian 5:21"
+      },
+      {
+        "verse": "Błogosławiony niech będzie Bóg i Ojciec Pana naszego Jezusa Chrystusa, który nas ubłogosławił wszelkiem błogosławieństwem duchownem w niebieskich rzeczach w Chrystusie;",
+        "reference": "Efezjan 1:3"
+      },
+      {
+        "verse": "Albowiem mnie życiem jest Chrystus, a umrzeć zysk.",
+        "reference": "Filipian 1:21"
+      },
+      {
+        "verse": "Który nas wyrwał z mocy ciemności i przeniósł do królestwa Syna swego miłego, W którym mamy odkupienie przez krew jego, to jest odpuszczenie grzechów;",
+        "reference": "Kolosan 1:13-14"
+      },
+      {
+        "verse": "A sam Bóg pokoju niech was zupełnie poświęci; a cały duch wasz, i dusza, i ciało niech będą bez nagany na przyjście Pana naszego, Jezusa Chrystusa, zachowane.",
+        "reference": "1 Tesaloniczan 5:23"
+      },
+      {
+        "verse": "Dla której też przyczyny te rzeczy cierpię; aleć się nie wstydzę, gdyż wiem, komum uwierzył i pewienem, iż on mocen jest tego, czego mi się powierzył, strzec aż do onego dnia.",
+        "reference": "2 Tymoteusza 1:12"
+      },
+      {
+        "verse": "Którą mamy jako kotwicę duszy, i bezpieczną, i pewną, i wchodzącą aż wewnątrz za zasłonę,",
+        "reference": "Hebrajczyków 6:19"
+      },
+      {
+        "verse": "Błogosławiony mąż, który znosi pokuszenie; bo gdy będzie doświadczony, weźmie koronę żywota, którą obiecał Pan tym, którzy go miłują.",
+        "reference": "Jakuba 1:12"
+      },
+      {
+        "verse": "Który grzechy nasze na ciele swoim zaniósł na drzewo, abyśmy obumarłszy grzechom sprawiedliwości żyli, którego sinością uzdrowieni jesteście.",
+        "reference": "1 Piotra 2:24"
+      },
+      {
+        "verse": "Patrzcie, jaką miłość dał nam Ojciec, abyśmy dziatkami Bożemi nazwani byli. Dlategoć świat nie zna nas, iż onego nie zna.",
+        "reference": "1 Jana 3:1"
+      },
+      {
+        "verse": "I słyszałem głos jako ludu wielkiego i jako głos wielu wód, i jako głos mocnych gromów, mówiących: Halleluja! iż ujął królestwo Pan Bóg wszechmogący.",
+        "reference": "Objawienie 19:6"
+      },
+      {
+        "verse": "Pan wszystko za mię wykona. O Panie! miłosierdzie twoje trwa na wieki; sprawy rąk twoich nie opuścisz.",
+        "reference": "Psalmów 138:8"
+      },
+      {
+        "verse": "Odkupieni, mówię, Pańscy nawrócą się, i przyjdą na Syon z śpiewaniem, a wesele wieczne będzie na głowie ich; radość i wesele otrzymają, a żałość i smutek uciecze.",
+        "reference": "Izajasza 35:10"
+      },
+      {
+        "verse": "A szukając mię, znajdziecie; gdy mię szukać będziecie ze wszystkiego serca swego,",
+        "reference": "Jeremiasza 29:13"
+      },
+      {
+        "verse": "Ale Jezus przystąpiwszy, mówił do nich, a rzekł: Dana mi jest wszelka moc na niebie i na ziemi. Idąc tedy, nauczajcie wszystkie narody, chrzcząc je w imię Ojca, i Syna, i Ducha Świętego;",
+        "reference": "Mateusza 28:18-19"
+      },
+      {
+        "verse": "Niechaj się nie trwoży serce wasze; wierzycie w Boga i w mię wierzycie. W domu Ojca mego wiele jest mieszkania; a jeźli nie, wżdybymci wam powiedział. Idę, abym wam zgotował miejsce; a gdy odejdę i zgotuję wam miejsce, przyjdę zasię i wezmę was do siebie, żebyście, gdziem ja jest, i wy byli.",
+        "reference": "Jana 14:1-3"
+      },
+      {
+        "verse": "Albowiem, (bracia!) mam za to, iż utrapienia teraźniejszego czasu nie są godne onej przyszłej chwały, która się ma objawić w nas.",
+        "reference": "Rzymian 8:18"
+      },
+      {
+        "verse": "Ale opowiadamy, jako napisano: Czego oko nie widziało i ucho nie słyszało i na serce ludzkie nie wstąpiło, co nagotował Bóg tym, którzy go miłują.",
+        "reference": "1 Korintian 2:9"
+      },
+      {
+        "verse": "Ponieważ Bóg, który rzekł, aby się z ciemności światłość rozświeciła, ten się rozświecił w sercach naszych ku rozświeceniu (w nas) znajomości chwały Bożej w obliczu Jezusa Chrystusa.",
+        "reference": "2 Korintian 4:6"
+      },
+      {
+        "verse": "A to mówię: Duchem postępujcie, a pożądliwości ciała nie wykonywajcie.",
+        "reference": "Galatów 5:16"
+      },
+      {
+        "verse": "A przetoż weźmijcie zupełną zbroję Bożą, abyście mogli dać odpór w dzień zły, a wszystko wykonawszy, ostać się.",
+        "reference": "Efezjan 6:13"
+      },
+      {
+        "verse": "Radujcie się zawsze w Panu; znowu mówię, radujcie się.",
+        "reference": "Filipian 4:4"
+      },
+      {
+        "verse": "I przypatrujmy się jedni drugim ku pobudzaniu się do miłości i do dobrych uczynków, Nie opuszczając społecznego zgromadzenia naszego, jako niektórzy obyczaj mają, ale napominając jedni drugich, a to tem więcej, czem więcej widzicie, iż się on dzień przybliża.",
+        "reference": "Hebrajczyków 10:24-25"
+      },
+      {
+        "verse": "Albowiem jako ciało bez duszy jest martwe, tak i wiara bez uczynków martwa jest.",
+        "reference": "Jakuba 2:26"
+      },
+      {
+        "verse": "Każdy jako wziął dar, tak nim jeden drugiemu usługujcie, jako dobrzy szafarze rozlicznej łaski Bożej.",
+        "reference": "1 Piotra 4:10"
+      },
+      {
+        "verse": "My go miłujemy, iż on nas pierwej umiłował.",
+        "reference": "1 Jana 4:19"
+      },
+      {
+        "verse": "I słyszałem głos wielki z nieba mówiący: Oto przybytek Boży z ludźmi, i będzie mieszkał z nimi; a oni będą ludem jego, a sam Bóg będzie z nimi, będąc Bogiem ich.",
+        "reference": "Objawienie 21:3"
       }
     ]
   },

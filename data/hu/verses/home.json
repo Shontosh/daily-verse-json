@@ -3,43 +3,1151 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Károli.",
+    "attribution": "Károli Biblia (közkincs).",
     "daily_verse": {
-      "verse": "Légy bátor és erős. Ne félj, mert veled van az Úr, a te Istened.",
+      "verse": "Avagy nem parancsoltam-é meg néked: légy bátor és erős? Ne félj, és ne rettegj, mert veled lesz az Úr, a te Istened mindenben, a miben jársz.",
       "reference": "Józsué 1:9"
     },
     "weekly_verse": {
-      "verse": "Az Úr megvív érettetek, ti pedig veszteg maradjatok.",
-      "reference": "2Móz 14:14"
+      "verse": "Az Úr hadakozik ti érettetek; ti pedig veszteg legyetek.",
+      "reference": "2 Mózes 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Légy bátor és erős. Ne félj, mert veled van az Úr, a te Istened.",
+        "verse": "Avagy nem parancsoltam-é meg néked: légy bátor és erős? Ne félj, és ne rettegj, mert veled lesz az Úr, a te Istened mindenben, a miben jársz.",
         "reference": "Józsué 1:9"
       },
       {
-        "verse": "Az Úr megvív érettetek, ti pedig veszteg maradjatok.",
-        "reference": "2Móz 14:14"
+        "verse": "Az Úr hadakozik ti érettetek; ti pedig veszteg legyetek.",
+        "reference": "2 Mózes 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Dávid zsoltára. Az Úr az én pásztorom; nem szűkölködöm.",
+        "reference": "Zsoltárok 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Mindenre van erőm a Krisztusban, a ki engem megerősít.",
+        "reference": "Filippi 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Minden gondotokat ő reá vessétek, mert néki gondja van reátok.",
+        "reference": "1 Péter 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Kinek szíve reád támaszkodik, megőrzöd azt teljes békében, mivel Te benned bízik;",
+        "reference": "Ézsaiás 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Mert én tudom az én gondolatimat, a melyeket én felőletek gondolok, azt mondja az Úr; békességnek és nem háborúságnak gondolata, hogy kivánatos véget adjak néktek.",
+        "reference": "Jeremiás 29:11"
+      },
+      {
+        "verse": "Mert úgy szerette Isten e világot, hogy az ő egyszülött Fiát adta, hogy valaki hiszen ő benne, el ne vesszen, hanem örök élete legyen.",
+        "reference": "János 3:16"
+      },
+      {
+        "verse": "Tudjuk pedig, hogy azoknak, a kik Istent szeretik, minden javokra van, mint a kik az ő végzése szerint hivatalosak.",
+        "reference": "Róma 8:28"
+      },
+      {
+        "verse": "Az éneklőmesternek, a Kóráh fiainak éneke, a halamothra.",
+        "reference": "Zsoltárok 46:1"
+      },
+      {
+        "verse": "Ne félj, mert én veled vagyok; ne csüggedj, mert én vagyok Istened; megerősítelek, sőt megsegítlek, és igazságom jobbjával támogatlak.",
+        "reference": "Ézsaiás 41:10"
+      },
+      {
+        "verse": "Jőjjetek én hozzám mindnyájan, a kik megfáradtatok és megterheltettetek, és én megnyugosztlak titeket.",
+        "reference": "Máté 11:28"
+      },
+      {
+        "verse": "Semmi felől ne aggódjatok, hanem imádságotokban és könyörgéstekben minden alkalommal hálaadással tárjátok fel kívánságaitokat az Isten előtt. És az Istennek békessége, mely minden értelmet felül halad, meg fogja őrizni szíveiteket és gondolataitokat a Krisztus Jézusban.",
+        "reference": "Filippi 4:6-7"
+      },
+      {
+        "verse": "Dávidé. Az Úr az én világosságom és üdvösségem: kitől féljek? Az Úr az én életemnek erőssége: kitől remegjek?",
+        "reference": "Zsoltárok 27:1"
+      },
+      {
+        "verse": "Békességet hagyok néktek; az én békességemet adom néktek: nem úgy adom én néktek, a mint a világ adja. Ne nyugtalankodjék a ti szívetek, se ne féljen!",
+        "reference": "János 14:27"
+      },
+      {
+        "verse": "A reménységnek Istene pedig töltsön be titeket minden örömmel és békességgel a hivésben, hogy bővölködjetek a reménységben a Szent Lélek ereje által.",
+        "reference": "Róma 15:13"
+      },
+      {
+        "verse": "Mert nem félelemnek lelkét adott nékünk az Isten; hanem erőnek és szeretetnek és józanságnak lelkét.",
+        "reference": "2 Timóteus 1:7"
+      },
+      {
+        "verse": "Az Úr angyala tábort jár az őt félők körül és kiszabadítja őket.",
+        "reference": "Zsoltárok 34:8"
+      },
+      {
+        "verse": "De a kik az Úrban bíznak, erejök megújul, szárnyra kelnek, mint a saskeselyűk, futnak és nem lankadnak meg, járnak és nem fáradnak el!",
+        "reference": "Ézsaiás 40:31"
+      },
+      {
+        "verse": "Bizodalmad legyen az Úrban teljes elmédből; a magad értelmére pedig ne támaszkodjál. Minden te útaidban megismered őt; akkor ő igazgatja a te útaidat.",
+        "reference": "Példabeszédek 3:5-6"
+      },
+      {
+        "verse": "Hanem keressétek először Istennek országát, és az ő igazságát; és ezek mind megadatnak néktek.",
+        "reference": "Máté 6:33"
+      },
+      {
+        "verse": "Azért beszéltem ezeket néktek, hogy békességetek legyen én bennem. E világon nyomorúságtok lészen; de bízzatok: és meggyőztem a világot.",
+        "reference": "János 16:33"
+      },
+      {
+        "verse": "Hagyjad az Úrra a te útadat, és bízzál benne, majd ő teljesíti.",
+        "reference": "Zsoltárok 37:5"
+      },
+      {
+        "verse": "Az Úr kegyelmessége az, hogy még nincsen végünk; mivel nem fogyatkozik el az ő irgalmassága! Minden reggel meg-megújul; nagy a te hűséged!",
+        "reference": "Jeremiás siralmai 3:22-23"
+      },
+      {
+        "verse": "Jézus Krisztus tegnap és ma és örökké ugyanaz.",
+        "reference": "Zsidók 13:8"
+      },
+      {
+        "verse": "Minden jó adomány és minden tökéletes ajándék felülről való, és a világosságok Atyjától száll alá, a kinél nincs változás, vagy változásnak árnyéka.",
+        "reference": "Jakab 1:17"
+      },
+      {
+        "verse": "Aki a Felségesnek rejtekében lakozik, a Mindenhatónak árnyékában nyugoszik az. Azt mondom az Úrnak: Én oltalmam, váram, Istenem ő benne bízom!",
+        "reference": "Zsoltárok 91:1-2"
+      },
+      {
+        "verse": "Mikor vizen mégy át, én veled vagyok, és ha folyókon, azok el nem borítnak, ha tűzben jársz, nem égsz meg, és a láng meg nem perzsel téged.",
+        "reference": "Ézsaiás 43:2"
+      },
+      {
+        "verse": "Legyetek erősek és bátrak, ne féljetek és ne rettegjetek tőlök, mert az Úr, a te Istened maga megy veled; nem marad el tőled, sem el nem hágy téged.",
+        "reference": "5 Mózes 31:6"
+      },
+      {
+        "verse": "Grádicsok éneke. Szemeimet a hegyekre emelem, onnan jön az én segítségem. Az én segítségem az Úrtól van, a ki teremtette az eget és földet.",
+        "reference": "Zsoltárok 121:1-2"
+      },
+      {
+        "verse": "Mit mondunk azért ezekre? Ha az Isten velünk, kicsoda ellenünk?",
+        "reference": "Róma 8:31"
+      },
+      {
+        "verse": "A szeretetben nincsen félelem; sőt a teljes szeretet kiűzi a félelmet, mert a félelem gyötrelemmel jár: a ki pedig fél, nem lett teljessé a szeretetben.",
+        "reference": "1 János 4:18"
+      },
+      {
+        "verse": "De a Léleknek gyümölcse: szeretet, öröm, békesség, béketűrés, szívesség, jóság, hűség, szelídség, mértékletesség. Az ilyenek ellen nincs törvény.",
+        "reference": "Galata 5:22-23"
+      },
+      {
+        "verse": "Mert kegyelemből tartattatok meg, hit által; és ez nem tőletek van: Isten ajándéka ez; Nem cselekedetekből, hogy senki ne kérkedjék.",
+        "reference": "Efézus 2:8-9"
+      },
+      {
+        "verse": "Megjelentette néked, oh ember, mi légyen a jó, és mit kiván az Úr te tőled! Csak azt, hogy igazságot cselekedjél, szeressed az irgalmasságot, és hogy alázatosan járj a te Isteneddel.",
+        "reference": "Mikeás 6:8"
+      },
+      {
+        "verse": "Az Úr, a te Istened közötted van; erős ő, megtart; örül te rajtad örömmel, hallgat az ő szerelmében, énekléssel örvendez néked.",
+        "reference": "Sofóniás 3:17"
+      },
+      {
+        "verse": "Magasztallak, hogy csodálatosan megkülönböztettél. Csodálatosak a te cselekedeteid! és jól tudja ezt az én lelkem.",
+        "reference": "Zsoltárok 139:14"
+      },
+      {
+        "verse": "Mert a hegyek eltávoznak, és a halmok megrendülnek; de az én irgalmasságom tőled el nem távozik, és békességem szövetsége meg nem rendül, így szól könyörülő Urad.",
+        "reference": "Ézsaiás 54:10"
+      },
+      {
+        "verse": "Ismét szóla azért hozzájok Jézus, mondván: Én vagyok a világ világossága: a ki engem követ, nem járhat a sötétségben, hanem övé lesz az életnek világossága.",
+        "reference": "János 8:12"
+      },
+      {
+        "verse": "Ti vagytok a világ világossága. Nem rejtethetik el a hegyen épített város.",
+        "reference": "Máté 5:14"
+      },
+      {
+        "verse": "Tartsd távol a te szolgádat a szándékosoktól; ne uralkodjanak rajtam; akkor ártatlan leszek, és tiszta leszek, sok vétektől.",
+        "reference": "Zsoltárok 19:14"
+      },
+      {
+        "verse": "És az Istennek békessége uralkodjék a ti szívetekben, amelyre el is hívattatok egy testben; és háládatosak legyetek.",
+        "reference": "Kolossé 3:15"
+      },
+      {
+        "verse": "Mindenkor örüljetek. Szüntelen imádkozzatok. Mindenben hálákat adjatok; mert ez az Isten akarata a Krisztus Jézus által ti hozzátok.",
+        "reference": "1 Thesszalonika 5:16-18"
+      },
+      {
+        "verse": "A hit pedig a reménylett dolgoknak valósága, és a nem látott dolgokról való meggyőződés.",
+        "reference": "Zsidók 11:1"
+      },
+      {
+        "verse": "Közeledjetek az Istenhez, és közeledni fog hozzátok. Tisztítsátok meg kezeiteket, ti bűnösök, és szenteljétek meg szíveiteket ti kétszívűek.",
+        "reference": "Jakab 4:8"
+      },
+      {
+        "verse": "Alázzátok meg tehát magatokat Istennek hatalmas keze alatt, hogy felmagasztaljon titeket annak idején.",
+        "reference": "1 Péter 5:6"
+      },
+      {
+        "verse": "És az Isten eltöröl minden könyet az ő szemeikről; és a halál nem lesz többé; sem gyász, sem kiáltás, sem fájdalom nem lesz többé, mert az elsők elmúltak.",
+        "reference": "Jelenések 21:4"
+      },
+      {
+        "verse": "Te tanítasz engem az élet ösvényére, teljes öröm van tenálad; a te jobbodon gyönyörűségek vannak örökké.",
+        "reference": "Zsoltárok 16:11"
+      },
+      {
+        "verse": "Keressétek az Urat, a míg megtalálható, hívjátok őt segítségül, a míg közel van.",
+        "reference": "Ézsaiás 55:6"
+      },
+      {
+        "verse": "És kipótolom néktek az esztendőket, a melyeket tönkre tett a szöcskő, a cserebogár és a hernyó és a sáska; az én nagy seregem, a melyet reátok küldöttem.",
+        "reference": "Jóel 2:25"
+      },
+      {
+        "verse": "Jó az Úr, erősség a szorongatás idején, és ő ismeri a benne bízókat.",
+        "reference": "Náhum 1:7"
+      },
+      {
+        "verse": "Az Úr Isten az én erősségem, hasonlókká teszi lábaimat a nőstény szarvasokéihoz, és az én magas helyeimen jártat engemet! Az éneklőmesternek, az én hangszereimmel.",
+        "reference": "Habakuk 3:19"
+      },
+      {
+        "verse": "Tanítván őket, hogy megtartsák mindazt, a mit én parancsoltam néktek: és ímé én ti veletek vagyok minden napon a világ végezetéig. Ámen!",
+        "reference": "Máté 28:20"
+      },
+      {
+        "verse": "Mert az Istennél semmi sem lehetetlen.",
+        "reference": "Lukács 1:37"
+      },
+      {
+        "verse": "A tolvaj nem egyébért jő, hanem hogy lopjon és öljön és pusztítson; én azért jöttem, hogy életök legyen, és bővölködjenek.",
+        "reference": "János 10:10"
+      },
+      {
+        "verse": "Hanem vesztek erőt, minekutána a Szent Lélek eljő reátok: és lesztek nékem tanúim úgy Jeruzsálemben, mint az egész Júdeában és Samariában és a földnek mind végső határáig.",
+        "reference": "Apostolok cselekedetei 1:8"
+      },
+      {
+        "verse": "És ne szabjátok magatokat e világhoz, hanem változzatok el a ti elméteknek megújulása által, hogy megvizsgáljátok, mi az Istennek jó, kedves és tökéletes akarata.",
+        "reference": "Róma 12:2"
+      },
+      {
+        "verse": "Most azért megmarad a hit, remény, szeretet, e három; ezek között pedig legnagyobb a szeretet.",
+        "reference": "1 Korinthus 13:13"
+      },
+      {
+        "verse": "Azért ha valaki Krisztusban van, új teremtés az; a régiek elmúltak, ímé, újjá lett minden.",
+        "reference": "2 Korinthus 5:17"
+      },
+      {
+        "verse": "A jótéteményben pedig meg ne restüljünk, mert a maga idejében aratunk, ha el nem lankadunk.",
+        "reference": "Galata 6:9"
+      },
+      {
+        "verse": "Annak pedig, a ki véghetetlen bőséggel mindeneket megcselekedhetik, feljebb hogynem mint kérjük vagy elgondoljuk, a mi bennünk munkálkodó erő szerint,",
+        "reference": "Efézus 3:20"
+      },
+      {
+        "verse": "Meg lévén győződve arról, hogy a ki elkezdette bennetek a jó dolgot, elvégezi a Krisztus Jézusnak napjáig:",
+        "reference": "Filippi 1:6"
+      },
+      {
+        "verse": "És valamit tesztek, lélekből cselekedjétek, mint az Úrnak és nem embereknek;",
+        "reference": "Kolossé 3:23"
+      },
+      {
+        "verse": "A teljes írás Istentől ihletett és hasznos a tanításra, a feddésre, a megjobbításra, az igazságban való nevelésre,",
+        "reference": "2 Timóteus 3:16"
+      },
+      {
+        "verse": "Mert megjelent az Isten idvezítő kegyelme minden embernek,",
+        "reference": "Titusz 2:11"
+      },
+      {
+        "verse": "Járuljunk azért bizodalommal a kegyelem királyi székéhez, hogy irgalmasságot nyerjünk és kegyelmet találjunk, alkalmas időben való segítségül.",
+        "reference": "Zsidók 4:16"
+      },
+      {
+        "verse": "Ha pedig valakinek közületek nincsen bölcsessége, kérje Istentől, a ki mindenkinek készségesen és szemrehányás nélkül adja; és megadatik néki.",
+        "reference": "Jakab 1:5"
+      },
+      {
+        "verse": "Ha megvalljuk bűneinket, hű és igaz, hogy megbocsássa bűneinket és megtisztítson minket minden hamisságtól.",
+        "reference": "1 János 1:9"
+      },
+      {
+        "verse": "Boldog ember az, a ki nem jár gonoszok tanácsán, bűnösök útján meg nem áll, és csúfolódók székében nem ül; Hanem az Úr törvényében van gyönyörűsége, és az ő törvényéről gondolkodik éjjel és nappal.",
+        "reference": "Zsoltárok 1:1-2"
+      },
+      {
+        "verse": "Nagyobb örömöt adsz így szívembe, mint a mikor sok az ő búzájok és boruk.",
+        "reference": "Zsoltárok 4:8"
+      },
+      {
+        "verse": "És monda: Szeretlek Uram, én erősségem!",
+        "reference": "Zsoltárok 18:2"
+      },
+      {
+        "verse": "Útjaidat, Uram, ismertesd meg velem, ösvényeidre taníts meg engem. Vezess engem a te igazságodban és taníts engem, mert te vagy az én szabadító Istenem, mindennap várlak téged.",
+        "reference": "Zsoltárok 25:4-5"
+      },
+      {
+        "verse": "Bölcscsé teszlek és megtanítlak téged az útra, a melyen járj; szemeimmel tanácsollak téged.",
+        "reference": "Zsoltárok 32:8"
+      },
+      {
+        "verse": "Dicsőítsétek velem az Urat, és magasztaljuk együtt az ő nevét!",
+        "reference": "Zsoltárok 34:4"
+      },
+      {
+        "verse": "Az éneklőmesternek; Dávid zsoltára. Várván vártam az Urat, és hozzám hajolt, és meghallgatta kiáltásomat.",
+        "reference": "Zsoltárok 40:1-2"
+      },
+      {
+        "verse": "Hallass örömet és vígasságot velem, hogy örvendezzenek csontjaim, a melyeket összetörtél.",
+        "reference": "Zsoltárok 51:10"
+      },
+      {
+        "verse": "A vajnál simább az ő szája, pedig szívében háborúság van; lágyabbak beszédei az olajnál, pedig éles szablyák azok.",
+        "reference": "Zsoltárok 55:22"
+      },
+      {
+        "verse": "Az éneklőmesternek, Jedutun szerint; Dávid zsoltára. Csak Istenben nyugoszik meg lelkem; tőle van az én szabadulásom.",
+        "reference": "Zsoltárok 62:1-2"
+      },
+      {
+        "verse": "Ha elfogyatkozik is testem és szívem: szívemnek kősziklája és az én örökségem te vagy, oh Isten, mindörökké!",
+        "reference": "Zsoltárok 73:26"
+      },
+      {
+        "verse": "Mert jobb egy nap a te tornáczaidban, hogysem ezer másutt; inkább akarnék az én Istenem házának küszöbén ülni, hogysem lakni a gonosznak sátorában!",
+        "reference": "Zsoltárok 84:11"
+      },
+      {
+        "verse": "Taníts minket úgy számlálni napjainkat, hogy bölcs szívhez jussunk.",
+        "reference": "Zsoltárok 90:12"
+      },
+      {
+        "verse": "Menjetek be az ő kapuin hálaadással, tornáczaiba dicséretekkel; adjatok hálákat néki, áldjátok az ő nevét! Mert jó az Úr, örökkévaló az ő kegyelme, és nemzedékről nemzedékre való az ő hűsége!",
+        "reference": "Zsoltárok 100:4-5"
+      },
+      {
+        "verse": "A Dávidé. Áldjad én lelkem az Urat, és egész bensőm az ő szent nevét. Áldjad én lelkem az Urat, és el ne feledkezzél semmi jótéteményéről.",
+        "reference": "Zsoltárok 103:1-2"
+      },
+      {
+        "verse": "Ez a nap az, a melyet az Úr rendelt; örvendezzünk és vígadjunk ezen!",
+        "reference": "Zsoltárok 118:24"
+      },
+      {
+        "verse": "Az én lábamnak szövétneke a te igéd, és ösvényemnek világossága.",
+        "reference": "Zsoltárok 119:105"
+      },
+      {
+        "verse": "Grádicsok éneke Salamontól. Ha az Úr nem építi a házat, hiába dolgoznak azon annak építői. Ha az Úr nem őrzi a várost, hiába vigyáz az őriző.",
+        "reference": "Zsoltárok 127:1"
+      },
+      {
+        "verse": "Grádicsok éneke Dávidtól. Ímé, mily jó és mily gyönyörűséges, a mikor együtt lakoznak az atyafiak!",
+        "reference": "Zsoltárok 133:1"
+      },
+      {
+        "verse": "Közel van az Úr minden őt hívóhoz; mindenkihez, a ki hűséggel hívja őt.",
+        "reference": "Zsoltárok 145:18"
+      },
+      {
+        "verse": "Bízzad az Úrra a te dolgaidat; és a te gondolatid véghez mennek.",
+        "reference": "Példabeszédek 16:3"
+      },
+      {
+        "verse": "Az embernek elméje gondolja meg az ő útát; de az Úr igazgatja annak járását.",
+        "reference": "Példabeszédek 16:9"
+      },
+      {
+        "verse": "Erős torony az Úrnak neve, ahhoz folyamodik az igaz, és bátorságos lészen.",
+        "reference": "Példabeszédek 18:10"
+      },
+      {
+        "verse": "Mert egy gyermek születik nékünk, fiú adatik nékünk, és az uralom az ő vállán lészen, és hívják nevét: csodálatosnak, tanácsosnak, erős Istennek, örökkévalóság atyjának, békesség fejedelmének!",
+        "reference": "Ézsaiás 9:6"
+      },
+      {
+        "verse": "Ímé, az Isten az én szabadítóm! bízom és nem félek; mert erősségem és énekem az Úr, az Úr, és lőn nékem szabadítóm!",
+        "reference": "Ézsaiás 12:2"
+      },
+      {
+        "verse": "Megszáradt a fű, elhullt a virág; de Istenünk beszéde mindörökre megmarad!",
+        "reference": "Ézsaiás 40:8"
+      },
+      {
+        "verse": "Mivel én vagyok Urad, Istened, a ki jobbkezedet fogom, és a ki ezt mondom néked: Ne félj, én megsegítelek!",
+        "reference": "Ézsaiás 41:13"
+      },
+      {
+        "verse": "Kiálts hozzám és megfelelek, és nagy dolgokat mondok néked, és megfoghatatlanokat, a melyeket nem tudsz.",
+        "reference": "Jeremiás 33:3"
+      },
+      {
+        "verse": "És adok néktek új szívet, és új lelket adok belétek, és elveszem a kőszívet testetekből, és adok néktek hússzívet.",
+        "reference": "Ezékiel 36:26"
+      },
+      {
+        "verse": "Szóla Dániel, és monda: Áldott legyen az Istennek neve örökkön örökké: mert övé a bölcseség és az erő. És ő változtatja meg az időket és az időknek részeit; dönt királyokat és tesz királyokat; ád bölcseséget a bölcseknek és tudományt az értelmeseknek.",
+        "reference": "Dániel 2:20-21"
+      },
+      {
+        "verse": "Ismerjük hát el, törekedjünk megismerni az Urat. Az ő kijövetele bizonyos, mint a hajnal, és eljő hozzánk, mint az eső, mint a késői eső, a mely megáztatja a földet.",
+        "reference": "Hóseás 6:3"
+      },
+      {
+        "verse": "Hanem folyjon az ítélet, mint a víz, és az igazság, mint a bővizű patak.",
+        "reference": "Ámós 5:24"
+      },
+      {
+        "verse": "Úgy fényljék a ti világosságtok az emberek előtt, hogy lássák a ti jó cselekedeteiteket, és dicsőítsék a ti mennyei Atyátokat.",
+        "reference": "Máté 5:16"
+      },
+      {
+        "verse": "Ne aggodalmaskodjatok tehát a holnap felől; mert a holnap majd aggodalmaskodik a maga dolgai felől. Elég minden napnak a maga baja.",
+        "reference": "Máté 6:34"
+      },
+      {
+        "verse": "Jézus pedig rájuk tekintvén, monda: Az embereknél lehetetlen, de nem az Istennél; mert az Istennél minden lehetséges.",
+        "reference": "Márk 10:27"
+      },
+      {
+        "verse": "És a mint akarjátok, hogy az emberek veletek cselekedjenek, ti is akképen cselekedjetek azokkal.",
+        "reference": "Lukács 6:31"
+      },
+      {
+        "verse": "Valakik pedig befogadák őt, hatalmat ada azoknak, hogy Isten fiaivá legyenek, azoknak, a kik az ő nevében hisznek;",
+        "reference": "János 1:12"
+      },
+      {
+        "verse": "Jézus pedig monda nékik: Én vagyok az életnek ama kenyere; a ki hozzám jő, semmiképen meg nem éhezik, és a ki hisz bennem, meg nem szomjúhozik soha.",
+        "reference": "János 6:35"
+      },
+      {
+        "verse": "Én vagyok a szőlőtő, ti a szőlővesszők: A ki én bennem marad, én pedig ő benne, az terem sok gyümölcsöt: mert nálam nélkül semmit sem cselekedhettek.",
+        "reference": "János 15:5"
+      },
+      {
+        "verse": "Azok pedig mondának: Higyj az Úr Jézus Krisztusban, és idvezülsz mind te, mind a te házadnépe!",
+        "reference": "Apostolok cselekedetei 16:31"
+      },
+      {
+        "verse": "Az Isten pedig a mi hozzánk való szerelmét abban mutatta meg, hogy mikor még bűnösök voltunk, Krisztus érettünk meghalt.",
+        "reference": "Róma 5:8"
+      },
+      {
+        "verse": "Mert ha a te száddal vallást teszel az Úr Jézusról, és szívedben hiszed, hogy az Isten feltámasztotta őt a halálból, megtartatol.",
+        "reference": "Róma 10:9"
+      },
+      {
+        "verse": "Nem egyéb, hanem csak emberi kísértés esett rajtatok: de hű az Isten, a ki nem hágy titeket feljebb kísértetni, mint elszenvedhetitek; sőt a kísértéssel egyetemben a kimenekedést is megadja majd, hogy elszenvedhessétek.",
+        "reference": "1 Korinthus 10:13"
+      },
+      {
+        "verse": "És ezt mondá nékem: Elég néked az én kegyelmem; mert az én erőm erőtlenség által végeztetik el. Nagy örömest dicsekeszem azért az én erőtelenségeimmel, hogy a Krisztus ereje lakozzék én bennem.",
+        "reference": "2 Korinthus 12:9"
+      },
+      {
+        "verse": "Legyetek pedig egymáshoz jóságosak, irgalmasok, megengedvén egymásnak, miképen az Isten is a Krisztusban megengedett néktek.",
+        "reference": "Efézus 4:32"
+      },
+      {
+        "verse": "Semmit nem cselekedvén versengésből, sem hiábavaló dicsőségből, hanem alázatosan egymást különbeknek tartván ti magatoknál. Ne nézze kiki a maga hasznát, hanem mindenki a másokét is.",
+        "reference": "Filippi 2:3-4"
+      },
+      {
+        "verse": "És Ő előbb volt mindennél, és minden Ő benne áll fenn.",
+        "reference": "Kolossé 1:17"
+      },
+      {
+        "verse": "De valóban nagy nyereség az Istenfélelem, megelégedéssel;",
+        "reference": "1 Timóteus 6:6"
+      },
+      {
+        "verse": "Annakokáért mi is, kiket a bizonyságoknak ily nagy fellege vesz körül, félretéve minden akadályt és a megkörnyékező bűnt, kitartással fussuk meg az előttünk levő küzdő tért. Nézvén a hitnek fejedelmére és bevégezőjére Jézusra, a ki az előtte levő öröm helyett, megvetve a gyalázatot, keresztet szenvedett, s az Isten királyi székének jobbjára ült.",
+        "reference": "Zsidók 12:1-2"
+      },
+      {
+        "verse": "Teljes örömnek tartsátok, atyámfiai, mikor különféle kísértésekbe estek, Tudván, hogy a ti hiteteknek megpróbáltatása kitartást szerez.",
+        "reference": "Jakab 1:2-3"
+      },
+      {
+        "verse": "Ti pedig választott nemzetség, királyi papság, szent nemzet, megtartásra való nép vagytok, hogy hirdessétek Annak hatalmas dolgait, a ki a sötétségből az ő csodálatos világosságára hívott el titeket;",
+        "reference": "1 Péter 2:9"
+      },
+      {
+        "verse": "Szeretteim, szeressük egymást: mert a szeretet az Istentől van; és mindaz, a ki szeret, az Istentől született, és ismeri az Istent. A ki nem szeret, nem ismerte meg az Istent; mert az Isten szeretet.",
+        "reference": "1 János 4:7-8"
+      },
+      {
+        "verse": "Ímé az ajtó előtt állok és zörgetek; ha valaki meghallja az én szómat és megnyitja az ajtót, bemegyek ahhoz és vele vacsorálok, és ő én velem.",
+        "reference": "Jelenések 3:20"
+      },
+      {
+        "verse": "Kezdetben teremté Isten az eget és a földet.",
+        "reference": "1 Mózes 1:1"
+      },
+      {
+        "verse": "Ti gonoszt gondoltatok én ellenem, de Isten azt jóra gondolta fordítani, hogy cselekedjék úgy a mint ma, hogy sok nép életét megtartsa.",
+        "reference": "1 Mózes 50:20"
+      },
+      {
+        "verse": "Áldjon meg tégedet az Úr, és őrizzen meg tégedet. Világosítsa meg az Úr az ő orczáját te rajtad, és könyörüljön te rajtad. Fordítsa az Úr az ő orczáját te reád, és adjon békességet néked.",
+        "reference": "4 Mózes 6:24-26"
+      },
+      {
+        "verse": "Szeressed azért az Urat, a te Istenedet teljes szívedből, teljes lelkedből és teljes erődből.",
+        "reference": "5 Mózes 6:5"
+      },
+      {
+        "verse": "Hogyha pedig rossznak látjátok azt, hogy szolgáljatok az Úrnak: válaszszatok magatoknak még ma, a kit szolgáljatok; akár azokat az isteneket, a kiknek a ti atyáitok szolgáltak, a míg túl valának a folyóvizen, akár az Emoreusok isteneit, a kiknek földjén lakoztok: én azonban és az én házam az Úrnak szolgálunk.",
+        "reference": "Józsué 24:15"
+      },
+      {
+        "verse": "Az Úr azonban monda Sámuelnek: Ne nézd az ő külsőjét, se termetének nagyságát, mert megvetettem őt. Mert az Úr nem azt nézi, a mit az ember; mert az ember azt nézi, a mi szeme előtt van, de az Úr azt nézi, mi a szívben van.",
+        "reference": "1 Sámuel 16:7"
+      },
+      {
+        "verse": "Az Istennek útja tökéletes; Az Úrnak beszéde tiszta; Paizsa ő mindeneknek, a kik ő benne bíznak.",
+        "reference": "2 Sámuel 22:31"
+      },
+      {
+        "verse": "Áldott legyen az Úr, a ki nyugodalmat adott az ő népének, az Izráelnek, minden ő beszéde szerint, csak egy beszéde is hiábavaló nem volt minden ő jó beszédei közül, a melyeket szólott Mózes, az ő szolgája által.",
+        "reference": "1 Királyok 8:56"
+      },
+      {
+        "verse": "Tiszteljétek az Urat, mert igen jó, mert örökkévaló az ő irgalmassága.",
+        "reference": "1 Krónika 16:34"
+      },
+      {
+        "verse": "És ő mondá nékik: Menjetek, egyetek kövért és igyatok édest és küldjetek belőle részt annak, a kinek semmi nem készíttetett, mert szent e nap a mi Urunknak, és ne bánkódjatok, mert az Úrnak öröme a ti erősségtek.",
+        "reference": "Nehémiás 8:10"
+      },
+      {
+        "verse": "Mert én tudom, hogy az én megváltóm él, és utoljára az én porom felett megáll.",
+        "reference": "Jób 19:25"
+      },
+      {
+        "verse": "Mindennek rendelt ideje van, és ideje van az ég alatt minden akaratnak.",
+        "reference": "Prédikátor 3:1"
+      },
+      {
+        "verse": "És hallám az Úrnak szavát, a ki ezt mondja vala: Kit küldjek el és ki megyen el nékünk? Én pedig mondék: Ímhol vagyok én, küldj el engemet!",
+        "reference": "Ézsaiás 6:8"
+      },
+      {
+        "verse": "Elveszti a halált örökre, és letörli az Úr Isten a könyhullatást minden orczáról: és népe gyalázatát eltávolítja az egész földről; mert az Úr szólott.",
+        "reference": "Ézsaiás 25:8"
+      },
+      {
+        "verse": "Áldott az a férfi, a ki az Úrban bízik, és a kinek bizodalma az Úr; Mert olyanná lesz, mint a víz mellé ültetett fa, a mely a folyó felé bocsátja gyökereit, és nem fél, ha hőség következik, és a levele zöld marad; és a száraz esztendőben nem retteg, sem a gyümölcsözéstől meg nem szűnik.",
+        "reference": "Jeremiás 17:7-8"
+      },
+      {
+        "verse": "És adok nékik egy szívet, és új lelket adok belétek, és eltávolítom a kőszívet az ő testökből, és adok nékik hússzívet;",
+        "reference": "Ezékiel 11:19"
+      },
+      {
+        "verse": "Ő pedig felelvén, monda: Meg van írva: Nemcsak kenyérrel él az ember, hanem minden ígével, a mely Istennek szájából származik.",
+        "reference": "Máté 4:4"
+      },
+      {
+        "verse": "Kérjetek és adatik néktek; keressetek és találtok; zörgessetek és megnyittatik néktek.",
+        "reference": "Máté 7:7"
+      },
+      {
+        "verse": "Ne félj te kicsiny nyáj; mert tetszett a ti Atyátoknak, hogy néktek adja az országot.",
+        "reference": "Lukács 12:32"
+      },
+      {
+        "verse": "Monda néki Jézus: Én vagyok a feltámadás és az élet: a ki hisz én bennem, ha meghal is, él;",
+        "reference": "János 11:25"
+      },
+      {
+        "verse": "Monda néki Jézus: Én vagyok az út, az igazság és az élet; senki sem mehet az Atyához, hanemha én általam.",
+        "reference": "János 14:6"
+      },
+      {
+        "verse": "Mert mindnyájan vétkeztek, és szűkölködnek az Isten dicsősége nélkül. Megigazulván ingyen az ő kegyelméből a Krisztus Jézusban való váltság által,",
+        "reference": "Róma 3:23-24"
+      },
+      {
+        "verse": "Mert a bűn zsoldja halál; az Isten kegyelmi ajándéka pedig örök élet a mi Urunk Krisztus Jézusban.",
+        "reference": "Róma 6:23"
+      },
+      {
+        "verse": "De hála az Istennek, a ki a diadalmat adja nékünk a mi Urunk Jézus Krisztus által.",
+        "reference": "1 Korinthus 15:57"
+      },
+      {
+        "verse": "Azért nem csüggedünk; sőt ha a mi külső emberünk megromol is, a belső mindazáltal napról-napra újul. Mert a mi pillanatnyi könnyű szenvedésünk igen-igen nagy örök dicsőséget szerez nékünk; Mivelhogy nem a láthatókra nézünk, hanem a láthatatlanokra; mert a láthatók ideig valók, a láthatatlanok pedig örökkévalók.",
+        "reference": "2 Korinthus 4:16-18"
+      },
+      {
+        "verse": "Krisztussal együtt megfeszíttettem. Élek pedig többé nem én, hanem él bennem a Krisztus; a mely életet pedig most testben élek, az Isten Fiában való hitben élem, a ki szeretett engem és önmagát adta érettem.",
+        "reference": "Galata 2:20"
+      },
+      {
+        "verse": "Végezetre, atyámfiai, legyetek erősek az Úrban, és az ő hatalmas erejében.",
+        "reference": "Efézus 6:10"
+      },
+      {
+        "verse": "Az én Istenem pedig be fogja tölteni minden szükségeteket az Ő gazdagsága szerint dicsőségesen a Krisztus Jézusban.",
+        "reference": "Filippi 4:19"
+      },
+      {
+        "verse": "Azért, a miképen vettétek a Krisztus Jézust, az Urat, akképen járjatok Ő benne, Meggyökerezvén és tovább épülvén Ő benne, és megerősödvén a hitben, a miképen arra taníttattatok, bővölködvén abban hálaadással.",
+        "reference": "Kolossé 2:6-7"
+      },
+      {
+        "verse": "Hű az, a ki elhivott titeket és ő meg is cselekszi azt.",
+        "reference": "1 Thesszalonika 5:24"
+      },
+      {
+        "verse": "Te annakokáért, én fiam, erősödjél meg a Krisztus Jézusban való kegyelemben;",
+        "reference": "2 Timóteus 2:1"
+      },
+      {
+        "verse": "És testök meg van mosva tiszta vízzel; tartsuk meg a reménységnek vallását tántoríthatatlanul, mert hű az, a ki ígéretet tett,",
+        "reference": "Zsidók 10:23"
+      },
+      {
+        "verse": "Valljátok meg bűneiteket egymásnak és imádkozzatok egymásért, hogy meggyógyuljatok: mert igen hasznos az igaznak buzgóságos könyörgése.",
+        "reference": "Jakab 5:16"
+      },
+      {
+        "verse": "Áldott az Isten és a mi Urunk Jézus Krisztusnak Atyja, a ki az ő nagy irgalmassága szerint újonnan szűlt minket élő reménységre Jézus Krisztusnak a halálból való feltámadása által,",
+        "reference": "1 Péter 1:3"
+      },
+      {
+        "verse": "Mivelhogy az ő isteni ereje mindennel megajándékozott minket, a mi az életre és kegyességre való, Annak megismerése által, a ki minket a saját dicsőségével és hatalmával elhívott;",
+        "reference": "2 Péter 1:3"
+      },
+      {
+        "verse": "És ez az a bizodalom, a melylyel ő hozzá vagyunk, hogy ha kérünk valamit az ő akarata szerint, meghallgat minket:",
+        "reference": "1 János 5:14"
+      },
+      {
+        "verse": "Annak pedig, a ki titeket a bűntől megőrízhet, és az ő dicsősége elé állíthat feddhetetlenségben nagy örömmel, Az egyedül bölcs Istennek, a mi megtartónknak, dicsőség, nagyság, erő és hatalom most és mind örökké. Ámen.",
+        "reference": "Júdás 1:24-25"
+      },
+      {
+        "verse": "A mi Urunk Jézus Krisztusnak kegyelme legyen mindnyájan ti veletek. Ámen.",
+        "reference": "Jelenések 22:21"
+      },
+      {
+        "verse": "Még ha a halál árnyékának völgyében járok is, nem félek a gonosztól, mert te velem vagy; a te veszsződ és botod, azok vigasztalnak engem.",
+        "reference": "Zsoltárok 23:4"
+      },
+      {
+        "verse": "Várjad az Urat, légy erős; bátorodjék szíved és várjad az Urat.",
+        "reference": "Zsoltárok 27:14"
+      },
+      {
+        "verse": "Hadakat némít el a föld széléig; ívet tör, kopját ront, hadi szekereket éget el tűzben.",
+        "reference": "Zsoltárok 46:10"
+      },
+      {
+        "verse": "Mert így szól az Úr Isten, Izráelnek Szentje: Megtérve és megnyugodva megmaradhattatok volna; csöndességben és reménységben erősségtek lett volna; de ti nem akarátok;",
+        "reference": "Ézsaiás 30:15"
+      },
+      {
+        "verse": "És lesz az igazság műve békesség, és az igazság gyümölcse nyugalom és biztonság mindörökké.",
+        "reference": "Ézsaiás 32:17"
+      },
+      {
+        "verse": "Boldogok a békességre igyekezők: mert ők az Isten fiainak mondatnak.",
+        "reference": "Máté 5:9"
+      },
+      {
+        "verse": "Új parancsolatot adok néktek, hogy egymást szeressétek; a mint én szerettelek titeket, úgy szeressétek ti is egymást.",
+        "reference": "János 13:34"
+      },
+      {
+        "verse": "A reménységben örvendezők; a háborúságban tűrők; a könyörgésben állhatatosak;",
+        "reference": "Róma 12:12"
+      },
+      {
+        "verse": "Minden dolgotok szeretetben menjen végbe!",
+        "reference": "1 Korinthus 16:14"
+      },
+      {
+        "verse": "Az Isten pedig hatalmas arra, hogy rátok áraszsza minden kegyelmét; hogy mindenben, mindenkor teljes elégségtek lévén, minden jótéteményre bőségben legyetek,",
+        "reference": "2 Korinthus 9:8"
+      },
+      {
+        "verse": "Továbbá, Atyámfiai, a mik csak igazak, a mik csak tisztességesek, a mik csak igazságosak, a mik csak tiszták, a mik csak kedvesek, a mik csak jó hírűek; ha van valami erény és ha van valami dícséret, ezekről gondolkodjatok.",
+        "reference": "Filippi 4:8"
+      },
+      {
+        "verse": "A Krisztusnak beszéde lakozzék ti bennetek gazdagon, minden bölcsességben; tanítván és intvén egymást zsoltárokkal, dícséretekkel, lelki énekekkel, hálával zengedezvén a ti szívetekben az Úrnak.",
+        "reference": "Kolossé 3:16"
+      },
+      {
+        "verse": "Fösvénység nélkül való legyen a magatok viselete; elégedjetek meg azzal, a mitek van; mert Ő mondotta: Nem hagylak el, sem el nem távozom tőled;",
+        "reference": "Zsidók 13:5"
+      },
+      {
+        "verse": "Az ígének pedig megtartói legyetek és ne csak hallgatói, megcsalván magatokat.",
+        "reference": "Jakab 1:22"
+      },
+      {
+        "verse": "Mindenek előtt pedig legyetek hajlandók az egymás iránti szeretetre; mert a szeretet sok vétket elfedez.",
+        "reference": "1 Péter 4:8"
+      },
+      {
+        "verse": "Fiacskáim, ne szóval szeressünk, se nyelvvel; hanem cselekedettel és valósággal.",
+        "reference": "1 János 3:18"
+      },
+      {
+        "verse": "Mert a Bárány, a ki a királyiszéknek közepette van, legelteti őket, és a vizeknek élő forrásaira viszi őket; és eltöröl Isten az ő szemeikről minden könyet.",
+        "reference": "Jelenések 7:17"
+      },
+      {
+        "verse": "Ha igazak kiáltnak, az Úr meghallgatja, és minden bajukból kimenti őket.",
+        "reference": "Zsoltárok 34:18"
+      },
+      {
+        "verse": "Gyönyörködjél az Úrban, és megadja néked szíved kéréseit.",
+        "reference": "Zsoltárok 37:4"
+      },
+      {
+        "verse": "Az Úr Isten lelke van én rajtam azért, mert fölkent engem az Úr, hogy a szegényeknek örömöt mondjak; elküldött, hogy bekössem a megtört szívűeket, hogy hirdessek a foglyoknak szabadulást, és a megkötözötteknek megoldást;",
+        "reference": "Ézsaiás 61:1"
+      },
+      {
+        "verse": "Messzünnen is megjelent nékem az Úr, mert örökkévaló szeretettel szerettelek téged, azért terjesztettem reád az én irgalmasságomat.",
+        "reference": "Jeremiás 31:3"
+      },
+      {
+        "verse": "Jézus pedig rájuk tekintvén, monda nékik: Embereknél ez lehetetlen, de Istennél minden lehetséges.",
+        "reference": "Máté 19:26"
+      },
+      {
+        "verse": "És monda az angyal nékik: Ne féljetek, mert ímé hirdetek néktek nagy örömet, mely az egész népnek öröme lészen: Mert született néktek ma a Megtartó, ki az Úr Krisztus, a Dávid városában.",
+        "reference": "Lukács 2:10-11"
+      },
+      {
+        "verse": "Nincsen senkiben nagyobb szeretet annál, mintha valaki életét adja az ő barátaiért.",
+        "reference": "János 15:13"
+      },
+      {
+        "verse": "És nincsen senkiben másban idvesség: mert nem is adatott emberek között az ég alatt más név, mely által kellene nékünk megtartatnunk.",
+        "reference": "Apostolok cselekedetei 4:12"
+      },
+      {
+        "verse": "Hogy adja meg néktek az Ő dicsősége gazdagságáért, hogy hatalmasan megerősödjetek az Ő Lelke által a belső emberben; Hogy lakozzék a Krisztus a hit által a ti szívetekben;",
+        "reference": "Efézus 3:16-17"
+      },
+      {
+        "verse": "Atyámfiai, én enmagamról nem gondolom, hogy már elértem volna: De egyet cselekszem, azokat, a melyek hátam megett vannak, elfelejtvén, azoknak pedig, a melyek előttem vannak, nékik dőlvén, czélegyenest igyekszem az Istennek a Krisztus Jézusban onnét felülről való elhívása jutalmára.",
+        "reference": "Filippi 3:13-14"
+      },
+      {
+        "verse": "Az odafelvalókkal törődjetek, nem a földiekkel.",
+        "reference": "Kolossé 3:2"
+      },
+      {
+        "verse": "Senki a te ifjúságodat meg ne vesse, hanem légy példa a hívőknek a beszédben, a magaviseletben, a szeretetben, a lélekben, a hitben, a tisztaságban.",
+        "reference": "1 Timóteus 4:12"
+      },
+      {
+        "verse": "Hit nélkül pedig lehetetlen Istennek tetszeni; mert a ki Isten elé járul, hinnie kell, hogy ő létezik és megjutalmazza azokat, a kik őt keresik.",
+        "reference": "Zsidók 11:6"
+      },
+      {
+        "verse": "A felülről való bölcsesség pedig először is tiszta, azután békeszerető, méltányos, engedelmes, irgalmassággal és jó gyümölcsökkel teljes, nem kételkedő és nem képmutató.",
+        "reference": "Jakab 3:17"
+      },
+      {
+        "verse": "Az Úr Istent pedig szenteljétek meg a ti szívetekben. Mindig készek legyetek megfelelni mindenkinek, a ki számot kér tőletek a bennetek levő reménységről, szelídséggel és félelemmel:",
+        "reference": "1 Péter 3:15"
+      },
+      {
+        "verse": "Hanem növekedjetek a kegyelemben és a mi Urunknak és megtartó Jézus Krisztusunknak ismeretében. Néki legyen dicsőség, mind most, mind örökkön-örökké. Ámen.",
+        "reference": "2 Péter 3:18"
+      },
+      {
+        "verse": "És a világ elmúlik, és annak kívánsága is; de a ki az Isten akaratát cselekszi, megmarad örökké.",
+        "reference": "1 János 2:17"
+      },
+      {
+        "verse": "És monda az, a ki a királyiszéken ül vala: Ímé mindent újjá teszek. És monda nékem: Írd meg, mert e beszédek hívek és igazak.",
+        "reference": "Jelenések 21:5"
+      },
+      {
+        "verse": "Az éneklőmesternek a múthlabbén szerint; Dávid zsoltára.",
+        "reference": "Zsoltárok 9:1"
+      },
+      {
+        "verse": "Az Úrra néztem szüntelen; mert jobb kezem felől van, meg nem rendülök.",
+        "reference": "Zsoltárok 16:8"
+      },
+      {
+        "verse": "Mert te megtartod a nyomorult népet, és a kevély szemeket megalázod;",
+        "reference": "Zsoltárok 18:28"
+      },
+      {
+        "verse": "Most tudom, hogy az Úr megsegíti felkentjét; meghallgatja őt szent egeiből jobbjának segítő erejével.",
+        "reference": "Zsoltárok 20:7"
+      },
+      {
+        "verse": "Az Úr az én erőm és paizsom, ő benne bízott szívem és megsegíttettem; örvend szívem és énekemmel dicsérem őt.",
+        "reference": "Zsoltárok 28:7"
+      },
+      {
+        "verse": "Az Úr ad erőt népének, az Úr megáldja népét békességgel.",
+        "reference": "Zsoltárok 29:11"
+      },
+      {
+        "verse": "Mert az Úr szava igaz, és minden cselekedete hűséges.",
+        "reference": "Zsoltárok 33:4"
+      },
+      {
+        "verse": "Hiábavalóságot gondol ágyában; nem a jó útra áll, és nem veti meg a rosszat.",
+        "reference": "Zsoltárok 36:5"
+      },
+      {
+        "verse": "Mintha zúzódás volna csontjaimban, mikor gyaláznak engem az én szorongatóim, naponként ezt mondván nékem: Hol van a te Istened?",
+        "reference": "Zsoltárok 42:11"
+      },
+      {
+        "verse": "Dávid zsoltára, mikor a Júda pusztájában volt.",
+        "reference": "Zsoltárok 63:1"
+      },
+      {
+        "verse": "És most, oh Jákób, így szól az Úr, a te Teremtőd, és a te alkotód, Izráel: Ne félj, mert megváltottalak, neveden hívtalak téged, enyém vagy!",
+        "reference": "Ézsaiás 43:1"
+      },
+      {
+        "verse": "Ímé, az én markaimba metszettelek fel téged, kőfalaid előttem vannak szüntelen.",
+        "reference": "Ézsaiás 49:16"
+      },
+      {
+        "verse": "Mert nem az én gondolataim a ti gondolataitok, és nem a ti útaitok az én útaim, így szól az Úr! Mert a mint magasabbak az egek a földnél, akképen magasabbak az én útaim útaitoknál, és gondolataim gondolataitoknál!",
+        "reference": "Ézsaiás 55:8-9"
+      },
+      {
+        "verse": "Ah, ah, Uram Isten! Ímé te teremtetted a mennyet és földet a te nagy hatalmaddal és a te kiterjesztett karoddal, és semmi sincs lehetetlen előtted!",
+        "reference": "Jeremiás 32:17"
+      },
+      {
+        "verse": "Jézus pedig monda néki: Szeresd az Urat, a te Istenedet teljes szívedből, teljes lelkedből és teljes elmédből.",
+        "reference": "Máté 22:37"
+      },
+      {
+        "verse": "Szeressed azért az Urat, a te Istenedet teljes szívedből, teljes lelkedből, és teljes elmédből és teljes erődből. Ez az első parancsolat. A második pedig hasonlatos ehhez: Szeresd felebarátodat, mint magadat. Nincs más ezeknél nagyobb parancsolat.",
+        "reference": "Márk 12:30-31"
+      },
+      {
+        "verse": "Én is mondom néktek: Kérjetek és megadatik néktek; keressetek és találtok; zörgessetek és megnyittatik néktek.",
+        "reference": "Lukács 11:9"
+      },
+      {
+        "verse": "Valaki pedig abból a vízből iszik, a melyet én adok néki, soha örökké meg nem szomjúhozik; hanem az a víz, a melyet én adok néki, örök életre buzgó víznek kútfeje lesz ő benne.",
+        "reference": "János 4:14"
+      },
+      {
+        "verse": "És lészen, hogy mindaz, a ki az Úrnak nevét segítségül hívja, megtartatik.",
+        "reference": "Apostolok cselekedetei 2:21"
+      },
+      {
+        "verse": "Nincsen azért immár semmi kárhoztatásuk azoknak, a kik Krisztus Jézusban vannak, kik nem test szerint járnak, hanem Lélek szerint.",
+        "reference": "Róma 8:1"
+      },
+      {
+        "verse": "Mert a keresztről való beszéd bolondság ugyan azoknak, a kik elvesznek; de nekünk, kik megtartatunk, Istennek ereje.",
+        "reference": "1 Korinthus 1:18"
+      },
+      {
+        "verse": "Áldott az Isten és a mi Urunk Jézus Krisztusnak Atyja, az irgalmasságnak atyja és minden vígasztalásnak Istene; A ki megvígasztal minket minden nyomorúságunkban, hogy mi is megvígasztalhassunk bármely nyomorúságba esteket azzal a vígasztalással, a mellyel Isten vígasztal minket.",
+        "reference": "2 Korinthus 1:3-4"
+      },
+      {
+        "verse": "Egymás terhét hordozzátok, és úgy töltsétek be a Krisztus törvényét.",
+        "reference": "Galata 6:2"
+      },
+      {
+        "verse": "Legyetek annakokáért követői az Istennek, mint szeretett gyermekek: És járjatok szeretetben, miképen a Krisztus is szeretett minket, és adta Önmagát miérettünk ajándékul és áldozatul az Istennek, kedves jó illatul.",
+        "reference": "Efézus 5:1-2"
+      },
+      {
+        "verse": "Mindeneket zúgolódások és versengések nélkül cselekedjetek; Hogy legyetek feddhetetlenek és tiszták, Istennek szeplőtlen gyermekei az elfordult és elvetemedett nemzetség közepette, kik között fényletek, mint csillagok e világon.",
+        "reference": "Filippi 2:14-15"
+      },
+      {
+        "verse": "Mert maga az Úr riadóval, arkangyal szózatával és isteni harsonával leszáll az égből: és feltámadnak először a kik meghaltak volt a Krisztusban; Azután mi, a kik élünk, a kik megmaradunk, elragadtatunk azokkal együtt a felhőkön az Úr elébe a levegőbe; és ekképen mindenkor az Úrral leszünk.",
+        "reference": "1 Thesszalonika 4:16-17"
+      },
+      {
+        "verse": "Ama nemes harczot megharczoltam, futásomat elvégeztem, a hitet megtartottam: Végezetre eltétetett nékem az igazság koronája, melyet megád nékem az Úr ama napon, az igaz Bíró; nemcsak nékem pedig, hanem mindazoknak is, a kik vágyva várják az ő megjelenését.",
+        "reference": "2 Timóteus 4:7-8"
+      },
+      {
+        "verse": "Úgy hogy bízvást mondjuk: Az Úr az én segítségem, nem félek; ember mit árthat én nékem?",
+        "reference": "Zsidók 13:6"
+      },
+      {
+        "verse": "Alázzátok meg magatokat az Úr előtt, és felmagasztal titeket.",
+        "reference": "Jakab 4:10"
+      },
+      {
+        "verse": "Józanok legyetek, vigyázzatok; mert a ti ellenségetek, az ördög, mint ordító oroszlán szerte jár, keresvén, kit elnyeljen: A kinek álljatok ellen, erősek lévén a hitben, tudva, hogy a világban lévő atyafiságotokon ugyanazok a szenvedések telnek be.",
+        "reference": "1 Péter 5:8-9"
+      },
+      {
+        "verse": "És mi megismertük és elhittük az Istennek irántunk való szeretetét. Az Isten szeretet; és a ki a szeretetben marad, az Istenben marad, és az Isten is ő benne.",
+        "reference": "1 János 4:16"
+      },
+      {
+        "verse": "Én vagyok az Alfa és az Omega, kezdet és vég, ezt mondja az Úr, a ki van és a ki vala és a ki eljövendő, a Mindenható.",
+        "reference": "Jelenések 1:8"
+      },
+      {
+        "verse": "Mert te Uram jó vagy és kegyelmes, és nagy irgalmasságú mindazokhoz, a kik hozzád kiáltanak.",
+        "reference": "Zsoltárok 86:5"
+      },
+      {
+        "verse": "Mikor megsokasodtak bennem az én aggódásaim: a te vígasztalásaid megvidámították az én lelkemet.",
+        "reference": "Zsoltárok 94:19"
+      },
+      {
+        "verse": "Semmi rossz hírtől nem fél; szíve erős, az Úrban bizakodó.",
+        "reference": "Zsoltárok 112:7"
+      },
+      {
+        "verse": "Mikor lefekszel, nem rettegsz; hanem lefekszel és gyönyörűséges lesz a te álmod.",
+        "reference": "Példabeszédek 3:24"
+      },
+      {
+        "verse": "Bízzatok az Úrban örökké, mert az Úrban, Jehovában, örök kőszálunk van.",
+        "reference": "Ézsaiás 26:4"
+      },
+      {
+        "verse": "Erőt ad a megfáradottnak, és az erőtlen erejét megsokasítja.",
+        "reference": "Ézsaiás 40:29"
+      },
+      {
+        "verse": "Én pedig azt mondom néktek: Szeressétek ellenségeiteket, áldjátok azokat, a kik titeket átkoznak, jót tegyetek azokkal, a kik titeket gyűlölnek, és imádkozzatok azokért, a kik háborgatnak és kergetnek titeket.",
+        "reference": "Máté 5:44"
+      },
+      {
+        "verse": "Hanem szeressétek ellenségeiteket, és jól tegyetek, és adjatok kölcsönt, semmit érte nem várván; és a ti jutalmatok sok lesz, és ama magasságos Istennek fiai lesztek: mert ő jóltévő a háládatlanokkal és gonoszokkal.",
+        "reference": "Lukács 6:35"
+      },
+      {
+        "verse": "Bizony, bizony mondom néktek: A ki én bennem hisz, örök élete van annak.",
+        "reference": "János 6:47"
+      },
+      {
+        "verse": "Mindenestől megmutattam néktek, hogy ily módon munkálkodva kell az erőtlenekről gondot viselni, és megemlékezni az Úr Jézus szavairól, mert ő mondá: Jobb adni, mint venni.",
+        "reference": "Apostolok cselekedetei 20:35"
+      },
+      {
+        "verse": "Mert ha élünk, az Úrnak élünk; ha meghalunk, az Úrnak halunk meg. Azért akár éljünk, akár haljunk, az Úréi vagyunk.",
+        "reference": "Róma 14:8"
+      },
+      {
+        "verse": "A szeretet hosszútűrő, kegyes; a szeretet nem irígykedik, a szeretet nem kérkedik, nem fuvalkodik fel. Nem cselekszik éktelenül, nem keresi a maga hasznát, nem gerjed haragra, nem rójja fel a gonoszt, Nem örül a hamisságnak, de együtt örül az igazsággal; Mindent elfedez, mindent hiszen, mindent remél, mindent eltűr.",
+        "reference": "1 Korinthus 13:4-7"
+      },
+      {
+        "verse": "Az Úr pedig a Lélek; és a hol az Úrnak Lelke, ott a szabadság.",
+        "reference": "2 Korinthus 3:17"
+      },
+      {
+        "verse": "Annakokáért a szabadságban, melyre minket Krisztus megszabadított, álljatok meg, és ne kötelezzétek meg ismét magatokat szolgaságnak igájával.",
+        "reference": "Galata 5:1"
+      },
+      {
+        "verse": "Teljes alázatossággal és szelídséggel, hosszútűréssel, elszenvedvén egymást szeretetben, Igyekezvén megtartani a Lélek egységét a békességnek kötelében.",
+        "reference": "Efézus 4:2-3"
+      },
+      {
+        "verse": "Az imádságban állhatatosak legyetek, vigyázván abban hálaadással;",
+        "reference": "Kolossé 4:2"
+      },
+      {
+        "verse": "Igaz beszéd ez és teljes elfogadásra méltó, hogy Krisztus Jézus azért jött e világra, hogy megtartsa a bűnösöket, a kik közül első vagyok én.",
+        "reference": "1 Timóteus 1:15"
+      },
+      {
+        "verse": "Annakokáért mozdíthatatlan országot nyervén, legyünk háládatosak, melynél fogva szolgáljunk az Istennek tetsző módon kegyességgel és félelemmel.",
+        "reference": "Zsidók 12:28"
+      },
+      {
+        "verse": "Legyetek ti is béketűrők, és erősítsétek meg szíveteket, mert az Úrnak eljövetele közel van.",
+        "reference": "Jakab 5:8"
+      },
+      {
+        "verse": "A kit, noha nem láttatok, szerettek; a kiben, noha most nem látjátok, de hisztek benne, kibeszélhetetlen és dicsőült örömmel örvendeztek:",
+        "reference": "1 Péter 1:8"
+      },
+      {
+        "verse": "És ez az a bizonyságtétel, hogy örök életet adott nékünk az Isten és ez az élet az ő Fiában van. A kié a Fiú, azé az élet: a kiben nincs meg az Isten Fia, az élet sincs meg abban.",
+        "reference": "1 János 5:11-12"
+      },
+      {
+        "verse": "És a Lélek és a menyasszony ezt mondják: Jövel! És a ki hallja, ezt mondja: Jövel! És a ki szomjúhozik, jőjjön el; és a ki akarja, vegye az élet vizét ingyen.",
+        "reference": "Jelenések 22:17"
+      },
+      {
+        "verse": "Szívembe rejtettem a te beszédedet, hogy ne vétkezzem ellened.",
+        "reference": "Zsoltárok 119:11"
+      },
+      {
+        "verse": "Ez vigasztalásom nyomorúságomban, mert a te beszéded megelevenít engem.",
+        "reference": "Zsoltárok 119:50"
+      },
+      {
+        "verse": "Minden féltett dolognál jobban őrizd meg szívedet, mert abból indul ki minden élet.",
+        "reference": "Példabeszédek 4:23"
+      },
+      {
+        "verse": "Az értelmesek pedig fénylenek, mint az égnek fényessége; és a kik sokakat az igazságra visznek, miként a csillagok örökkön örökké.",
+        "reference": "Dániel 12:3"
+      },
+      {
+        "verse": "Vegyétek föl magatokra az én igámat, és tanuljátok meg tőlem, hogy én szelid és alázatos szívű vagyok: és nyugalmat találtok a ti lelkeiteknek. Mert az én igám gyönyörűséges, és az én terhem könnyű.",
+        "reference": "Máté 11:29-30"
+      },
+      {
+        "verse": "Az pedig felelvén, monda: Szeresd az Urat, a te Istenedet teljes szívedből és teljes lelkedből és minden erődből és teljes elmédből; és a te felebarátodat, mint magadat.",
+        "reference": "Lukács 10:27"
+      },
+      {
+        "verse": "Az pedig az örök élet, hogy megismerjenek téged, az egyedül igaz Istent, és a kit elküldtél, a Jézus Krisztust.",
+        "reference": "János 17:3"
+      },
+      {
+        "verse": "Megigazulván azért hit által, békességünk van Istennel, a mi Urunk Jézus Krisztus által,",
+        "reference": "Róma 5:1"
+      },
+      {
+        "verse": "Azért szerelmes atyámfiai erősen álljatok, mozdíthatatlanul, buzgólkodván az Úrnak dolgában mindenkor, tudván, hogy a ti munkátok nem hiábavaló az Úrban.",
+        "reference": "1 Korinthus 15:58"
+      },
+      {
+        "verse": "Mert azt, a ki bűnt nem ismert, bűnné tette értünk, hogy mi Isten igazsága legyünk ő benne.",
+        "reference": "2 Korinthus 5:21"
+      },
+      {
+        "verse": "Áldott legyen az Isten, és a mi Urunknak, Jézus Krisztusnak Atyja, a ki megáldott minket minden lelki áldással a mennyekben a Krisztusban,",
+        "reference": "Efézus 1:3"
+      },
+      {
+        "verse": "Mert nékem az élet Krisztus, és a meghalás nyereség.",
+        "reference": "Filippi 1:21"
+      },
+      {
+        "verse": "A ki megszabadított minket a sötétség hatalmából, és általvitt az Ő szerelmes Fiának országába; Kiben van a mi váltságunk az Ő vére által, bűneinknek bocsánata;",
+        "reference": "Kolossé 1:13-14"
+      },
+      {
+        "verse": "Maga pedig a békességnek Istene szenteljen meg titeket mindenestől; és a ti egész valótok, mind lelketek, mind testetek feddhetetlenül őriztessék meg a mi Urunk Jézus Krisztus eljövetelére.",
+        "reference": "1 Thesszalonika 5:23"
+      },
+      {
+        "verse": "A miért szenvedem ezeket is: de nem szégyenlem; mert tudom, kinek hittem, és bizonyos vagyok benne, hogy ő az én nála letett kincsemet meg tudja őrizni ama napra.",
+        "reference": "2 Timóteus 1:12"
+      },
+      {
+        "verse": "Mely lelkünknek mintegy bátorságos és erős horgonya és beljebb hatol a kárpítnál,",
+        "reference": "Zsidók 6:19"
+      },
+      {
+        "verse": "Boldog ember az, a ki a kísértésben kitart; mert minekutána megpróbáltatott, elveszi az életnek koronáját, a mit az Úr ígért az őt szeretőknek.",
+        "reference": "Jakab 1:12"
+      },
+      {
+        "verse": "A ki a mi bűneinket maga vitte fel testében a fára, hogy a bűnöknek meghalván, az igazságnak éljünk: a kinek sebeivel szógyultatok meg.",
+        "reference": "1 Péter 2:24"
+      },
+      {
+        "verse": "Lássátok milyen nagy szeretetet adott nékünk az Atya, hogy Isten fiainak neveztetünk! A világ azért nem ismer minket, mert nem ismerte meg Őt.",
+        "reference": "1 János 3:1"
+      },
+      {
+        "verse": "És hallám mintegy nagy sokaság szavát, és mintegy sok vizek zúgását, és mintegy erős mennydörgések szavát, mondván: Aleluja! mert uralkodik az Úr, a mi Istenünk, a mindenható.",
+        "reference": "Jelenések 19:6"
+      },
+      {
+        "verse": "Elvégzi értem az Úr. Uram, a te kegyelmed örökkévaló: ne hagyd el a te kezeidnek alkotásait!",
+        "reference": "Zsoltárok 138:8"
+      },
+      {
+        "verse": "Hisz az Úr megváltottai megtérnek, és ujjongás között Sionba jönnek; és örök öröm fejökön, vígasságot és örömöt találnak; és eltűnik fájdalom és sóhaj.",
+        "reference": "Ézsaiás 35:10"
+      },
+      {
+        "verse": "És kerestek engem és megtaláltok, mert teljes szívetekből kerestek engem.",
+        "reference": "Jeremiás 29:13"
+      },
+      {
+        "verse": "És hozzájuk menvén Jézus, szóla nékik, mondván: Nékem adatott minden hatalom mennyen és földön. Elmenvén azért, tegyetek tanítványokká minden népeket, megkeresztelvén őket az Atyának, a Fiúnak és a Szent Léleknek nevében,",
+        "reference": "Máté 28:18-19"
+      },
+      {
+        "verse": "Ne nyugtalankodjék a ti szívetek: higyjetek Istenben, és higyjetek én bennem. Az én Atyámnak házában sok lakóhely van; ha pedig nem volna, megmondtam volna néktek. Elmegyek, hogy helyet készítsek néktek. És ha majd elmegyek és helyet készítek néktek, ismét eljövök és magamhoz veszlek titeket; hogy a hol én vagyok, ti is ott legyetek.",
+        "reference": "János 14:1-3"
+      },
+      {
+        "verse": "Mert azt tartom, hogy a miket most szenvedünk, nem hasonlíthatók ahhoz a dicsőséghez, mely nékünk megjelentetik.",
+        "reference": "Róma 8:18"
+      },
+      {
+        "verse": "Hanem, a mint meg van írva: A miket szem nem látott, fül nem hallott és embernek szíve meg se gondolt, a miket Isten készített az őt szeretőknek.",
+        "reference": "1 Korinthus 2:9"
+      },
+      {
+        "verse": "Mert az Isten, a ki szólt: setétségből világosság ragyogjon, ő gyújtott világosságot a mi szívünkben az Isten dicsősége ismeretének a Jézus Krisztus arczán való világoltatása végett.",
+        "reference": "2 Korinthus 4:6"
+      },
+      {
+        "verse": "Mondom pedig, Lélek szerint járjatok, és a testnek kívánságát véghez ne vigyétek.",
+        "reference": "Galata 5:16"
+      },
+      {
+        "verse": "Annakokáért vegyétek föl az Istennek minden fegyverét, hogy ellentállhassatok ama gonosz napon, és mindeneket elvégezvén megállhassatok.",
+        "reference": "Efézus 6:13"
+      },
+      {
+        "verse": "Örüljetek az Úrban mindenkor; ismét mondom, örüljetek!",
+        "reference": "Filippi 4:4"
+      },
+      {
+        "verse": "És ügyeljünk egymásra, a szeretetre és jó cselekedetekre való felbuzdulás végett, El nem hagyván a magunk gyülekezetét, a miképen szokásuk némelyeknek, hanem intvén egymást annyival inkább, mivel látjátok, hogy ama nap közelget.",
+        "reference": "Zsidók 10:24-25"
+      },
+      {
+        "verse": "Mert a miképen holt a test lélek nélkül, akképen holt a hit is cselekedetek nélkül.",
+        "reference": "Jakab 2:26"
+      },
+      {
+        "verse": "Kiki amint kegyelmi ajándékot kapott, úgy sáfárkodjatok azzal egymásnak, mint Isten sokféle kegyelmének jó sáfárai;",
+        "reference": "1 Péter 4:10"
+      },
+      {
+        "verse": "Mi szeressük őt; mert ő előbb szeretett minket!",
+        "reference": "1 János 4:19"
+      },
+      {
+        "verse": "És hallék nagy szózatot, a mely ezt mondja vala az égből: Ímé az Isten sátora az emberekkel van, és velök lakozik, és azok az ő népei lesznek, és maga az Isten lesz velök, az ő Istenök.",
+        "reference": "Jelenések 21:3"
       }
     ]
   },

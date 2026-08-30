@@ -6,840 +6,436 @@
     "category": "Moudrost",
     "verses": [
       {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
+        "verse": "Počátek moudrosti jest bázeň Hospodinova, a umění svatých rozumnost.",
+        "reference": "Přísloví 9:10"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
-        "reference": "Proverbs 3:5"
+        "verse": "Doufej v Hospodina celým srdcem svým, na rozumnost pak svou nezpoléhej.",
+        "reference": "Přísloví 3:5"
       },
       {
-        "verse": "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him.",
-        "reference": "James 1:5"
+        "verse": "Jestliže pak komu z vás nedostává se moudrosti, žádejž jí od Boha, kterýž všechněm dává ochotně a neomlouvá; i budeť jemu dána.",
+        "reference": "Jakub 1:5"
       },
       {
-        "verse": "The beginning of wisdom is this: Get wisdom, and whatever you get, get insight.",
-        "reference": "Proverbs 4:7"
+        "verse": "Předně moudrosti, moudrosti nabývej, a za všecko jmění své zjednej rozumnost.",
+        "reference": "Přísloví 4:7"
       },
       {
-        "verse": "How much better to get wisdom than gold! To get understanding is to be chosen rather than silver.",
-        "reference": "Proverbs 16:16"
+        "verse": "Mnohem lépe jest nabyti moudrosti než zlata nejčistšího, a nabyti rozumnosti lépe než stříbra.",
+        "reference": "Přísloví 16:16"
       },
       {
-        "verse": "The fear of the Lord is instruction in wisdom, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Bázeň Hospodinova jest cvičení se moudrosti, a slávu předchází ponížení.",
+        "reference": "Přísloví 15:33"
       },
       {
-        "verse": "Be not wise in your own eyes; fear the Lord, and turn away from evil.",
-        "reference": "Proverbs 3:7"
+        "verse": "Nebývej moudrý sám u sebe; boj se Hospodina, a odstup od zlého.",
+        "reference": "Přísloví 3:7"
       },
       {
-        "verse": "Whoever walks with the wise becomes wise, but the companion of fools will suffer harm.",
-        "reference": "Proverbs 13:20"
+        "verse": "Kdo chodí s moudrými, bude moudrý; ale kdo tovaryší s blázny, setřín bude.",
+        "reference": "Přísloví 13:20"
       },
       {
-        "verse": "A wise man is full of strength, and a man of knowledge enhances his might.",
-        "reference": "Proverbs 24:5"
+        "verse": "Muž moudrý jest silný, a muž umělý přidává síly.",
+        "reference": "Přísloví 24:5"
       },
       {
-        "verse": "The wise of heart will receive commandments, but a babbling fool will come to ruin.",
-        "reference": "Proverbs 10:8"
+        "verse": "Moudré srdce přijímá přikázaní, ale blázen od rtů svých padne.",
+        "reference": "Přísloví 10:8"
       },
       {
-        "verse": "The way of a fool is right in his own eyes, but a wise man listens to advice.",
-        "reference": "Proverbs 12:15"
+        "verse": "Cesta blázna přímá se zdá jemu, ale kdo poslouchá rady, moudrý jest.",
+        "reference": "Přísloví 12:15"
       },
       {
-        "verse": "Do you see a man who is wise in his own eyes? There is more hope for a fool than for him.",
-        "reference": "Proverbs 26:12"
+        "verse": "Spatřil-li bys člověka, an jest moudrý sám u sebe, naděje o bláznu lepší jest než o takovém.",
+        "reference": "Přísloví 26:12"
       },
       {
-        "verse": "The wise will inherit honor, but fools get disgrace.",
-        "reference": "Proverbs 3:35"
+        "verse": "Slávu moudří dědičně obdrží, ale blázny hubí pohanění.",
+        "reference": "Přísloví 3:35"
       },
       {
-        "verse": "A fool gives full vent to his spirit, but a wise man quietly holds it back.",
-        "reference": "Proverbs 29:11"
+        "verse": "Všecken duch svůj vypouští blázen, ale moudrý na potom zdržuje jej.",
+        "reference": "Přísloví 29:11"
       },
       {
-        "verse": "The heart of the wise makes his speech judicious and adds persuasiveness to his lips.",
-        "reference": "Proverbs 16:23"
+        "verse": "Srdce moudrého rozumně spravuje ústa svá, tak že rty svými přidává naučení.",
+        "reference": "Přísloví 16:23"
       },
       {
-        "verse": "The wise lay up knowledge, but the mouth of a fool brings ruin near.",
-        "reference": "Proverbs 10:14"
+        "verse": "Moudří skrývají umění, úst pak blázna blízké jest setření.",
+        "reference": "Přísloví 10:14"
       },
       {
-        "verse": "The wisdom of the prudent is to discern his way, but the folly of fools is deceiving.",
-        "reference": "Proverbs 14:8"
+        "verse": "Moudrost opatrného jest, aby rozuměl cestě své, bláznovství pak bláznů ke lsti.",
+        "reference": "Přísloví 14:8"
       },
       {
-        "verse": "The wise woman builds her house, but the foolish tears it down with her own hands.",
-        "reference": "Proverbs 14:1"
+        "verse": "Moudrá žena vzdělává dům svůj, bláznice pak rukama svýma boří jej.",
+        "reference": "Přísloví 14:1"
       },
       {
-        "verse": "The wise will be called understanding, and sweetness of speech increases persuasiveness.",
-        "reference": "Proverbs 16:21"
+        "verse": "Ten, kdož jest moudrého srdce, slove rozumný, a sladkost rtů přidává naučení.",
+        "reference": "Přísloví 16:21"
       },
       {
-        "verse": "A wise son makes a glad father, but a foolish son is a sorrow to his mother.",
-        "reference": "Proverbs 10:1"
+        "verse": "Syn moudrý obveseluje otce, ale syn bláznivý zámutkem jest matce své.",
+        "reference": "Přísloví 10:1"
       },
       {
-        "verse": "The wise fear the Lord and shun evil, but a fool is hotheaded and yet feels secure.",
-        "reference": "Proverbs 14:16"
+        "verse": "Moudrý bojí se a odstupuje od zlého, ale blázen dotře a smělý jest.",
+        "reference": "Přísloví 14:16"
       },
       {
-        "verse": "The tongue of the wise commends knowledge, but the mouths of fools pour out folly.",
-        "reference": "Proverbs 15:2"
+        "verse": "Jazyk moudrých ozdobuje umění, ale ústa bláznů vylévají bláznovství.",
+        "reference": "Přísloví 15:2"
       },
       {
-        "verse": "The lips of the wise spread knowledge; not so the hearts of fools.",
-        "reference": "Proverbs 15:7"
+        "verse": "Rtové moudrých rozsívají umění, srdce pak bláznů ne tak.",
+        "reference": "Přísloví 15:7"
       },
       {
-        "verse": "The wise in heart are called discerning, and gracious words promote instruction.",
-        "reference": "Proverbs 16:21"
+        "verse": "Zpozdilý k hněvu hojně má rozumu, ale náhlý pronáší bláznovství.",
+        "reference": "Přísloví 14:29"
       },
       {
-        "verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-        "reference": "Proverbs 14:29"
+        "verse": "Také i blázen, mlče, za moudrého jmín bývá, a zacpávaje rty své, za rozumného.",
+        "reference": "Přísloví 17:28"
       },
       {
-        "verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-        "reference": "Proverbs 17:28"
+        "verse": "Poklad žádostivý a olej jest v příbytku moudrého, bláznivý pak člověk zžírá jej.",
+        "reference": "Přísloví 21:20"
       },
       {
-        "verse": "The wise store up choice food and olive oil, but fools gulp theirs down.",
-        "reference": "Proverbs 21:20"
+        "verse": "Moudrostí vzdělán bývá dům, a rozumností upevněn.",
+        "reference": "Přísloví 24:3"
       },
       {
-        "verse": "The wise prevail through great power, and those who have knowledge muster their strength.",
-        "reference": "Proverbs 24:5"
+        "verse": "Král moudrý rozptyluje bezbožné, a uvodí na ně pomstu.",
+        "reference": "Přísloví 20:26"
       },
       {
-        "verse": "By wisdom a house is built, and through understanding it is established.",
-        "reference": "Proverbs 24:3"
+        "verse": "Èlověk opatrný tají umění, ale srdce bláznů vyvolává bláznovství.",
+        "reference": "Přísloví 12:23"
       },
       {
-        "verse": "A wise king winnows out the wicked; he drives the threshing wheel over them.",
-        "reference": "Proverbs 20:26"
+        "verse": "Rtové spravedlivého pasou mnohé, blázni pak pro bláznovství umírají.",
+        "reference": "Přísloví 10:21"
       },
       {
-        "verse": "The wise in heart accept commands, but a chattering fool comes to ruin.",
-        "reference": "Proverbs 10:8"
+        "verse": "Doufej v Hospodina celým srdcem svým, na rozumnost pak svou nezpoléhej. Na všech cestách svých snažuj se jej poznávati, a onť spravovati bude stezky tvé.",
+        "reference": "Přísloví 3:5-6"
       },
       {
-        "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-        "reference": "Proverbs 14:1"
+        "verse": "Nebo lepší jest moudrost než drahé kamení, tak že jakékoli věci žádostivé vrovnati se jí nemohou.",
+        "reference": "Přísloví 8:11"
       },
       {
-        "verse": "The wise store up knowledge, but the mouth of a fool invites ruin.",
-        "reference": "Proverbs 10:14"
+        "verse": "Přestati od sváru jest to každému ku poctivosti, ale kdožkoli se do nich zapletá, blázen jest.",
+        "reference": "Přísloví 20:3"
       },
       {
-        "verse": "The wise inherit honor, but fools get only shame.",
-        "reference": "Proverbs 3:35"
+        "verse": "Kdož odpovídá něco, prvé než vyslyší, počítá se to za bláznovství jemu a za lehkost.",
+        "reference": "Přísloví 18:13"
       },
       {
-        "verse": "The wise don’t make a show of their knowledge, but fools broadcast their foolishness.",
-        "reference": "Proverbs 12:23"
+        "verse": "Nebo v stínu moudrosti a v stínu stříbra odpočívají. A však přednější jest umění moudrosti, přináší život těm, kdož ji mají.",
+        "reference": "Kazatel 7:12"
       },
       {
-        "verse": "The wise don’t engage in empty chatter; what they say helps others grow.",
-        "reference": "Proverbs 10:21"
+        "verse": "Srdce moudrého jest po pravici jeho, ale srdce blázna po levici jeho.",
+        "reference": "Kazatel 10:2"
       },
       {
-        "verse": "A wise person’s heart guides their mouth and brings forth wise words.",
-        "reference": "Proverbs 16:23"
+        "verse": "Slova moudrých podobná ostnům a hřebíkům vbitým, slova skladatelů, kteráž jsou vydána od pastýře jednoho.",
+        "reference": "Kazatel 12:11"
       },
       {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Moudrost posiluje moudrého nad desatero knížat, kteříž jsou v městě.",
+        "reference": "Kazatel 7:19"
       },
       {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "Moudrost člověka osvěcuje oblíčej jeho, a nestydatost tváři jeho proměňuje.",
+        "reference": "Kazatel 8:1"
       },
       {
-        "verse": "The wise listen to advice, but fools insist on their own way.",
-        "reference": "Proverbs 12:15"
+        "verse": "Kdo miluje cvičení, miluje umění; kdož pak nenávidí domlouvání, nemoudrý jest.",
+        "reference": "Přísloví 12:1"
       },
       {
-        "verse": "Wisdom brings strength; knowledge gives power.",
-        "reference": "Proverbs 24:5"
+        "verse": "Každý důmyslný dělá uměle, ale blázen rozprostírá bláznovství.",
+        "reference": "Přísloví 13:16"
       },
       {
-        "verse": "A wise person avoids quarrels, but a fool is quick to argue.",
-        "reference": "Proverbs 20:3"
+        "verse": "Syn moudrý přijímá cvičení otcovo, ale posměvač neposlouchá domlouvání.",
+        "reference": "Přísloví 13:1"
       },
       {
-        "verse": "The wise don’t answer before listening, but fools rush in with words.",
-        "reference": "Proverbs 18:13"
+        "verse": "Srdce rozumného hledá umění, ale ústa bláznů pasou se bláznovstvím.",
+        "reference": "Přísloví 15:14"
       },
       {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
+        "verse": "Kdo doufá v bohatství své, ten spadne, ale spravedliví jako ratolest zkvetnou.",
+        "reference": "Přísloví 11:28"
       },
       {
-        "verse": "A wise person’s heart directs them toward righteousness, but a fool’s heart leads to sin.",
-        "reference": "Ecclesiastes 10:2"
+        "verse": "Ve rtech rozumného nalézá se moudrost, ale kyj na hřbetě blázna.",
+        "reference": "Přísloví 10:13"
       },
       {
-        "verse": "The words of the wise are like goads, their collected sayings like firmly embedded nails.",
-        "reference": "Ecclesiastes 12:11"
+        "verse": "Kdež není rady, zmařena bývají usilování, ale množství rádců ostojí.",
+        "reference": "Přísloví 15:22"
       },
       {
-        "verse": "Wisdom makes one wise person more powerful than ten rulers in a city.",
-        "reference": "Ecclesiastes 7:19"
+        "verse": "Za žert jest bláznu činiti nešlechetnost, ale muž rozumný moudrosti se drží.",
+        "reference": "Přísloví 10:23"
       },
       {
-        "verse": "Wisdom brightens a person’s face and changes its hard appearance.",
-        "reference": "Ecclesiastes 8:1"
+        "verse": "Slova úst moudrého jsou příjemná, ale rtové blázna sehlcují jej.",
+        "reference": "Kazatel 10:12"
       },
       {
-        "verse": "Whoever loves discipline loves knowledge, but whoever hates correction is stupid.",
-        "reference": "Proverbs 12:1"
+        "verse": "Neříkej: Odplatím se zlým; očekávej na Hospodina, a vysvobodí tě.",
+        "reference": "Přísloví 20:22"
       },
       {
-        "verse": "The wise don’t flaunt their wisdom, but fools expose their folly.",
-        "reference": "Proverbs 13:16"
+        "verse": "Lepší jest moudrost než nástrojové váleční, ale nemoudrý jeden kazí mnoho dobrého.",
+        "reference": "Kazatel 9:18"
       },
       {
-        "verse": "A wise son heeds his father’s instruction, but a mocker does not respond to rebukes.",
-        "reference": "Proverbs 13:1"
+        "verse": "Stromem života jest těm, kteříž jí dosahují, a kteříž ji mají, blahoslavení jsou.",
+        "reference": "Přísloví 3:18"
       },
       {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
+        "verse": "Hněv blázna v tentýž den poznán bývá, ale opatrný hanbu skrývá.",
+        "reference": "Přísloví 12:16"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Neodpovídej bláznu podlé bláznovství jeho, abys i ty jemu nebyl podobný.",
+        "reference": "Přísloví 26:4"
       },
       {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
+        "verse": "Vysoké jsou bláznu moudrosti; v bráně neotevře úst svých.",
+        "reference": "Přísloví 24:7"
       },
       {
-        "verse": "A wise person seeks knowledge, but the mouth of a fool feeds on folly.",
-        "reference": "Proverbs 15:14"
+        "verse": "Na všech cestách svých snažuj se jej poznávati, a onť spravovati bude stezky tvé.",
+        "reference": "Přísloví 3:6"
       },
       {
-        "verse": "The wise don’t trust in wealth but in the Lord who gives all things.",
-        "reference": "Proverbs 11:28"
+        "verse": "Tak umění moudrosti duši tvé. Jestliže ji najdeš, onať bude mzda, a naděje tvá nebude vyťata.",
+        "reference": "Přísloví 24:14"
       },
       {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "Nechť nezávidí srdce tvé hříšníku, ale raději choď v bázni Hospodinově celý den.",
+        "reference": "Přísloví 23:17"
       },
       {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
+        "verse": "Lépeť jest zajisté těžeti jí, nežli těžeti stříbrem, anobrž nad výborné zlato užitek její.",
+        "reference": "Přísloví 3:14"
       },
       {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
+        "verse": "Nebývej přítelem hněvivého, a s mužem prchlivým neobcuj,",
+        "reference": "Přísloví 22:24"
       },
       {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
+        "verse": "Dlouhost dnů v pravici její, a v levici její bohatství a sláva.",
+        "reference": "Přísloví 3:16"
       },
       {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
+        "verse": "Srdce spravedlivého přemyšluje, co má mluviti, ale ústa bezbožných vylévají všelijakou zlost.",
+        "reference": "Přísloví 15:28"
       },
       {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
+        "verse": "Rozumnost těm, kdož ji mají, jest pramen života, ale umění bláznů jest bláznovství.",
+        "reference": "Přísloví 16:22"
       },
       {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
+        "verse": "Kůň strojen bývá ke dni boje, ale Hospodinovo jest vysvobození.",
+        "reference": "Přísloví 21:31"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "Jísti mnoho medu není dobře; tak zpytování slávy jejich není slavné.",
+        "reference": "Přísloví 25:27"
       },
       {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
+        "verse": "Kdo se vyhýbá cvičení, zanedbává duše své; ale kdož přijímá domlouvání, má rozum.",
+        "reference": "Přísloví 15:32"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Chová upřímým dlouhověkosti, pavézou jest chodícím v sprostnosti,",
+        "reference": "Přísloví 2:7"
       },
       {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
+        "verse": "Neraduje se z nepravosti, ale spolu raduje se pravdě.",
+        "reference": "1 Korintským 13:6"
       },
       {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
+        "verse": "Přišel Syn člověka, jeda a pije, a oni řkou: Aj, člověk žráč a pijan vína, přítel publikánů a hříšníků. Ale ospravedlněna jest moudrost od synů svých.",
+        "reference": "Matouš 11:19"
       },
       {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
+        "verse": "Aby víra vaše nebyla založena v moudrosti lidské, ale v moci Boží.",
+        "reference": "1 Korintským 2:5"
       },
       {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
+        "verse": "Protož řekl jsem já: Lepší jest moudrost než síla, ačkoli moudrost chudého toho byla v pohrdání, a slov jeho neposlouchali.",
+        "reference": "Kazatel 9:16"
       },
       {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
+        "verse": "Nechlub se dnem zítřejším, nebo nevíš, coť ten den přinese.",
+        "reference": "Přísloví 27:1"
       },
       {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
+        "verse": "Nadto pak u Boha moudrost a síla, jehoť jest rada a rozumnost.",
+        "reference": "Jób 12:13"
       },
       {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
+        "verse": "Èlověku pak řekl: Aj, bázeň Páně jest moudrost, a odstoupiti od zlého rozumnost.",
+        "reference": "Jób 28:28"
       },
       {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
+        "verse": "Od končin nebes východ jeho, a obcházení jeho až zase do končin jejich, a ničeho není, což by se ukryti mohlo před horkostí jeho.",
+        "reference": "Žalmy 19:7"
       },
       {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
+        "verse": "Tobě, tobě samému, zhřešil jsem, a zlého se před očima tvýma dopustil, abys spravedlivý zůstal v řečech svých, a bez úhony v soudech svých.",
+        "reference": "Žalmy 51:6"
       },
       {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
+        "verse": "Naučiž nás počítati dnů našich, abychom uvodili moudrost v srdce.",
+        "reference": "Žalmy 90:12"
       },
       {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "Počátek moudrosti jest bázeň Hospodina; rozumu výborného nabývají všickni, kteříž činí ty věci; chvála jeho zůstává na věky.",
+        "reference": "Žalmy 111:10"
       },
       {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
+        "verse": "Bázeň Hospodinova jest počátek umění, moudrostí a cvičením pohrdají blázni.",
+        "reference": "Přísloví 1:7"
       },
       {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
+        "verse": "Nebo Hospodin dává moudrost, z úst jeho umění a opatrnost.",
+        "reference": "Přísloví 2:6"
       },
       {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
+        "verse": "Blahoslavený člověk nalézající moudrost, a člověk vynášející opatrnost. Lépeť jest zajisté těžeti jí, nežli těžeti stříbrem, anobrž nad výborné zlato užitek její.",
+        "reference": "Přísloví 3:13-14"
       },
       {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
+        "verse": "Nabuď moudrosti, nabuď rozumnosti; nezapomínej, ani se uchyluj od řečí úst mých. Neopouštějž jí, a bude tě ostříhati; miluj ji, a zachová tě. Předně moudrosti, moudrosti nabývej, a za všecko jmění své zjednej rozumnost.",
+        "reference": "Přísloví 4:5-7"
       },
       {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
+        "verse": "Za pýchou přichází zahanbení, ale při pokorných jest moudrost.",
+        "reference": "Přísloví 11:2"
       },
       {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
+        "verse": "Samou toliko pýchou působí člověk svár, ale při těch, jenž užívají rady, jest moudrost.",
+        "reference": "Přísloví 13:10"
       },
       {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
+        "verse": "Zdržuje řeči své muž umělý; drahého ducha jest muž rozumný.",
+        "reference": "Přísloví 17:27"
       },
       {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
+        "verse": "Srdce rozumného dosahuje umění, a ucho moudrých hledá umění.",
+        "reference": "Přísloví 18:15"
       },
       {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
+        "verse": "Poslouchej rady, a přijímej kázeň, abys vždy někdy moudrý byl.",
+        "reference": "Přísloví 19:20"
       },
       {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
+        "verse": "Moudrostí vzdělán bývá dům, a rozumností upevněn. Skrze umění zajisté pokojové naplněni bývají všelijakým zbožím drahým a utěšeným.",
+        "reference": "Přísloví 24:3-4"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Èlověku zajisté, kterýž se líbí jemu, dává moudrost, umění a veselí; hříšníku pak dává trápení, aby shromažďoval a hrnul, čehož by zanechal tomu, kterýž se líbí Bohu. I to také jest marnost a trápení ducha.",
+        "reference": "Kazatel 2:26"
       },
       {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
+        "verse": "Na němž odpočine Duch Hospodinův, Duch moudrosti a rozumnosti, Duch rady a síly. Duch umění a bázně Hospodinovy.",
+        "reference": "Izajáš 11:2"
       },
       {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "I bude upevněním časů tvých, silou i hojným spasením; moudrost a umění, a bázeň Hospodinova poklad tvůj.",
+        "reference": "Izajáš 33:6"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "A on proměňuje časy i chvíle; ssazuje krále, i ustanovuje krále; dává moudrost moudrým a umění majícím rozum.",
+        "reference": "Daniel 2:21"
       },
       {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
+        "verse": "A protož každého, kdož slyší slova má tato a zachovává je, připodobním muži moudrému, kterýž ustavěl dům svůj na skále.",
+        "reference": "Matouš 7:24"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "A Ježíš prospíval moudrostí, a věkem, a milostí, u Boha i u lidí.",
+        "reference": "Lukáš 2:52"
       },
       {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
+        "verse": "Jáť zajisté dám vám ústa a moudrost, kteréžto nebudou moci odolati, ani proti vám ostáti všickni protivníci vaši.",
+        "reference": "Lukáš 21:15"
       },
       {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "Ó hlubokosti bohatství i moudrosti i umění Božího! Jak jsou nezpytatelní soudové jeho a nevystižitelné cesty jeho!",
+        "reference": "Římanům 11:33"
       },
       {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
+        "verse": "Nebo to bláznovství Boží jest moudřejší nežli lidé a mdloba Boží jest silnější než lidé.",
+        "reference": "1 Korintským 1:25"
       },
       {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
+        "verse": "Vy pak jste z něho v Kristu Ježíši, kterýž učiněn jest nám moudrost od Boha, i spravedlnost, i posvěcení, i #vykoupení,",
+        "reference": "1 Korintským 1:30"
       },
       {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
+        "verse": "Moudrost pak mluvíme mezi dokonalými, ale moudrost ne tohoto světa, ani knížat světa tohoto, jenž hynou. Ale mluvíme moudrost Boží v tajemství, kterážto skryta jest, kterouž Bůh předuložil před věky k slávě naší,",
+        "reference": "1 Korintským 2:6-7"
       },
       {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
+        "verse": "Žádný sám sebe nesvoď. Zdá-li se komu z vás, že jest moudrý na tomto světě, budiž bláznem, aby byl učiněn moudrým. Moudrost zajisté světa tohoto bláznovství jest u Boha. Nebo psáno jest: Kterýž zlapá moudré v chytrosti jejich.",
+        "reference": "1 Korintským 3:18-19"
       },
       {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
+        "verse": "Aby Bůh Pána našeho Jezukrista, Otec slávy, dal vám Ducha moudrosti a zjevení, v poznání jeho,",
+        "reference": "Efezským 1:17"
       },
       {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
+        "verse": "Viztež tedy, kterak byste opatrně chodili, ne jako nemoudří, ale jako moudří, Vykupujíce čas; nebo dnové zlí jsou. Protož nebývejte neopatrní, ale rozumějící, která by byla vůle Páně.",
+        "reference": "Efezským 5:15-17"
       },
       {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
+        "verse": "Protož i my, od toho dne, jakž jsme to uslyšeli, nepřestáváme modliti se za vás a žádati, abyste naplněni byli známostí vůle jeho ve vší moudrosti a rozumnosti duchovní,",
+        "reference": "Koloským 1:9"
       },
       {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
+        "verse": "V němžto jsou skryti všickni pokladové moudrosti a známosti.",
+        "reference": "Koloským 2:3"
       },
       {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
+        "verse": "Slovo Kristovo přebývejž v vás bohatě se vší moudrostí; učíce a napomínajíce sebe vespolek Žalmy, a zpěvy, a písničkami duchovními, s milostí zpívajíce v srdci vašem Pánu.",
+        "reference": "Koloským 3:16"
       },
       {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
+        "verse": "Choďtež v moudrosti před těmi, kteříž jsou vně, čas kupujíce.",
+        "reference": "Koloským 4:5"
       },
       {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
+        "verse": "A že hned od dětinství svatá Písma znáš, kteráž tě mohou moudrého učiniti k spasení skrze víru, kteráž jest v Kristu Ježíši.",
+        "reference": "2 Timoteovi 3:15"
       },
       {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
+        "verse": "Kdo jest moudrý a umělý mezi vámi? Ukažiž dobrým obcováním skutky své v krotké moudrosti.",
+        "reference": "Jakub 3:13"
       },
       {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
-      },
-      {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
-      },
-      {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
-      },
-      {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
-      },
-      {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
-      },
-      {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
-      },
-      {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
-      },
-      {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
-      },
-      {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
-      },
-      {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
-      },
-      {
-        "verse": "The wise don’t make hasty decisions; they weigh their options carefully.",
-        "reference": "Proverbs 15:22"
-      },
-      {
-        "verse": "Wisdom brings joy to those who have understanding, but fools are consumed by their own schemes.",
-        "reference": "Proverbs 10:23"
-      },
-      {
-        "verse": "A wise person’s words are gracious, but a fool’s speech destroys.",
-        "reference": "Ecclesiastes 10:12"
-      },
-      {
-        "verse": "The wise don’t seek revenge; they leave justice to the Lord.",
-        "reference": "Proverbs 20:22"
-      },
-      {
-        "verse": "Wisdom is better than weapons of war, but one sinner destroys much good.",
-        "reference": "Ecclesiastes 9:18"
-      },
-      {
-        "verse": "The wise keep their knowledge to themselves, but a fool’s heart blurts out folly.",
-        "reference": "Proverbs 12:23"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "A wise person controls their temper; a fool shows their annoyance at once.",
-        "reference": "Proverbs 12:16"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, or they will be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is too high for fools; in the assembly at the gate they must not open their mouths.",
-        "reference": "Proverbs 24:7"
-      },
-      {
-        "verse": "The wise don’t rely on their own insight but acknowledge God in all their ways.",
-        "reference": "Proverbs 3:6"
-      },
-      {
-        "verse": "Wisdom is sweet to the soul; if you find it, there is a future hope for you.",
-        "reference": "Proverbs 24:14"
-      },
-      {
-        "verse": "The wise don’t envy the wicked but trust in the Lord’s justice.",
-        "reference": "Proverbs 23:17"
-      },
-      {
-        "verse": "Wisdom is more profitable than silver and yields better returns than gold.",
-        "reference": "Proverbs 3:14"
-      },
-      {
-        "verse": "The wise don’t make friends with hot-tempered people, or they may learn their ways.",
-        "reference": "Proverbs 22:24"
-      },
-      {
-        "verse": "Wisdom brings long life, wealth, and honor.",
-        "reference": "Proverbs 3:16"
-      },
-      {
-        "verse": "The wise don’t speak rashly; they weigh their words carefully.",
-        "reference": "Proverbs 15:28"
-      },
-      {
-        "verse": "Wisdom is a fountain of life to those who have it, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The wise don’t trust in their own strength but in the Lord’s power.",
-        "reference": "Proverbs 21:31"
-      },
-      {
-        "verse": "Wisdom is better than jewels, and all you may desire cannot compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t seek their own glory but give honor where it is due.",
-        "reference": "Proverbs 25:27"
-      },
-      {
-        "verse": "Wisdom is the principal thing; therefore get wisdom, and with all your getting, get understanding.",
-        "reference": "Proverbs 4:7"
-      },
-      {
-        "verse": "The wise don’t despise correction, for it leads to life.",
-        "reference": "Proverbs 15:32"
-      },
-      {
-        "verse": "Wisdom is a shield to those who walk uprightly.",
-        "reference": "Proverbs 2:7"
-      },
-      {
-        "verse": "The wise don’t rejoice in wrongdoing but delight in truth.",
-        "reference": "1 Corinthians 13:6"
-      },
-      {
-        "verse": "Wisdom is justified by her deeds.",
-        "reference": "Matthew 11:19"
-      },
-      {
-        "verse": "The wise don’t rely on human wisdom but on God’s power.",
-        "reference": "1 Corinthians 2:5"
-      },
-      {
-        "verse": "Wisdom is better than strength, though the poor man’s wisdom is despised.",
-        "reference": "Ecclesiastes 9:16"
-      },
-      {
-        "verse": "The wise don’t boast about tomorrow, for they do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
-      },
-      {
-        "verse": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-        "reference": "Ecclesiastes 7:12"
-      },
-      {
-        "verse": "The wise don’t answer a fool according to his folly, lest they be like him.",
-        "reference": "Proverbs 26:4"
-      },
-      {
-        "verse": "Wisdom is more precious than rubies; nothing you desire can compare with her.",
-        "reference": "Proverbs 8:11"
-      },
-      {
-        "verse": "The wise don’t trust in their own understanding but seek God’s guidance.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "Wisdom is a tree of life to those who embrace her; happy are those who hold her tightly.",
-        "reference": "Proverbs 3:18"
-      },
-      {
-        "verse": "The wise don’t speak just to hear themselves, but fools can’t restrain their words.",
-        "reference": "Proverbs 15:2"
-      },
-      {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
-      },
-      {
-        "verse": "The wise think before they act; fools don’t—and even brag about their foolishness.",
-        "reference": "Proverbs 13:16"
-      },
-      {
-        "verse": "Wisdom is found on the lips of the discerning, but a rod is for the back of one who has no sense.",
-        "reference": "Proverbs 10:13"
+        "verse": "Ale moudrost, kteráž jest shůry, nejprve zajisté jest čistotná, potom pokojná, mírná, povolná, plná milosrdenství a ovoce dobrého, bez rozsuzování a bez pokrytství.",
+        "reference": "Jakub 3:17"
       }
     ]
   },

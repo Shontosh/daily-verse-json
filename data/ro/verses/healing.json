@@ -6,504 +6,312 @@
     "category": "Vindecare",
     "verses": [
       {
-        "verse": "He heals the brokenhearted and binds up their wounds.",
-        "reference": "Psalm 147:3"
+        "verse": "тэмэдуеште пе чей ку инима здробитэ ши ле лягэ рэниле.",
+        "reference": "Psalmi 147:3"
       },
       {
-        "verse": "By His stripes, we are healed.",
-        "reference": "Isaiah 53:5"
+        "verse": "Дар Ел ера стрэпунс пентру пэкателе ноастре, здробит пентру фэрэделеӂиле ноастре. Педяпса каре не дэ пачя а кэзут песте Ел, ши прин рэниле Луй сунтем тэмэдуиць.",
+        "reference": "Isaia 53:5"
       },
       {
-        "verse": "I am the Lord who heals you.",
-        "reference": "Exodus 15:26"
+        "verse": "Ел а зис: „Дакэ вей аскулта ку луаре аминте гласул Домнулуй Думнезеулуй тэу, дакэ вей фаче че есте бине ынаинтя Луй, дакэ вей аскулта де порунчиле Луй ши дакэ вей пэзи тоате леӂиле Луй, ну те вой лови ку ничуна дин болиле ку каре ам ловит пе еӂиптень, кэч Еу сунт Домнул, каре те виндекэ.”",
+        "reference": "Exodul 15:26"
       },
       {
-        "verse": "The prayer of faith will save the sick, and the Lord will raise them up.",
-        "reference": "James 5:15"
+        "verse": "Ругэчуня фэкутэ ку крединцэ ва мынтуи пе чел болнав ши Домнул ыл ва ынсэнэтоши ши, дакэ а фэкут пэкате, ый вор фи ертате.",
+        "reference": "Iacov 5:15"
       },
       {
-        "verse": "He sent His word and healed them.",
-        "reference": "Psalm 107:20"
+        "verse": "а тримис Кувынтул Сэу ши й-а тэмэдуит, ши й-а скэпат де гроапэ.",
+        "reference": "Psalmi 107:20"
       },
       {
-        "verse": "Your faith has made you well.",
-        "reference": "Matthew 9:22"
+        "verse": "Исус С-а ынторс, а вэзут-о ши й-а зис: „Ындрэзнеште, фийкэ! Крединцата те-а тэмэдуит.” Ши с-а тэмэдуит фемея кяр ын часул ачела.",
+        "reference": "Matei 9:22"
       },
       {
-        "verse": "He forgives all your sins and heals all your diseases.",
-        "reference": "Psalm 103:3"
+        "verse": "Ел ыць яртэ тоате фэрэделеӂиле тале, Ел ыць виндекэ тоате болиле тале,",
+        "reference": "Psalmi 103:3"
       },
       {
-        "verse": "I will restore health to you and heal your wounds.",
-        "reference": "Jeremiah 30:17"
+        "verse": "Дар те вой виндека ши ыць вой лега рэниле’, зиче Домнул. ‘Кэч ей те нумеск: «Чел изгонит, Сионул ачела де каре нимэнуй ну-й пасэ».’",
+        "reference": "Ieremia 30:17"
       },
       {
-        "verse": "Jesus went about healing every disease.",
-        "reference": "Matthew 4:23"
+        "verse": "Исус стрэбэтя тоатэ Галилея, ынвэцынд пе нород ын синагоӂь, проповэдуинд Евангелия Ымпэрэцией ши тэмэдуинд орьче боалэ ши орьче непутинцэ каре ерау ын нород.",
+        "reference": "Matei 4:23"
       },
       {
-        "verse": "The Sun of Righteousness shall arise with healing in His wings.",
-        "reference": "Malachi 4:2"
+        "verse": "Дар пентру вой, каре вэ темець де Нумеле Меу, ва рэсэри Соареле неприхэнирий ши тэмэдуиря ва фи суб арипиле Луй; вець еши ши вець сэри ка вицеий дин гражд.",
+        "reference": "Maleahi 4:2"
       },
       {
-        "verse": "Is anyone among you sick? Let them call the elders to pray.",
-        "reference": "James 5:14"
+        "verse": "Есте вреунул принтре вой болнав? Сэ кеме пе презбитерий Бисеричий ши сэ се роаӂе пентру ел, дупэ че-л вор унӂе ку унтделемн ын Нумеле Домнулуй.",
+        "reference": "Iacov 5:14"
       },
       {
-        "verse": "My God shall supply all your needs.",
-        "reference": "Philippians 4:19"
+        "verse": "Ши Думнезеул меу сэ ынгрижяскэ де тоате требуинцеле воастре, дупэ богэция Са, ын славэ, ын Исус Христос.",
+        "reference": "Filipeni 4:19"
       },
       {
-        "verse": "You shall serve the Lord your God, and He will bless your bread and your water, and I will take sickness away from you.",
-        "reference": "Exodus 23:25"
+        "verse": "Вой сэ служиць Домнулуй Думнезеулуй востру, ши Ел вэ ва бинекувынта пыня ши апеле ши ва депэрта боала дин мижлокул тэу.",
+        "reference": "Exodul 23:25"
       },
       {
-        "verse": "The Lord sustains them on their sickbed and restores them.",
-        "reference": "Psalm 41:3"
+        "verse": "Домнул ыл сприжинэ кынд есте пе патул де суферинцэ: ый ушурезь дурериле ын тоате болиле луй.",
+        "reference": "Psalmi 41:3"
       },
       {
-        "verse": "Heal me, O Lord, and I shall be healed.",
-        "reference": "Jeremiah 17:14"
+        "verse": "Виндекэ-мэ Ту, Доамне, ши вой фи виндекат; мынтуеште-мэ Ту ши вой фи мынтуит, кэч Ту ешть слава мя!",
+        "reference": "Ieremia 17:14"
       },
       {
-        "verse": "No weapon formed against you shall prosper.",
-        "reference": "Isaiah 54:17"
+        "verse": "Орьче армэ фэуритэ ымпотрива та ва фи фэрэ путере ши, пе орьче лимбэ каре се ва ридика ла жудекатэ ымпотрива та, о вей осынди. Ачаста есте моштениря робилор Домнулуй, аша есте мынтуиря каре ле вине де ла Мине”, зиче Домнул.",
+        "reference": "Isaia 54:17"
       },
       {
-        "verse": "The Lord is close to the brokenhearted.",
-        "reference": "Psalm 34:18"
+        "verse": "Домнул есте апроапе де чей ку инима ынфрынтэ ши мынтуеште пе чей ку духул здробит.",
+        "reference": "Psalmi 34:18"
       },
       {
-        "verse": "I will give you rest.",
-        "reference": "Matthew 11:28"
+        "verse": "Вениць ла Мине, тоць чей трудиць ши ымповэраць, ши Еу вэ вой да одихнэ.",
+        "reference": "Matei 11:28"
       },
       {
-        "verse": "Do not fear, for I am with you.",
-        "reference": "Isaiah 41:10"
+        "verse": "ну те теме, кэч Еу сунт ку тине; ну те уйта ку ынгрижораре, кэч Еу сунт Думнезеул тэу; Еу те ынтэреск, тот Еу ыць вин ын ажутор. Еу те сприжин ку дряпта Мя бируитоаре.",
+        "reference": "Isaia 41:10"
       },
       {
-        "verse": "A cheerful heart is good medicine.",
-        "reference": "Proverbs 17:22"
+        "verse": "О инимэ веселэ есте ун бун ляк, дар ун дух мыхнит усукэ оаселе.",
+        "reference": "Proverbe 17:22"
       },
       {
-        "verse": "God will wipe away every tear.",
-        "reference": "Revelation 21:4"
+        "verse": "Ел ва штерӂе орьче лакримэ дин окий лор. Ши моартя ну ва май фи. Ну ва май фи нич тынгуире, нич ципэт, нич дурере, пентру кэ лукруриле динтый ау трекут.”",
+        "reference": "Apocalipsa 21:4"
       },
       {
-        "verse": "The Lord is my strength and my shield.",
-        "reference": "Psalm 28:7"
+        "verse": "Домнул есте тэрия мя ши скутул меу; ын Ел ми се ынкреде инима ши сунт ажутат. Де ачея ымь есте плинэ де веселие инима ши-Л лауд прин кынтэриле меле.",
+        "reference": "Psalmi 28:7"
       },
       {
-        "verse": "Those who hope in the Lord will renew their strength.",
-        "reference": "Isaiah 40:31"
+        "verse": "дар чей че се ынкред ын Домнул ышь ынноеск путеря; ей збоарэ ка вултурий; аляргэ, ши ну обосеск, умблэ, ши ну остенеск.",
+        "reference": "Isaia 40:31"
       },
       {
-        "verse": "Peace I leave with you; My peace I give to you.",
-        "reference": "John 14:27"
+        "verse": "Вэ лас пачя, вэ дау пачя Мя. Ну в-о дау кум о дэ лумя. Сэну ви се тулбуре инима, нич сэ ну се ынспэймынте.",
+        "reference": "Ioan 14:27"
       },
       {
-        "verse": "Cast all your anxiety on Him because He cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Ши арункаць асупра Луй тоате ынгрижорэриле воастре, кэч Ел Ынсушь ынгрижеште де вой.",
+        "reference": "1 Petru 5:7"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Домнул есте Пэсторул меу: ну вой дуче липсэ де нимик.",
+        "reference": "Psalmi 23:1"
       },
       {
-        "verse": "He restores my soul.",
-        "reference": "Psalm 23:3"
+        "verse": "ымь ынвиорязэ суфлетул ши мэ повэцуеште пе кэрэрь дрепте дин причина Нумелуй Сэу.",
+        "reference": "Psalmi 23:3"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast.",
-        "reference": "Isaiah 26:3"
+        "verse": "Челуй ку инима таре, Ту-й кезэшуешть пачя; да, пачя, кэч се ынкреде ын Тине.",
+        "reference": "Isaia 26:3"
       },
       {
-        "verse": "Come to Me, all who are weary, and I will give you rest.",
-        "reference": "Matthew 11:28"
+        "verse": "Домнул Се ва лупта пентру вой, дар вой стаць лиништиць.”",
+        "reference": "Exodul 14:14"
       },
       {
-        "verse": "The Lord will fight for you; you need only to be still.",
-        "reference": "Exodus 14:14"
+        "verse": "Пот тотул ын Христос, каре мэ ынтэреште.",
+        "reference": "Filipeni 4:13"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Ну вэ ынгрижораць де нимик, чи, ын орьче лукру, адучець черериле воастре ла куноштинца луй Думнезеу, прин ругэчунь ши черерь, ку мулцумирь.",
+        "reference": "Filipeni 4:6"
       },
       {
-        "verse": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.",
-        "reference": "Philippians 4:6"
+        "verse": "Домнул есте лумина ши мынтуиря мя. Де чине сэ мэ тем? Домнул есте сприжиниторул веций меле. Де чине сэ-мь фие фрикэ?",
+        "reference": "Psalmi 27:1"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear?",
-        "reference": "Psalm 27:1"
+        "verse": "Ынкреде-те ын Домнул дин тоатэ инима та ши ну те бизуи пе ынцелепчуня та!",
+        "reference": "Proverbe 3:5"
       },
       {
-        "verse": "Trust in the Lord with all your heart and lean not on your own understanding.",
-        "reference": "Proverbs 3:5"
+        "verse": "Домнул есте бун, Ел есте ун лок де скэпаре ын зиуа неказулуй ши куноаште пе чей че се ынкред ын Ел.",
+        "reference": "Naum 1:7"
       },
       {
-        "verse": "The Lord is good, a refuge in times of trouble.",
-        "reference": "Nahum 1:7"
+        "verse": "Ну ць-ам дат Еу оаре порунка ачаста: ‘Ынтэреште-те ши ымбэрбэтязэ-те’? Ну те ынспэймынта ши ну те ынгрози, кэч Домнул Думнезеул тэу есте ку тине ын тот че вей фаче.”",
+        "reference": "Iosua 1:9"
       },
       {
-        "verse": "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Доамне, Ту ешть стынка мя, четэцуя мя, избэвиторул меу! Думнезеуле, Ту ешть стынка мя ын каре мэ аскунд, скутул меу, тэрия каре мэ скапэ ши ынтэритура мя!",
+        "reference": "Psalmi 18:2"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Кэч Думнезеу ну не-а дат ун дух де фрикэ, чи де путере, де драгосте ши де кибзуинцэ.",
+        "reference": "2 Timotei 1:7"
       },
       {
-        "verse": "For God has not given us a spirit of fear, but of power and of love and of a sound mind.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Домнул есте тэрия мя ши причина лауделор меле; Ел м-а мынтуит.",
+        "reference": "Psalmi 118:14"
       },
       {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Крединчос есте Домнул: Ел вэ ва ынтэри ши вэ ва пэзи де чел рэу.",
+        "reference": "2 Tesaloniceni 3:3"
       },
       {
-        "verse": "But the Lord is faithful, and He will strengthen you and protect you from the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Домнул есте лынгэ тоць чей че-Л кямэ, лынгэ чей че-Л кямэ ку тоатэ инима.",
+        "reference": "Psalmi 145:18"
       },
       {
-        "verse": "The Lord is near to all who call on Him.",
-        "reference": "Psalm 145:18"
+        "verse": "Нумеле Домнулуй есте ун турн таре; чел неприхэнит фуӂе ын ел ши стэ ла адэпост.",
+        "reference": "Proverbe 18:10"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Ел дэ тэрие челуй обосит ши мэреште путеря челуй че каде ын лешин.",
+        "reference": "Isaia 40:29"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
+        "verse": "Домнул сприжинэ пе тоць чей че кад ши ындряптэ пе чей ынковояць.",
+        "reference": "Psalmi 145:14"
       },
       {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14"
+        "verse": "Дар Ту, Доамне, Ту ешть скутул меу, Ту ешть слава мя ши Ту ымь ыналць капул!",
+        "reference": "Psalmi 3:3"
       },
       {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3"
+        "verse": "Домнул есте тэрия мя ши темеюл кынтэрилор меле де лаудэ: Ел м-а скэпат. Ел есте Думнезеул меу: пе Ел Ыл вой лэуда. Ел есте Думнезеул татэлуй меу: пе Ел Ыл вой прямэри.",
+        "reference": "Exodul 15:2"
       },
       {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2"
+        "verse": "Ынкрединцязэ-ць соарта ын мына Домнулуй ши Ел те ва сприжини! Ел ну ва лэса ничодатэ сэ се клатине чел неприхэнит.",
+        "reference": "Psalmi 55:22"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
+        "verse": "Бинекувынтязэ, суфлете, пе Домнул ши ну уйта ничуна дин бинефачериле Луй! Ел ыць яртэ тоате фэрэделеӂиле тале, Ел ыць виндекэ тоате болиле тале,",
+        "reference": "Psalmi 103:2-3"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
+        "verse": "Атунч лумина та ва рэсэри ка зориле ши виндекаря та ва ынколци репеде; неприхэниря та ыць ва мерӂе ынаинте ши слава Домнулуй те ва ынсоци.",
+        "reference": "Isaia 58:8"
       },
       {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22"
+        "verse": "‘Ятэ, ый вой да виндекаре ши сэнэтате, ый вой виндека ши ле вой дескиде ун извор богат ын паче ши крединчошие.",
+        "reference": "Ieremia 33:6"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
+        "verse": "Сяра, ау адус ла Исус пе мулць ындрэчиць. Ел, прин кувынтул Луй, а скос дин ей духуриле некурате ши а тэмэдуит пе тоць болнавий, ка сэ се ымплиняскэ че фусесе вестит прин пророкул Исая, каре зиче: „Ел а луат асупра Луй непутинцеле ноастре ши а пуртат болиле ноастре.”",
+        "reference": "Matei 8:16-17"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
+        "verse": "Исус стрэбэтя тоате четэциле ши сателе, ынвэцынд пе нород ын синагоӂь, проповэдуинд Евангелия Ымпэрэцией ши виндекынд орьче фел де боалэ ши орьче фел де непутинцэ каре ера ын нород.",
+        "reference": "Matei 9:35"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
+        "verse": "Апой, Исус а кемат пе чей дойспрезече ученичь ай Сэй ши ле-а дат путере сэ скоатэ духуриле некурате ши сэ тэмэдуяскэ орьче фел де боалэ ши орьче фел де непутинцэ.",
+        "reference": "Matei 10:1"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
+        "verse": "Дар Исус й-а зис: „Фийкэ, крединцата те-а мынтуит; ду-те ын паче ши фий тэмэдуитэ де боала та.”",
+        "reference": "Marcu 5:34"
       },
       {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
+        "verse": "„ДухулДомнулуй есте песте Мине, пентру кэ М-а унс сэ вестеск сэрачилор Евангелия, М-а тримис сэ тэмэдуеск пе чей ку инима здробитэ, сэ проповэдуеск робилор де рэзбой слобозиря ши орбилор, кэпэтаря ведерий, сэ дау друмул челор апэсаць",
+        "reference": "Luca 4:18"
       },
       {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
+        "verse": "Ши тот нородул кэута сэ се атингэ де Ел, пентру кэ дин Ел ешя о путере каре-й виндека пе тоць.",
+        "reference": "Luca 6:19"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
+        "verse": "Нороаделе ау причепут лукрул ачеста ши ау мерс дупэ Ел. Исус ле-а примит бине, ле ворбя деспре Ымпэрэция луй Думнезеу ши виндека пе чей че авяу требуинцэ де виндекаре.",
+        "reference": "Luca 9:11"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
+        "verse": "„Скоалэ-те”, й-а зис Исус, „ридикэ-ць патул ши умблэ.” Ындатэ омул ачела с-а фэкут сэнэтос, шь-а луат патул ши умбла. Зиуа ачея ера о зи де Сабат.",
+        "reference": "Ioan 5:8-9"
       },
       {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
+        "verse": "Атунч, Петру й-а зис: „Арӂинт ши аур н-ам, дар че ам, ыць дау: Ын Нумеле луй Исус Христос дин Назарет, скоалэ-те ши умблэ!”",
+        "reference": "Fapte 3:6"
       },
       {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
+        "verse": "кум Думнезеу а унс ку Духул Сфынт ши ку путере пе Исус дин Назарет, каре умбла дин лок ын лок, фэчя бине ши виндека пе тоць чей че ерау апэсаць де дяволул, кэч Думнезеу ера ку Ел.",
+        "reference": "Fapte 10:38"
       },
       {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
+        "verse": "Есте вреунул принтре вой болнав? Сэ кеме пе презбитерий Бисеричий ши сэ се роаӂе пентру ел, дупэ че-л вор унӂе ку унтделемн ын Нумеле Домнулуй. Ругэчуня фэкутэ ку крединцэ ва мынтуи пе чел болнав ши Домнул ыл ва ынсэнэтоши ши, дакэ а фэкут пэкате, ый вор фи ертате.",
+        "reference": "Iacov 5:14-15"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
+        "verse": "Пряюбитуле, дореск ка тоате лукруриле тале сэ-ць мяргэ бине ши сэнэтатя та сэ споряскэ тот аша кум спореште суфлетул тэу.",
+        "reference": "3 Ioan 1:2"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
+        "verse": "Домнул ва депэрта де тине орьче боалэ; ну-ць ва тримите ничуна дин ачеле молиме реле дин Еӂипт пе каре ле куношть, чи ва лови ку еле пе тоць чей че те урэск.",
+        "reference": "Deuteronomul 7:15"
       },
       {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
+        "verse": "„Ынтоарче-те ши спуне луй Езекия, кэпетения попорулуй Меу: ‘Аша ворбеште Домнул Думнезеул татэлуй тэу Давид: «Ць-ам аузит ругэчуня ши ць-ам вэзут лакримиле. Ятэ кэ те вой фаче сэнэтос; а трея зи те вей суи ла Каса Домнулуй.",
+        "reference": "2 Împărați 20:5"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
+        "verse": "Доамне Думнезеуле, еу ам стригат кэтре Тине, ши Ту м-ай виндекат.",
+        "reference": "Psalmi 30:2"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
+        "verse": "Фиуле, я аминте ла кувинтеле меле, плякэ-ць урекя ла ворбеле меле! Сэ ну се депэртезе кувинтеле ачестя де окий тэй, пэстрязэ-ле ын фундул инимий тале! Кэч еле сунт вяцэ пентру чей че ле гэсеск ши сэнэтате пентру тот трупул лор.",
+        "reference": "Proverbe 4:20-22"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
+        "verse": "Доамне, прин ындураря Та се букурэ омул де вяцэ, прин еа май ам ши еу суфларе, кэч Ту мэ фачь сэнэтос ши ымь дай ярэшь вяца.",
+        "reference": "Isaia 38:16"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
+        "verse": "Вениць сэ не ынтоарчем ла Домнул! Кэч Ел не-а сфышият, дар тот Ел не ва виндека; Ел не-а ловит, дар тот Ел не ва лега рэниле.",
+        "reference": "Osea 6:1"
       },
       {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
+        "verse": "Ши ун лепрос с-а апропият де Ел, И с-а ынкинат ши Й-а зис: „Доамне, дакэ врей, поць сэ мэ курэцешть.” Исус а ынтинс мына, С-а атинс де ел ши а зис: „Да, вряу, фий курэцит!” Ындатэ а фост курэцитэ лепра луй.",
+        "reference": "Matei 8:2-3"
       },
       {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
+        "verse": "Кынд а ешит дин корабие, Исус а вэзут о глоатэ маре, И с-а фэкут милэ де еа ши а виндекат пе чей болнавь.",
+        "reference": "Matei 14:14"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
+        "verse": "Ел а виндекат пе мулць каре пэтимяу де фелурите боль; де асеменя, а скос мулць драчь ши ну лэса пе драчь сэ ворбяскэ, пентру кэ-Л куноштяу.",
+        "reference": "Marcu 1:34"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
+        "verse": "вор луа ын мынэ шерпь, дакэ вор бя чева де моарте, ну-й ва вэтэма, ышьвор пуне мыниле песте болнавь, ши болнавий се вор ынсэнэтоши.”",
+        "reference": "Marcu 16:18"
       },
       {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
+        "verse": "Исус й-а зис: „Ындрэзнеште, фийкэ; крединца та те-а мынтуит. Ду-те ын паче.”",
+        "reference": "Luca 8:48"
       },
       {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
+        "verse": "Кынд й-а вэзут Исус, ле-а зис: „Дучеци-вэши арэтаци-вэ преоцилор!” Ши пе кынд се дучяу, ау фост курэциць. Унул дин ей, кынд с-а вэзут виндекат, с-а ынторс, слэвинд пе Думнезеу ку глас таре.",
+        "reference": "Luca 17:14-15"
       },
       {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
+        "verse": "ши ынтинде-Ць мына, ка сэ се факэ тэмэдуирь, минунь ши семне прин Нумеле Робулуй Тэу челуй сфынт, Исус.”",
+        "reference": "Fapte 4:30"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
+        "verse": "Мулцимя, де асеменя, алерга ла Иерусалим, дин четэциле вечине, ши адучя пе чей болнавь ши пе чей кинуиць де духурь некурате: ши тоць се виндекау.",
+        "reference": "Fapte 5:16"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
+        "verse": "алтуя, крединца прин ачелашь Дух; алтуя, дарул тэмэдуирилор прин ачелашь Дух;",
+        "reference": "1 Corinteni 12:9"
       },
       {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
-      },
-      {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
-      },
-      {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
-      },
-      {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
-      },
-      {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
-      },
-      {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
-      },
-      {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
-      },
-      {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
-      },
-      {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:18 (NIV)"
-      },
-      {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10 (NIV)"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29 (NIV)"
-      },
-      {
-        "verse": "The Lord upholds all who fall and lifts up all who are bowed down.",
-        "reference": "Psalm 145:14 (NIV)"
-      },
-      {
-        "verse": "But You, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; He has become my salvation.",
-        "reference": "Exodus 15:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my shepherd, I lack nothing.",
-        "reference": "Psalm 23:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18 (NIV)"
-      },
-      {
-        "verse": "Cast your cares on the Lord and He will sustain you; He will never let the righteous be shaken.",
-        "reference": "Psalm 55:22 (NIV)"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; He knows those who take refuge in Him.",
-        "reference": "Nahum 1:7 (ESV)"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3 (ESV)"
-      },
-      {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1 (NIV)"
-      },
-      {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2 (NIV)"
-      },
-      {
-        "verse": "The Lord is my strength and my song; He has become my salvation.",
-        "reference": "Psalm 118:14 (NIV)"
-      },
-      {
-        "verse": "The Lord is near to all who call on Him, to all who call on Him in truth.",
-        "reference": "Psalm 145:14"
+        "verse": "Ай милэ де мине, Доамне, кэч мэ офилеск! Виндекэ-мэ, Доамне, кэч ымь тремурэ оаселе!",
+        "reference": "Psalmi 6:2"
       }
     ]
   },

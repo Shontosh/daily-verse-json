@@ -1,861 +1,395 @@
-
 {
   "status": "success",
-  "message": "homepage data",
+  "message": "Gratitude verses",
   "meta": {},
-  "data":
-  {
-  "category": "Gratitude",
-  "verses": [
-    {
-      "verse": "Give thanks to the Lord, for he is good; his love endures forever.",
-      "reference": "Psalm 107:1"
-    },
-    {
-      "verse": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.",
-      "reference": "Philippians 4:6"
-    },
-    {
-      "verse": "Let them give thanks to the Lord for his unfailing love and his wonderful deeds for mankind.",
-      "reference": "Psalm 107:8"
-    },
-    {
-      "verse": "Give thanks in all circumstances; for this is God’s will for you in Christ Jesus.",
-      "reference": "1 Thessalonians 5:18"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, with all my heart; I will tell of all your wonderful deeds.",
-      "reference": "Psalm 9:1"
-    },
-    {
-      "verse": "Every good and perfect gift is from above, coming down from the Father of the heavenly lights, who does not change like shifting shadows.",
-      "reference": "James 1:17"
-    },
-    {
-      "verse": "Oh give thanks to the Lord, for he is good; for his steadfast love endures forever!",
-      "reference": "1 Chronicles 16:34"
-    },
-    {
-      "verse": "Let us come before him with thanksgiving and extol him with music and song.",
-      "reference": "Psalm 95:2"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "And whatever you do, whether in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father through him.",
-      "reference": "Colossians 3:17"
-    },
-    {
-      "verse": "Enter his gates with thanksgiving and his courts with praise; give thanks to him and praise his name.",
-      "reference": "Psalm 100:4"
-    },
-    {
-      "verse": "I will praise God’s name in song and glorify him with thanksgiving.",
-      "reference": "Psalm 69:30"
-    },
-    {
-      "verse": "But thanks be to God! He gives us the victory through our Lord Jesus Christ.",
-      "reference": "1 Corinthians 15:57"
-    },
-    {
-      "verse": "We ought always to thank God for you, brothers and sisters, and rightly so, because your faith is growing more and more.",
-      "reference": "2 Thessalonians 1:3"
-    },
-    {
-      "verse": "Praise the Lord. Give thanks to the Lord, for he is good; his love endures forever.",
-      "reference": "Psalm 106:1"
-    },
-    {
-      "verse": "Sing to the Lord with grateful praise; make music to our God on the harp.",
-      "reference": "Psalm 147:7"
-    },
-    {
-      "verse": "Devote yourselves to prayer, being watchful and thankful.",
-      "reference": "Colossians 4:2"
-    },
-    {
-      "verse": "I will give thanks to the Lord because of his righteousness; I will sing the praises of the name of the Lord Most High.",
-      "reference": "Psalm 7:17"
-    },
-    {
-      "verse": "Give thanks to the God of heaven. His love endures forever.",
-      "reference": "Psalm 136:26"
-    },
-    {
-      "verse": "Let the peace of Christ rule in your hearts, since as members of one body you were called to peace. And be thankful.",
-      "reference": "Colossians 3:15"
-    },
-    {
-      "verse": "I will praise you, Lord my God, with all my heart; I will glorify your name forever.",
-      "reference": "Psalm 86:12"
-    },
-    {
-      "verse": "Thanks be to God for his indescribable gift!",
-      "reference": "2 Corinthians 9:15"
-    },
-    {
-      "verse": "But I, with shouts of grateful praise, will sacrifice to you. What I have vowed I will make good. I will say, ‘Salvation comes from the Lord.’",
-      "reference": "Jonah 2:9"
-    },
-    {
-      "verse": "Therefore, since we are receiving a kingdom that cannot be shaken, let us be thankful, and so worship God acceptably with reverence and awe.",
-      "reference": "Hebrews 12:28"
-    },
-    {
-      "verse": "The Lord has done great things for us, and we are filled with joy.",
-      "reference": "Psalm 126:3"
-    },
-    {
-      "verse": "I will extol the Lord at all times; his praise will always be on my lips.",
-      "reference": "Psalm 34:1"
-    },
-    {
-      "verse": "Let the message of Christ dwell among you richly as you teach and admonish one another with all wisdom through psalms, hymns, and songs from the Spirit, singing to God with gratitude in your hearts.",
-      "reference": "Colossians 3:16"
-    },
-    {
-      "verse": "You turned my wailing into dancing; you removed my sackcloth and clothed me with joy.",
-      "reference": "Psalm 30:11"
-    },
-    {
-      "verse": "Always giving thanks to God the Father for everything, in the name of our Lord Jesus Christ.",
-      "reference": "Ephesians 5:20"
-    },
-    {
-      "verse": "I will give you thanks, for you answered me; you have become my salvation.",
-      "reference": "Psalm 118:21"
-    },
-    {
-      "verse": "The Lord is my strength and my song; he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "Give thanks to the Lord, call on his name; make known among the nations what he has done.",
-      "reference": "1 Chronicles 16:8"
-    },
-    {
-      "verse": "Because your love is better than life, my lips will glorify you.",
-      "reference": "Psalm 63:3"
-    },
-    {
-      "verse": "I will sacrifice a thank offering to you and call on the name of the Lord.",
-      "reference": "Psalm 116:17"
-    },
-    {
-      "verse": "He who sacrifices thank offerings honors me, and he prepares the way so that I may show him the salvation of God.",
-      "reference": "Psalm 50:23"
-    },
-    {
-      "verse": "But thanks be to God, who always leads us as captives in Christ’s triumphal procession and uses us to spread the aroma of the knowledge of him everywhere.",
-      "reference": "2 Corinthians 2:14"
-    },
-    {
-      "verse": "I will sing to the Lord all my life; I will sing praise to my God as long as I live.",
-      "reference": "Psalm 104:33"
-    },
-    {
-      "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-      "reference": "Psalm 18:2"
-    },
-    {
-      "verse": "Let them give thanks to the Lord for his unfailing love and his wonderful deeds for mankind, for he satisfies the thirsty and fills the hungry with good things.",
-      "reference": "Psalm 107:8-9"
-    },
-    {
-      "verse": "For you, Lord, have delivered me from death, my eyes from tears, my feet from stumbling.",
-      "reference": "Psalm 116:8"
-    },
-    {
-      "verse": "I will praise you forever for what you have done; in your name I will hope, for your name is good. I will praise you in the presence of your saints.",
-      "reference": "Psalm 52:9"
-    },
-    {
-      "verse": "But I will sing of your strength, in the morning I will sing of your love; for you are my fortress, my refuge in times of trouble.",
-      "reference": "Psalm 59:16"
-    },
-    {
-      "verse": "The Lord is my shepherd, I lack nothing.",
-      "reference": "Psalm 23:1"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, with all my heart; I will tell of all your wonderful deeds. I will be glad and rejoice in you; I will sing the praises of your name, O Most High.",
-      "reference": "Psalm 9:1-2"
-    },
-    {
-      "verse": "For the Lord is good and his love endures forever; his faithfulness continues through all generations.",
-      "reference": "Psalm 100:5"
-    },
-    {
-      "verse": "Praise the Lord, my soul; all my inmost being, praise his holy name.",
-      "reference": "Psalm 103:1"
-    },
-    {
-      "verse": "I will sing the Lord’s praise, for he has been good to me.",
-      "reference": "Psalm 13:6"
-    },
-    {
-      "verse": "But I trust in your unfailing love; my heart rejoices in your salvation.",
-      "reference": "Psalm 13:5"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "You are my God, and I will praise you; you are my God, and I will exalt you.",
-      "reference": "Psalm 118:28"
-    },
-    {
-      "verse": "I will give thanks to the Lord with my whole heart; I will recount all of your wonderful deeds.",
-      "reference": "Psalm 9:1 (ESV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; he has given me victory.",
-      "reference": "Psalm 118:14 (NLT)"
-    },
-    {
-      "verse": "Let everything that has breath praise the Lord. Praise the Lord.",
-      "reference": "Psalm 150:6"
-    },
-    {
-      "verse": "For great is his love toward us, and the faithfulness of the Lord endures forever. Praise the Lord.",
-      "reference": "Psalm 117:2"
-    },
-    {
-      "verse": "I will praise you, Lord, among the nations; I will sing of you among the peoples.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "My mouth is filled with your praise, declaring your splendor all day long.",
-      "reference": "Psalm 71:8"
-    },
-    {
-      "verse": "I will tell of the kindnesses of the Lord, the deeds for which he is to be praised, according to all the Lord has done for us—yes, the many good things he has done for Israel, according to his compassion and many kindnesses.",
-      "reference": "Isaiah 63:7"
-    },
-    {
-      "verse": "Because of the Lord’s great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.",
-      "reference": "Lamentations 3:22-23"
-    },
-    {
-      "verse": "But I will hope continually and will praise you yet more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "The Lord is gracious and righteous; our God is full of compassion.",
-      "reference": "Psalm 116:5"
-    },
-    {
-      "verse": "I will exalt you, my God the King; I will praise your name for ever and ever.",
-      "reference": "Psalm 145:1"
-    },
-    {
-      "verse": "Great is the Lord and most worthy of praise; his greatness no one can fathom.",
-      "reference": "Psalm 145:3"
-    },
-    {
-      "verse": "The Lord is near to all who call on him, to all who call on him in truth.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "My lips will shout for joy when I sing praise to you—I whom you have delivered.",
-      "reference": "Psalm 71:23"
-    },
-    {
-      "verse": "I will sing of the Lord’s great love forever; with my mouth I will make your faithfulness known through all generations.",
-      "reference": "Psalm 89:1"
-    },
-    {
-      "verse": "Praise the Lord, my soul, and forget not all his benefits—who forgives all your sins and heals all your diseases, who redeems your life from the pit and crowns you with love and compassion.",
-      "reference": "Psalm 103:2-4"
-    },
-    {
-      "verse": "The Lord is righteous in all his ways and faithful in all he does.",
-      "reference": "Psalm 145:17"
-    },
-    {
-      "verse": "I will glory in the Lord; let the afflicted hear and rejoice.",
-      "reference": "Psalm 34:2"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, among the peoples; I will sing praises to you among the nations.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "For you make me glad by your deeds, Lord; I sing for joy at what your hands have done.",
-      "reference": "Psalm 92:4"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "But as for me, I will always have hope; I will praise you more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "I will praise you with the harp for your faithfulness, my God; I will sing praise to you with the lyre, Holy One of Israel.",
-      "reference": "Psalm 71:22"
-    },
-    {
-      "verse": "I will sing to the Lord as long as I live; I will sing praise to my God while I have being.",
-      "reference": "Psalm 104:33"
-    },
-    {
-      "verse": "My mouth will speak in praise of the Lord. Let every creature praise his holy name for ever and ever.",
-      "reference": "Psalm 145:21"
-    },
-    {
-      "verse": "I will extol the Lord at all times; his praise will always be on my lips.",
-      "reference": "Psalm 34:1"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, with all my heart; I will tell of all your wonderful deeds.",
-      "reference": "Psalm 9:1"
-    },
-    {
-      "verse": "For the Lord is good and his love endures forever; his faithfulness continues through all generations.",
-      "reference": "Psalm 100:5"
-    },
-    {
-      "verse": "Praise the Lord, my soul; all my inmost being, praise his holy name.",
-      "reference": "Psalm 103:1"
-    },
-    {
-      "verse": "I will sing the Lord’s praise, for he has been good to me.",
-      "reference": "Psalm 13:6"
-    },
-    {
-      "verse": "But I trust in your unfailing love; my heart rejoices in your salvation.",
-      "reference": "Psalm 13:5"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "You are my God, and I will praise you; you are my God, and I will exalt you.",
-      "reference": "Psalm 118:28"
-    },
-    {
-      "verse": "I will give thanks to the Lord with my whole heart; I will recount all of your wonderful deeds.",
-      "reference": "Psalm 9:1 (ESV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; he has given me victory.",
-      "reference": "Psalm 118:14 (NLT)"
-    },
-    {
-      "verse": "Let everything that has breath praise the Lord. Praise the Lord.",
-      "reference": "Psalm 150:6"
-    },
-    {
-      "verse": "For great is his love toward us, and the faithfulness of the Lord endures forever. Praise the Lord.",
-      "reference": "Psalm 117:2"
-    },
-    {
-      "verse": "I will praise you, Lord, among the nations; I will sing of you among the peoples.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "My mouth is filled with your praise, declaring your splendor all day long.",
-      "reference": "Psalm 71:8"
-    },
-    {
-      "verse": "I will tell of the kindnesses of the Lord, the deeds for which he is to be praised, according to all the Lord has done for us—yes, the many good things he has done for Israel, according to his compassion and many kindnesses.",
-      "reference": "Isaiah 63:7"
-    },
-    {
-      "verse": "Because of the Lord’s great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.",
-      "reference": "Lamentations 3:22-23"
-    },
-    {
-      "verse": "But I will hope continually and will praise you yet more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "The Lord is gracious and righteous; our God is full of compassion.",
-      "reference": "Psalm 116:5"
-    },
-    {
-      "verse": "I will exalt you, my God the King; I will praise your name for ever and ever.",
-      "reference": "Psalm 145:1"
-    },
-    {
-      "verse": "Great is the Lord and most worthy of praise; his greatness no one can fathom.",
-      "reference": "Psalm 145:3"
-    },
-    {
-      "verse": "The Lord is near to all who call on him, to all who call on him in truth.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "My lips will shout for joy when I sing praise to you—I whom you have delivered.",
-      "reference": "Psalm 71:23"
-    },
-    {
-      "verse": "I will sing of the Lord’s great love forever; with my mouth I will make your faithfulness known through all generations.",
-      "reference": "Psalm 89:1"
-    },
-    {
-      "verse": "Praise the Lord, my soul, and forget not all his benefits—who forgives all your sins and heals all your diseases, who redeems your life from the pit and crowns you with love and compassion.",
-      "reference": "Psalm 103:2-4"
-    },
-    {
-      "verse": "The Lord is righteous in all his ways and faithful in all he does.",
-      "reference": "Psalm 145:17"
-    },
-    {
-      "verse": "I will glory in the Lord; let the afflicted hear and rejoice.",
-      "reference": "Psalm 34:2"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, among the peoples; I will sing praises to you among the nations.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "For you make me glad by your deeds, Lord; I sing for joy at what your hands have done.",
-      "reference": "Psalm 92:4"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "But as for me, I will always have hope; I will praise you more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "I will praise you with the harp for your faithfulness, my God; I will sing praise to you with the lyre, Holy One of Israel.",
-      "reference": "Psalm 71:22"
-    },
-    {
-      "verse": "I will sing to the Lord as long as I live; I will sing praise to my God while I have being.",
-      "reference": "Psalm 104:33"
-    },
-    {
-      "verse": "My mouth will speak in praise of the Lord. Let every creature praise his holy name for ever and ever.",
-      "reference": "Psalm 145:21"
-    },
-    {
-      "verse": "I will extol the Lord at all times; his praise will always be on my lips.",
-      "reference": "Psalm 34:1"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, with all my heart; I will tell of all your wonderful deeds.",
-      "reference": "Psalm 9:1"
-    },
-    {
-      "verse": "For the Lord is good and his love endures forever; his faithfulness continues through all generations.",
-      "reference": "Psalm 100:5"
-    },
-    {
-      "verse": "Praise the Lord, my soul; all my inmost being, praise his holy name.",
-      "reference": "Psalm 103:1"
-    },
-    {
-      "verse": "I will sing the Lord’s praise, for he has been good to me.",
-      "reference": "Psalm 13:6"
-    },
-    {
-      "verse": "But I trust in your unfailing love; my heart rejoices in your salvation.",
-      "reference": "Psalm 13:5"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "You are my God, and I will praise you; you are my God, and I will exalt you.",
-      "reference": "Psalm 118:28"
-    },
-    {
-      "verse": "I will give thanks to the Lord with my whole heart; I will recount all of your wonderful deeds.",
-      "reference": "Psalm 9:1 (ESV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; he has given me victory.",
-      "reference": "Psalm 118:14 (NLT)"
-    },
-    {
-      "verse": "Let everything that has breath praise the Lord. Praise the Lord.",
-      "reference": "Psalm 150:6"
-    },
-    {
-      "verse": "For great is his love toward us, and the faithfulness of the Lord endures forever. Praise the Lord.",
-      "reference": "Psalm 117:2"
-    },
-    {
-      "verse": "I will praise you, Lord, among the nations; I will sing of you among the peoples.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "My mouth is filled with your praise, declaring your splendor all day long.",
-      "reference": "Psalm 71:8"
-    },
-    {
-      "verse": "I will tell of the kindnesses of the Lord, the deeds for which he is to be praised, according to all the Lord has done for us—yes, the many good things he has done for Israel, according to his compassion and many kindnesses.",
-      "reference": "Isaiah 63:7"
-    },
-    {
-      "verse": "Because of the Lord’s great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.",
-      "reference": "Lamentations 3:22-23"
-    },
-    {
-      "verse": "But I will hope continually and will praise you yet more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "The Lord is gracious and righteous; our God is full of compassion.",
-      "reference": "Psalm 116:5"
-    },
-    {
-      "verse": "I will exalt you, my God the King; I will praise your name for ever and ever.",
-      "reference": "Psalm 145:1"
-    },
-    {
-      "verse": "Great is the Lord and most worthy of praise; his greatness no one can fathom.",
-      "reference": "Psalm 145:3"
-    },
-    {
-      "verse": "The Lord is near to all who call on him, to all who call on him in truth.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "My lips will shout for joy when I sing praise to you—I whom you have delivered.",
-      "reference": "Psalm 71:23"
-    },
-    {
-      "verse": "I will sing of the Lord’s great love forever; with my mouth I will make your faithfulness known through all generations.",
-      "reference": "Psalm 89:1"
-    },
-    {
-      "verse": "Praise the Lord, my soul, and forget not all his benefits—who forgives all your sins and heals all your diseases, who redeems your life from the pit and crowns you with love and compassion.",
-      "reference": "Psalm 103:2-4"
-    },
-    {
-      "verse": "The Lord is righteous in all his ways and faithful in all he does.",
-      "reference": "Psalm 145:17"
-    },
-    {
-      "verse": "I will glory in the Lord; let the afflicted hear and rejoice.",
-      "reference": "Psalm 34:2"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, among the peoples; I will sing praises to you among the nations.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "For you make me glad by your deeds, Lord; I sing for joy at what your hands have done.",
-      "reference": "Psalm 92:4"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "But as for me, I will always have hope; I will praise you more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "I will praise you with the harp for your faithfulness, my God; I will sing praise to you with the lyre, Holy One of Israel.",
-      "reference": "Psalm 71:22"
-    },
-    {
-      "verse": "I will sing to the Lord as long as I live; I will sing praise to my God while I have being.",
-      "reference": "Psalm 104:33"
-    },
-    {
-      "verse": "My mouth will speak in praise of the Lord. Let every creature praise his holy name for ever and ever.",
-      "reference": "Psalm 145:21"
-    },
-    {
-      "verse": "I will extol the Lord at all times; his praise will always be on my lips.",
-      "reference": "Psalm 34:1"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, with all my heart; I will tell of all your wonderful deeds.",
-      "reference": "Psalm 9:1"
-    },
-    {
-      "verse": "For the Lord is good and his love endures forever; his faithfulness continues through all generations.",
-      "reference": "Psalm 100:5"
-    },
-    {
-      "verse": "Praise the Lord, my soul; all my inmost being, praise his holy name.",
-      "reference": "Psalm 103:1"
-    },
-    {
-      "verse": "I will sing the Lord’s praise, for he has been good to me.",
-      "reference": "Psalm 13:6"
-    },
-    {
-      "verse": "But I trust in your unfailing love; my heart rejoices in your salvation.",
-      "reference": "Psalm 13:5"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "You are my God, and I will praise you; you are my God, and I will exalt you.",
-      "reference": "Psalm 118:28"
-    },
-    {
-      "verse": "I will give thanks to the Lord with my whole heart; I will recount all of your wonderful deeds.",
-      "reference": "Psalm 9:1 (ESV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; he has given me victory.",
-      "reference": "Psalm 118:14 (NLT)"
-    },
-    {
-      "verse": "Let everything that has breath praise the Lord. Praise the Lord.",
-      "reference": "Psalm 150:6"
-    },
-    {
-      "verse": "For great is his love toward us, and the faithfulness of the Lord endures forever. Praise the Lord.",
-      "reference": "Psalm 117:2"
-    },
-    {
-      "verse": "I will praise you, Lord, among the nations; I will sing of you among the peoples.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "My mouth is filled with your praise, declaring your splendor all day long.",
-      "reference": "Psalm 71:8"
-    },
-    {
-      "verse": "I will tell of the kindnesses of the Lord, the deeds for which he is to be praised, according to all the Lord has done for us—yes, the many good things he has done for Israel, according to his compassion and many kindnesses.",
-      "reference": "Isaiah 63:7"
-    },
-    {
-      "verse": "Because of the Lord’s great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.",
-      "reference": "Lamentations 3:22-23"
-    },
-    {
-      "verse": "But I will hope continually and will praise you yet more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "The Lord is gracious and righteous; our God is full of compassion.",
-      "reference": "Psalm 116:5"
-    },
-    {
-      "verse": "I will exalt you, my God the King; I will praise your name for ever and ever.",
-      "reference": "Psalm 145:1"
-    },
-    {
-      "verse": "Great is the Lord and most worthy of praise; his greatness no one can fathom.",
-      "reference": "Psalm 145:3"
-    },
-    {
-      "verse": "The Lord is near to all who call on him, to all who call on him in truth.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "My lips will shout for joy when I sing praise to you—I whom you have delivered.",
-      "reference": "Psalm 71:23"
-    },
-    {
-      "verse": "I will sing of the Lord’s great love forever; with my mouth I will make your faithfulness known through all generations.",
-      "reference": "Psalm 89:1"
-    },
-    {
-      "verse": "Praise the Lord, my soul, and forget not all his benefits—who forgives all your sins and heals all your diseases, who redeems your life from the pit and crowns you with love and compassion.",
-      "reference": "Psalm 103:2-4"
-    },
-    {
-      "verse": "The Lord is righteous in all his ways and faithful in all he does.",
-      "reference": "Psalm 145:17"
-    },
-    {
-      "verse": "I will glory in the Lord; let the afflicted hear and rejoice.",
-      "reference": "Psalm 34:2"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, among the peoples; I will sing praises to you among the nations.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "For you make me glad by your deeds, Lord; I sing for joy at what your hands have done.",
-      "reference": "Psalm 92:4"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "But as for me, I will always have hope; I will praise you more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "I will praise you with the harp for your faithfulness, my God; I will sing praise to you with the lyre, Holy One of Israel.",
-      "reference": "Psalm 71:22"
-    },
-    {
-      "verse": "I will sing to the Lord as long as I live; I will sing praise to my God while I have being.",
-      "reference": "Psalm 104:33"
-    },
-    {
-      "verse": "My mouth will speak in praise of the Lord. Let every creature praise his holy name for ever and ever.",
-      "reference": "Psalm 145:21"
-    },
-    {
-      "verse": "I will extol the Lord at all times; his praise will always be on my lips.",
-      "reference": "Psalm 34:1"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, with all my heart; I will tell of all your wonderful deeds.",
-      "reference": "Psalm 9:1"
-    },
-    {
-      "verse": "For the Lord is good and his love endures forever; his faithfulness continues through all generations.",
-      "reference": "Psalm 100:5"
-    },
-    {
-      "verse": "Praise the Lord, my soul; all my inmost being, praise his holy name.",
-      "reference": "Psalm 103:1"
-    },
-    {
-      "verse": "I will sing the Lord’s praise, for he has been good to me.",
-      "reference": "Psalm 13:6"
-    },
-    {
-      "verse": "But I trust in your unfailing love; my heart rejoices in your salvation.",
-      "reference": "Psalm 13:5"
-    },
-    {
-      "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-      "reference": "Psalm 27:1"
-    },
-    {
-      "verse": "You are my God, and I will praise you; you are my God, and I will exalt you.",
-      "reference": "Psalm 118:28"
-    },
-    {
-      "verse": "I will give thanks to the Lord with my whole heart; I will recount all of your wonderful deeds.",
-      "reference": "Psalm 9:1 (ESV)"
-    },
-    {
-      "verse": "The Lord is my strength and my song; he has given me victory.",
-      "reference": "Psalm 118:14 (NLT)"
-    },
-    {
-      "verse": "Let everything that has breath praise the Lord. Praise the Lord.",
-      "reference": "Psalm 150:6"
-    },
-    {
-      "verse": "For great is his love toward us, and the faithfulness of the Lord endures forever. Praise the Lord.",
-      "reference": "Psalm 117:2"
-    },
-    {
-      "verse": "I will praise you, Lord, among the nations; I will sing of you among the peoples.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "My mouth is filled with your praise, declaring your splendor all day long.",
-      "reference": "Psalm 71:8"
-    },
-    {
-      "verse": "I will tell of the kindnesses of the Lord, the deeds for which he is to be praised, according to all the Lord has done for us—yes, the many good things he has done for Israel, according to his compassion and many kindnesses.",
-      "reference": "Isaiah 63:7"
-    },
-    {
-      "verse": "Because of the Lord’s great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.",
-      "reference": "Lamentations 3:22-23"
-    },
-    {
-      "verse": "But I will hope continually and will praise you yet more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "The Lord is gracious and righteous; our God is full of compassion.",
-      "reference": "Psalm 116:5"
-    },
-    {
-      "verse": "I will exalt you, my God the King; I will praise your name for ever and ever.",
-      "reference": "Psalm 145:1"
-    },
-    {
-      "verse": "Great is the Lord and most worthy of praise; his greatness no one can fathom.",
-      "reference": "Psalm 145:3"
-    },
-    {
-      "verse": "The Lord is near to all who call on him, to all who call on him in truth.",
-      "reference": "Psalm 145:18"
-    },
-    {
-      "verse": "My lips will shout for joy when I sing praise to you—I whom you have delivered.",
-      "reference": "Psalm 71:23"
-    },
-    {
-      "verse": "I will sing of the Lord’s great love forever; with my mouth I will make your faithfulness known through all generations.",
-      "reference": "Psalm 89:1"
-    },
-    {
-      "verse": "Praise the Lord, my soul, and forget not all his benefits—who forgives all your sins and heals all your diseases, who redeems your life from the pit and crowns you with love and compassion.",
-      "reference": "Psalm 103:2-4"
-    },
-    {
-      "verse": "The Lord is righteous in all his ways and faithful in all he does.",
-      "reference": "Psalm 145:17"
-    },
-    {
-      "verse": "I will glory in the Lord; let the afflicted hear and rejoice.",
-      "reference": "Psalm 34:2"
-    },
-    {
-      "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-      "reference": "Psalm 28:7"
-    },
-    {
-      "verse": "I will give thanks to you, Lord, among the peoples; I will sing praises to you among the nations.",
-      "reference": "Psalm 57:9"
-    },
-    {
-      "verse": "For you make me glad by your deeds, Lord; I sing for joy at what your hands have done.",
-      "reference": "Psalm 92:4"
-    },
-    {
-      "verse": "The Lord is my strength and my defense; he has become my salvation.",
-      "reference": "Psalm 118:14"
-    },
-    {
-      "verse": "But as for me, I will always have hope; I will praise you more and more.",
-      "reference": "Psalm 71:14"
-    },
-    {
-      "verse": "I will praise you with the harp for your faithfulness, my God; I will sing praise to you with the lyre, Holy One of Israel.",
-      "reference": "Psalm 71:22"
-    },
-    {
-      "verse": "I will sing to the Lord as long as I live; I will sing praise to my God while I have being.",
-      "reference": "Psalm 104:33"
-    },
-    {
-      "verse": "My mouth will speak in praise of the Lord. Let every creature praise his holy name for ever and ever.",
-      "reference": "Psalm 145:21"
-    }
-  ]
-},
+  "data": {
+    "category": "Gratitude",
+    "verses": [
+      {
+        "verse": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+        "reference": "Psalm 107:1"
+      },
+      {
+        "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+        "reference": "Philippians 4:6"
+      },
+      {
+        "verse": "Let them praise the LORD for his loving kindness, for his wonderful deeds to the children of men!",
+        "reference": "Psalm 107:8"
+      },
+      {
+        "verse": "In everything give thanks, for this is the will of God in Christ Jesus toward you.",
+        "reference": "1 Thessalonians 5:18"
+      },
+      {
+        "verse": "For the Chief Musician. Set to “The Death of the Son.” A Psalm by David. I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.",
+        "reference": "Psalm 9:1"
+      },
+      {
+        "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+        "reference": "James 1:17"
+      },
+      {
+        "verse": "Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+        "reference": "1 Chronicles 16:34"
+      },
+      {
+        "verse": "Let’s come before his presence with thanksgiving. Let’s extol him with songs!",
+        "reference": "Psalm 95:2"
+      },
+      {
+        "verse": "The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.",
+        "reference": "Psalm 28:7"
+      },
+      {
+        "verse": "Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.",
+        "reference": "Colossians 3:17"
+      },
+      {
+        "verse": "Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.",
+        "reference": "Psalm 100:4"
+      },
+      {
+        "verse": "I will praise the name of God with a song, and will magnify him with thanksgiving.",
+        "reference": "Psalm 69:30"
+      },
+      {
+        "verse": "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
+        "reference": "1 Corinthians 15:57"
+      },
+      {
+        "verse": "We are bound to always give thanks to God for you, brothers, even as it is appropriate, because your faith grows exceedingly, and the love of each and every one of you toward one another abounds,",
+        "reference": "2 Thessalonians 1:3"
+      },
+      {
+        "verse": "Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+        "reference": "Psalm 106:1"
+      },
+      {
+        "verse": "Sing to the LORD with thanksgiving. Sing praises on the harp to our God,",
+        "reference": "Psalm 147:7"
+      },
+      {
+        "verse": "Continue steadfastly in prayer, watching in it with thanksgiving,",
+        "reference": "Colossians 4:2"
+      },
+      {
+        "verse": "I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.",
+        "reference": "Psalm 7:17"
+      },
+      {
+        "verse": "Oh give thanks to the God of heaven, for his loving kindness endures forever.",
+        "reference": "Psalm 136:26"
+      },
+      {
+        "verse": "And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful.",
+        "reference": "Colossians 3:15"
+      },
+      {
+        "verse": "I will praise you, Lord my God, with my whole heart. I will glorify your name forever more.",
+        "reference": "Psalm 86:12"
+      },
+      {
+        "verse": "Now thanks be to God for his unspeakable gift!",
+        "reference": "2 Corinthians 9:15"
+      },
+      {
+        "verse": "But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to the LORD.”",
+        "reference": "Jonah 2:9"
+      },
+      {
+        "verse": "Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe,",
+        "reference": "Hebrews 12:28"
+      },
+      {
+        "verse": "The LORD has done great things for us, and we are glad.",
+        "reference": "Psalm 126:3"
+      },
+      {
+        "verse": "By David; when he pretended to be insane before Abimelech, who drove him away, and he departed. I will bless the LORD at all times. His praise will always be in my mouth.",
+        "reference": "Psalm 34:1"
+      },
+      {
+        "verse": "Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord.",
+        "reference": "Colossians 3:16"
+      },
+      {
+        "verse": "You have turned my mourning into dancing for me. You have removed my sackcloth, and clothed me with gladness,",
+        "reference": "Psalm 30:11"
+      },
+      {
+        "verse": "giving thanks always concerning all things in the name of our Lord Jesus Christ to God, even the Father;",
+        "reference": "Ephesians 5:20"
+      },
+      {
+        "verse": "I will give thanks to you, for you have answered me, and have become my salvation.",
+        "reference": "Psalm 118:21"
+      },
+      {
+        "verse": "The LORD is my strength and song. He has become my salvation.",
+        "reference": "Psalm 118:14"
+      },
+      {
+        "verse": "Oh give thanks to the LORD. Call on his name. Make what he has done known among the peoples.",
+        "reference": "1 Chronicles 16:8"
+      },
+      {
+        "verse": "Because your loving kindness is better than life, my lips shall praise you.",
+        "reference": "Psalm 63:3"
+      },
+      {
+        "verse": "I will offer to you the sacrifice of thanksgiving, and will call on the LORD’s name.",
+        "reference": "Psalm 116:17"
+      },
+      {
+        "verse": "Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”",
+        "reference": "Psalm 50:23"
+      },
+      {
+        "verse": "Now thanks be to God who always leads us in triumph in Christ, and reveals through us the sweet aroma of his knowledge in every place.",
+        "reference": "2 Corinthians 2:14"
+      },
+      {
+        "verse": "I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.",
+        "reference": "Psalm 104:33"
+      },
+      {
+        "verse": "The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+        "reference": "Psalm 18:2"
+      },
+      {
+        "verse": "Let them praise the LORD for his loving kindness, for his wonderful deeds to the children of men! For he satisfies the longing soul. He fills the hungry soul with good.",
+        "reference": "Psalm 107:8-9"
+      },
+      {
+        "verse": "For you have delivered my soul from death, my eyes from tears, and my feet from falling.",
+        "reference": "Psalm 116:8"
+      },
+      {
+        "verse": "I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.",
+        "reference": "Psalm 52:9"
+      },
+      {
+        "verse": "But I will sing of your strength. Yes, I will sing aloud of your loving kindness in the morning. For you have been my high tower, a refuge in the day of my distress.",
+        "reference": "Psalm 59:16"
+      },
+      {
+        "verse": "A Psalm by David. The LORD is my shepherd; I shall lack nothing.",
+        "reference": "Psalm 23:1"
+      },
+      {
+        "verse": "For the Chief Musician. Set to “The Death of the Son.” A Psalm by David. I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works. I will be glad and rejoice in you. I will sing praise to your name, O Most High.",
+        "reference": "Psalm 9:1-2"
+      },
+      {
+        "verse": "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+        "reference": "Psalm 100:5"
+      },
+      {
+        "verse": "By David. Praise the LORD, my soul! All that is within me, praise his holy name!",
+        "reference": "Psalm 103:1"
+      },
+      {
+        "verse": "I will sing to the LORD, because he has been good to me.",
+        "reference": "Psalm 13:6"
+      },
+      {
+        "verse": "But I trust in your loving kindness. My heart rejoices in your salvation.",
+        "reference": "Psalm 13:5"
+      },
+      {
+        "verse": "By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+        "reference": "Psalm 27:1"
+      },
+      {
+        "verse": "You are my God, and I will give thanks to you. You are my God, I will exalt you.",
+        "reference": "Psalm 118:28"
+      },
+      {
+        "verse": "Let everything that has breath praise the LORD! Praise the LORD!",
+        "reference": "Psalm 150:6"
+      },
+      {
+        "verse": "For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!",
+        "reference": "Psalm 117:2"
+      },
+      {
+        "verse": "I will give thanks to you, Lord, among the peoples. I will sing praises to you among the nations.",
+        "reference": "Psalm 57:9"
+      },
+      {
+        "verse": "My mouth shall be filled with your praise, with your honor all day long.",
+        "reference": "Psalm 71:8"
+      },
+      {
+        "verse": "I will tell of the loving kindnesses of the LORD and the praises of the LORD, according to all that the LORD has given to us, and the great goodness toward the house of Israel, which he has given to them according to his mercies, and according to the multitude of his loving kindnesses.",
+        "reference": "Isaiah 63:7"
+      },
+      {
+        "verse": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+        "reference": "Lamentations 3:22-23"
+      },
+      {
+        "verse": "But I will always hope, and will add to all of your praise.",
+        "reference": "Psalm 71:14"
+      },
+      {
+        "verse": "The LORD is gracious and righteous. Yes, our God is merciful.",
+        "reference": "Psalm 116:5"
+      },
+      {
+        "verse": "A praise psalm by David. I will exalt you, my God, the King. I will praise your name forever and ever.",
+        "reference": "Psalm 145:1"
+      },
+      {
+        "verse": "Great is the LORD, and greatly to be praised! His greatness is unsearchable.",
+        "reference": "Psalm 145:3"
+      },
+      {
+        "verse": "The LORD is near to all those who call on him, to all who call on him in truth.",
+        "reference": "Psalm 145:18"
+      },
+      {
+        "verse": "My lips shall shout for joy! My soul, which you have redeemed, sings praises to you!",
+        "reference": "Psalm 71:23"
+      },
+      {
+        "verse": "A contemplation by Ethan, the Ezrahite. I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.",
+        "reference": "Psalm 89:1"
+      },
+      {
+        "verse": "Praise the LORD, my soul, and don’t forget all his benefits, who forgives all your sins, who heals all your diseases, who redeems your life from destruction, who crowns you with loving kindness and tender mercies,",
+        "reference": "Psalm 103:2-4"
+      },
+      {
+        "verse": "The LORD is righteous in all his ways, and gracious in all his works.",
+        "reference": "Psalm 145:17"
+      },
+      {
+        "verse": "My soul shall boast in the LORD. The humble shall hear of it and be glad.",
+        "reference": "Psalm 34:2"
+      },
+      {
+        "verse": "For you, LORD, have made me glad through your work. I will triumph in the works of your hands.",
+        "reference": "Psalm 92:4"
+      },
+      {
+        "verse": "I will also praise you with the harp for your faithfulness, my God. I sing praises to you with the lyre, Holy One of Israel.",
+        "reference": "Psalm 71:22"
+      },
+      {
+        "verse": "My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.",
+        "reference": "Psalm 145:21"
+      },
+      {
+        "verse": "when the trumpeters and singers were as one, to make one sound to be heard in praising and thanking the LORD; and when they lifted up their voice with the trumpets and cymbals and instruments of music, and praised the LORD, saying, “For he is good, for his loving kindness endures forever!” then the house was filled with a cloud, even the LORD’s house,",
+        "reference": "2 Chronicles 5:13"
+      },
+      {
+        "verse": "They sang to one another in praising and giving thanks to the LORD, “For he is good, for his loving kindness endures forever toward Israel.” All the people shouted with a great shout, when they praised the LORD, because the foundation of the LORD’s house had been laid.",
+        "reference": "Ezra 3:11"
+      },
+      {
+        "verse": "to the end that my heart may sing praise to you, and not be silent. LORD my God, I will give thanks to you forever!",
+        "reference": "Psalm 30:12"
+      },
+      {
+        "verse": "Offer to God the sacrifice of thanksgiving. Pay your vows to the Most High.",
+        "reference": "Psalm 50:14"
+      },
+      {
+        "verse": "For the Chief Musician. To the tune of “Do Not Destroy.” A Psalm by Asaph. A song. We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works.",
+        "reference": "Psalm 75:1"
+      },
+      {
+        "verse": "A Psalm. A song for the Sabbath day. It is a good thing to give thanks to the LORD, to sing praises to your name, Most High,",
+        "reference": "Psalm 92:1"
+      },
+      {
+        "verse": "Give thanks to the LORD! Call on his name! Make his doings known among the peoples.",
+        "reference": "Psalm 105:1"
+      },
+      {
+        "verse": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+        "reference": "Psalm 118:1"
+      },
+      {
+        "verse": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+        "reference": "Psalm 136:1"
+      },
+      {
+        "verse": "In that day you will say, “Give thanks to the LORD! Call on his name! Declare his doings among the peoples! Proclaim that his name is exalted!",
+        "reference": "Isaiah 12:4"
+      },
+      {
+        "verse": "I thank you and praise you, O God of my fathers, who have given me wisdom and might, and have now made known to me what we desired of you; for you have made known to us the king’s matter.”",
+        "reference": "Daniel 2:23"
+      },
+      {
+        "verse": "and he took the seven loaves and the fish. He gave thanks and broke them, and gave to the disciples, and the disciples to the multitudes.",
+        "reference": "Matthew 15:36"
+      },
+      {
+        "verse": "He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan.",
+        "reference": "Luke 17:16"
+      },
+      {
+        "verse": "Jesus took the loaves, and having given thanks, he distributed to the disciples, and the disciples to those who were sitting down, likewise also of the fish as much as they desired.",
+        "reference": "John 6:11"
+      },
+      {
+        "verse": "First, I thank my God through Jesus Christ for all of you, that your faith is proclaimed throughout the whole world.",
+        "reference": "Romans 1:8"
+      },
+      {
+        "verse": "I always thank my God concerning you for the grace of God which was given you in Christ Jesus,",
+        "reference": "1 Corinthians 1:4"
+      },
+      {
+        "verse": "you being enriched in everything for all generosity, which produces thanksgiving to God through us.",
+        "reference": "2 Corinthians 9:11"
+      },
+      {
+        "verse": "don’t cease to give thanks for you, making mention of you in my prayers,",
+        "reference": "Ephesians 1:16"
+      },
+      {
+        "verse": "nor filthiness, nor foolish talking, nor jesting, which are not appropriate, but rather giving of thanks.",
+        "reference": "Ephesians 5:4"
+      },
+      {
+        "verse": "We give thanks to God the Father of our Lord Jesus Christ, praying always for you,",
+        "reference": "Colossians 1:3"
+      },
+      {
+        "verse": "rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving.",
+        "reference": "Colossians 2:7"
+      },
+      {
+        "verse": "We always give thanks to God for all of you, mentioning you in our prayers,",
+        "reference": "1 Thessalonians 1:2"
+      },
+      {
+        "verse": "I thank him who enabled me, Christ Jesus our Lord, because he counted me faithful, appointing me to service,",
+        "reference": "1 Timothy 1:12"
+      },
+      {
+        "verse": "For every creature of God is good, and nothing is to be rejected if it is received with thanksgiving.",
+        "reference": "1 Timothy 4:4"
+      },
+      {
+        "verse": "Through him, then, let’s offer up a sacrifice of praise to God continually, that is, the fruit of lips which proclaim allegiance to his name.",
+        "reference": "Hebrews 13:15"
+      },
+      {
+        "verse": "saying, “Amen! Blessing, glory, wisdom, thanksgiving, honor, power, and might, be to our God forever and ever! Amen.”",
+        "reference": "Revelation 7:12"
+      },
+      {
+        "verse": "saying: “We give you thanks, Lord God, the Almighty, the one who is and who was, because you have taken your great power and reigned.",
+        "reference": "Revelation 11:17"
+      }
+    ]
+  },
   "error": []
 }

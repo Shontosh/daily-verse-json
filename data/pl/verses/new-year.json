@@ -6,680 +6,476 @@
     "category": "Nowy Rok",
     "verses": [
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Bo Ja najlepiej wiem myśli, które myślę o was, mówi Pan: myśli o pokoju, a nie o utrapieniu, abym uczynił koniec pożądany biedom waszym.",
+        "reference": "Jeremiasza 29:11"
       },
       {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:22-23"
+        "verse": "Wielkie jest miłosierdzie Pańskie, żeśmy do szczętu nie zginęli; nie ustawają zaiste litości jego. Ale się na każdy poranek odnawiają; wielka jest prawda twoja.",
+        "reference": "Lamentacje 3:22-23"
       },
       {
-        "verse": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "reference": "2 Corinthians 5:17"
+        "verse": "A tak jeźli kto jest w Chrystusie, nowem jest stworzeniem; stare rzeczy przeminęły, oto się wszystkie nowemi stały.",
+        "reference": "2 Korintian 5:17"
       },
       {
-        "verse": "Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-        "reference": "Isaiah 43:19"
+        "verse": "Oto Ja czynię rzecz nową, a zaraz się zjawi; izali tego nie poznacie Nadto sposobię na puszczy drogę, a na pustyni rzeki.",
+        "reference": "Izajasza 43:19"
       },
       {
-        "verse": "Commit your work to the Lord, and your plans will be established.",
-        "reference": "Proverbs 16:3"
+        "verse": "Włóż na Pana sprawy twe, a będą utwierdzone zamysły twoje.",
+        "reference": "Przypowieści 16:3"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Ufaj w Panu ze wszystkiego serca twego, a na rozumie twoim nie spolegaj. We wszystkich drogach twoich znaj go, a on prostować będzie ścieszki twoje.",
+        "reference": "Przypowieści 3:5-6"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Ale którzy oczekują Pana, nabywają nowej siły; podnoszą się piórami jako orły, bieżą a nie spracują się, chodzą a nie ustawają.",
+        "reference": "Izajasza 40:31"
       },
       {
-        "verse": "The Lord will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-        "reference": "Isaiah 58:11"
+        "verse": "Bo cię Pan ustawicznie poprowadzi, i nasyci pod największą suszą duszę twoję, a kości twoje utuczy, i będziesz jako ogród wilgotny, a jako zdrój wód, którego wody nie ustawają.",
+        "reference": "Izajasza 58:11"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "A wiemy, iż tym, którzy miłują Boga, wszystkie rzeczy dopomagają ku dobremu, to jest tym, którzy według postanowienia Bożego powołani są.",
+        "reference": "Rzymian 8:28"
       },
       {
-        "verse": "May he grant you your heart's desire and fulfill all your plans!",
-        "reference": "Psalm 20:4"
+        "verse": "Niech wspomni na wszystkie ofiary twoje, a całopalenia twoje niech w popiół obróci. Sela.",
+        "reference": "Psalmów 20:4"
       },
       {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Albowiem nie dał nam Bóg Ducha bojaźni, ale mocy i miłości, i zdrowego zmysłu.",
+        "reference": "2 Tymoteusza 1:7"
       },
       {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Wszystko mogę w Chrystusie, który mię posila.",
+        "reference": "Filipian 4:13"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "Pan jest mocą moją i tarczą moją, w nim, nadzieję ma serce moje, a jestem poratowany; przetoż się rozweseliło serce moje, a pieśnią moją chwalić go będę.",
+        "reference": "Psalmów 28:7"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "Ale szukajcie naprzód królestwa Bożego, i sprawiedliwości jego, a to wszystko będzie wam przydano.",
+        "reference": "Mateusza 6:33"
       },
       {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
+        "verse": "Bo nie będzie niemożne u Boga żadne słowo.",
+        "reference": "Łukasza 1:37"
       },
       {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "A dobrze czyniąc nie słabiejmy; albowiem czasu swojego żąć będziemy nie ustawając.",
+        "reference": "Galatów 6:9"
       },
       {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
+        "verse": "Kochaj się w Panu, a dać prośby serca twego,",
+        "reference": "Psalmów 37:4"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Psalm Dawidowy. Pan jest pasterzem moim, na niczem mi nie zejdzie.",
+        "reference": "Psalmów 23:1"
       },
       {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "Nie bój się! bom Ja z tobą. Nie lękaj się! bom Ja Bogiem twoim. Zmocnię cię, a dam ci pomoc, i podeprę cię prawicą sprawiedliwości swojej.",
+        "reference": "Izajasza 41:10"
       },
       {
-        "verse": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
-        "reference": "Philippians 4:7"
+        "verse": "A pokój Boży, który przewyższa wszelki rozum, będzie strzegł serc waszych i myśli waszych w Chrystusie Jezusie.",
+        "reference": "Filipian 4:7"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Azażemci nie rozkazał: Zmocnij się, i mężnie sobie poczynaj, nie lękaj się, a nie trwóż sobą, albowiem z tobą jest Pan, Bóg twój, we wszystkiem, do czegokolwiek się obrócisz?",
+        "reference": "Jozuego 1:9"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Ale owoc Ducha jest miłość, wesele, pokój, nieskwapliwość, dobrotliwość, dobroć, wiara, cichość, wstrzemięźliwość. Przeciwko takowym nie masz zakonu.",
+        "reference": "Galatów 5:22-23"
       },
       {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
+        "verse": "Zawsze się radujcie. Bez przestanku się módlcie. Za wszystko dziękujcie; albowiem tać jest wola Boża w Chrystusie Jezusie przeciwko wam.",
+        "reference": "1 Tesaloniczan 5:16-18"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Wołają sprawiedliwi, a Pan ich wysłuchiwa, i ze wszystkich trudności ich wybawia ich.",
+        "reference": "Psalmów 34:18"
       },
       {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
+        "verse": "Ale wy jesteście rodzajem wybranym, królewskim kapłaństwem, narodem świętym, ludem nabytym, abyście opowiadali cnoty tego, który was powołał z ciemności ku dziwnej swojej światłości.",
+        "reference": "1 Piotra 2:9"
       },
       {
-        "verse": "Let us hold fast the confession of our hope without wavering, for he who promised is faithful.",
-        "reference": "Hebrews 10:23"
+        "verse": "I omyte ciało wodą czystą, trzymajmy wyznanie nadziei niechwiejące się; (boć wierny jest ten, który obiecał;)",
+        "reference": "Hebrajczyków 10:23"
       },
       {
-        "verse": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.",
-        "reference": "Ephesians 2:10"
+        "verse": "Albowiem czynem jego jesteśmy stworzeni w Chrystusie Jezusie ku uczynkom dobrym, które przedtem Bóg zgotował, abyśmy w nich chodzili.",
+        "reference": "Efezjan 2:10"
       },
       {
-        "verse": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
-        "reference": "Philippians 4:19"
+        "verse": "A Bóg mój napełni wszelką potrzebę waszę według bogactwa swego, chwalebnie, w Chrystusie Jezusie.",
+        "reference": "Filipian 4:19"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "Dobry jest Pan, i posila w dzień uciśnienia, a zna tych, którzy ufają w nim;",
+        "reference": "Nahuma 1:7"
       },
       {
-        "verse": "Blessed is the man who trusts in the Lord, whose trust is the Lord.",
-        "reference": "Jeremiah 17:7"
+        "verse": "Błogosławiony mąż, który ufa w Panu, a Pan jest nadzieją jego.",
+        "reference": "Jeremiasza 17:7"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Psalm Dawidowy. Pan jest światłością moją, i zbawieniem mojem, kogóż się bać będę? Pan jest mocą żywota mego, kogóż się mam lękać?",
+        "reference": "Psalmów 27:1"
       },
       {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.",
-        "reference": "Ephesians 2:8-9"
+        "verse": "Albowiem łaską jesteście zbawieni przez wiarę, i to nie jest z was, dar to Boży jest; Nie z uczynków, aby się kto nie chlubił.",
+        "reference": "Efezjan 2:8-9"
       },
       {
-        "verse": "He has made everything beautiful in its time. Also, he has put eternity into man's heart, yet so that he cannot find out what God has done from the beginning to the end.",
-        "reference": "Ecclesiastes 3:11"
+        "verse": "Wszystko dobrze czyni czasu swego; owszem i żądość świata dał do serca ich, choć człowiek dzieła tego, które Bóg sprawuje, ani początku, ani końca nie dochodzi.",
+        "reference": "Kaznodziei 3:11"
       },
       {
-        "verse": "But as for you, be strong and do not give up, for your work will be rewarded.",
-        "reference": "2 Chronicles 15:7"
+        "verse": "Przetoż wy zmacniajcie się, a niech nie słabieją ręce wasze; bo czeka zapłata pracy waszej.",
+        "reference": "2 Kronik 15:7"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
+        "verse": "Zaprawdę pomija człowiek jako cień; zaprawdę próżno się kłopocze, zgromadza, a nie wie, kto to pobierze.",
+        "reference": "Psalmów 39:7"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Pan będzie walczył za was, a wy milczeć będziecie.",
+        "reference": "Wyjścia 14:14"
       },
       {
-        "verse": "And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.",
-        "reference": "Colossians 3:15"
+        "verse": "A pokój Boży niech rząd prowadzi w sercach waszych, do któregoście też powołani w jedno ciało; a bądźcie wdzięcznymi.",
+        "reference": "Kolosan 3:15"
       },
       {
-        "verse": "He gives power to the faint, and to him who has no might he increases strength.",
-        "reference": "Isaiah 40:29"
+        "verse": "Który dodaje spracowanemu siły, a tego, który nie ma żadnej siły, moc rozmnaża.",
+        "reference": "Izajasza 40:29"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous man runs into it and is safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Imię Pańskie jest mocną wieżą; sprawiedliwy się do niej uciecze, a wywyższony będzie.",
+        "reference": "Przypowieści 18:10"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Aleć wierny jest Pan, który was utwierdzi i strzec będzie od złego.",
+        "reference": "2 Tesaloniczan 3:3"
       },
       {
-        "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change.",
-        "reference": "James 1:17"
+        "verse": "Wszelki datek dobry i wszelki dar doskonały z góry jest, zstępujący od Ojca światłości, u którego nie masz odmiany, ani zaćmienia na wstecz się wracającego.",
+        "reference": "Jakuba 1:17"
       },
       {
-        "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor. No good thing does he withhold from those who walk uprightly.",
-        "reference": "Psalm 84:11"
+        "verse": "Albowiem lepszy jest dzień w sieniach twoich, niż gdzie indziej tysiąc; obrałem sobie raczej w progu siedzieć w domu Boga swego, niżeli mieszkać w przybytkach niezbożników.",
+        "reference": "Psalmów 84:11"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
+        "verse": "Wiele ich mówią o duszy mojej: Niemać ten ratunku od Boga. Sela.",
+        "reference": "Psalmów 3:3"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
+        "verse": "Rozmiłuję się ciebie, Panie, mocy moja!",
+        "reference": "Psalmów 18:2"
       },
       {
-        "verse": "But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere.",
-        "reference": "James 3:17"
+        "verse": "Ale mądrość, która jest z góry, najprzódci jest czysta, potem spokojna, mierna, powolna, pełna miłosierdzia i owoców dobrych, nieposądzająca, i nieobłudna.",
+        "reference": "Jakuba 3:17"
       },
       {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
+        "verse": "Początek mądrości jest bojaźń Pańska, a umiejętność świętych jest rozum.",
+        "reference": "Przypowieści 9:10"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Pan jest działem moim, mówi dusza moja, dlatego mam w nim nadzieję.",
+        "reference": "Lamentacje 3:24"
       },
       {
-        "verse": "For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart.",
-        "reference": "Hebrews 4:12"
+        "verse": "Boć żywe jest słowo Boże i skuteczne, i przeraźliwsze nad wszelki miecz po obu stronach ostry, i przenikające aż do rozdzielenia i duszy, i ducha, i stawów, i szpików, i rozeznawające myśli i zdania serdeczne.",
+        "reference": "Hebrajczyków 4:12"
       },
       {
-        "verse": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.",
-        "reference": "Acts 1:8"
+        "verse": "Ale przyjmiecie moc Ducha Świętego, który przyjdzie na was; i będziecie mi świadkami i w Jeruzalemie, i we wszystkiej Judzkiej ziemi, i w Samaryi, aż do ostatniego kraju ziemi.",
+        "reference": "Dzieje 1:8"
       },
       {
-        "verse": "And we all, with unveiled face, beholding the glory of the Lord, are being transformed into the same image from one degree of glory to another. For this comes from the Lord who is the Spirit.",
-        "reference": "2 Corinthians 3:18"
+        "verse": "Lecz my wszyscy, którzy odkrytem obliczem na chwałę Pańską, jako w zwierciadle patrzymy, w toż wyobrażenie przemienieni bywamy z chwały w chwałę, jako od Ducha Pańskiego.",
+        "reference": "2 Korintian 3:18"
       },
       {
-        "verse": "For to me to live is Christ, and to die is gain.",
-        "reference": "Philippians 1:21"
+        "verse": "Albowiem mnie życiem jest Chrystus, a umrzeć zysk.",
+        "reference": "Filipian 1:21"
       },
       {
-        "verse": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
-        "reference": "Romans 6:23"
+        "verse": "Albowiem zapłata za grzech jest śmierć; ale dar z łaski Bożej jest żywot wieczny, w Chrystusie Jezusie, Panu naszym.",
+        "reference": "Rzymian 6:23"
       },
       {
-        "verse": "And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he rewards those who seek him.",
-        "reference": "Hebrews 11:6"
+        "verse": "A bez wiary nie można podobać się Bogu; albowiem ten, co przystępuje do Boga, wierzyć musi, że jest Bóg, a że nagrodę daje tym, którzy go szukają.",
+        "reference": "Hebrajczyków 11:6"
       },
       {
-        "verse": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen.",
-        "reference": "2 Peter 3:18"
+        "verse": "Ale rośćcie w łasce i w znajomości Pana naszego i Zbawiciela, Jezusa Chrystusa, któremu niech będzie chwała i teraz, i na czasy wieczne. Amen.",
+        "reference": "2 Piotra 3:18"
       },
       {
-        "verse": "For 'everyone who calls on the name of the Lord will be saved.'",
-        "reference": "Romans 10:13"
+        "verse": "Każdy bowiem, kto by wzywał imienia Pańskiego, zbawiony będzie.",
+        "reference": "Rzymian 10:13"
       },
       {
-        "verse": "For all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus.",
-        "reference": "Romans 3:23-24"
+        "verse": "Albowiem wszyscy zgrzeszyli i nie dostaje im chwały Bożej. A bywają usprawiedliwieni darmo z łaski jego przez odkupienie, które się stało w Chrystusie Jezusie.",
+        "reference": "Rzymian 3:23-24"
       },
       {
-        "verse": "But God shows his love for us in that while we were still sinners, Christ died for us.",
-        "reference": "Romans 5:8"
+        "verse": "Lecz zaleca Bóg miłość swoję ku nam, że gdy jeszcze byliśmy grzesznymi, Chrystus za nas umarł.",
+        "reference": "Rzymian 5:8"
       },
       {
-        "verse": "For the love of Christ controls us, because we have concluded this: that one has died for all, therefore all have died; and he died for all, that those who live might no longer live for themselves but for him who for their sake died and was raised.",
-        "reference": "2 Corinthians 5:14-15"
+        "verse": "Albowiem miłość Chrystusowa przyciska nas, jako tych, którzyśmy to osądzili, iż ponieważ jeden za wszystkich umarł, tedy wszyscy byli umarłymi; A że za wszystkich umarł, aby ci, którzy żyją, już więcej sobie nie żyli, ale temu, który za nich umarł i jest wzbudzony.",
+        "reference": "2 Korintian 5:14-15"
       },
       {
-        "verse": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord.",
-        "reference": "Romans 8:38-39"
+        "verse": "Albowiem pewienem tego, iż ani śmierć, ani żywot, ani Aniołowie, ani księstwa, ani mocarstwa, ani teraźniejsze ani przyszłe rzeczy, Ani wysokość, ani głębokość, ani żadne insze stworzenie nie będzie nas mogło odłączyć od miłości Bożej, która jest w Jezusie Chrystusie, Panu naszym.",
+        "reference": "Rzymian 8:38-39"
       },
       {
-        "verse": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.",
-        "reference": "Hebrews 10:24-25"
+        "verse": "I przypatrujmy się jedni drugim ku pobudzaniu się do miłości i do dobrych uczynków, Nie opuszczając społecznego zgromadzenia naszego, jako niektórzy obyczaj mają, ale napominając jedni drugich, a to tem więcej, czem więcej widzicie, iż się on dzień przybliża.",
+        "reference": "Hebrajczyków 10:24-25"
       },
       {
-        "verse": "For the Scripture says, 'Everyone who believes in him will not be put to shame.'",
-        "reference": "Romans 10:11"
+        "verse": "Bo Pismo mówi: Wszelki, kto w niego wierzy, nie będzie pohańbiony;",
+        "reference": "Rzymian 10:11"
       },
       {
-        "verse": "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
-        "reference": "1 Corinthians 15:57"
+        "verse": "Ale niech będą Bogu dzięki, który nam dał zwycięstwo przez Pana naszego Jezusa Chrystusa.",
+        "reference": "1 Korintian 15:57"
       },
       {
-        "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-        "reference": "John 3:16"
+        "verse": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby każdy, kto weń wierzy, nie zginął, ale miał żywot wieczny.",
+        "reference": "Jana 3:16"
       },
       {
-        "verse": "Jesus said to him, 'I am the way, and the truth, and the life. No one comes to the Father except through me.'",
-        "reference": "John 14:6"
+        "verse": "Rzekł mu Jezus: Jamci jest ta droga, i prawda, i żywot; żaden nie przychodzi do Ojca, tylko przez mię.",
+        "reference": "Jana 14:6"
       },
       {
-        "verse": "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent.",
-        "reference": "John 17:3"
+        "verse": "A toć jest żywot wieczny, aby cię poznali samego prawdziwego Boga, i któregoś posłał, Jezusa Chrystusa.",
+        "reference": "Jana 17:3"
       },
       {
-        "verse": "But to all who did receive him, who believed in his name, he gave the right to become children of God.",
-        "reference": "John 1:12"
+        "verse": "Lecz którzykolwiek go przyjęli, dał im tę moc, aby się stali synami Bożymi, to jest tym, którzy wierzą w imię jego.",
+        "reference": "Jana 1:12"
       },
       {
-        "verse": "And we know that the Son of God has come and has given us understanding, so that we may know him who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life.",
-        "reference": "1 John 5:20"
+        "verse": "A wiemy, iż Syn Boży przyszedł i dał nam zmysł, abyśmy poznali onego prawdziwego Boga, i jesteśmy w onym prawdziwym, to jest w Synu jego, Jezusie Chrystusie; tenci jest prawdziwy Bóg i żywot wieczny.",
+        "reference": "1 Jana 5:20"
       },
       {
-        "verse": "Beloved, let us love one another, for love is from God, and whoever loves has been born of God and knows God.",
-        "reference": "1 John 4:7"
+        "verse": "Najmilsi! miłujmyż jedni drugich, gdyż miłość jest z Boga; i każdy, co miłuje, z Boga jest narodzony i zna Boga.",
+        "reference": "1 Jana 4:7"
       },
       {
-        "verse": "There is therefore now no condemnation for those who are in Christ Jesus.",
-        "reference": "Romans 8:1"
+        "verse": "Przetoż teraz żadnego potępienia nie masz tym, który będąc w Chrystusie Jezusie nie według ciała chodzą, ale według Ducha.",
+        "reference": "Rzymian 8:1"
       },
       {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God.",
-        "reference": "Ephesians 2:8"
+        "verse": "Albowiem łaską jesteście zbawieni przez wiarę, i to nie jest z was, dar to Boży jest;",
+        "reference": "Efezjan 2:8"
       },
       {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
+        "verse": "Na początku stworzył Bóg niebo i ziemię.",
+        "reference": "Rodzaju 1:1"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Miesiąc ten będzie wam początkiem miesięcy: pierwszy wam będzie między miesiącami w roku.",
+        "reference": "Wyjścia 12:2"
       },
       {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "Ziemia, o której Pan, Bóg twój, pieczą ma, i na którą zawżdy oczy Pana, Boga twego, patrzą od początku roku, i aż do skończenia jego.",
+        "reference": "Powtórzonego Prawa 11:12"
       },
       {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
+        "verse": "Niech nie odstępują księgi zakonu tego od ust twoich; ale rozmyślaj w nich we dnie i w nocy, abyś strzegł i czynił wszystko, co napisano w nim; albowiem na ten czas poszczęścią się drogi twoje, i na ten czas roztropnym będziesz. Azażemci nie rozkazał: Zmocnij się, i mężnie sobie poczynaj, nie lękaj się, a nie trwóż sobą, albowiem z tobą jest Pan, Bóg twój, we wszystkiem, do czegokolwiek się obrócisz?",
+        "reference": "Jozuego 1:8-9"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "Tedy wziął Samuel kamień jeden, i postawił go między Masfa a między Sen, i nazwał imię jego Ebenezer, mówiąc: Aż póty pomagał nam Pan.",
+        "reference": "1 Samuela 7:12"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
+        "verse": "A jeźliby się upokorzył lud mój, nad którym wzywano imienia mego, a modliłby się, i szukałby twarzy mojej, odwróciwszy się od dróg swoich złych: tedy Ja wysłucham z nieba, i odpuszczę grzech ich, a uzdrowię ziemię ich.",
+        "reference": "2 Kronik 7:14"
       },
       {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:22-23"
+        "verse": "Bo Ezdrasz przygotował był serce swe, aby szukał zakonu Pańskiego, i aby czynił, i nauczał w Izraelu ustaw i sądów.",
+        "reference": "Ezdrasza 7:10"
       },
       {
-        "verse": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "reference": "2 Corinthians 5:17"
+        "verse": "A choć początek twój mały będzie, jednak ostatek twój bardzo się rozmnoży.",
+        "reference": "Hioba 8:7"
       },
       {
-        "verse": "Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-        "reference": "Isaiah 43:19"
+        "verse": "Zagony jej napawasz, bruzdy jej zniżasz, dżdżami ją odmiękczasz, a urodzajom jej błogosławisz.",
+        "reference": "Psalmów 65:11"
       },
       {
-        "verse": "Commit your work to the Lord, and your plans will be established.",
-        "reference": "Proverbs 16:3"
+        "verse": "Nauczże nas obliczać dni naszych, abyśmy przywiedli serce do mądrości.",
+        "reference": "Psalmów 90:12"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Niech będzie przyjemność Pana, Boga naszego, przy nas, a sprawę rąk naszych utwierdź między nami, sprawę rąk naszych utwierdź, Panie!",
+        "reference": "Psalmów 90:17"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Śpiewajcie Panu pieśń nową; śpiewajcie Panu wszystka ziemia!",
+        "reference": "Psalmów 96:1"
       },
       {
-        "verse": "The Lord will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-        "reference": "Isaiah 58:11"
+        "verse": "Psalm. Śpiewajcie Panu pieśń nową, bo dziwne rzeczy uczynił; dopomogła mu prawica jego, i ramię świętobliwości jego.",
+        "reference": "Psalmów 98:1"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "Serce człowiecze rozrządza drogi swe; ale Pan sprawuje kroki jego.",
+        "reference": "Przypowieści 16:9"
       },
       {
-        "verse": "May he grant you your heart's desire and fulfill all your plans!",
-        "reference": "Psalm 20:4"
+        "verse": "Każda rzecz ma swój czas, i każde przedsięwzięcie ma swój czas pod niebem.",
+        "reference": "Kaznodziei 3:1"
       },
       {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Oto pierwsze rzeczy przyszły, Ja też nowe opowiadam, pierwej, niż się zaczną, dam wam o nich słyszeć.",
+        "reference": "Izajasza 42:9"
       },
       {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Nie wspominajcie pierwszych rzeczy, a starodawnych nie uważajcie. Oto Ja czynię rzecz nową, a zaraz się zjawi; izali tego nie poznacie Nadto sposobię na puszczy drogę, a na pustyni rzeki.",
+        "reference": "Izajasza 43:18-19"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "Wspomnijcie sobie na rzeczy pierwsze, które się działy od wieku; bom Ja Bóg, a niemasz żadnego Boga więcej, i niemasz mnie podobnego; Który opowiadam od początku rzeczy ostatnie, i zdawna to, co się jeszcze nie stało; rzekęli co, rada moja ostoi się, i wszystkę wolę moję uczynię.",
+        "reference": "Izajasza 46:9-10"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "I dam wam serce nowe, a ducha nowego dam do wnętrzności waszych, i odejmę serce kamienne z ciała waszego, a dam wam serce mięsiste.",
+        "reference": "Ezechiela 36:26"
       },
       {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
+        "verse": "A tak nagrodzę wam lata, które zjadła szarańcza, czerw, chrząszcze i gąsienice, wojsko moje wielkie, którem posyłał na was.",
+        "reference": "Joela 2:25"
       },
       {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "Uważajcież teraz ode dnia tego aż do onego, ode dnia dwudziestego i czwartego miesiąca dziewiątego aż do dnia, którego był założony kościół Pański, uważajcie, mówię:",
+        "reference": "Aggeusza 2:19"
       },
       {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
+        "verse": "Ale szukajcie naprzód królestwa Bożego, i sprawiedliwości jego, a to wszystko będzie wam przydano. Przetoż nie troszczcie się o jutrzejszy dzień: albowiem jutrzejszy dzień troskać się będzie o swoje potrzeby. Dosyćci ma dzień na swojem utrapieniu.",
+        "reference": "Mateusza 6:33-34"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Ale młode wino ma być wlewane w statki nowe; a tak oboje bywają zachowane.",
+        "reference": "Łukasza 5:38"
       },
       {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "Przykazanie nowe daję wam, abyście się społecznie miłowali; jakom i ja was umiłował, abyście się i wy społecznie miłowali.",
+        "reference": "Jana 13:34"
       },
       {
-        "verse": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
-        "reference": "Philippians 4:7"
+        "verse": "A nie przypodobywajcie się temu światu, ale się przemieńcie przez odnowienie umysłu waszego na to, abyście doświadczyli, która jest wola Boża dobra, przyjemna i doskonała.",
+        "reference": "Rzymian 12:2"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "To jest, żebyście złożyli według pierwszego obcowania starego człowieka, który się psuje przez pożądliwości oszukiwające; I odnowili się duchem umysłu waszego; I oblekli się w onego nowego człowieka, który według Boga stworzony jest w sprawiedliwości i w świętobliwości prawdy.",
+        "reference": "Efezjan 4:22-24"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Bracia! jać o sobie nie rozumiem, żebym już uchwycił. Ale jedno czynię, że tego, co za mną jest, zapamiętywając, a do tego się, co przede mną jest, spiesząc, bieżę do kresu ku zakładowi powołania onego Bożego, które jest z góry w Chrystusie Jezusie.",
+        "reference": "Filipian 3:13-14"
       },
       {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
+        "verse": "A tak jeźliście powstali z Chrystusem, tego, co jest w górze, szukajcie, gdzie Chrystus na prawicy Bożej siedzi; O tem, co jest w górze, myślcie, nie o tem, co jest na ziemi.",
+        "reference": "Kolosan 3:1-2"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Jezus Chrystus wczoraj i dziś, tenże i na wieki.",
+        "reference": "Hebrajczyków 13:8"
       },
       {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
+        "verse": "Nuż teraz wy, co mówicie: Dziś albo jutro pójdziemy do tego miasta i zamieszkamy tam przez jeden rok, a będziemy kupczyć i zysk sobie przywiedziemy; (Którzy nie wiecie, co jutro będzie; bo cóż jest żywot wasz? Para zaiste jest, która się na mały czas pokazuje, a potem niszczeje.) Zamiast tego, co byście mieli mówić: Będzieli Pan chciał, a będziemyli żywi, uczynimy to albo owo.",
+        "reference": "Jakuba 4:13-15"
       },
       {
-        "verse": "Let us hold fast the confession of our hope without wavering, for he who promised is faithful.",
-        "reference": "Hebrews 10:23"
+        "verse": "Błogosławiony niech będzie Bóg i Ojciec Pana naszego, Jezusa Chrystusa, który według wielkiego miłosierdzia swego odrodził nas ku nadziei żywej przez zmartwychwstanie Jezusa Chrystusa od umarłych,",
+        "reference": "1 Piotra 1:3"
       },
       {
-        "verse": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.",
-        "reference": "Ephesians 2:10"
+        "verse": "I rzekł ten, który siedział na stolicy: Oto wszystko nowe czynię. I rzekł mi: Napisz: bo te słowa są wierne i prawdziwe.",
+        "reference": "Objawienie 21:5"
       },
       {
-        "verse": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
-        "reference": "Philippians 4:19"
+        "verse": "Spuść na Pana drogę twoję, a ufaj w nim, a on wszystko uczyni;",
+        "reference": "Psalmów 37:5"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "Gdy tak Pan mawiał: Zastanówcie się na drogach, a spojrzyjcie i pytajcie się o ścieszkach starych, któraby była droga dobra, a chodźcie nią, a znajdziecie odpocznienie duszy waszej: tedy odpowiadali: Nie będziemy chodzili.",
+        "reference": "Jeremiasza 6:16"
       },
       {
-        "verse": "Blessed is the man who trusts in the Lord, whose trust is the Lord.",
-        "reference": "Jeremiah 17:7"
+        "verse": "Bo im dam serce jedno, i ducha nowego dam do wnętrzności waszych, i odejmę sece kamienne z ciała ich, a dam im serce mięsiste,",
+        "reference": "Ezechiela 11:19"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Oznajmił ci człowiecze, co jest dobrego, i czegoż Pan chce po tobie; tylko abyś czynił sąd, a miłował miłosierdzie i pokornie chodził z Bogiem twoim.",
+        "reference": "Micheasza 6:8"
       },
       {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.",
-        "reference": "Ephesians 2:8-9"
+        "verse": "Przeto, że jeszcze do pewnego czasu odłożone jest widzenie, które wypowie na skończeniu jego, a nie skłamie; a jeźliby na chwilę odwłaczał, oczekuj nań; boć zapewne przyjdzie, a nie omieszka.",
+        "reference": "Habakuka 2:3"
       },
       {
-        "verse": "He has made everything beautiful in its time. Also, he has put eternity into man's heart, yet so that he cannot find out what God has done from the beginning to the end.",
-        "reference": "Ecclesiastes 3:11"
+        "verse": "Pan, Bóg twój, w pośrodku ciebie mocny zachowa cię, rozweseli się wielce nad tobą, przestanie na miłości swej przeciwko tobie, i rozweseli się nad tobą z śpiewaniem, mówiąc:",
+        "reference": "Sofoniasza 3:17"
       },
       {
-        "verse": "But as for you, be strong and do not give up, for your work will be rewarded.",
-        "reference": "2 Chronicles 15:7"
+        "verse": "Ani leją wina młodego w stare statki; bo inaczej pukają się statki, a wino wycieka, i statki się psują; ale młode wino leją w nowe statki, i oboje bywają zachowane.",
+        "reference": "Mateusza 9:17"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
+        "verse": "Rzekł do niego Jezus: Żaden, który by przyłożył rękę swoję do pługa, a oglądałby się nazad, nie jest sposobny do królestwa Bożego.",
+        "reference": "Łukasza 9:62"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Jam jest winna macica, a wyście latorośle; kto mieszka we mnie, a ja w nim, ten przynosi wiele owocu; bo beze mnie nic uczynić nie możecie.",
+        "reference": "Jana 15:5"
       },
       {
-        "verse": "And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.",
-        "reference": "Colossians 3:15"
+        "verse": "Przetoż pokutujcie, a nawróćcie się, aby były zgładzone grzechy wasze.",
+        "reference": "Dzieje 3:19"
       },
       {
-        "verse": "He gives power to the faint, and to him who has no might he increases strength.",
-        "reference": "Isaiah 40:29"
+        "verse": "Dlatego nie słabiejmy, ale choć się też nasz zewnętrzny człowiek kazi, wszakże on wewnętrzny się odnawia ode dnia do dnia.",
+        "reference": "2 Korintian 4:16"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous man runs into it and is safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Pewien tego będąc, iż ten, który począł w was dobrą sprawę, dokona aż do dnia Jezusa Chrystusa.",
+        "reference": "Filipian 1:6"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Abyście chodzili przystojnie przed Panem ku wszelkiemu jego upodobaniu, w każdym uczynku dobrym owoc przynosząc i rosnąc w znajomości Bożej,",
+        "reference": "Kolosan 1:10"
       },
       {
-        "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change.",
-        "reference": "James 1:17"
+        "verse": "Wiernyż jest ten, który was powołał, który też to uczyni,",
+        "reference": "1 Tesaloniczan 5:24"
       },
       {
-        "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor. No good thing does he withhold from those who walk uprightly.",
-        "reference": "Psalm 84:11"
+        "verse": "A cierpliwość niech ma doskonały uczynek, żebyście byli doskonali i zupełni, którym by na niczem nie schodziło.",
+        "reference": "Jakuba 1:4"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere.",
-        "reference": "James 3:17"
-      },
-      {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart.",
-        "reference": "Hebrews 4:12"
-      },
-      {
-        "verse": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.",
-        "reference": "Acts 1:8"
-      },
-      {
-        "verse": "And we all, with unveiled face, beholding the glory of the Lord, are being transformed into the same image from one degree of glory to another. For this comes from the Lord who is the Spirit.",
-        "reference": "2 Corinthians 3:18"
-      },
-      {
-        "verse": "For to me to live is Christ, and to die is gain.",
-        "reference": "Philippians 1:21"
-      },
-      {
-        "verse": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
-        "reference": "Romans 6:23"
-      },
-      {
-        "verse": "And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he rewards those who seek him.",
-        "reference": "Hebrews 11:6"
-      },
-      {
-        "verse": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen.",
-        "reference": "2 Peter 3:18"
-      },
-      {
-        "verse": "For 'everyone who calls on the name of the Lord will be saved.'",
-        "reference": "Romans 10:13"
-      },
-      {
-        "verse": "For all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus.",
-        "reference": "Romans 3:23-24"
-      },
-      {
-        "verse": "But God shows his love for us in that while we were still sinners, Christ died for us.",
-        "reference": "Romans 5:8"
-      },
-      {
-        "verse": "For the love of Christ controls us, because we have concluded this: that one has died for all, therefore all have died; and he died for all, that those who live might no longer live for themselves but for him who for their sake died and was raised.",
-        "reference": "2 Corinthians 5:14-15"
-      },
-      {
-        "verse": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord.",
-        "reference": "Romans 8:38-39"
-      },
-      {
-        "verse": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.",
-        "reference": "Hebrews 10:24-25"
-      },
-      {
-        "verse": "For the Scripture says, 'Everyone who believes in him will not be put to shame.'",
-        "reference": "Romans 10:11"
-      },
-      {
-        "verse": "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
-        "reference": "1 Corinthians 15:57"
-      },
-      {
-        "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-        "reference": "John 3:16"
-      },
-      {
-        "verse": "Jesus said to him, 'I am the way, and the truth, and the life. No one comes to the Father except through me.'",
-        "reference": "John 14:6"
-      },
-      {
-        "verse": "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent.",
-        "reference": "John 17:3"
-      },
-      {
-        "verse": "But to all who did receive him, who believed in his name, he gave the right to become children of God.",
-        "reference": "John 1:12"
-      },
-      {
-        "verse": "And we know that the Son of God has come and has given us understanding, so that we may know him who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life.",
-        "reference": "1 John 5:20"
-      },
-      {
-        "verse": "Beloved, let us love one another, for love is from God, and whoever loves has been born of God and knows God.",
-        "reference": "1 John 4:7"
-      },
-      {
-        "verse": "There is therefore now no condemnation for those who are in Christ Jesus.",
-        "reference": "Romans 8:1"
-      },
-      {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God.",
-        "reference": "Ephesians 2:8"
-      },
-      {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
-      },
-      {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
-      },
-      {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
-      },
-      {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
-      },
-      {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
-      },
-      {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
-      },
-      {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:22-23"
-      },
-      {
-        "verse": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "reference": "2 Corinthians 5:17"
-      },
-      {
-        "verse": "Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-        "reference": "Isaiah 43:19"
-      },
-      {
-        "verse": "Commit your work to the Lord, and your plans will be established.",
-        "reference": "Proverbs 16:3"
-      },
-      {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-        "reference": "Isaiah 58:11"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "May he grant you your heart's desire and fulfill all your plans!",
-        "reference": "Psalm 20:4"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
-      },
-      {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
-      },
-      {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
-      },
-      {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "Zasię przykazanie nowe piszę wam, które jest prawdziwe w nim i w was; iż ciemność przemija, a prawdziwa ona światłość już świeci.",
+        "reference": "1 Jana 2:8"
       }
     ]
   },

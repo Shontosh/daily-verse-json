@@ -3,43 +3,1155 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "1917 års kyrkobibel.",
+    "attribution": "Bibeln 1917 (public domain).",
     "daily_verse": {
-      "verse": "Var frimodig och oförfärad. Frukta inte, ty HERREN din Gud är med dig.",
+      "verse": "Se, jag har bjudit dig att vara frimodig och oförfärad; så var nu icke förskräckt eller försagd. Ty HERREN, din Gud, är med dig i allt vad du företager dig.»",
       "reference": "Josua 1:9"
     },
     "weekly_verse": {
-      "verse": "HERREN skall strida för eder, och I skolen vara stilla.",
-      "reference": "2 Mos 14:14"
+      "verse": "HERREN skall strida för eder, och I skolen vara stilla därvid.»",
+      "reference": "2 Mosebok 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Var frimodig och oförfärad. Frukta inte, ty HERREN din Gud är med dig.",
+        "verse": "Se, jag har bjudit dig att vara frimodig och oförfärad; så var nu icke förskräckt eller försagd. Ty HERREN, din Gud, är med dig i allt vad du företager dig.»",
         "reference": "Josua 1:9"
       },
       {
-        "verse": "HERREN skall strida för eder, och I skolen vara stilla.",
-        "reference": "2 Mos 14:14"
+        "verse": "HERREN skall strida för eder, och I skolen vara stilla därvid.»",
+        "reference": "2 Mosebok 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "En psalm av David. HERREN är min herde, mig skall intet fattas,",
+        "reference": "Psaltaren 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Allt förmår jag i honom som giver mig kraft.",
+        "reference": "Filipperbrevet 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Och »kasten alla edra bekymmer på honom», ty han har omsorg om eder.",
+        "reference": "1 Petrusbrevet 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Den som är fast i sitt sinne bevarar du i frid, i frid; ty på dig förtröstar han.",
+        "reference": "Jesaja 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Jag vet väl vilka tankar jag har för eder, säger HERREN, nämligen fridens tankar och icke ofärdens, till att giva eder en framtid och ett hopp.",
+        "reference": "Jeremia 29:11"
+      },
+      {
+        "verse": "Ty så älskade Gud världen, att han utgav sin enfödde Son, på det att var och en som tror på honom skall icke förgås, utan hava evigt liv.",
+        "reference": "Johannes 3:16"
+      },
+      {
+        "verse": "Men vi veta att för dem som älska Gud samverkar allt till det bästa, för dem som äro kallade efter hans rådslut.",
+        "reference": "Romarbrevet 8:28"
+      },
+      {
+        "verse": "För sångmästaren; av Koras söner; till Alamót; en sång.",
+        "reference": "Psaltaren 46:1"
+      },
+      {
+        "verse": "frukta icke, ty jag är med dig; var ej försagd, ty jag är din Gud. Jag styrker dig, jag hjälper dig ock, jag uppehåller dig med min rättfärdighets högra hand.",
+        "reference": "Jesaja 41:10"
+      },
+      {
+        "verse": "Kommen till mig, I alla som arbeten och ären betungade, så skall jag giva eder ro.",
+        "reference": "Matteus 11:28"
+      },
+      {
+        "verse": "Gören eder intet bekymmer, utan låten i allting edra önskningar bliva kunniga inför Gud, genom åkallan och bön, med tacksägelse. Så skall Guds frid, som övergår allt förstånd, bevara edra hjärtan och edra tankar, i Kristus Jesus.",
+        "reference": "Filipperbrevet 4:6-7"
+      },
+      {
+        "verse": "Av David. HERREN är mitt ljus och min frälsning; för vem skulle jag frukta? HERREN är mitt livs värn; för vem skulle jag rädas?",
+        "reference": "Psaltaren 27:1"
+      },
+      {
+        "verse": "Frid lämnar jag efter mig åt eder, min frid giver jag eder; icke giver jag eder den såsom världen giver. Edra hjärtan vare icke oroliga eller försagda.",
+        "reference": "Johannes 14:27"
+      },
+      {
+        "verse": "Men hoppets Gud uppfylle eder med all glädje och frid i tron, så att I haven ett överflödande hopp i den helige Andes kraft.",
+        "reference": "Romarbrevet 15:13"
+      },
+      {
+        "verse": "Ty Gud har icke givit oss en försagdhetens ande, utan en kraftens och kärlekens och tuktighetens ande.",
+        "reference": "2 Timoteusbrevet 1:7"
+      },
+      {
+        "verse": "HERRENS ängel slår sitt läger omkring dem som frukta honom, och han befriar dem.",
+        "reference": "Psaltaren 34:8"
+      },
+      {
+        "verse": "men de som bida efter HERREN hämta ny kraft, de få nya vingfjädrar såsom örnarna. Så hasta de åstad utan att uppgivas, de färdas framåt utan att bliva trötta.",
+        "reference": "Jesaja 40:31"
+      },
+      {
+        "verse": "Förtrösta på HERREN av allt ditt hjärta, och förlita dig icke på ditt förstånd. På alla dina vägar må du akta på honom, så skall han göra dina stigar jämna.",
+        "reference": "Ordspråksboken 3:5-6"
+      },
+      {
+        "verse": "Nej, söken först efter hans rike och hans rättfärdighet, så skall också allt detta andra tillfalla eder.",
+        "reference": "Matteus 6:33"
+      },
+      {
+        "verse": "Detta har jag talat till eder, för att I skolen hava frid i mig. I världen liden i betryck; men varen vid gott mod, jag har övervunnit världen.» [1] ty jag går till Fadern.",
+        "reference": "Johannes 16:33"
+      },
+      {
+        "verse": "Befall din väg åt HERREN och förtrösta på honom; han skall göra det.",
+        "reference": "Psaltaren 37:5"
+      },
+      {
+        "verse": "HERRENS nåd är det att det icke är ute med oss, ty det är icke slut med hans barmhärtighet. Den är var morgon ny, ja, stor är din trofasthet.",
+        "reference": "Klagovisorna 3:22-23"
+      },
+      {
+        "verse": "Jesus Kristus är densamme i går och i dag, så ock i evighet.",
+        "reference": "Hebreerbrevet 13:8"
+      },
+      {
+        "verse": "Idel goda gåvor och idel fullkomliga skänker komma ned ovanifrån, från himlaljusens Fader, hos vilken ingen förändring äger rum och ingen växling av ljus och mörker.",
+        "reference": "Jakobsbrevet 1:17"
+      },
+      {
+        "verse": "Den som sitter under den Högstes beskärm och vilar under den Allsmäktiges skugga, han säger: »I HERREN har jag min tillflykt och min borg, min Gud, på vilken jag förtröstar.»",
+        "reference": "Psaltaren 91:1-2"
+      },
+      {
+        "verse": "Om du ock måste gå genom vatten, så är jag med dig, eller genom strömmar, så skola de icke fördränka dig; måste du än gå genom eld, så skall du ej bliva svedd, och lågorna skola ej förtära dig.",
+        "reference": "Jesaja 43:2"
+      },
+      {
+        "verse": "Varen frimodiga och oförfärade, frukten icke och varen icke förskräckta för dem; ty HERREN, din Gud, går själv med dig; han skall icke lämna dig eller övergiva dig.»",
+        "reference": "5 Mosebok 31:6"
+      },
+      {
+        "verse": "En vallfartssång. Jag lyfter mina ögon upp till bergen: varifrån skall min hjälp komma? Min hjälp kommer från HERREN, som har gjort himmel och jord.",
+        "reference": "Psaltaren 121:1-2"
+      },
+      {
+        "verse": "Vad skola vi nu säga härom? Är Gud för oss, vem kan då vara emot oss?",
+        "reference": "Romarbrevet 8:31"
+      },
+      {
+        "verse": "Räddhåga finnes icke i kärleken, utan fullkomlig kärlek driver ut räddhågan, ty i räddhågan ligger tanke på straff, och den som rädes är icke fullkomnad i kärleken.",
+        "reference": "1 Johannesbrevet 4:18"
+      },
+      {
+        "verse": "Andens frukt åter är kärlek, glädje, frid, tålamod, mildhet, godhet, trofasthet, saktmod, återhållsamhet. Mot sådant är icke lagen.",
+        "reference": "Galaterbrevet 5:22-23"
+      },
+      {
+        "verse": "Ty av nåden ären I frälsta genom tro -- och det icke av eder själva, Guds gåva är det -- icke av gärningar, för att ingen skall berömma sig.",
+        "reference": "Efesierbrevet 2:8-9"
+      },
+      {
+        "verse": "Nej, vad gott är har han kungjort för dig, o människa. Ty vad annat begär HERREN av dig, än att du gör vad rätt är och vinnlägger dig om kärlek och vandrar i ödmjukhet inför din Gud?",
+        "reference": "Mika 6:8"
+      },
+      {
+        "verse": "HERREN, din Gud, bor i dig en hjälte som kan frälsa. Han gläder sig över dig med lust, han tiger stilla i sin kärlek, han fröjdas över dig med jubel.»",
+        "reference": "Sefanja 3:17"
+      },
+      {
+        "verse": "Jag tackar dig för att jag är danad så övermåttan underbart; ja, underbara äro dina verk, min själ vet det väl.",
+        "reference": "Psaltaren 139:14"
+      },
+      {
+        "verse": "Ja, om än bergen vika bort och höjderna vackla, så skall min nåd icke vika ifrån dig och mitt fridsförbund icke vackla, säger HERREN; din förbarmare.",
+        "reference": "Jesaja 54:10"
+      },
+      {
+        "verse": "Åter talade Jesus till dem och sade: »Jag är världens ljus; den som följer mig, han skall förvisso icke vandra i mörkret, utan skall hava livets ljus.»",
+        "reference": "Johannes 8:12"
+      },
+      {
+        "verse": "I ären världens ljus. Icke kan en stad döljas, som ligger uppe på ett berg?",
+        "reference": "Matteus 5:14"
+      },
+      {
+        "verse": "Bevara ock din tjänare för fräcka människor; låt dem icke få makt med mig, så bliver jag ostrafflig och varder fri ifrån svår överträdelse. Låt min muns tal täckas dig och mitt hjärtas tankar, HERRE, min klippa och min förlossare.",
+        "reference": "Psaltaren 19:14"
+      },
+      {
+        "verse": "Och låten Kristi frid regera i edra hjärtan; ty till att äga den ären I ock kallade såsom lemmar i en och samma kropp. Och varen tacksamma.",
+        "reference": "Kolosserbrevet 3:15"
+      },
+      {
+        "verse": "Varen alltid glada. Bedjen oavlåtligen. Tacken Gud i alla livets förhållanden. Ty att I så gören är Guds vilja i Kristus Jesus.",
+        "reference": "1 Tessalonikerbrevet 5:16-18"
+      },
+      {
+        "verse": "Men tron är en fast tillförsikt om det som man hoppas, en övertygelse om ting som man icke ser.",
+        "reference": "Hebreerbrevet 11:1"
+      },
+      {
+        "verse": "Nalkens Gud, så skall han nalkas eder. Renen edra händer, I syndare, och gören edra hjärtan rena, I människor med delad håg.",
+        "reference": "Jakobsbrevet 4:8"
+      },
+      {
+        "verse": "Ödmjuken eder alltså under Guds mäktiga hand, för att han må upphöja eder i sinom tid.",
+        "reference": "1 Petrusbrevet 5:6"
+      },
+      {
+        "verse": "och skall avtorka alla tårar från deras ögon. Och döden skall icke mer vara till, och ingen sorg eller klagan eller plåga skall vara mer; ty det som förr var är nu förgånget.»",
+        "reference": "Uppenbarelseboken 21:4"
+      },
+      {
+        "verse": "Du skall kungöra mig livets väg; inför ditt ansikte är glädje till fyllest, ljuvlighet i din högra hand evinnerligen.",
+        "reference": "Psaltaren 16:11"
+      },
+      {
+        "verse": "Söken HERREN, medan han låter sig finnas; åkallen honom, medan han är nära.",
+        "reference": "Jesaja 55:6"
+      },
+      {
+        "verse": "Och jag skall giva eder gottgörelse för de årsgrödor som åtos upp av gräshopporna, gräsbitarna, gräsätarna och gräsgnagarna, den stora här som jag sände ut mot eder.",
+        "reference": "Joel 2:25"
+      },
+      {
+        "verse": "HERREN är god, ett värn i nödens tid, och han låter sig vårda om dem som förtrösta på honom.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "HERREN, Herren är min starkhet; han gör mina fötter såsom hindens och låter mig gå fram över mina höjder. För sångmästaren, med mitt strängaspel.",
+        "reference": "Habackuk 3:19"
+      },
+      {
+        "verse": "lärande dem att hålla allt vad jag har befallt eder. Och se, jag är med eder alla dagar intill tidens ände.»",
+        "reference": "Matteus 28:20"
+      },
+      {
+        "verse": "Ty för Gud kan intet vara omöjligt.»",
+        "reference": "Lukas 1:37"
+      },
+      {
+        "verse": "Tjuven kommer allenast för att stjäla och slakta och förgöra. Jag har kommit, för att de skola hava liv och hava över nog.",
+        "reference": "Johannes 10:10"
+      },
+      {
+        "verse": "Men när den helige Ande kommer över eder, skolen I undfå kraft och bliva mina vittnen, både i Jerusalem och i hela Judeen och Samarien, och sedan intill jordens ända.»",
+        "reference": "Apostlagärningarna 1:8"
+      },
+      {
+        "verse": "Och skicken eder icke efter denna tidsålders väsende, utan förvandlen eder genom edert sinnes förnyelse, så att I kunnen pröva vad som är Guds vilja, vad som är gott och välbehagligt och fullkomligt.",
+        "reference": "Romarbrevet 12:2"
+      },
+      {
+        "verse": "Så bliva de då beståndande, tron, hoppet, kärleken, dessa tre; men störst bland dem är kärleken.",
+        "reference": "1 Korintierbrevet 13:13"
+      },
+      {
+        "verse": "Alltså, om någon är i Kristus, så är han en ny skapelse. Det gamla är förgånget; se, något nytt har kommit!",
+        "reference": "2 Korintierbrevet 5:17"
+      },
+      {
+        "verse": "Och låtom oss icke förtröttas att göra vad gott är; ty om vi icke uppgivas, så skola vi, när tiden är inne, få inbärga vår skörd.",
+        "reference": "Galaterbrevet 6:9"
+      },
+      {
+        "verse": "Men honom, som förmår göra mer, ja, långt mer än allt vad vi bedja eller tänka, efter den kraft som är verksam i oss,",
+        "reference": "Efesierbrevet 3:20"
+      },
+      {
+        "verse": "Och jag har den tillförsikten, att han som i eder har begynt ett gott verk, han skall ock fullborda det, intill Kristi Jesu dag.",
+        "reference": "Filipperbrevet 1:6"
+      },
+      {
+        "verse": "Vadhelst I gören, gören det av hjärtat, såsom tjänaden I Herren och icke människor.",
+        "reference": "Kolosserbrevet 3:23"
+      },
+      {
+        "verse": "All skrift som är ingiven av Gud är ock nyttig till undervisning, till bestraffning, till upprättelse, till fostran i rättfärdighet,",
+        "reference": "2 Timoteusbrevet 3:16"
+      },
+      {
+        "verse": "Ty Guds nåd har uppenbarats till frälsning för alla människor;",
+        "reference": "Titusbrevet 2:11"
+      },
+      {
+        "verse": "Låtom oss därför med frimodighet gå fram till nådens tron, för att vi må undfå barmhärtighet och finna nåd, till hjälp i rätt tid.",
+        "reference": "Hebreerbrevet 4:16"
+      },
+      {
+        "verse": "Men om någon av eder brister i vishet, så må han utbedja sig sådan från Gud, som giver åt alla villigt och utan hårda ord, och den skall bliva honom given.",
+        "reference": "Jakobsbrevet 1:5"
+      },
+      {
+        "verse": "Om vi bekänna våra synder, så är han trofast och rättfärdig, så att han förlåter oss våra synder och renar oss från all orättfärdighet.",
+        "reference": "1 Johannesbrevet 1:9"
+      },
+      {
+        "verse": "Säll är den man som icke vandrar i de ogudaktigas råd och icke träder in på syndares väg, ej heller sitter där bespottare sitta, utan har sin lust i HERRENS lag och tänker på hans lag både dag och natt.",
+        "reference": "Psaltaren 1:1-2"
+      },
+      {
+        "verse": "Du giver mig glädje i hjärtat, större än andras, när de få säd och vin i myckenhet. I frid vill jag lägga mig ned, och i frid skall jag somna in, ty du, HERRE, låter mig bo avskild och i trygghet.",
+        "reference": "Psaltaren 4:8"
+      },
+      {
+        "verse": "Han sade: Hjärtligen kär har jag dig, HERRE, min starkhet,",
+        "reference": "Psaltaren 18:2"
+      },
+      {
+        "verse": "HERRE, kungör mig dina vägar, lär mig dina stigar. Led mig i din sanning, och lär mig, ty du är min frälsnings Gud; dig förbidar jag alltid.",
+        "reference": "Psaltaren 25:4-5"
+      },
+      {
+        "verse": "Jag vill lära dig och undervisa dig om den väg du skall vandra; jag vill giva dig råd och låta mitt öga vaka över dig.",
+        "reference": "Psaltaren 32:8"
+      },
+      {
+        "verse": "Loven med mig HERREN, låtom oss med varandra upphöja hans namn.",
+        "reference": "Psaltaren 34:4"
+      },
+      {
+        "verse": "För sångmästaren; av David; en psalm. Stadigt förbidade jag HERREN, och han böjde sig till mig och hörde mitt rop.",
+        "reference": "Psaltaren 40:1-2"
+      },
+      {
+        "verse": "Låt mig förnimma fröjd och glädje, låt de ben som du har krossat få fröjda sig.",
+        "reference": "Psaltaren 51:10"
+      },
+      {
+        "verse": "Orden i hans mun äro hala såsom smör, men stridslust fyller hans hjärta; hans ord äro lenare än olja, dock äro de dragna svärd.",
+        "reference": "Psaltaren 55:22"
+      },
+      {
+        "verse": "För sångmästaren, till Jedutun; en psalm av David. Allenast hos Gud söker min själ sin ro; från honom kommer min frälsning.",
+        "reference": "Psaltaren 62:1-2"
+      },
+      {
+        "verse": "Om än min kropp och min själ försmäkta, så är dock Gud mitt hjärtas klippa och min del evinnerligen.",
+        "reference": "Psaltaren 73:26"
+      },
+      {
+        "verse": "Ty en dag i dina gårdar är bättre än eljest tusen. Jag vill hellre vakta dörren i min Guds hus än dväljas i de ogudaktigas hyddor.",
+        "reference": "Psaltaren 84:11"
+      },
+      {
+        "verse": "Lär oss betänka huru få våra dagar äro, för att vi må undfå visa hjärtan.",
+        "reference": "Psaltaren 90:12"
+      },
+      {
+        "verse": "Gån in i hans portar med tacksägelse, i hans gårdar med lov; tacken honom, loven hans namn. Ty HERREN är god, hans nåd varar evinnerligen och hans trofasthet från släkte till släkte.",
+        "reference": "Psaltaren 100:4-5"
+      },
+      {
+        "verse": "Av David. Lova HERREN, min själ, och allt det i mig är hans heliga namn. Lova HERREN, min själ, och förgät icke vad gott han har gjort,",
+        "reference": "Psaltaren 103:1-2"
+      },
+      {
+        "verse": "Detta är den dag som HERREN har gjort; låtom oss på den fröjdas och vara glada.",
+        "reference": "Psaltaren 118:24"
+      },
+      {
+        "verse": "Ditt ord är mina fötters lykta och ett ljus på min stig.",
+        "reference": "Psaltaren 119:105"
+      },
+      {
+        "verse": "En vallfartssång; av Salomo. Om HERREN icke bygger huset, så arbeta de fåfängt, som bygga därpå. Om HERREN icke bevarar staden, så vakar väktaren fåfängt.",
+        "reference": "Psaltaren 127:1"
+      },
+      {
+        "verse": "En vallfartssång; av David. Se huru gott och ljuvligt det är att bröder bo endräktigt tillsammans.",
+        "reference": "Psaltaren 133:1"
+      },
+      {
+        "verse": "HERREN är nära alla dem som åkalla honom, alla dem som åkalla honom uppriktigt.",
+        "reference": "Psaltaren 145:18"
+      },
+      {
+        "verse": "Befall dina verk åt HERREN, så hava dina planer framgång.",
+        "reference": "Ordspråksboken 16:3"
+      },
+      {
+        "verse": "Människans hjärta tänker ut en väg, men HERREN är den som styr hennes steg.",
+        "reference": "Ordspråksboken 16:9"
+      },
+      {
+        "verse": "HERRENS namn är ett starkt torn; den rättfärdige hastar dit och varder beskyddad.",
+        "reference": "Ordspråksboken 18:10"
+      },
+      {
+        "verse": "Ty ett barn varder oss fött, en son bliver oss given, och på hans skuldror skall herradömet vila; och hans namn skall vara: Underbar i råd, Väldig Gud, Evig fader, Fridsfurste.",
+        "reference": "Jesaja 9:6"
+      },
+      {
+        "verse": "Se, Gud är min frälsning, jag är trygg och fruktar icke; ty HERREN, HERREN är min starkhet och min lovsång, och han blev mig till frälsning.»",
+        "reference": "Jesaja 12:2"
+      },
+      {
+        "verse": "Gräset torkar bort, blomstret förvissnar, men vår Guds ord förbliver evinnerligen.»",
+        "reference": "Jesaja 40:8"
+      },
+      {
+        "verse": "Ty jag är HERREN, din Gud, som håller dig vid din högra hand och som säger till dig: Frukta icke, jag hjälper dig.",
+        "reference": "Jesaja 41:13"
+      },
+      {
+        "verse": "Ropa till mig, så vill jag svara dig och förkunna för dig stora och förunderliga ting, som du icke känner.",
+        "reference": "Jeremia 33:3"
+      },
+      {
+        "verse": "Och jag skall giva eder ett nytt hjärta och låta en ny ande komma i edert bröst; jag skall taga bort stenhjärtat ur eder kropp och giva eder ett hjärta av kött.",
+        "reference": "Hesekiel 36:26"
+      },
+      {
+        "verse": "Daniel hov upp sin röst och sade: »Lovat vare Guds namn från evighet till evighet! Ty vishet och makt höra honom till. Han låter tider och stunder omskifta, han avsätter konungar och tillsätter konungar, han giver åt de visa deras vishet och åt de förståndiga deras förstånd.",
+        "reference": "Daniel 2:20-21"
+      },
+      {
+        "verse": "Så låtom oss lära känna HERREN, ja, låtom oss fara efter att lära känna honom. Hans uppgång är så viss som morgonrodnadens, och han skall komma över oss lik ett regn, lik ett vårregn, som vattnar jorden.»",
+        "reference": "Hosea 6:3"
+      },
+      {
+        "verse": "Men må rätten flöda fram såsom vatten, och rättfärdigheten lik en bäck som aldrig sinar.",
+        "reference": "Amos 5:24"
+      },
+      {
+        "verse": "På samma sätt må ock edert ljus lysa inför människorna, så att de se edra goda gärningar och prisa eder Fader, som är i himmelen.",
+        "reference": "Matteus 5:16"
+      },
+      {
+        "verse": "Gören eder alltså icke bekymmer för morgondagen, ty morgondagen skall själv bära sitt bekymmer. Var dag har nog av sin egen plåga.» [1] Se Fader vår i Ordförklaringarna. [2] Se Mamon i Ordförklaringarna.",
+        "reference": "Matteus 6:34"
+      },
+      {
+        "verse": "Jesus såg på dem och sade: »För människor är det omöjligt, men icke för Gud, ty för Gud är allting möjligt.»",
+        "reference": "Markus 10:27"
+      },
+      {
+        "verse": "Såsom I viljen att människorna skola göra mot eder, så skolen I ock göra mot dem.",
+        "reference": "Lukas 6:31"
+      },
+      {
+        "verse": "Men åt alla dem som togo emot honom gav han makt att bliva Guds barn, åt dem som tro på hans namn;",
+        "reference": "Johannes 1:12"
+      },
+      {
+        "verse": "Jesus svarade: »Jag är livets bröd. Den som kommer till mig, han skall aldrig hungra, och den som tror på mig, han skall aldrig törsta.",
+        "reference": "Johannes 6:35"
+      },
+      {
+        "verse": "Jag är vinträdet, I ären grenarna. Om någon förbliver i mig, och jag i honom, så bär han mycken frukt; ty mig förutan kunnen I intet göra.",
+        "reference": "Johannes 15:5"
+      },
+      {
+        "verse": "De svarade: »Tro på Herren Jesus, så bliver du med ditt hus frälst.»",
+        "reference": "Apostlagärningarna 16:31"
+      },
+      {
+        "verse": "men Gud bevisar sin kärlek till oss däri att Kristus dog för oss, medan vi ännu voro syndare.",
+        "reference": "Romarbrevet 5:8"
+      },
+      {
+        "verse": "Ty om du med din mun bekänner Jesus vara Herre och i ditt hjärta tror att Gud har uppväckt honom från de döda, då bliver du frälst.",
+        "reference": "Romarbrevet 10:9"
+      },
+      {
+        "verse": "Inga andra frestelser hava mött eder än sådana som vanligen möta människor. Och Gud är trofast; han skall icke tillstädja att I bliven frestade över eder förmåga, utan när han låter frestelsen komma, skall han ock bereda en utväg därur, så att I kunnen härda ut i den.",
+        "reference": "1 Korintierbrevet 10:13"
+      },
+      {
+        "verse": "Men Herren har sagt till mig; »Min nåd är dig nog, ty kraften fullkomnas i svaghet.» Därför vill jag hellre med glädje berömma mig av min svaghet, på det att Kristi kraft må komma och vila över mig.",
+        "reference": "2 Korintierbrevet 12:9"
+      },
+      {
+        "verse": "Varen i stället goda och barmhärtiga mot varandra, och förlåten varandra, såsom Gud i Kristus har förlåtit eder. [1] Ord markerade med denna fotnot är skrivna i kursiv stil i den tryckta upplagan. --Red för den elektroniska upplagan.",
+        "reference": "Efesierbrevet 4:32"
+      },
+      {
+        "verse": "fria ifrån genstridighet och ifrån begär efter fåfänglig ära. Fasthellre må var och en i ödmjukhet akta den andre förmer än sig själv. Och sen icke var och en på sitt eget bästa, utan var och en också på andras.",
+        "reference": "Filipperbrevet 2:3-4"
+      },
+      {
+        "verse": "Ja, han är till före allt annat, och alltsammans äger bestånd i honom.",
+        "reference": "Kolosserbrevet 1:17"
+      },
+      {
+        "verse": "Ja, gudsfruktan i förening med förnöjsamhet är verkligen en stor vinning.",
+        "reference": "1 Timoteusbrevet 6:6"
+      },
+      {
+        "verse": "Alltså, då vi nu hava omkring oss en så stor hop av vittnen, må ock vi lägga av allt som är oss till hinder, och särskilt synden, som så hårt omsnärjer oss, och med uthållighet löpa framåt i den tävlingskamp som är oss förelagd. Och må vi därvid se på Jesus, trons hövding och fullkomnare, på honom, som i stället för att taga den glädje som låg framför honom, utstod korsets lidande och aktade smäleken för intet, och som nu sitter på högra sidan om Guds tron.",
+        "reference": "Hebreerbrevet 12:1-2"
+      },
+      {
+        "verse": "Mina bröder, hållen det för idel glädje, när I kommen i allahanda frestelser, och veten, att om eder tro håller provet, så verkar detta ståndaktighet.",
+        "reference": "Jakobsbrevet 1:2-3"
+      },
+      {
+        "verse": "I åter ären »ett utvalt släkte, ett konungsligt prästerskap, ett heligt folk, ett egendomsfolk», för att I skolen förkunna hans härliga gärningar, hans som har kallat eder från mörkret till sitt underbara ljus.",
+        "reference": "1 Petrusbrevet 2:9"
+      },
+      {
+        "verse": "Mina älskade, låtom oss älska varandra; ty kärleken är av Gud, och var och en som älskar, han är född av Gud och känner Gud. Den som icke älskar, han har icke lärt känna Gud, ty Gud är kärleken.",
+        "reference": "1 Johannesbrevet 4:7-8"
+      },
+      {
+        "verse": "Se, jag står för dörren och klappar; om någon lyssnar till min röst och upplåter dörren, så skall jag gå in till honom och hålla måltid med honom och han med mig.",
+        "reference": "Uppenbarelseboken 3:20"
+      },
+      {
+        "verse": "I begynnelsen skapade Gud himmel och jord.",
+        "reference": "1 Mosebok 1:1"
+      },
+      {
+        "verse": "I tänkten ont mot mig, men Gud har tänkt det till godo, för att låta det ske, som nu har skett, och så behålla mycket folk vid liv.",
+        "reference": "1 Mosebok 50:20"
+      },
+      {
+        "verse": "HERREN välsigne dig och bevare dig. HERREN låte sitt ansikte lysa över dig och vare dig nådig. HERREN vände sitt ansikte till dig och give dig frid.",
+        "reference": "4 Mosebok 6:24-26"
+      },
+      {
+        "verse": "Och du skall älska HERREN, din Gud, av allt ditt hjärta och av all din själ och av all din kraft.",
+        "reference": "5 Mosebok 6:5"
+      },
+      {
+        "verse": "Men om det misshagar eder att tjäna HERREN, så utväljen åt eder i dag vem I viljen tjäna, antingen de gudar som edra fäder tjänade, när de bodde på andra sidan floden, eller de gudar som dyrkas av amoréerna, i vilkas land I själva bon. Men jag och mitt hus, vi vilja tjäna HERREN.»",
+        "reference": "Josua 24:15"
+      },
+      {
+        "verse": "Men HERREN sade till Samuel »Skåda icke på hans utseende och på hans högväxta gestalt, ty jag har förkastat honom. Ty det är icke såsom en människa ser; en människa ser på det som är för ögonen men HERREN ser till hjärtat.»",
+        "reference": "1 Samuelsboken 16:7"
+      },
+      {
+        "verse": "Guds väg är ostrafflig, HERRENS tal är luttrat. En sköld är han för alla som taga sin tillflykt till honom.",
+        "reference": "2 Samuelsboken 22:31"
+      },
+      {
+        "verse": "»Lovad vare HERREN, som har givit sitt folk Israel ro, alldeles såsom han har sagt! Alls intet har uteblivit av allt det goda som han lovade genom sin tjänare Mose.",
+        "reference": "1 Kungaboken 8:56"
+      },
+      {
+        "verse": "Tacken HERREN, ty han är god, ty hans nåd varar evinnerligen,",
+        "reference": "1 Krönikeboken 16:34"
+      },
+      {
+        "verse": "Och han sade ytterligare till dem: »Gån bort och äten eder bästa mat och dricken edert sötaste vin, och sänden omkring gåvor därav till dem som icke hava något tillrett åt sig, ty denna dag är helgad åt vår Herre. Och varen icke bedrövade, ty fröjd i HERREN är eder starkhet.»",
+        "reference": "Nehemja 8:10"
+      },
+      {
+        "verse": "Dock, jag vet att min förlossare lever, och att han till slut skall stå fram över stoftet.",
+        "reference": "Job 19:25"
+      },
+      {
+        "verse": "Allting har sin tid, och vart företag under himmelen har sin stund.",
+        "reference": "Predikaren 3:1"
+      },
+      {
+        "verse": "Och jag hörde Herren tala, och han sade: »Vem skall jag sända, och vem vill vara vår budbärare?» Och jag sade: »Se, här är jag, sänd mig.»",
+        "reference": "Jesaja 6:8"
+      },
+      {
+        "verse": "Han skall för alltid göra döden om intet; och Herren, HERREN skall avtorka tårarna från alla ansikten, och skall taga bort sitt folks smälek överallt på jorden. Ty så har HERREN talat.",
+        "reference": "Jesaja 25:8"
+      },
+      {
+        "verse": "Men välsignad är den man som förtröstar på HERREN, den som har HERREN till sin förtröstan. Han är lik ett träd som är planterat vid vatten, och som sträcker ut sina rötter till bäcken; ty om än hetta kommer, så förskräckes det icke, utan bevarar sina löv grönskande; och om ett torrt år kommer, så sörjer det icke och upphör ej heller att bara frukt.",
+        "reference": "Jeremia 17:7-8"
+      },
+      {
+        "verse": "Och jag skall giva dem alla ett och samma hjärta, och en ny ande skall jag låta komma i deras bröst; jag skall taga bort stenhjärtat ur deras kropp och giva dem ett hjärta av kött,",
+        "reference": "Hesekiel 11:19"
+      },
+      {
+        "verse": "Men han svarade och sade: »Det är skrivet: 'Människan skall leva icke allenast av bröd, utan av allt det som utgår av Guds mun.'»",
+        "reference": "Matteus 4:4"
+      },
+      {
+        "verse": "Bedjen, och eder skall varda givet; söken, och I skolen finna; klappen, och för eder skall varda upplåtet.",
+        "reference": "Matteus 7:7"
+      },
+      {
+        "verse": "Frukta icke, du lilla hjord; ty det har behagat eder Fader att giva eder riket.",
+        "reference": "Lukas 12:32"
+      },
+      {
+        "verse": "Jesus svarade till henne: »Jag är uppståndelsen och livet. Den som tror på mig, han skall leva, om han än dör;",
+        "reference": "Johannes 11:25"
+      },
+      {
+        "verse": "Jesus svarade honom: »Jag är vägen och sanningen och livet; ingen kommer till Fadern utom genom mig.",
+        "reference": "Johannes 14:6"
+      },
+      {
+        "verse": "Alla hava ju syndat och äro i saknad av härligheten från Gud; och de bliva rättfärdiggjorda utan förskyllan, av hans nåd, genom förlossningen i Kristus Jesus,",
+        "reference": "Romarbrevet 3:23-24"
+      },
+      {
+        "verse": "Ty den lön som synden giver är döden, men den gåva som Gud av nåd giver är evigt liv, i Kristus Jesus, vår Herre.",
+        "reference": "Romarbrevet 6:23"
+      },
+      {
+        "verse": "Men Gud vare tack, som giver oss segern genom vår Herre Jesus Kristus!",
+        "reference": "1 Korintierbrevet 15:57"
+      },
+      {
+        "verse": "Därför fälla vi icke modet; om ock vår utvärtes människa förgås, så förnyas likväl vår invärtes människa dag efter dag. Ty vår bedrövelse, som varar ett ögonblick och väger föga, bereder åt oss, i översvinnligen rikt mått, en härlighet som väger översvinnligen tungt och varar i evighet -- åt oss som icke hava till ögonmärke de ting som synas, utan dem som icke synas; ty de ting som synas, de vara allenast en tid, med de som icke synas, de vara i evighet.",
+        "reference": "2 Korintierbrevet 4:16-18"
+      },
+      {
+        "verse": "och nu lever icke mer jag, utan Kristus lever i mig; och det liv som jag nu lever i köttet, det lever jag i tron på Guds Son, som har älskat mig och utgivit sig själv för mig.",
+        "reference": "Galaterbrevet 2:20"
+      },
+      {
+        "verse": "För övrigt, bliven allt starkare i Herren och i hans väldiga kraft.",
+        "reference": "Efesierbrevet 6:10"
+      },
+      {
+        "verse": "Så skall ock min Gud, efter sin rikedom, i fullt mått och på ett härligt sätt i Kristus Jesus giva eder allt vad I behöven.",
+        "reference": "Filipperbrevet 4:19"
+      },
+      {
+        "verse": "Såsom I nu haven mottagit Kristus Jesus, Herren, så vandren i honom och varen rotade i honom och låten eder uppbyggas i honom och befästas i tron, i enlighet med den undervisning I haven fått, och överflöden i tacksägelse.",
+        "reference": "Kolosserbrevet 2:6-7"
+      },
+      {
+        "verse": "Trofast är han som kallar eder; han skall ock utföra sitt verk.",
+        "reference": "1 Tessalonikerbrevet 5:24"
+      },
+      {
+        "verse": "Så bliv nu du, min son, allt starkare i den nåd som är i Kristus Jesus.",
+        "reference": "2 Timoteusbrevet 2:1"
+      },
+      {
+        "verse": "Låtom oss oryggligt hålla fast vid hoppets bekännelse, ty den som har givit oss löftet, han är trofast.",
+        "reference": "Hebreerbrevet 10:23"
+      },
+      {
+        "verse": "Bekännen alltså edra synder för varandra, och bedjen för varandra, på det att I mån bliva botade. Mycket förmår en rättfärdig mans bön, när den bedes med kraft.",
+        "reference": "Jakobsbrevet 5:16"
+      },
+      {
+        "verse": "Lovad vare vår Herres, Jesu Kristi, Gud och Fader, som efter sin stora barmhärtighet har genom Jesu Kristi uppståndelse från de döda fött oss på nytt till ett levande hopp,",
+        "reference": "1 Petrusbrevet 1:3"
+      },
+      {
+        "verse": "Allt det som leder till liv och gudsfruktan har hans gudomliga makt skänkt oss, genom kunskapen om honom som har kallat oss medelst sin härlighet och underkraft.",
+        "reference": "2 Petrusbrevet 1:3"
+      },
+      {
+        "verse": "Och detta är den fasta tillförsikt vi hava till honom, att om vi bedja om något efter hans vilja, så hör han oss.",
+        "reference": "1 Johannesbrevet 5:14"
+      },
+      {
+        "verse": "Men honom som förmår bevara eder ifrån fall och ställa eder inför sin härlighet ostraffliga, i fröjd, honom som allena är Gud, och som är vår Frälsare genom Jesus Kristus, vår Herre, honom tillhör ära, majestät, välde och makt, såsom före all tid, så ock nu och i alla evigheter. Amen. [1] Se Själisk i Ordförkl",
+        "reference": "Judasbrevet 1:24-25"
+      },
+      {
+        "verse": "Herren Jesu nåd vare med alla. [1] Se A och O i Ordförkl.",
+        "reference": "Uppenbarelseboken 22:21"
+      },
+      {
+        "verse": "Om jag ock vandrar i dödsskuggans dal, fruktar jag intet ont, ty du är med mig; din käpp och stav, de trösta mig.",
+        "reference": "Psaltaren 23:4"
+      },
+      {
+        "verse": "Förbida HERREN, var frimodig och oförfärad i ditt hjärta; ja, förbida HERREN.",
+        "reference": "Psaltaren 27:14"
+      },
+      {
+        "verse": "Han stillar strider intill jordens ända, bågen bryter han sönder och bräcker spjutet, i eld bränner han upp stridsvagnarna.",
+        "reference": "Psaltaren 46:10"
+      },
+      {
+        "verse": "Ty så säger Herren, HERREN, Israels Helige: »Om i vänden om och ären stilla, skolen I bliva frälsta, genom stillhet och förtröstan varden I starka.» Men i viljen icke.",
+        "reference": "Jesaja 30:15"
+      },
+      {
+        "verse": "Och rättfärdighetens frukt skall vara frid och rättfärdighetens vinning vara ro med trygghet till evig tid.",
+        "reference": "Jesaja 32:17"
+      },
+      {
+        "verse": "Saliga äro de fridsamma, ty de skola kallas Guds barn.",
+        "reference": "Matteus 5:9"
+      },
+      {
+        "verse": "Ett nytt bud giver jag eder, att I skolen älska varandra; ja, såsom jag har älskat eder, så skolen ock I älska varandra.",
+        "reference": "Johannes 13:34"
+      },
+      {
+        "verse": "Varen glada i hoppet, tåliga i bedrövelsen, uthålliga i bönen.",
+        "reference": "Romarbrevet 12:12"
+      },
+      {
+        "verse": "Låten allt hos eder ske i kärlek.",
+        "reference": "1 Korintierbrevet 16:14"
+      },
+      {
+        "verse": "Men Gud är mäktig att i överflödande mått låta all nåd komma eder till del, så att I alltid i allo haven allt till fyllest och i överflöd kunnen giva till allt gott verk,",
+        "reference": "2 Korintierbrevet 9:8"
+      },
+      {
+        "verse": "För övrigt, mina bröder, vad sant är, vad värdigt, vad rätt, vad rent är, vad som är älskligt och värt att akta, ja, allt vad dygd heter, och allt som förtjänar att prisas -- tänken på allt sådant.",
+        "reference": "Filipperbrevet 4:8"
+      },
+      {
+        "verse": "Låten Kristi ord rikligen bo ibland eder; undervisen och förmanen varandra i all vishet, med psalmer och lovsånger och andliga visor, och sjungen med tacksägelse till Guds ära i edra hjärtan.",
+        "reference": "Kolosserbrevet 3:16"
+      },
+      {
+        "verse": "Varen i eder handel och vandel fria ifrån penningbegär; låten eder nöja med vad I haven. Ty han har själv sagt: »Jag skall icke lämna dig eller övergiva dig.»",
+        "reference": "Hebreerbrevet 13:5"
+      },
+      {
+        "verse": "Men varen ordets görare, och icke allenast dess hörare, eljest bedragen I eder själva.",
+        "reference": "Jakobsbrevet 1:22"
+      },
+      {
+        "verse": "Och varen framför allt uthålliga i eder kärlek till varandra, ty »kärleken överskyler en myckenhet av synder».",
+        "reference": "1 Petrusbrevet 4:8"
+      },
+      {
+        "verse": "Kära barn, låtom oss älska icke med ord eller med tungan, utan i gärning och i sanning.",
+        "reference": "1 Johannesbrevet 3:18"
+      },
+      {
+        "verse": "Ty Lammet, som står mitt för tronen, skall vara deras herde och leda dem till livets vattenkällor, och 'Gud skall avtorka alla tårar från deras ögon'.»",
+        "reference": "Uppenbarelseboken 7:17"
+      },
+      {
+        "verse": "När de rättfärdiga ropa, då hör HERREN och räddar dem ur all deras nöd.",
+        "reference": "Psaltaren 34:18"
+      },
+      {
+        "verse": "och hav din lust i HERREN: då skall han giva dig vad ditt hjärta begär.",
+        "reference": "Psaltaren 37:4"
+      },
+      {
+        "verse": "Herrens, HERRENS Ande är över mig, ty HERREN har smort mig till att förkunna glädjens budskap för de ödmjuka; han har sänt mig till att läka dem som hava ett förkrossat hjärta, till att predika frihet för de fångna och förlossning för de bundna,",
+        "reference": "Jesaja 61:1"
+      },
+      {
+        "verse": "Fjärran ifrån uppenbarade sig HERREN för mig: »Ja, med evig kärlek har jag älskat dig; därför låter jag min nåd förbliva över dig.",
+        "reference": "Jeremia 31:3"
+      },
+      {
+        "verse": "Men Jesus såg på dem och sade till dem: »För människor är detta omöjligt, men för Gud är allting möjligt.»",
+        "reference": "Matteus 19:26"
+      },
+      {
+        "verse": "Men ängeln sade till dem: »Varen icke förskräckta. Se, jag bådar eder en stor glädje, som skall vederfaras allt folket. Ty i dag har en Frälsare blivit född åt eder i Davids stad, och han är Messias, Herren.",
+        "reference": "Lukas 2:10-11"
+      },
+      {
+        "verse": "Ingen har större kärlek, än att han giver sitt liv för sina vänner.",
+        "reference": "Johannes 15:13"
+      },
+      {
+        "verse": "Och i ingen annan finnes frälsning; ej heller finnes under himmelen något annat namn, bland människor givet, genom vilket vi kunna bliva frälsta.»",
+        "reference": "Apostlagärningarna 4:12"
+      },
+      {
+        "verse": "Ty jag är viss om att varken död eller liv, varken änglar eller andefurstar, varken något som nu är eller något som skall komma, varken någon makt i höjden eller någon makt i djupet, ej heller något annat skapat skall kunna skilja oss från Guds kärlek i Kristus Jesus, vår Herre.",
+        "reference": "Romarbrevet 8:38-39"
+      },
+      {
+        "verse": "och beder att han ville efter sin härlighets rikedom förläna eder, att I genom hans Ande växen till i kraft till eder invärtes människa, och att Kristus genom tron må bo i edra hjärtan, och att I mån vara rotade och grundade i kärleken,",
+        "reference": "Efesierbrevet 3:16-17"
+      },
+      {
+        "verse": "Ja, mina bröder, jag håller icke före att jag ännu har vunnit det, men ett gör jag: jag förgäter det som är bakom mig och sträcker mig mot det som är framför mig och jagar mot målet, för att få den segerlön som hålles framför oss genom Guds kallelse ovanifrån, i Kristus Jesus.",
+        "reference": "Filipperbrevet 3:13-14"
+      },
+      {
+        "verse": "Ja, haven edert sinne vänt till det som är därovan, icke till det som är på jorden.",
+        "reference": "Kolosserbrevet 3:2"
+      },
+      {
+        "verse": "Låt ingen förakta dig för din ungdoms skull; fastmer må du för dem som tro bliva ett föredöme i tal och i vandel, i kärlek, i tro och i renhet.",
+        "reference": "1 Timoteusbrevet 4:12"
+      },
+      {
+        "verse": "men utan tro är det omöjligt att täckas Gud. Ty den som vill komma till Gud måste tro att han är till, och att han lönar dem som söka honom.",
+        "reference": "Hebreerbrevet 11:6"
+      },
+      {
+        "verse": "Men den vishet som kommer ovanifrån är först och främst ren, vidare fridsam, foglig och mild, full av barmhärtighet och andra goda frukter, fri ifrån tvivel, fri ifrån skrymtan.",
+        "reference": "Jakobsbrevet 3:17"
+      },
+      {
+        "verse": "nej, Herren, Kristus, skolen I hålla helig i edra hjärtan.» Och I skolen alltid vara redo att svara var och en som av eder begär skäl för det hopp som är i eder, dock med saktmod och i fruktan",
+        "reference": "1 Petrusbrevet 3:15"
+      },
+      {
+        "verse": "Växen i stället till i nåd och i kunskap om vår Herre och Frälsare, Jesus Kristus. Honom tillhör äran, nu och till evighetens dag. Amen.",
+        "reference": "2 Petrusbrevet 3:18"
+      },
+      {
+        "verse": "Och världen förgår och dess begärelse, men den som gör Guds vilja, han förbliver evinnerligen.",
+        "reference": "1 Johannesbrevet 2:17"
+      },
+      {
+        "verse": "Och han som satt på tronen sade: »Se, jag gör allting nytt.» Ytterligare sade han: »Skriv: ty dessa ord äro visa och sanna.»",
+        "reference": "Uppenbarelseboken 21:5"
+      },
+      {
+        "verse": "För sångmästaren, till Mutlabbén; en psalm av David.",
+        "reference": "Psaltaren 9:1"
+      },
+      {
+        "verse": "Jag har haft HERREN för mina ögon alltid; ja, han är på min högra sida, jag skall icke vackla.",
+        "reference": "Psaltaren 16:8"
+      },
+      {
+        "verse": "Ty du frälsar ett betryckt folk, men stolta ögon ödmjukar du.",
+        "reference": "Psaltaren 18:28"
+      },
+      {
+        "verse": "Nu vet jag att HERREN giver seger åt sin smorde; han svarar honom från sin heliga himmel, genom väldiga gärningar giver hans högra hand seger.",
+        "reference": "Psaltaren 20:7"
+      },
+      {
+        "verse": "HERREN är min starkhet och min sköld; på honom förtröstade mitt hjärta. Och jag vart hulpen, därför fröjdar sig mitt hjärta, och med min sång vill jag tacka honom.",
+        "reference": "Psaltaren 28:7"
+      },
+      {
+        "verse": "HERREN skall giva makt åt sitt folk, HERREN skall välsigna sitt folk med frid.",
+        "reference": "Psaltaren 29:11"
+      },
+      {
+        "verse": "Ty HERRENS ord är rätt, och allt vad han gör är gjort i trofasthet.",
+        "reference": "Psaltaren 33:4"
+      },
+      {
+        "verse": "Fördärv tänker han ut på sitt läger, han träder på den väg som icke är god; han skyr icke för något ont.",
+        "reference": "Psaltaren 36:5"
+      },
+      {
+        "verse": "Det är såsom krossade man benen i min kropp, när mina ovänner smäda mig, när de beständigt säga till mig: »Var är nu din Gud?» Varför är du så bedrövad, min själ, och varför så orolig i mig? Hoppas på Gud; ty jag skall åter få tacka honom, min frälsning och min Gud.",
+        "reference": "Psaltaren 42:11"
+      },
+      {
+        "verse": "En psalm av David, när han var i Juda öken.",
+        "reference": "Psaltaren 63:1"
+      },
+      {
+        "verse": "Men nu säger HERREN så, han som har skapat dig, Jakob, han som har danat dig, Israel: Frukta icke, ty jag har förlossat dig, jag har kallat dig vid ditt namn, du är min.",
+        "reference": "Jesaja 43:1"
+      },
+      {
+        "verse": "Se, på mina händer har jag upptecknat dig; dina murar stå alltid inför mina ögon.",
+        "reference": "Jesaja 49:16"
+      },
+      {
+        "verse": "Se, mina tankar äro icke edra tankar, och edra vägar äro icke mina vägar, säger HERREN. Nej, så mycket som himmelen är högre än jorden, så mycket äro ock mina vägar högre än edra vägar och mina tankar högre än edra tankar.",
+        "reference": "Jesaja 55:8-9"
+      },
+      {
+        "verse": "»Ack Herre, HERRE, du är ju den som har gjort himmel och jord genom din stora kraft och din uträckta arm. Intet är så underbart att du icke skulle förmå det,",
+        "reference": "Jeremia 32:17"
+      },
+      {
+        "verse": "Då svarade han honom: »'Du skall älska HERREN, din Gud, av allt ditt hjärta och av all din själ och av allt ditt förstånd.'",
+        "reference": "Matteus 22:37"
+      },
+      {
+        "verse": "Och du skall älska Herren, din Gud, av allt ditt hjärta och av all din själ och av allt ditt förstånd och av all din kraft.' Därnäst kommer detta: 'Du skall älska din nästa såsom dig själv.' Intet annat bud är större än dessa.»",
+        "reference": "Markus 12:30-31"
+      },
+      {
+        "verse": "Likaså säger jag till eder: Bedjen, och eder skall varda givet; söken, och I skolen finna; klappen, och för eder skall varda upplåtet.",
+        "reference": "Lukas 11:9"
+      },
+      {
+        "verse": "men den som dricker av det vatten som jag giver honom, han skall aldrig någonsin törsta, utan det vatten jag giver honom skall bliva i honom en källa vars vatten springer upp med evigt liv.»",
+        "reference": "Johannes 4:14"
+      },
+      {
+        "verse": "Och det skall ske att var och en som åkallar Herrens namn, han skall varda frälst.'",
+        "reference": "Apostlagärningarna 2:21"
+      },
+      {
+        "verse": "Så finnes nu ingen fördömelse för dem som äro i Kristus Jesus.",
+        "reference": "Romarbrevet 8:1"
+      },
+      {
+        "verse": "Ty talet om korset är visserligen en dårskap för dem som gå förlorade, men för oss som bliva frälsta är det en Guds kraft.",
+        "reference": "1 Korintierbrevet 1:18"
+      },
+      {
+        "verse": "Lovad vare vår Herres, Jesu Kristi, Gud och Fader, barmhärtighetens Fader och all trösts Gud, han som tröstar oss i all vår nöd, så att vi genom den tröst vi själva undfå av Gud kunna trösta dem som äro stadda i allahanda nöd.",
+        "reference": "2 Korintierbrevet 1:3-4"
+      },
+      {
+        "verse": "Bären varandras bördor; så uppfyllen I Kristi lag.",
+        "reference": "Galaterbrevet 6:2"
+      },
+      {
+        "verse": "Bliven alltså Guds efterföljare, såsom hans älskade barn, och vandren i kärlek, såsom Kristus älskade eder och utgav sig själv för oss till en gåva och ett offer, »Gud till en välbehaglig lukt».",
+        "reference": "Efesierbrevet 5:1-2"
+      },
+      {
+        "verse": "Gören allt utan att knorra och tveka, så att I bliven otadliga och rena, Guds ostraffliga barn mitt ibland »ett vrångt och avogt släkte», inom vilket I lysen såsom himlaljus i världen,",
+        "reference": "Filipperbrevet 2:14-15"
+      },
+      {
+        "verse": "Ty Herren skall själv stiga ned från himmelen, och ett maktbud skall ljuda, en överängels röst och en Guds basun. Och först skola de i Kristus döda uppstå; sedan skola vi som då ännu leva och hava lämnats kvar bliva jämte dem bortryckta på skyar upp i luften, Herren till mötes; och så skola vi alltid få vara hos Herren.",
+        "reference": "1 Tessalonikerbrevet 4:16-17"
+      },
+      {
+        "verse": "Jag har kämpat den goda kampen, jag har fullbordat mitt lopp, jag har bevarat tron. Nu ligger rättfärdighetens segerkrans tillreds åt mig, och Herren, den rättfärdige domaren, skall giva den åt mig på »den dagen»[1], och icke åt mig allenast, utan åt alla som hava älskat hans tillkommelse.",
+        "reference": "2 Timoteusbrevet 4:7-8"
+      },
+      {
+        "verse": "Alltså kunna vi dristigt säga: »Herren är min hjälpare, jag skall icke frukta; vad kunna människor göra mig?»",
+        "reference": "Hebreerbrevet 13:6"
+      },
+      {
+        "verse": "Ödmjuken eder inför Herren, så skall han upphöja eder.",
+        "reference": "Jakobsbrevet 4:10"
+      },
+      {
+        "verse": "Varen nyktra och vaken. Eder vedersakare, djävulen, går omkring såsom ett rytande lejon och söker vem han må uppsluka. Stån honom emot, fasta i tron, och veten att samma lidanden vederfaras edra bröder här i världen.",
+        "reference": "1 Petrusbrevet 5:8-9"
+      },
+      {
+        "verse": "Och vi hava lärt känna den kärlek som Gud har i oss, och vi hava kommit till tro på den. Gud är kärleken, och den som förbliver i kärleken, han förbliver i Gud, och Gud förbliver i honom.",
+        "reference": "1 Johannesbrevet 4:16"
+      },
+      {
+        "verse": "Jag är A och O[1], säger Herren Gud, han som är, och som var, och som skall komma, den Allsmäktige.",
+        "reference": "Uppenbarelseboken 1:8"
+      },
+      {
+        "verse": "Ty du, o Herre, är god och förlåtande och stor i nåd mot alla som åkalla dig.",
+        "reference": "Psaltaren 86:5"
+      },
+      {
+        "verse": "När jag hade mycket bekymmer i mitt hjärta, då gladde din tröst min själ.",
+        "reference": "Psaltaren 94:19"
+      },
+      {
+        "verse": "För ont budskap fruktar han icke; hans hjärta är frimodigt, det förtröstar på HERREN.",
+        "reference": "Psaltaren 112:7"
+      },
+      {
+        "verse": "När du lägger dig, skall intet förskräcka dig, och sedan du har lagt dig, skall du sova sött.",
+        "reference": "Ordspråksboken 3:24"
+      },
+      {
+        "verse": "Förtrösten då på HERREN till evig tid; ty HERREN, HERREN är en evig klippa.",
+        "reference": "Jesaja 26:4"
+      },
+      {
+        "verse": "Han giver den trötte kraft och förökar den maktlöses styrka.",
+        "reference": "Jesaja 40:29"
+      },
+      {
+        "verse": "Men jag säger eder: Älsken edra ovänner, och bedjen för dem som förfölja eder,",
+        "reference": "Matteus 5:44"
+      },
+      {
+        "verse": "Nej, älsken edra ovänner, och gören gott och given lån utan att hoppas på någon gengäld. Då skall eder lön bliva stor, och då skolen I vara den Högstes barn; ty han är mild mot de otacksamma och onda.",
+        "reference": "Lukas 6:35"
+      },
+      {
+        "verse": "Sannerligen, sannerligen säger jag eder: Den som tror, han har evigt liv.",
+        "reference": "Johannes 6:47"
+      },
+      {
+        "verse": "I allt har jag genom mitt föredöme visat eder att man så, under eget arbete, bör taga sig an de svaga och komma ihåg Herren Jesu ord, huru han själv sade: 'Saligare är att giva än att taga.'»",
+        "reference": "Apostlagärningarna 20:35"
+      },
+      {
+        "verse": "Leva vi, så leva vi för Herren; dö vi, så dö vi för Herren. Evad vi leva eller dö, höra vi alltså Herren till.",
+        "reference": "Romarbrevet 14:8"
+      },
+      {
+        "verse": "Kärleken är tålig och mild. Kärleken avundas icke, kärleken förhäver sig icke, den uppblåses icke. Den skickar sig icke ohöviskt, den söker icke sitt, den förtörnas icke, den hyser icke agg för en oförrätts skull. Den gläder sig icke över orättfärdigheten, men har sin glädje i sanningen. Den fördrager allting, den tror allting, den hoppas allting, den uthärdar allting.",
+        "reference": "1 Korintierbrevet 13:4-7"
+      },
+      {
+        "verse": "Och Herren är Anden, och där Herrens Ande är, där är frihet.",
+        "reference": "2 Korintierbrevet 3:17"
+      },
+      {
+        "verse": "För att vi skola vara fria, har Kristus frigjort oss. Stån därför fasta, och låten icke något nytt träldomsok läggas på eder.",
+        "reference": "Galaterbrevet 5:1"
+      },
+      {
+        "verse": "med all ödmjukhet och allt saktmod, med tålamod, så att I haven fördrag med varandra i kärlek och vinnläggen eder om att bevara Andens enhet genom fridens band:",
+        "reference": "Efesierbrevet 4:2-3"
+      },
+      {
+        "verse": "Varen uthålliga i bönen och vaken i den under tacksägelse. 3; Och bedjen jämväl för oss, att Gud må åt oss öppna en dörr för ordet, så att vi få förkunna Kristi hemlighet, den hemlighet, för vars skull jag också är en fånge;",
+        "reference": "Kolosserbrevet 4:2"
+      },
+      {
+        "verse": "Det är ett fast ord och i allo värt att mottagas, att Kristus Jesus har kommit i världen för att frälsa syndare, bland vilka jag är den främste.",
+        "reference": "1 Timoteusbrevet 1:15"
+      },
+      {
+        "verse": "Därför, då vi nu skola undfå ett rike som icke kan bäva, så låtom oss vara tacksamma. På det sättet tjäna vi Gud, honom till behag, med helig fruktan och räddhåga.",
+        "reference": "Hebreerbrevet 12:28"
+      },
+      {
+        "verse": "Ja, biden ock I tåligt, och styrken edra hjärtan; ty Herrens tillkommelse är nära.",
+        "reference": "Jakobsbrevet 5:8"
+      },
+      {
+        "verse": "Honom älsken I utan att hava sett honom; och fastän I ännu icke sen honom, tron I dock på honom och fröjden eder över honom med outsäglig och härlig glädje,",
+        "reference": "1 Petrusbrevet 1:8"
+      },
+      {
+        "verse": "Och detta är vittnesbördet: att Gud har givit oss evigt liv; och det livet är i hans Son. Den som har Sonen, han har livet; den som icke har Guds Son, han har icke livet.",
+        "reference": "1 Johannesbrevet 5:11-12"
+      },
+      {
+        "verse": "Och Anden och bruden säga: »Kom.» Och den som hör det, han säge »Kom.» Och den som törstar, han komme; ja den som vill, han tage livets vatten för intet.",
+        "reference": "Uppenbarelseboken 22:17"
+      },
+      {
+        "verse": "Jag gömmer ditt tal i mitt hjärta, för att jag icke skall synda mot dig.",
+        "reference": "Psaltaren 119:11"
+      },
+      {
+        "verse": "Det är min tröst i mitt lidande att ditt tal behåller mig vid liv.",
+        "reference": "Psaltaren 119:50"
+      },
+      {
+        "verse": "Framför allt som skall bevaras må du bevara ditt hjärta, ty därifrån utgår livet.",
+        "reference": "Ordspråksboken 4:23"
+      },
+      {
+        "verse": "De förståndiga skola då lysa, såsom fästet lyser, och de som hava fört de många till rättfärdighet såsom stjärnor, alltid och evinnerligen.",
+        "reference": "Daniel 12:3"
+      },
+      {
+        "verse": "Tagen på eder mitt ok och lären av mig, ty jag är saktmodig och ödmjuk i hjärtat; 'så skolen I finna ro för edra själar'. Ty mitt ok är milt, och min börda är lätt.»",
+        "reference": "Matteus 11:29-30"
+      },
+      {
+        "verse": "Han svarade och sade: »'Du skall älska Herren, din Gud, av allt ditt hjärta och av all din själ och av all din kraft och av allt ditt förstånd och din nästa såsom dig själv.'»",
+        "reference": "Lukas 10:27"
+      },
+      {
+        "verse": "Och detta är evigt liv, att de känna dig, den enda sanne Guden, och den du har sänt, Jesus Kristus.",
+        "reference": "Johannes 17:3"
+      },
+      {
+        "verse": "Då vi nu hava blivit rättfärdiggjorda av tro, hava vi frid med Gud genom vår Herre Jesus Kristus[1]",
+        "reference": "Romarbrevet 5:1"
+      },
+      {
+        "verse": "Alltså, mina älskade bröder, varen fasta, orubbliga, alltid överflödande i Herrens verk, eftersom I veten att edert arbete icke är fåfängt i Herren. [1] Se Själisk i Ordförkl.",
+        "reference": "1 Korintierbrevet 15:58"
+      },
+      {
+        "verse": "Den som icke visste av någon synd, honom har han för oss gjort till synd, på det att vi i honom må bliva rättfärdighet från Gud.",
+        "reference": "2 Korintierbrevet 5:21"
+      },
+      {
+        "verse": "Välsignad vare vår Herres, Jesu Kristi, Gud och Fader, som i Kristus har välsignat oss med all den himmelska världens andliga välsignelse,",
+        "reference": "Efesierbrevet 1:3"
+      },
+      {
+        "verse": "Ty att leva, det är för mig Kristus, och att dö, det är för mig en vinning.",
+        "reference": "Filipperbrevet 1:21"
+      },
+      {
+        "verse": "Ty han har frälst oss från mörkrets välde och försatt oss i sin älskade Sons rike. I honom hava vi förlossningen, förlåtelsen för våra synder,",
+        "reference": "Kolosserbrevet 1:13-14"
+      },
+      {
+        "verse": "Men fridens Gud själv helge eder till hela eder varelse, så att hela eder ande och eder själ och eder kropp finnas bevarade ostraffliga vid vår Herres, Jesu Kristi, tillkommelse.",
+        "reference": "1 Tessalonikerbrevet 5:23"
+      },
+      {
+        "verse": "Fördenskull lider jag också detta, men jag blyges dock icke därför. Ty jag vet på vem jag tror, och jag är viss om att han är mäktig att för »den dagen»[1] bevara vad som har blivit mig betrott.",
+        "reference": "2 Timoteusbrevet 1:12"
+      },
+      {
+        "verse": "I det hoppet hava vi ett säkert och fast själens ankare, som når innanför förlåten,",
+        "reference": "Hebreerbrevet 6:19"
+      },
+      {
+        "verse": "Salig är den man som är ståndaktig i frestelsen; ty när han har bestått sitt prov, skall han få livets krona, vilken Gud har lovat åt dem som älska honom.",
+        "reference": "Jakobsbrevet 1:12"
+      },
+      {
+        "verse": "Och »våra synder bar han» i sin kropp upp på korsets trä, för att vi skulle dö bort ifrån synderna och leva för rättfärdigheten; och »genom hans sår haven I blivit helade».",
+        "reference": "1 Petrusbrevet 2:24"
+      },
+      {
+        "verse": "Se vilken kärlek Fadern har bevisat oss därmed att vi få kallas Guds barn, vilket vi ock äro. Därför känner världen oss icke, eftersom den icke har lärt känna honom.",
+        "reference": "1 Johannesbrevet 3:1"
+      },
+      {
+        "verse": "Och jag hörde likasom röster av en stor skara, lika bruset av stora vatten och dånet av starka tordön; de sade: »Halleluja! Herren, vår Gud, den Allsmäktige, har nu trätt fram såsom konung.",
+        "reference": "Uppenbarelseboken 19:6"
+      },
+      {
+        "verse": "HERREN skall fullborda sitt verk för mig. HERRE, din nåd varar evinnerligen; övergiv icke dina händers verk.",
+        "reference": "Psaltaren 138:8"
+      },
+      {
+        "verse": "Ja, HERRENS förlossade skola vända tillbaka och komma till Sion med jubel; evig glädje skall kröna deras huvuden, fröjd och glädje skola de undfå, men sorg och suckan skola fly bort.",
+        "reference": "Jesaja 35:10"
+      },
+      {
+        "verse": "I skolen söka mig, och I skolen ock finna mig, om I frågen efter mig av allt edert hjärta.",
+        "reference": "Jeremia 29:13"
+      },
+      {
+        "verse": "Då trädde Jesus fram och talade till dem och sade: »Mig är given all makt i himmelen och på jorden. Gån fördenskull ut och gören alla folk till lärjungar, döpande dem i Faderns och Sonens och den helige Andes namn,",
+        "reference": "Matteus 28:18-19"
+      },
+      {
+        "verse": "»Edra hjärtan vare icke oroliga. Tron på Gud; tron ock på mig. I min Faders hus äro många boningar; om så icke voro, skulle jag nu säga eder att jag går bort för att bereda eder rum. Och om jag än går bort för att bereda eder rum, så skall jag dock komma igen och taga eder till mig; ty jag vill att där jag är, där skolen I ock vara.",
+        "reference": "Johannes 14:1-3"
+      },
+      {
+        "verse": "Ty jag håller före att denna tidens lidanden intet betyda, i jämförelse med den härlighet som kommer att uppenbaras på oss.",
+        "reference": "Romarbrevet 8:18"
+      },
+      {
+        "verse": "Vi tala -- såsom det heter i skriften -- »vad intet öga har sett och intet öra har hört, och vad ingen människas hjärta har kunnat tänka, vad Gud har berett åt dem som älska honom».",
+        "reference": "1 Korintierbrevet 2:9"
+      },
+      {
+        "verse": "Ty den Gud som sade: »Ljus skall lysa fram ur mörkret», han är den som har låtit ljus gå upp i våra hjärtan, för att kunskapen om Guds härlighet, som strålar fram i Kristi ansikte, skall kunna sprida sitt sken.",
+        "reference": "2 Korintierbrevet 4:6"
+      },
+      {
+        "verse": "Vad jag vill säga är detta: Vandren i ande, så skolen I förvisso icke göra vad köttet har begärelse till.",
+        "reference": "Galaterbrevet 5:16"
+      },
+      {
+        "verse": "Tagen alltså på eder hela Guds vapenrustning, så att I kunnen stå emot på den onda dagen och, sedan I haven fullgjort allt, behålla fältet.",
+        "reference": "Efesierbrevet 6:13"
+      },
+      {
+        "verse": "Glädjen eder i Herren alltid. Åter vill jag säga: Glädjen eder.",
+        "reference": "Filipperbrevet 4:4"
+      },
+      {
+        "verse": "Och låtom oss akta på varandra för att uppliva varandra till kärlek och goda gärningar; låtom oss icke övergiva vår församlingsgemenskap, såsom somliga hava för sed, utan må vi förmana varandra -- detta så mycket mer som I sen huru »dagen» nalkas.",
+        "reference": "Hebreerbrevet 10:24-25"
+      },
+      {
+        "verse": "Ja, såsom kroppen utan ande är död, så är ock tron utan gärningar död.",
+        "reference": "Jakobsbrevet 2:26"
+      },
+      {
+        "verse": "och tjänen varandra, var och en med den nådegåva han har undfått, såsom goda förvaltare av Guds mångfaldiga nåd.",
+        "reference": "1 Petrusbrevet 4:10"
+      },
+      {
+        "verse": "Vi älska, därför att han först har älskat oss.",
+        "reference": "1 Johannesbrevet 4:19"
+      },
+      {
+        "verse": "Och jag hörde en stark röst från tronen säga: »Se, nu står Guds tabernakel bland människorna, och han skall bo ibland dem, och de skola vara hans folk; ja, Gud själv skall vara hos dem",
+        "reference": "Uppenbarelseboken 21:3"
       }
     ]
   },

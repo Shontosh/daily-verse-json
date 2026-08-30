@@ -3,43 +3,1155 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Reina-Valera (dominio público).",
+    "attribution": "Reina-Valera 1909 (dominio público).",
     "daily_verse": {
-      "verse": "Sé fuerte y valiente. No temas ni desmayes, porque Jehová tu Dios estará contigo.",
+      "verse": "Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.",
       "reference": "Josué 1:9"
     },
     "weekly_verse": {
-      "verse": "Jehová peleará por vosotros, y vosotros estaréis tranquilos.",
+      "verse": "Jehová peleará por vosotros, y vosotros estaréis quedos.",
       "reference": "Éxodo 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Sé fuerte y valiente. No temas ni desmayes, porque Jehová tu Dios estará contigo.",
+        "verse": "Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.",
         "reference": "Josué 1:9"
       },
       {
-        "verse": "Jehová peleará por vosotros, y vosotros estaréis tranquilos.",
+        "verse": "Jehová peleará por vosotros, y vosotros estaréis quedos.",
         "reference": "Éxodo 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Salmo de David. JEHOVÁ es mi pastor; nada me faltará.",
+        "reference": "Salmos 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Todo lo puedo en Cristo que me fortalece.",
+        "reference": "Filipenses 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Echando toda vuestra solicitud en él, porque él tiene cuidado de vosotros.",
+        "reference": "1 Pedro 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Tú le guardarás en completa paz, cuyo pensamiento en ti persevera; porque en ti se ha confiado.",
+        "reference": "Isaías 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.",
+        "reference": "Jeremías 29:11"
+      },
+      {
+        "verse": "Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+        "reference": "Juan 3:16"
+      },
+      {
+        "verse": "Y sabemos que á los que á Dios aman, todas las cosas les ayudan á bien, es á saber, á los que conforme al propósito son llamados.",
+        "reference": "Romanos 8:28"
+      },
+      {
+        "verse": "Al Músico principal: de los hijos de Coré: Salmo sobre Alamoth. DIOS es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.",
+        "reference": "Salmos 46:1"
+      },
+      {
+        "verse": "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.",
+        "reference": "Isaías 41:10"
+      },
+      {
+        "verse": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar.",
+        "reference": "Mateo 11:28"
+      },
+      {
+        "verse": "Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias. Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.",
+        "reference": "Filipenses 4:6-7"
+      },
+      {
+        "verse": "Salmo de David. JEHOVÁ es mi luz y mi salvación: ¿de quién temeré? Jehová es la fortaleza de mi vida: ¿de quién he de atemorizarme?",
+        "reference": "Salmos 27:1"
+      },
+      {
+        "verse": "La paz os dejo, mi paz os doy: no como el mundo la da, yo os la doy. No se turbe vuestro corazón, ni tenga miedo.",
+        "reference": "Juan 14:27"
+      },
+      {
+        "verse": "Y el Dios de esperanza os llene de todo gozo y paz creyendo, para que abundéis en esperanza por la virtud del Espíritu Santo.",
+        "reference": "Romanos 15:13"
+      },
+      {
+        "verse": "Porque no nos ha dado Dios el espíritu de temor, sino el de fortaleza, y de amor, y de templanza.",
+        "reference": "2 Timoteo 1:7"
+      },
+      {
+        "verse": "Gustad, y ved que es bueno Jehová: dichoso el hombre que confiará en él.",
+        "reference": "Salmos 34:8"
+      },
+      {
+        "verse": "Mas los que esperan á Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+        "reference": "Isaías 40:31"
+      },
+      {
+        "verse": "Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas.",
+        "reference": "Proverbios 3:5-6"
+      },
+      {
+        "verse": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+        "reference": "Mateo 6:33"
+      },
+      {
+        "verse": "Estas cosas os he hablado, para que en mí tengáis paz. En el mundo tendréis aflicción: mas confiad, yo he vencido al mundo.",
+        "reference": "Juan 16:33"
+      },
+      {
+        "verse": "Encomienda á Jehová tu camino, y espera en él; y él hará.",
+        "reference": "Salmos 37:5"
+      },
+      {
+        "verse": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.",
+        "reference": "Lamentaciones 3:22-23"
+      },
+      {
+        "verse": "Jesucristo es el mismo ayer, y hoy, y por los siglos.",
+        "reference": "Hebreos 13:8"
+      },
+      {
+        "verse": "Toda buena dádiva y todo don perfecto es de lo alto, que desciende del Padre de las luces, en el cual no hay mudanza, ni sombra de variación.",
+        "reference": "Santiago 1:17"
+      },
+      {
+        "verse": "EL que habita al abrigo del Altísimo, morará bajo la sombra del Omnipotente. Diré yo á Jehová: Esperanza mía, y castillo mío; mi Dios, en él confiaré.",
+        "reference": "Salmos 91:1-2"
+      },
+      {
+        "verse": "Cuando pasares por las aguas, yo seré contigo; y por los ríos, no te anegarán. Cuando pasares por el fuego, no te quemarás, ni la llama arderá en ti.",
+        "reference": "Isaías 43:2"
+      },
+      {
+        "verse": "Esforzaos y cobrad ánimo; no temáis, ni tengáis miedo de ellos: que Jehová tu Dios es el que va contigo: no te dejará ni te desamparará.",
+        "reference": "Deuteronomio 31:6"
+      },
+      {
+        "verse": "Cántico gradual. ALZARÉ mis ojos á los montes, de donde vendrá mi socorro. Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+        "reference": "Salmos 121:1-2"
+      },
+      {
+        "verse": "¿Pues qué diremos á esto? Si Dios por nosotros, ¿quién contra nosotros?",
+        "reference": "Romanos 8:31"
+      },
+      {
+        "verse": "En amor no hay temor; mas el perfecto amor echa fuera el temor: porque el temor tiene pena. De donde el que teme, no está perfecto en el amor.",
+        "reference": "1 Juan 4:18"
+      },
+      {
+        "verse": "Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe, Mansedumbre, templanza: contra tales cosas no hay ley.",
+        "reference": "Gálatas 5:22-23"
+      },
+      {
+        "verse": "Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios: No por obras, para que nadie se gloríe.",
+        "reference": "Efesios 2:8-9"
+      },
+      {
+        "verse": "Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.",
+        "reference": "Miqueas 6:8"
+      },
+      {
+        "verse": "Jehová en medio de ti, poderoso, él salvará; gozaráse sobre ti con alegría, callará de amor, se regocijará sobre ti con cantar.",
+        "reference": "Sofonías 3:17"
+      },
+      {
+        "verse": "Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.",
+        "reference": "Salmos 139:14"
+      },
+      {
+        "verse": "Porque los montes se moverán, y los collados temblarán; mas no se apartará de ti mi misericordia, ni el pacto de mi paz vacilará, dijo Jehová, el que tiene misericordia de ti.",
+        "reference": "Isaías 54:10"
+      },
+      {
+        "verse": "Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.",
+        "reference": "Juan 8:12"
+      },
+      {
+        "verse": "Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.",
+        "reference": "Mateo 5:14"
+      },
+      {
+        "verse": "Sean gratos los dichos de mi boca y la meditación de mi corazón delante de ti, oh Jehová, roca mía, y redentor mío.",
+        "reference": "Salmos 19:14"
+      },
+      {
+        "verse": "Y la paz de Dios gobierne en vuestros corazones, á la cual asimismo sois llamados en un cuerpo; y sed agradecidos.",
+        "reference": "Colosenses 3:15"
+      },
+      {
+        "verse": "Estad siempre gozosos. Orad sin cesar. Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.",
+        "reference": "1 Tesalonicenses 5:16-18"
+      },
+      {
+        "verse": "ES pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven.",
+        "reference": "Hebreos 11:1"
+      },
+      {
+        "verse": "Allegaos á Dios, y él se allegará á vosotros. Pecadores, limpiad las manos; y vosotros de doblado ánimo, purificad los corazones.",
+        "reference": "Santiago 4:8"
+      },
+      {
+        "verse": "Humillaos pues bajo la poderosa mano de Dios, para que él os ensalce cuando fuere tiempo;",
+        "reference": "1 Pedro 5:6"
+      },
+      {
+        "verse": "Y limpiará Dios toda lágrima de los ojos de ellos; y la muerte no será más; y no habrá más llanto, ni clamor, ni dolor: porque las primeras cosas son pasadas.",
+        "reference": "Apocalipsis 21:4"
+      },
+      {
+        "verse": "Me mostrarás la senda de la vida: hartura de alegrías hay con tu rostro; deleites en tu diestra para siempre.",
+        "reference": "Salmos 16:11"
+      },
+      {
+        "verse": "Buscad á Jehová mientras puede ser hallado, llamadle en tanto que está cercano.",
+        "reference": "Isaías 55:6"
+      },
+      {
+        "verse": "Y os restituiré los años que comió la oruga, la langosta, el pulgón, y el revoltón; mi grande ejército que envié contra vosotros.",
+        "reference": "Joel 2:25"
+      },
+      {
+        "verse": "Bueno es Jehová para fortaleza en el día de la angustia; y conoce á los que en él confían.",
+        "reference": "Nahúm 1:7"
+      },
+      {
+        "verse": "Jehová el Señor es mi fortaleza, el cual pondrá mis pies como de ciervas, y me hará andar sobre mis alturas. Al jefe de los cantores sobre mis instrumentos de cuerdas.",
+        "reference": "Habacuc 3:19"
+      },
+      {
+        "verse": "Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.",
+        "reference": "Mateo 28:20"
+      },
+      {
+        "verse": "Porque ninguna cosa es imposible para Dios.",
+        "reference": "Lucas 1:37"
+      },
+      {
+        "verse": "El ladrón no viene sino para hurtar, y matar, y destruir: yo he venido para que tengan vida, y para que la tengan en abundancia.",
+        "reference": "Juan 10:10"
+      },
+      {
+        "verse": "Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.",
+        "reference": "Hechos 1:8"
+      },
+      {
+        "verse": "Y no os conforméis á este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta.",
+        "reference": "Romanos 12:2"
+      },
+      {
+        "verse": "Y ahora permanecen la fe, la esperanza, y la caridad, estas tres: empero la mayor de ellas es la caridad.",
+        "reference": "1 Corintios 13:13"
+      },
+      {
+        "verse": "De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.",
+        "reference": "2 Corintios 5:17"
+      },
+      {
+        "verse": "No nos cansemos, pues, de hacer bien; que á su tiempo segaremos, si no hubiéremos desmayado.",
+        "reference": "Gálatas 6:9"
+      },
+      {
+        "verse": "Y á Aquel que es poderoso para hacer todas las cosas mucho más abundantemente de lo que pedimos ó entendemos, por la potencia que obra en nosotros,",
+        "reference": "Efesios 3:20"
+      },
+      {
+        "verse": "Estando confiado de esto, que el que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo;",
+        "reference": "Filipenses 1:6"
+      },
+      {
+        "verse": "Y todo lo que hagáis, hacedlo de ánimo, como al Señor, y no á los hombres;",
+        "reference": "Colosenses 3:23"
+      },
+      {
+        "verse": "Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,",
+        "reference": "2 Timoteo 3:16"
+      },
+      {
+        "verse": "Porque la gracia de Dios que trae salvación á todos los hombres, se manifestó,",
+        "reference": "Tito 2:11"
+      },
+      {
+        "verse": "Lleguémonos pues confiadamente al trono de la gracia, para alcanzar misericordia, y hallar gracia para el oportuno socorro.",
+        "reference": "Hebreos 4:16"
+      },
+      {
+        "verse": "Y si alguno de vosotros tiene falta de sabiduría, demándela á Dios, el cual da á todos abundantemente, y no zahiere; y le será dada.",
+        "reference": "Santiago 1:5"
+      },
+      {
+        "verse": "Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.",
+        "reference": "1 Juan 1:9"
+      },
+      {
+        "verse": "BIENAVENTURADO el varón que no anduvo en consejo de malos, ni estuvo en camino de pecadores, ni en silla de escarnecedores se ha sentado; Antes en la ley de Jehová está su delicia, y en su ley medita de día y de noche.",
+        "reference": "Salmos 1:1-2"
+      },
+      {
+        "verse": "En paz me acostaré, y asimismo dormiré; porque solo tú, Jehová, me harás estar confiado.",
+        "reference": "Salmos 4:8"
+      },
+      {
+        "verse": "Jehová, roca mía y castillo mío, y mi libertador; Dios mío, fuerte mío, en él confiaré; escudo mío, y el cuerno de mi salud, mi refugio.",
+        "reference": "Salmos 18:2"
+      },
+      {
+        "verse": "Muéstrame, oh Jehová, tus caminos; enséñame tus sendas. Encamíname en tu verdad, y enséñame; porque tú eres el Dios de mi salud: en ti he esperado todo el día.",
+        "reference": "Salmos 25:4-5"
+      },
+      {
+        "verse": "Te haré entender, y te enseñaré el camino en que debes andar: sobre ti fijaré mis ojos.",
+        "reference": "Salmos 32:8"
+      },
+      {
+        "verse": "Busqué á Jehová, y él me oyó, y libróme de todos mis temores.",
+        "reference": "Salmos 34:4"
+      },
+      {
+        "verse": "Al Músico principal: Salmo de David. RESIGNADAMENTE esperé á Jehová, é inclinóse á mí, y oyó mi clamor. E hízome sacar de un lago de miseria, del lodo cenagoso; y puso mis pies sobre peña, y enderezó mis pasos.",
+        "reference": "Salmos 40:1-2"
+      },
+      {
+        "verse": "Crea en mí, oh Dios, un corazón limpio; y renueva un espíritu recto dentro de mí.",
+        "reference": "Salmos 51:10"
+      },
+      {
+        "verse": "Echa sobre Jehová tu carga, y él te sustentará; no dejará para siempre caído al justo.",
+        "reference": "Salmos 55:22"
+      },
+      {
+        "verse": "Al Músico principal: á Jeduthún: Salmo de David. EN Dios solamente está acallada mi alma: de él viene mi salud. El solamente es mi fuerte, y mi salud; es mi refugio, no resbalaré mucho.",
+        "reference": "Salmos 62:1-2"
+      },
+      {
+        "verse": "Mi carne y mi corazón desfallecen: mas la roca de mi corazón y mi porción es Dios para siempre.",
+        "reference": "Salmos 73:26"
+      },
+      {
+        "verse": "Porque sol y escudo es Jehová Dios: gracia y gloria dará Jehová: no quitará el bien á los que en integridad andan.",
+        "reference": "Salmos 84:11"
+      },
+      {
+        "verse": "Enséñanos de tal modo á contar nuestros días, que traigamos al corazón sabiduría.",
+        "reference": "Salmos 90:12"
+      },
+      {
+        "verse": "Entrad por sus puertas con reconocimiento, por sus atrios con alabanza: alabadle, bendecid su nombre. Porque Jehová es bueno: para siempre es su misericordia, y su verdad por todas las generaciones.",
+        "reference": "Salmos 100:4-5"
+      },
+      {
+        "verse": "Salmo de David. BENDICE, alma mía, á Jehová; y bendigan todas mis entrañas su santo nombre. Bendice, alma mía á Jehová, y no olvides ninguno de sus beneficios.",
+        "reference": "Salmos 103:1-2"
+      },
+      {
+        "verse": "Este es el día que hizo Jehová: nos gozaremos y alegraremos en él.",
+        "reference": "Salmos 118:24"
+      },
+      {
+        "verse": "NUN. Lámpara es á mis pies tu palabra, y lumbrera á mi camino.",
+        "reference": "Salmos 119:105"
+      },
+      {
+        "verse": "Cántico gradual: para Salomón. SI Jehová no edificare la casa, en vano trabajan los que la edifican: si Jehová no guardare la ciudad, en vano vela la guarda.",
+        "reference": "Salmos 127:1"
+      },
+      {
+        "verse": "Cántico gradual: de David. ¡MIRAD cuán bueno y cuán delicioso es habitar los hermanos igualmente en uno!",
+        "reference": "Salmos 133:1"
+      },
+      {
+        "verse": "Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.",
+        "reference": "Salmos 145:18"
+      },
+      {
+        "verse": "Encomienda á Jehová tus obras, y tus pensamientos serán afirmados.",
+        "reference": "Proverbios 16:3"
+      },
+      {
+        "verse": "El corazón del hombre piensa su camino: mas Jehová endereza sus pasos.",
+        "reference": "Proverbios 16:9"
+      },
+      {
+        "verse": "Torre fuerte es el nombre de Jehová: á él correrá el justo, y será levantado.",
+        "reference": "Proverbios 18:10"
+      },
+      {
+        "verse": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz.",
+        "reference": "Isaías 9:6"
+      },
+      {
+        "verse": "He aquí Dios es salud mía; aseguraréme, y no temeré; porque mi fortaleza y mi canción es JAH Jehová, el cual ha sido salud para mí.",
+        "reference": "Isaías 12:2"
+      },
+      {
+        "verse": "Sécase la hierba, cáese la flor: mas la palabra del Dios nuestro permanece para siempre.",
+        "reference": "Isaías 40:8"
+      },
+      {
+        "verse": "Porque yo Jehová soy tu Dios, que te ase de tu mano derecha, y te dice: No temas, yo te ayudé.",
+        "reference": "Isaías 41:13"
+      },
+      {
+        "verse": "Clama á mí, y te responderé, y te enseñaré cosas grandes y dificultosas que tú no sabes.",
+        "reference": "Jeremías 33:3"
+      },
+      {
+        "verse": "Y os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré corazón de carne.",
+        "reference": "Ezequiel 36:26"
+      },
+      {
+        "verse": "Y Daniel habló, y dijo: Sea bendito el nombre de Dios de siglo hasta siglo: porque suya es la sabiduría y la fortaleza: Y él es el que muda los tiempos y las oportunidades: quita reyes, y pone reyes: da la sabiduría á los sabios, y la ciencia á los entendidos:",
+        "reference": "Daniel 2:20-21"
+      },
+      {
+        "verse": "Y conoceremos, y proseguiremos en conocer á Jehová: como el alba está aparejada su salida, y vendrá á nosotros como la lluvia, como la lluvia tardía y temprana á la tierra.",
+        "reference": "Oseas 6:3"
+      },
+      {
+        "verse": "Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.",
+        "reference": "Amós 5:24"
+      },
+      {
+        "verse": "Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.",
+        "reference": "Mateo 5:16"
+      },
+      {
+        "verse": "Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.",
+        "reference": "Mateo 6:34"
+      },
+      {
+        "verse": "Entonces Jesús mirándolos, dice: Para los hombres es imposible; mas para Dios, no; porque todas las cosas son posibles para Dios.",
+        "reference": "Marcos 10:27"
+      },
+      {
+        "verse": "Y como queréis que os hagan los hombres, así hacedles también vosotros:",
+        "reference": "Lucas 6:31"
+      },
+      {
+        "verse": "Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:",
+        "reference": "Juan 1:12"
+      },
+      {
+        "verse": "Y Jesús les dijo: Yo soy el pan de vida: el que á mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.",
+        "reference": "Juan 6:35"
+      },
+      {
+        "verse": "Yo soy la vid, vosotros los pámpanos: el que está en mí, y yo en él, éste lleva mucho fruto; porque sin mí nada podéis hacer.",
+        "reference": "Juan 15:5"
+      },
+      {
+        "verse": "Y ellos dijeron: Cree en el Señor Jesucristo, y serás salvo tú, y tu casa.",
+        "reference": "Hechos 16:31"
+      },
+      {
+        "verse": "Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.",
+        "reference": "Romanos 5:8"
+      },
+      {
+        "verse": "Que si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
+        "reference": "Romanos 10:9"
+      },
+      {
+        "verse": "No os ha tomado tentación, sino humana: mas fiel es Dios, que no os dejará ser tentados más de lo que podéis llevar; antes dará también juntamente con la tentación la salida, para que podáis aguantar.",
+        "reference": "1 Corintios 10:13"
+      },
+      {
+        "verse": "Y me ha dicho: Bástate mi gracia; porque mi potencia en la flaqueza se perfecciona. Por tanto, de buena gana me gloriaré más bien en mis flaquezas, porque habite en mí la potencia de Cristo.",
+        "reference": "2 Corintios 12:9"
+      },
+      {
+        "verse": "Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.",
+        "reference": "Efesios 4:32"
+      },
+      {
+        "verse": "Nada hagáis por contienda ó por vanagloria; antes bien en humildad, estimándoos inferiores los unos á los otros: No mirando cada uno á lo suyo propio, sino cada cual también á lo de los otros.",
+        "reference": "Filipenses 2:3-4"
+      },
+      {
+        "verse": "Y él es antes de todas las cosas, y por él todas las cosas subsisten:",
+        "reference": "Colosenses 1:17"
+      },
+      {
+        "verse": "Empero grande granjería es la piedad con contentamiento.",
+        "reference": "1 Timoteo 6:6"
+      },
+      {
+        "verse": "POR tanto nosotros también, teniendo en derredor nuestro una tan grande nube de testigos, dejando todo el peso del pecado que nos rodea, corramos con paciencia la carrera que nos es propuesta, Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios.",
+        "reference": "Hebreos 12:1-2"
+      },
+      {
+        "verse": "Hermanos míos, tened por sumo gozo cuando cayereis en diversas tentaciones; Sabiendo que la prueba de vuestra fe obra paciencia.",
+        "reference": "Santiago 1:2-3"
+      },
+      {
+        "verse": "Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:",
+        "reference": "1 Pedro 2:9"
+      },
+      {
+        "verse": "Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios. El que no ama, no conoce á Dios; porque Dios es amor.",
+        "reference": "1 Juan 4:7-8"
+      },
+      {
+        "verse": "He aquí, yo estoy á la puerta y llamo: si alguno oyere mi voz y abriere la puerta, entraré á él, y cenaré con él, y él conmigo.",
+        "reference": "Apocalipsis 3:20"
+      },
+      {
+        "verse": "EN el principio crió Dios los cielos y la tierra.",
+        "reference": "Génesis 1:1"
+      },
+      {
+        "verse": "Vosotros pensasteis mal sobre mí, mas Dios lo encaminó á bien, para hacer lo que vemos hoy, para mantener en vida á mucho pueblo.",
+        "reference": "Génesis 50:20"
+      },
+      {
+        "verse": "Jehová te bendiga, y te guarde: Haga resplandecer Jehová su rostro sobre ti, y haya de ti misericordia: Jehová alce á ti su rostro, y ponga en ti paz.",
+        "reference": "Números 6:24-26"
+      },
+      {
+        "verse": "Y amarás á Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todo tu poder.",
+        "reference": "Deuteronomio 6:5"
+      },
+      {
+        "verse": "Y si mal os parece servir á Jehová, escogeos hoy á quién sirváis; si á los dioses á quienes sirvieron vuestros padres, cuando estuvieron de esotra parte del río, ó á los dioses de los Amorrheos en cuya tierra habitáis: que yo y mi casa serviremos á Jehová.",
+        "reference": "Josué 24:15"
+      },
+      {
+        "verse": "Y Jehová respondió á Samuel: No mires á su parecer, ni á lo grande de su estatura, porque yo lo desecho; porque Jehová mira no lo que el hombre mira; pues que el hombre mira lo que está delante de sus ojos, mas Jehová mira el corazón.",
+        "reference": "1 Samuel 16:7"
+      },
+      {
+        "verse": "Dios, perfecto su camino: la palabra de Jehová purificada, escudo es de todos los que en él esperan.",
+        "reference": "2 Samuel 22:31"
+      },
+      {
+        "verse": "Bendito sea Jehová, que ha dado reposo á su pueblo Israel, conforme á todo lo que él había dicho; ninguna palabra de todas sus promesas que expresó por Moisés su siervo, ha faltado.",
+        "reference": "1 Reyes 8:56"
+      },
+      {
+        "verse": "Celebrad á Jehová, porque es bueno; porque su misericordia es eterna.",
+        "reference": "1 Crónicas 16:34"
+      },
+      {
+        "verse": "Díjoles luego: Id, comed grosuras, y bebed vino dulce, y enviad porciones á los que no tienen prevenido; porque día santo es á nuestro Señor: y no os entristezcáis, porque el gozo de Jehová es vuestra fortaleza.",
+        "reference": "Nehemías 8:10"
+      },
+      {
+        "verse": "Yo sé que mi Redentor vive, y al fin se levantará sobre el polvo:",
+        "reference": "Job 19:25"
+      },
+      {
+        "verse": "PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo:",
+        "reference": "Eclesiastés 3:1"
+      },
+      {
+        "verse": "Después oí la voz del Señor, que decía: ¿A quién enviaré, y quién nos irá? Entonces respondí yo: Heme aquí, envíame á mí.",
+        "reference": "Isaías 6:8"
+      },
+      {
+        "verse": "Destruirá á la muerte para siempre; y enjugará el Señor toda lágrima de todos los rostros: y quitará la afrenta de su pueblo de toda la tierra: porque Jehová lo ha dicho.",
+        "reference": "Isaías 25:8"
+      },
+      {
+        "verse": "Bendito el varón que se fía en Jehová, y cuya confianza es Jehová. Porque él será como el árbol plantado junto á las aguas, que junto á la corriente echará sus raices, y no verá cuando viniere el calor, sino que su hoja estará verde; y en el año de sequía no se fatigará, ni dejará de hacer fruto.",
+        "reference": "Jeremías 17:7-8"
+      },
+      {
+        "verse": "Y darles he un corazón, y espíritu nuevo daré en sus entrañas; y quitaré el corazón de piedra de su carne, y daréles corazón de carne;",
+        "reference": "Ezequiel 11:19"
+      },
+      {
+        "verse": "Mas él respondiendo, dijo: Escrito está: No con solo el pan vivirá el hombre, mas con toda palabra que sale de la boca de Dios.",
+        "reference": "Mateo 4:4"
+      },
+      {
+        "verse": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+        "reference": "Mateo 7:7"
+      },
+      {
+        "verse": "No temáis, manada pequeña; porque al Padre ha placido daros el reino.",
+        "reference": "Lucas 12:32"
+      },
+      {
+        "verse": "Dícele Jesús: Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.",
+        "reference": "Juan 11:25"
+      },
+      {
+        "verse": "Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.",
+        "reference": "Juan 14:6"
+      },
+      {
+        "verse": "Por cuanto todos pecaron, y están destituídos de la gloria de Dios; Siendo justificados gratuitamente por su gracia, por la redención que es en Cristo Jesús;",
+        "reference": "Romanos 3:23-24"
+      },
+      {
+        "verse": "Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
+        "reference": "Romanos 6:23"
+      },
+      {
+        "verse": "Mas á Dios gracias, que nos da la victoria por el Señor nuestro Jesucristo.",
+        "reference": "1 Corintios 15:57"
+      },
+      {
+        "verse": "Por tanto, no desmayamos: antes aunque este nuestro hombre exterior se va desgastando, el interior empero se renueva de día en día. Porque lo que al presente es momentáneo y leve de nuestra tribulación, nos obra un sobremanera alto y eterno peso de gloria; No mirando nosotros á las cosas que se ven, sino á las que no se ven: porque las cosas que se ven son temporales, mas las que no se ven son eternas.",
+        "reference": "2 Corintios 4:16-18"
+      },
+      {
+        "verse": "Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí: y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó, y se entregó á sí mismo por mí.",
+        "reference": "Gálatas 2:20"
+      },
+      {
+        "verse": "Por lo demás, hermanos míos, confortaos en el Señor, y en la potencia de su fortaleza.",
+        "reference": "Efesios 6:10"
+      },
+      {
+        "verse": "Mi Dios, pues, suplirá todo lo que os falta conforme á sus riquezas en gloria en Cristo Jesús.",
+        "reference": "Filipenses 4:19"
+      },
+      {
+        "verse": "Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él: Arraigados y sobreedificados en él, y confirmados en la fe, así como habéis aprendido, creciendo en ella con hacimiento de gracias.",
+        "reference": "Colosenses 2:6-7"
+      },
+      {
+        "verse": "Fiel es el que os ha llamado; el cual también lo hará.",
+        "reference": "1 Tesalonicenses 5:24"
+      },
+      {
+        "verse": "PUES tú, hijo mío, esfuérzate en la gracia que es en Cristo Jesús.",
+        "reference": "2 Timoteo 2:1"
+      },
+      {
+        "verse": "Mantengamos firme la profesión de nuestra fe sin fluctuar; que fiel es el que prometió:",
+        "reference": "Hebreos 10:23"
+      },
+      {
+        "verse": "Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.",
+        "reference": "Santiago 5:16"
+      },
+      {
+        "verse": "Bendito el Dios y Padre de nuestro Señor Jesucristo, que según su grande misericordia nos ha regenerado en esperanza viva, por la resurrección de Jesucristo de los muertos,",
+        "reference": "1 Pedro 1:3"
+      },
+      {
+        "verse": "Como todas las cosas que pertenecen á la vida y á la piedad nos sean dadas de su divina potencia, por el conocimiento de aquel que nos ha llamado por su gloria y virtud:",
+        "reference": "2 Pedro 1:3"
+      },
+      {
+        "verse": "Y esta es la confianza que tenemos en él, que si demandáremos alguna cosa conforme á su voluntad, él nos oye.",
+        "reference": "1 Juan 5:14"
+      },
+      {
+        "verse": "A aquel, pues, que es poderoso para guardaros sin caída, y presentaros delante de su gloria irreprensibles, con grande alegría, Al Dios solo sabio, nuestro Salvador, sea gloria y magnificencia, imperio y potencia, ahora y en todos los siglos. Amén.",
+        "reference": "Judas 1:24-25"
+      },
+      {
+        "verse": "La gracia de nuestro Señor Jesucristo sea con todos vosotros. Amén.",
+        "reference": "Apocalipsis 22:21"
+      },
+      {
+        "verse": "Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán aliento.",
+        "reference": "Salmos 23:4"
+      },
+      {
+        "verse": "Aguarda á Jehová; esfuérzate, y aliéntese tu corazón: sí, espera á Jehová.",
+        "reference": "Salmos 27:14"
+      },
+      {
+        "verse": "Estad quietos, y conoced que yo soy Dios: ensalzado he de ser entre las gentes, ensalzado seré en la tierra.",
+        "reference": "Salmos 46:10"
+      },
+      {
+        "verse": "Porque así dijo el Señor Jehová, el Santo de Israel: En descanso y en reposo seréis salvos; en quietud y en confianza será vuestra fortaleza. Y no quisisteis,",
+        "reference": "Isaías 30:15"
+      },
+      {
+        "verse": "Y el efecto de la justicia será paz; y la labor de justicia, reposo y seguridad para siempre.",
+        "reference": "Isaías 32:17"
+      },
+      {
+        "verse": "Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.",
+        "reference": "Mateo 5:9"
+      },
+      {
+        "verse": "Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.",
+        "reference": "Juan 13:34"
+      },
+      {
+        "verse": "Gozosos en la esperanza; sufridos en la tribulación; constantes en la oración;",
+        "reference": "Romanos 12:12"
+      },
+      {
+        "verse": "Todas vuestras cosas sean hechas con caridad.",
+        "reference": "1 Corintios 16:14"
+      },
+      {
+        "verse": "Y poderoso es Dios para hacer que abunde en vosotros toda gracia; á fin de que, teniendo siempre en todas las cosas todo lo que basta, abundéis para toda buena obra:",
+        "reference": "2 Corintios 9:8"
+      },
+      {
+        "verse": "Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.",
+        "reference": "Filipenses 4:8"
+      },
+      {
+        "verse": "La palabra de Cristo habite en vosotros en abundancia en toda sabiduría, enseñándoos y exhortándoos los unos á los otros con salmos é himnos y canciones espirituales, con gracia cantando en vuestros corazones al Señor.",
+        "reference": "Colosenses 3:16"
+      },
+      {
+        "verse": "Sean las costumbres vuestras sin avaricia; contentos de lo presente; porque él dijo: No te desampararé, ni te dejaré.",
+        "reference": "Hebreos 13:5"
+      },
+      {
+        "verse": "Mas sed hacedores de la palabra, y no tan solamente oidores, engañándoos á vosotros mismos.",
+        "reference": "Santiago 1:22"
+      },
+      {
+        "verse": "Y sobre todo, tened entre vosotros ferviente caridad; porque la caridad cubrirá multitud de pecados.",
+        "reference": "1 Pedro 4:8"
+      },
+      {
+        "verse": "Hijitos míos, no amemos de palabra ni de lengua, sino de obra y en verdad.",
+        "reference": "1 Juan 3:18"
+      },
+      {
+        "verse": "Porque el Cordero que está en medio del trono los pastoreará, y los guiará á fuentes vivas de aguas: y Dios limpiará toda lágrima de los ojos de ellos.",
+        "reference": "Apocalipsis 7:17"
+      },
+      {
+        "verse": "Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu.",
+        "reference": "Salmos 34:18"
+      },
+      {
+        "verse": "Pon asimismo tu delicia en Jehová, y él te dará las peticiones de tu corazón.",
+        "reference": "Salmos 37:4"
+      },
+      {
+        "verse": "EL espíritu del Señor Jehová es sobre mí, porque me ungió Jehová; hame enviado á predicar buenas nuevas á los abatidos, á vendar á los quebrantados de corazón, á publicar libertad á los cautivos, y á los presos abertura de la cárcel;",
+        "reference": "Isaías 61:1"
+      },
+      {
+        "verse": "Jehová se manifestó á mí ya mucho tiempo há, diciendo: Con amor eterno te he amado; por tanto te soporté con misericordia.",
+        "reference": "Jeremías 31:3"
+      },
+      {
+        "verse": "Y mirándolos Jesús, les dijo: Para con los hombres imposible es esto; mas para con Dios todo es posible.",
+        "reference": "Mateo 19:26"
+      },
+      {
+        "verse": "Mas el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo: Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor.",
+        "reference": "Lucas 2:10-11"
+      },
+      {
+        "verse": "Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.",
+        "reference": "Juan 15:13"
+      },
+      {
+        "verse": "Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.",
+        "reference": "Hechos 4:12"
+      },
+      {
+        "verse": "Por lo cual estoy cierto que ni la muerte, ni la vida, ni ángeles, ni principados, ni potestades, ni lo presente, ni lo por venir, Ni lo alto, ni lo bajo, ni ninguna criatura nos podrá apartar del amor de Dios, que es en Cristo Jesús Señor nuestro.",
+        "reference": "Romanos 8:38-39"
+      },
+      {
+        "verse": "Que os dé, conforme á las riquezas de su gloria, el ser corroborados con potencia en el hombre interior por su Espíritu. Que habite Cristo por la fe en vuestros corazones; para que, arraigados y fundados en amor,",
+        "reference": "Efesios 3:16-17"
+      },
+      {
+        "verse": "Hermanos, yo mismo no hago cuenta de haberlo ya alcanzado; pero una cosa hago: olvidando ciertamente lo que queda atrás, y extendiéndome á lo que está delante, Prosigo al blanco, al premio de la soberana vocación de Dios en Cristo Jesús.",
+        "reference": "Filipenses 3:13-14"
+      },
+      {
+        "verse": "Poned la mira en las cosas de arriba, no en las de la tierra.",
+        "reference": "Colosenses 3:2"
+      },
+      {
+        "verse": "Ninguno tenga en poco tu juventud; pero sé ejemplo de los fieles en palabra, en conversación, en caridad, en espíritu, en fe, en limpieza.",
+        "reference": "1 Timoteo 4:12"
+      },
+      {
+        "verse": "Empero sin fe es imposible agradar á Dios; porque es menester que el que á Dios se allega, crea que le hay, y que es galardonador de los que le buscan.",
+        "reference": "Hebreos 11:6"
+      },
+      {
+        "verse": "Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.",
+        "reference": "Santiago 3:17"
+      },
+      {
+        "verse": "Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:",
+        "reference": "1 Pedro 3:15"
+      },
+      {
+        "verse": "Mas creced en la gracia y conocimiento de nuestro Señor y Salvador Jesucristo. A él sea gloria ahora y hasta el día de la eternidad. Amén.",
+        "reference": "2 Pedro 3:18"
+      },
+      {
+        "verse": "Y el mundo se pasa, y su concupiscencia; mas el que hace la voluntad de Dios, permanece para siempre.",
+        "reference": "1 Juan 2:17"
+      },
+      {
+        "verse": "Y el que estaba sentado en el trono dijo: He aquí, yo hago nuevas todas las cosas. Y me dijo: Escribe; porque estas palabras son fieles y verdaderas.",
+        "reference": "Apocalipsis 21:5"
+      },
+      {
+        "verse": "Al Músico principal: sobre Muth-labben: Salmo de David. TE alabaré, oh Jehová, con todo mi corazón; contaré todas tus maravillas.",
+        "reference": "Salmos 9:1"
+      },
+      {
+        "verse": "A Jehová he puesto siempre delante de mí: porque está á mi diestra no seré conmovido.",
+        "reference": "Salmos 16:8"
+      },
+      {
+        "verse": "Tú pues alumbrarás mi lámpara: Jehová mi Dios alumbrará mis tinieblas.",
+        "reference": "Salmos 18:28"
+      },
+      {
+        "verse": "Estos confían en carros, y aquéllos en caballos: mas nosotros del nombre de Jehová nuestro Dios tendremos memoria.",
+        "reference": "Salmos 20:7"
+      },
+      {
+        "verse": "Jehová es mi fortaleza y mi escudo: en él esperó mi corazón, y fuí ayudado; por lo que se gozó mi corazón, y con mi canción le alabaré.",
+        "reference": "Salmos 28:7"
+      },
+      {
+        "verse": "Jehová dará fortaleza á su pueblo: Jehová bendecirá á su pueblo en paz.",
+        "reference": "Salmos 29:11"
+      },
+      {
+        "verse": "Porque recta es la palabra de Jehová, y toda su obra con verdad hecha.",
+        "reference": "Salmos 33:4"
+      },
+      {
+        "verse": "Jehová, hasta los cielos es tu misericordia; tu verdad hasta las nubes.",
+        "reference": "Salmos 36:5"
+      },
+      {
+        "verse": "¿Por qué te abates, oh alma mía, y por qué te conturbas en mí? Espera á Dios; porque aun le tengo de alabar; es él salvamento delante de mí, y el Dios mío.",
+        "reference": "Salmos 42:11"
+      },
+      {
+        "verse": "Salmo de David, estando en el desierto de Judá. DIOS, Dios mío eres tú: levantaréme á ti de mañana: mi alma tiene sed de ti, mi carne te desea, en tierra de sequedad y transida sin aguas;",
+        "reference": "Salmos 63:1"
+      },
+      {
+        "verse": "Y AHORA, así dice Jehová Criador tuyo, oh Jacob, y Formador tuyo, oh Israel: No temas, porque yo te redimí; te puse nombre, mío eres tú.",
+        "reference": "Isaías 43:1"
+      },
+      {
+        "verse": "He aquí que en las palmas te tengo esculpida: delante de mí están siempre tus muros.",
+        "reference": "Isaías 49:16"
+      },
+      {
+        "verse": "Porque mis pensamientos no son vuestros pensamientos, ni vuestros caminos mis caminos, dijo Jehová. Como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos, y mis pensamientos más que vuestros pensamientos.",
+        "reference": "Isaías 55:8-9"
+      },
+      {
+        "verse": "¡Oh Señor Jehová! he aquí que tú hiciste el cielo y la tierra con tu gran poder, y con tu brazo extendido, ni hay nada que sea difícil para ti:",
+        "reference": "Jeremías 32:17"
+      },
+      {
+        "verse": "Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.",
+        "reference": "Mateo 22:37"
+      },
+      {
+        "verse": "Amarás pues al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente, y de todas tus fuerzas; este es el principal mandamiento. Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.",
+        "reference": "Marcos 12:30-31"
+      },
+      {
+        "verse": "Y yo os digo: Pedid, y se os dará; buscad, y hallaréis; llamad, y os será abierto.",
+        "reference": "Lucas 11:9"
+      },
+      {
+        "verse": "Mas el que bebiere del agua que yo le daré, para siempre no tendrá sed: mas el agua que yo le daré, será en él una fuente de agua que salte para vida eterna.",
+        "reference": "Juan 4:14"
+      },
+      {
+        "verse": "Y será que todo aquel que invocare el nombre del Señor, será salvo.",
+        "reference": "Hechos 2:21"
+      },
+      {
+        "verse": "AHORA pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme á la carne, mas conforme al espíritu.",
+        "reference": "Romanos 8:1"
+      },
+      {
+        "verse": "Porque la palabra de la cruz es locura á los que se pierden; mas á los que se salvan, es á saber, á nosotros, es potencia de Dios.",
+        "reference": "1 Corintios 1:18"
+      },
+      {
+        "verse": "Bendito sea el Dios y Padre del Señor Jesucristo, el Padre de misericordias, y el Dios de toda consolación, El cual nos consuela en todas nuestras tribulaciones, para que podamos también nosotros consolar á los que están en cualquiera angustia, con la consolación con que nosotros somos consolados de Dios.",
+        "reference": "2 Corintios 1:3-4"
+      },
+      {
+        "verse": "Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.",
+        "reference": "Gálatas 6:2"
+      },
+      {
+        "verse": "SED, pues, imitadores de Dios como hijos amados: Y andad en amor, como también Cristo nos amó, y se entregó á sí mismo por nosotros, ofrenda y sacrificio á Dios en olor suave.",
+        "reference": "Efesios 5:1-2"
+      },
+      {
+        "verse": "Haced todo sin murmuraciones y contiendas, Para que seáis irreprensibles y sencillos, hijos de Dios sin culpa en medio de la nación maligna y perversa, entre los cuales resplandecéis como luminares en el mundo;",
+        "reference": "Filipenses 2:14-15"
+      },
+      {
+        "verse": "Porque el mismo Señor con aclamación, con voz de arcángel, y con trompeta de Dios, descenderá del cielo; y los muertos en Cristo resucitarán primero: Luego nosotros, los que vivimos, los que quedamos, juntamente con ellos seremos arrebatados en las nubes á recibir al Señor en el aire, y así estaremos siempre con el Señor.",
+        "reference": "1 Tesalonicenses 4:16-17"
+      },
+      {
+        "verse": "He peleado la buena batalla, he acabado la carrera, he guardado la fe. Por lo demás, me está guardada la corona de justicia, la cual me dará el Señor, juez justo, en aquel día; y no sólo á mí, sino también á todos los que aman su venida.",
+        "reference": "2 Timoteo 4:7-8"
+      },
+      {
+        "verse": "De tal manera que digamos confiadamente: El Señor es mi ayudador; no temeré lo que me hará el hombre.",
+        "reference": "Hebreos 13:6"
+      },
+      {
+        "verse": "Humillaos delante del Señor, y él os ensalzará.",
+        "reference": "Santiago 4:10"
+      },
+      {
+        "verse": "Sed templados, y velad; porque vuestro adversario el diablo, cual león rugiente, anda alrededor buscando á quien devore: Al cual resistid firmes en la fe, sabiendo que las mismas aflicciones han de ser cumplidas en la compañía de vuestros hermanos que están en el mundo.",
+        "reference": "1 Pedro 5:8-9"
+      },
+      {
+        "verse": "Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que vive en amor, vive en Dios, y Dios en él.",
+        "reference": "1 Juan 4:16"
+      },
+      {
+        "verse": "Yo soy el Alpha y la Omega, principio y fin, dice el Señor, que es y que era y que ha de venir, el Todopoderoso.",
+        "reference": "Apocalipsis 1:8"
+      },
+      {
+        "verse": "Porque tú, Señor, eres bueno y perdonador, y grande en misericordia para con todos los que te invocan.",
+        "reference": "Salmos 86:5"
+      },
+      {
+        "verse": "En la multitud de mis pensamientos dentro de mí, tus consolaciones alegraban mi alma.",
+        "reference": "Salmos 94:19"
+      },
+      {
+        "verse": "De mala fama no tendrá temor: su corazón está apercibido, confiado en Jehová.",
+        "reference": "Salmos 112:7"
+      },
+      {
+        "verse": "Cuando te acostares, no tendrás temor; antes te acostarás, y tu sueño será suave.",
+        "reference": "Proverbios 3:24"
+      },
+      {
+        "verse": "Confiad en Jehová perpetuamente: porque en el Señor Jehová está la fortaleza de los siglos.",
+        "reference": "Isaías 26:4"
+      },
+      {
+        "verse": "El da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas.",
+        "reference": "Isaías 40:29"
+      },
+      {
+        "verse": "Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;",
+        "reference": "Mateo 5:44"
+      },
+      {
+        "verse": "Amad, pues, á vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo: porque él es benigno para con los ingratos y malos.",
+        "reference": "Lucas 6:35"
+      },
+      {
+        "verse": "De cierto, de cierto os digo: El que cree en mí, tiene vida eterna.",
+        "reference": "Juan 6:47"
+      },
+      {
+        "verse": "En todo os he enseñado que, trabajando así, es necesario sobrellevar á los enfermos, y tener presente las palabras del Señor Jesús, el cual dijo: Más bienaventurada cosa es dar que recibir.",
+        "reference": "Hechos 20:35"
+      },
+      {
+        "verse": "Que si vivimos, para el Señor vivimos; y si morimos, para el Señor morimos. Así que, ó que vivamos, ó que muramos, del Señor somos.",
+        "reference": "Romanos 14:8"
+      },
+      {
+        "verse": "La caridad es sufrida, es benigna; la caridad no tiene envidia, la caridad no hace sinrazón, no se ensancha; No es injuriosa, no busca lo suyo, no se irrita, no piensa el mal; No se huelga de la injusticia, mas se huelga de la verdad; Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.",
+        "reference": "1 Corintios 13:4-7"
+      },
+      {
+        "verse": "Porque el Señor es el Espíritu; y donde hay el Espíritu del Señor, allí hay libertad.",
+        "reference": "2 Corintios 3:17"
+      },
+      {
+        "verse": "ESTAD, pues, firmes en la libertad con que Cristo nos hizo libres, y no volváis otra vez á ser presos en el yugo de servidumbre.",
+        "reference": "Gálatas 5:1"
+      },
+      {
+        "verse": "Con toda humildad y mansedumbre, con paciencia soportando los unos á los otros en amor; Solícitos á guardar la unidad del Espíritu en el vínculo de la paz.",
+        "reference": "Efesios 4:2-3"
+      },
+      {
+        "verse": "Perseverad en oración, velando en ella con hacimiento de gracias:",
+        "reference": "Colosenses 4:2"
+      },
+      {
+        "verse": "Palabra fiel y digna de ser recibida de todos: que Cristo Jesús vino al mundo para salvar á los pecadores, de los cuales yo soy el primero.",
+        "reference": "1 Timoteo 1:15"
+      },
+      {
+        "verse": "Así que, tomando el reino inmóvil, retengamos la gracia por la cual sirvamos á Dios agradándole con temor y reverencia;",
+        "reference": "Hebreos 12:28"
+      },
+      {
+        "verse": "Tened también vosotros paciencia; confirmad vuestros corazones: porque la venida del Señor se acerca.",
+        "reference": "Santiago 5:8"
+      },
+      {
+        "verse": "Al cual, no habiendo visto, le amáis; en el cual creyendo, aunque al presente no lo veáis, os alegráis con gozo inefable y glorificado;",
+        "reference": "1 Pedro 1:8"
+      },
+      {
+        "verse": "Y este es el testimonio: Que Dios nos ha dado vida eterna; y esta vida está en su Hijo. El que tiene al Hijo, tiene la vida: el que no tiene al Hijo de Dios, no tiene la vida.",
+        "reference": "1 Juan 5:11-12"
+      },
+      {
+        "verse": "Y el Espíritu y la Esposa dicen: Ven. Y el que oye, diga: Ven. Y el que tiene sed, venga: y el que quiere, tome del agua de la vida de balde.",
+        "reference": "Apocalipsis 22:17"
+      },
+      {
+        "verse": "En mi corazón he guardado tus dichos, para no pecar contra ti.",
+        "reference": "Salmos 119:11"
+      },
+      {
+        "verse": "Esta es mi consuelo en mi aflicción: porque tu dicho me ha vivificado.",
+        "reference": "Salmos 119:50"
+      },
+      {
+        "verse": "Sobre toda cosa guardada guarda tu corazón; porque de él mana la vida.",
+        "reference": "Proverbios 4:23"
+      },
+      {
+        "verse": "Y los entendidos resplandecerán como el resplandor del firmamento; y los que enseñan á justicia la multitud, como las estrellas á perpetua eternidad.",
+        "reference": "Daniel 12:3"
+      },
+      {
+        "verse": "Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas. Porque mi yugo es fácil, y ligera mi carga.",
+        "reference": "Mateo 11:29-30"
+      },
+      {
+        "verse": "Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.",
+        "reference": "Lucas 10:27"
+      },
+      {
+        "verse": "Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.",
+        "reference": "Juan 17:3"
+      },
+      {
+        "verse": "JUSTIFICADOS pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo:",
+        "reference": "Romanos 5:1"
+      },
+      {
+        "verse": "Así que, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre, sabiendo que vuestro trabajo en el Señor no es vano.",
+        "reference": "1 Corintios 15:58"
+      },
+      {
+        "verse": "Al que no conoció pecado, hizo pecado por nosotros, para que nosotros fuésemos hechos justicia de Dios en él.",
+        "reference": "2 Corintios 5:21"
+      },
+      {
+        "verse": "Bendito el Dios y Padre del Señor nuestro Jesucristo, el cual nos bendijo con toda bendición espiritual en lugares celestiales en Cristo:",
+        "reference": "Efesios 1:3"
+      },
+      {
+        "verse": "Porque para mí el vivir es Cristo, y el morir es ganancia.",
+        "reference": "Filipenses 1:21"
+      },
+      {
+        "verse": "Que nos ha librado de la potestad de las tinieblas, y trasladado al reino de su amado Hijo; En el cual tenemos redención por su sangre, la remisión de pecados:",
+        "reference": "Colosenses 1:13-14"
+      },
+      {
+        "verse": "Y el Dios de paz os santifique en todo; para que vuestro espíritu y alma y cuerpo sea guardado entero sin reprensión para la venida de nuestro Señor Jesucristo.",
+        "reference": "1 Tesalonicenses 5:23"
+      },
+      {
+        "verse": "Por lo cual asimismo padezco esto: mas no me avergüenzo; porque yo sé á quien he creído, y estoy cierto que es poderoso para guardar mi depósito para aquel día.",
+        "reference": "2 Timoteo 1:12"
+      },
+      {
+        "verse": "La cual tenemos como segura y firme ancla del alma, y que entra hasta dentro del velo;",
+        "reference": "Hebreos 6:19"
+      },
+      {
+        "verse": "Bienaventurado el varón que sufre la tentación; porque cuando fuere probado, recibirá la corona de vida, que Dios ha prometido á los que le aman.",
+        "reference": "Santiago 1:12"
+      },
+      {
+        "verse": "El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia: por la herida del cual habéis sido sanados.",
+        "reference": "1 Pedro 2:24"
+      },
+      {
+        "verse": "MIRAD cuál amor nos ha dado el Padre, que seamos llamados hijos de Dios: por esto el mundo no nos conoce, porque no le conoce á él.",
+        "reference": "1 Juan 3:1"
+      },
+      {
+        "verse": "Y oí como la voz de una grande compañía, y como el ruido de muchas aguas, y como la voz de grandes truenos, que decía: Aleluya: porque reinó el Señor nuestro Dios Todopoderoso.",
+        "reference": "Apocalipsis 19:6"
+      },
+      {
+        "verse": "Jehová cumplirá por mí: tu misericordia, oh Jehová, es para siempre; no dejarás la obra de tus manos.",
+        "reference": "Salmos 138:8"
+      },
+      {
+        "verse": "Y los redimidos de Jehová volverán, y vendrán á Sión con alegría; y gozo perpetuo será sobre sus cabezas: y retendrán el gozo y alegría, y huirá la tristeza y el gemido.",
+        "reference": "Isaías 35:10"
+      },
+      {
+        "verse": "Y me buscaréis y hallaréis, porque me buscaréis de todo vuestro corazón.",
+        "reference": "Jeremías 29:13"
+      },
+      {
+        "verse": "Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra. Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:",
+        "reference": "Mateo 28:18-19"
+      },
+      {
+        "verse": "NO se turbe vuestro corazón: creéis en Dios, creed también en mí. En la casa de mi Padre muchas moradas hay: de otra manera os lo hubiera dicho: voy, pues, á preparar lugar para vosotros. Y si me fuere, y os aparejare lugar, vendré otra vez, y os tomaré á mí mismo: para que donde yo estoy, vosotros también estéis.",
+        "reference": "Juan 14:1-3"
+      },
+      {
+        "verse": "Porque tengo por cierto que lo que en este tiempo se padece, no es de comparar con la gloria venidera que en nosotros ha de ser manifestada.",
+        "reference": "Romanos 8:18"
+      },
+      {
+        "verse": "Antes, como está escrito: Cosas que ojo no vió, ni oreja oyó, ni han subido en corazón de hombre, son las que ha Dios preparado para aquellos que le aman.",
+        "reference": "1 Corintios 2:9"
+      },
+      {
+        "verse": "Porque Dios, que mandó que de las tinieblas resplandeciese la luz, es el que resplandeció en nuestros corazones, para iluminación del conocimiento de la gloria de Dios en la faz de Jesucristo.",
+        "reference": "2 Corintios 4:6"
+      },
+      {
+        "verse": "Digo pues: Andad en el Espíritu, y no satisfagáis la concupiscencia de la carne.",
+        "reference": "Gálatas 5:16"
+      },
+      {
+        "verse": "Por tanto, tomad toda la armadura de Dios, para que podáis resistir en el día malo, y estar firmes, habiendo acabado todo.",
+        "reference": "Efesios 6:13"
+      },
+      {
+        "verse": "Gozaos en el Señor siempre: otra vez digo: Que os gocéis.",
+        "reference": "Filipenses 4:4"
+      },
+      {
+        "verse": "Y considerémonos los unos á los otros para provocarnos al amor y á las buenas obras; No dejando nuestra congregación, como algunos tienen por costumbre, mas exhortándonos; y tanto más, cuanto veis que aquel día se acerca.",
+        "reference": "Hebreos 10:24-25"
+      },
+      {
+        "verse": "Porque como el cuerpo sin espíritu está muerto, así también la fe sin obras es muerta.",
+        "reference": "Santiago 2:26"
+      },
+      {
+        "verse": "Cada uno según el don que ha recibido, adminístrelo á los otros, como buenos dispensadores de las diferentes gracias de Dios.",
+        "reference": "1 Pedro 4:10"
+      },
+      {
+        "verse": "Nosotros le amamos á él, porque él nos amó primero.",
+        "reference": "1 Juan 4:19"
+      },
+      {
+        "verse": "Y oí una gran voz del cielo que decía: He aquí el tabernáculo de Dios con los hombres, y morará con ellos; y ellos serán su pueblo, y el mismo Dios será su Dios con ellos.",
+        "reference": "Apocalipsis 21:3"
       }
     ]
   },

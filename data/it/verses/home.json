@@ -3,43 +3,1151 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Diodati (dominio pubblico).",
+    "attribution": "Diodati 1649 (pubblico dominio).",
     "daily_verse": {
-      "verse": "Sii forte e coraggioso. Non temere, perché il Signore tuo Dio è con te.",
+      "verse": "Non te l'ho io comandato? sii pur valente, e fortificati; e non isgomentarti, e non ispaventarti; perciocchè il Signore Iddio tuo [sarà] teco dovunque tu andrai.",
       "reference": "Giosuè 1:9"
     },
     "weekly_verse": {
-      "verse": "Il Signore combatterà per voi, e voi ve ne starete quieti.",
+      "verse": "Il Signore combatterà per voi, e voi ve ne starete queti.",
       "reference": "Esodo 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Sii forte e coraggioso. Non temere, perché il Signore tuo Dio è con te.",
+        "verse": "Non te l'ho io comandato? sii pur valente, e fortificati; e non isgomentarti, e non ispaventarti; perciocchè il Signore Iddio tuo [sarà] teco dovunque tu andrai.",
         "reference": "Giosuè 1:9"
       },
       {
-        "verse": "Il Signore combatterà per voi, e voi ve ne starete quieti.",
+        "verse": "Il Signore combatterà per voi, e voi ve ne starete queti.",
         "reference": "Esodo 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Salmo di Davide IL Signore [è] il mio pastore: nulla mi mancherà.",
+        "reference": "Salmi 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Io posso ogni cosa in Cristo, che mi fortifica.",
+        "reference": "Filippesi 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "gettando sopra lui tutta la vostra sollecitudine; perciocchè egli ha cura di voi.",
+        "reference": "1 Pietro 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "[Questo è] un pensiero fermo; tu [le] manterrai la pace, la pace, perciocchè si confida in te.",
+        "reference": "Isaia 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Perciocchè io so i pensieri che io penso intorno a voi, dice il Signore; [che son] pensieri di pace, e non a male, per darvi uscita e speranza.",
+        "reference": "Geremia 29:11"
+      },
+      {
+        "verse": "Perciocchè Iddio ha tanto amato il mondo, ch'egli ha dato il suo unigenito Figliuolo, acciocchè chiunque crede in lui non perisca, ma abbia vita eterna.",
+        "reference": "Giovanni 3:16"
+      },
+      {
+        "verse": "Or noi sappiamo che tutte le cose cooperano al bene, a coloro che amano Iddio; i quali son chiamati secondo il [suo] proponimento.",
+        "reference": "Romani 8:28"
+      },
+      {
+        "verse": "Cantico, [dato] al Capo de' Musici, de' figliuoli di Core, sopra Alamot IDDIO [è] nostro ricetto, e forza, [Ed] aiuto prontissimo nelle distrette.",
+        "reference": "Salmi 46:1"
+      },
+      {
+        "verse": "non temere, perciocchè io [son] teco; non ismarrirti, perciocchè io [sono] il tuo Dio; io t'ho fortificato, anzi aiutato, anzi sostenuto con la destra della mia giustizia.",
+        "reference": "Isaia 41:10"
+      },
+      {
+        "verse": "Venite a me, voi tutti che siete travagliati ed aggravati, ed io vi darò riposo.",
+        "reference": "Matteo 11:28"
+      },
+      {
+        "verse": "Non siate con ansietà solleciti di cosa alcuna; ma sieno in ogni cosa le vostre richieste notificate a Dio, per l'orazione e per la preghiera, con ringraziamento. E la pace di Dio, la qual sopravanza ogni intelletto, guarderà i vostri cuori, e le vostre menti, in Cristo Gesù.",
+        "reference": "Filippesi 4:6-7"
+      },
+      {
+        "verse": "Salmo di Davide IL Signore [è] la mia luce e la mia salute; Di chi temerò? Il Signore [è] la forza della mia vita; Di chi avrò paura?",
+        "reference": "Salmi 27:1"
+      },
+      {
+        "verse": "Io vi lascio pace, io vi do la mia pace: io non ve [la] do, come il mondo [la] dà; il vostro cuore non sia turbato, e non si spaventi.",
+        "reference": "Giovanni 14:27"
+      },
+      {
+        "verse": "Or l'Iddio della speranza vi riempia d'ogni allegrezza e pace, credendo; acciocchè abbondiate nella speranza, per la forza dello Spirito Santo.",
+        "reference": "Romani 15:13"
+      },
+      {
+        "verse": "Poichè Iddio non ci ha dato spirito di timore; ma di forza, e d'amore, e di correzione.",
+        "reference": "2 Timoteo 1:7"
+      },
+      {
+        "verse": "Gustate, e vedete quanto il Signore [è] buono; Beato l'uomo [che] spera in lui.",
+        "reference": "Salmi 34:8"
+      },
+      {
+        "verse": "Ma quelli che sperano nel Signore acquistano [del continuo] nuove forze; salgono con l'ale, come l'aquile; corrono, e non si affaticano; camminano, e non si stancano.",
+        "reference": "Isaia 40:31"
+      },
+      {
+        "verse": "Confidati nel Signore con tutto il tuo cuore; E non appoggiarti in su la tua prudenza. Riconoscilo in tutte le tue vie, Ed egli addirizzerà i tuoi sentieri.",
+        "reference": "Proverbi 3:5-6"
+      },
+      {
+        "verse": "Anzi, cercate in prima il regno di Dio, e la sua giustizia; e tutte queste cose vi saranno sopraggiunte.",
+        "reference": "Matteo 6:33"
+      },
+      {
+        "verse": "Io vi ho dette queste cose, acciocchè abbiate pace in me; voi avrete tribolazione nel mondo; ma state di buon cuore, io ho vinto il mondo.",
+        "reference": "Giovanni 16:33"
+      },
+      {
+        "verse": "Rimetti la tua via nel Signore; E confidati in lui, ed egli farà [ciò che bisogna];",
+        "reference": "Salmi 37:5"
+      },
+      {
+        "verse": "Se non siamo stati del tutto consumati, [È per] le benignità del Signore; Perciocchè le sue misericordi non son venute meno; Si rinnovano ogni mattina; La tua lealtà [è] grande.",
+        "reference": "Lamentazioni 3:22-23"
+      },
+      {
+        "verse": "Gesù Cristo [è] lo stesso ieri, ed oggi, e in eterno.",
+        "reference": "Ebrei 13:8"
+      },
+      {
+        "verse": "ogni buona donazione, ed ogni dono perfetto, è da alto, discendendo dal padre dei lumi, nel quale non vi è mutamento, nè ombra di cambiamento.",
+        "reference": "Giacomo 1:17"
+      },
+      {
+        "verse": "CHI dimora nel nascondimento dell'Altissimo, Alberga all'ombra dell'Onnipotente. Io dirò al Signore: [Tu sei] il mio ricetto e la mia fortezza; Mio Dio, in cui mi confido.",
+        "reference": "Salmi 91:1-2"
+      },
+      {
+        "verse": "Quando tu passerai per le acque, io [sarò] teco; e [quando passerai] per li fiumi, non ti affogheranno; quando camminerai per lo fuoco non sarai arso, e la fiamma non ti divamperà.",
+        "reference": "Isaia 43:2"
+      },
+      {
+        "verse": "Siate valenti, e fortificatevi; non temete, e non vi spaventate di loro; perciocchè il Signore Iddio vostro [è] quel che cammina teco; egli non ti lascerà, e non ti abbandonerà.",
+        "reference": "Deuteronomio 31:6"
+      },
+      {
+        "verse": "Cantico di Maalot IO alzo gli occhi a' monti, [Per vedere] onde mi verrà aiuto. Il mio aiuto [verrà] dal Signore Che ha fatto il cielo e la terra.",
+        "reference": "Salmi 121:1-2"
+      },
+      {
+        "verse": "CHE diremo noi adunque a queste cose? Se Iddio [è] per noi, chi [sarà] contro a noi?",
+        "reference": "Romani 8:31"
+      },
+      {
+        "verse": "Paura non è nella carità; anzi la compiuta carità caccia fuori la paura; poichè la paura ha pena; e chi teme non è compiuto nella carità.",
+        "reference": "1 Giovanni 4:18"
+      },
+      {
+        "verse": "Ma il frutto dello Spirito è: carità, allegrezza, pace, lentezza all'ira, benignità, bontà, fedeltà, mansuetudine, continenza. Contro a cotali cose non vi è legge.",
+        "reference": "Galati 5:22-23"
+      },
+      {
+        "verse": "Perciocchè voi siete salvati per la grazia, mediante la fede, e ciò non [è] da voi, [è] il dono di Dio. Non per opere, acciocchè niuno si glorii.",
+        "reference": "Efesini 2:8-9"
+      },
+      {
+        "verse": "O uomo, egli ti ha dichiarato ciò ch'è buono; e che richiede il Signore da te, se non che tu faccia ciò che è diritto, e ami benignità, e cammini in umiltà col tuo Dio?",
+        "reference": "Michea 6:8"
+      },
+      {
+        "verse": "Il Signore Iddio tuo, [che è] dentro di te, il Possente, ti salverà; egli gioirà di te di [grande] allegrezza: egli si acqueterà nel suo amore, egli festeggerà di te con grida di allegrezza.",
+        "reference": "Sofonia 3:17"
+      },
+      {
+        "verse": "Io ti celebrerò; perciocchè io sono stato maravigliosamente formato In maniere stupende; Le tue opere [son] maravigliose, E l'anima mia [lo] sa molto bene.",
+        "reference": "Salmi 139:14"
+      },
+      {
+        "verse": "Avvegnachè i monti si dipartissero [dal luogo loro], e i colli si smovessero; pur non si dipartirà la mia benignità da te, e il patto della mia pace non sarà smosso; ha detto il Signore, che ha pietà di te.",
+        "reference": "Isaia 54:10"
+      },
+      {
+        "verse": "E GESÙ di nuovo parlò loro, dicendo: Io son la luce del mondo; chi mi seguita non camminerà nelle tenebre, anzi avrà la luce della vita.",
+        "reference": "Giovanni 8:12"
+      },
+      {
+        "verse": "Voi siete la luce del mondo; la città posta sopra un monte non può esser nascosta.",
+        "reference": "Matteo 5:14"
+      },
+      {
+        "verse": "Sieno grate nel tuo cospetto le parole della mia bocca, E la meditazione del cuor mio, O Signore, mia Rocca, e mio Redentore.",
+        "reference": "Salmi 19:14"
+      },
+      {
+        "verse": "Ed abbia la presidenza ne' cuori vostri la pace di Dio, alla quale ancora siete stati chiamati in un corpo; e siate riconoscenti.",
+        "reference": "Colossesi 3:15"
+      },
+      {
+        "verse": "Siate sempre allegri. Non restate mai d'orare. In ogni cosa rendete grazie, perciocchè tale [è] la volontà di Dio in Cristo Gesù inverso voi.",
+        "reference": "1 Tessalonicesi 5:16-18"
+      },
+      {
+        "verse": "OR la fede è una sussistenza delle cose che si sperano, ed una dimostrazione delle cose che non si veggono.",
+        "reference": "Ebrei 11:1"
+      },
+      {
+        "verse": "Appressatevi a Dio, ed egli si appresserà a voi: nettate le [vostre] mani o peccatori; e purificate i cuori [vostri], o doppi d'animo.",
+        "reference": "Giacomo 4:8"
+      },
+      {
+        "verse": "Umiliatevi adunque sotto alla potente mano di Dio, acciocchè egli v'innalzi, quando sarà il tempo;",
+        "reference": "1 Pietro 5:6"
+      },
+      {
+        "verse": "ed asciugherà ogni lagrima dagli occhi loro, e la morte non sarà più; parimente non vi sarà più cordoglio nè grido, nè travaglio; perciocchè le cose di prima sono passate.",
+        "reference": "Apocalisse 21:4"
+      },
+      {
+        "verse": "Tu mi mostrerai il sentier della vita; Sazietà d'ogni gioia [è] col tuo volto; Ogni diletto [è] nella tua destra in sempiterno.",
+        "reference": "Salmi 16:11"
+      },
+      {
+        "verse": "Cercate il Signore, mentre egli si trova; invocatelo, mentre egli è vicino.",
+        "reference": "Isaia 55:6"
+      },
+      {
+        "verse": "Ed io vi ristorerò delle annate che la locusta, il bruco, il grillo, e la ruca, quel mio grande esercito, che io avea mandato contro a voi, avranno mangiate.",
+        "reference": "Gioele 2:25"
+      },
+      {
+        "verse": "Il Signore [è] buono; [egli è] per fortezza in tempo di distretta; ed egli conosce quelli che sperano in lui.",
+        "reference": "Naum 1:7"
+      },
+      {
+        "verse": "Il Signore Iddio mio è la mia forza, E renderà i miei piedi simili a que' delle cerve, E mi condurrà sopra i miei alti luoghi. [Dato] al Capo de' Musici, sopra Neghinot.",
+        "reference": "Abacuc 3:19"
+      },
+      {
+        "verse": "insegnando loro di osservare tutte le cose che io vi ho comandate. Or ecco, io son con voi in ogni tempo, infino alla fin del mondo. Amen.",
+        "reference": "Matteo 28:20"
+      },
+      {
+        "verse": "Poichè nulla è impossibile a Dio.",
+        "reference": "Luca 1:37"
+      },
+      {
+        "verse": "Il ladro non viene se non per rubare, ed ammazzare, e distrugger [le pecore; ma] io son venuto acciocchè abbiano vita, ed abbondino.",
+        "reference": "Giovanni 10:10"
+      },
+      {
+        "verse": "Ma voi riceverete la virtù dello Spirito Santo, il qual verrà sopra voi; e mi sarete testimoni, e in Gerusalemme, e in tutta la Giudea, e in Samaria, infino all'estremità della terra.",
+        "reference": "Atti 1:8"
+      },
+      {
+        "verse": "E non vi conformiate a questo secolo, anzi siate trasformati per la rinnovazion della vostra mente; acciocchè proviate qual [sia] la buona, accettevole, e perfetta volontà di Dio.",
+        "reference": "Romani 12:2"
+      },
+      {
+        "verse": "Or queste tre cose durano al presente; fede, speranza, e carità; ma la maggiore di esse [è] la carità.",
+        "reference": "1 Corinzi 13:13"
+      },
+      {
+        "verse": "Se adunque alcuno [è] in Cristo, [egli è] nuova creatura; le cose vecchie son passate; ecco, tutte le cose son fatte nuove.",
+        "reference": "2 Corinzi 5:17"
+      },
+      {
+        "verse": "Or non veniam meno dell'animo facendo bene; perciocchè, se non ci stanchiamo, noi mieteremo nella sua propria stagione.",
+        "reference": "Galati 6:9"
+      },
+      {
+        "verse": "Or a colui che può, secondo la potenza che opera in noi, fare infinitamente sopra ciò che noi chieggiamo, o pensiamo;",
+        "reference": "Efesini 3:20"
+      },
+      {
+        "verse": "Avendo di questo stesso fidanza: che colui che ha cominciata in voi l'opera buona, la compierà fino al giorno di Cristo Gesù.",
+        "reference": "Filippesi 1:6"
+      },
+      {
+        "verse": "E qualunque cosa facciate, operate d'animo, [facendolo] come al Signore, e non agli uomini;",
+        "reference": "Colossesi 3:23"
+      },
+      {
+        "verse": "Tutta la scrittura [è] divinamente inspirata, ed utile ad insegnare, ad arguire, a correggere, ad ammaestrare in giustizia;",
+        "reference": "2 Timoteo 3:16"
+      },
+      {
+        "verse": "PERCIOCCHÈ la grazia salutare di Dio è apparita a tutti gli uomini;",
+        "reference": "Tito 2:11"
+      },
+      {
+        "verse": "Accostiamoci adunque con confidanza al trono della grazia, acciocchè otteniamo misericordia, e troviamo grazia, per soccorso opportuno.",
+        "reference": "Ebrei 4:16"
+      },
+      {
+        "verse": "Che se alcun di voi manca di sapienza, chiegga[la] a Dio, che dona a tutti liberalmente, e non fa onta, e gli sarà donata.",
+        "reference": "Giacomo 1:5"
+      },
+      {
+        "verse": "Se confessiamo i nostri peccati, egli è fedele e giusto, per rimetterci i peccati, e purgarci di ogni iniquità.",
+        "reference": "1 Giovanni 1:9"
+      },
+      {
+        "verse": "BEATO l'uomo che non è camminato nel consiglio degli empi, E non si è fermato nella via de' peccatori, E non è seduto nella sedia degli schernitori. Anzi il cui diletto [è] nella Legge del Signore, E medita in essa giorno e notte.",
+        "reference": "Salmi 1:1-2"
+      },
+      {
+        "verse": "Io mi coricherò in pace, ed [in pace] ancora dormirò; Perciocchè tu solo, Signore, mi fai abitare sicuramente.",
+        "reference": "Salmi 4:8"
+      },
+      {
+        "verse": "Io invocai il Signore, a cui si deve ogni lode; E fui salvato da' miei nemici.",
+        "reference": "Salmi 18:2"
+      },
+      {
+        "verse": "Signore, fammi conoscere le tue vie; Insegnami i tuoi sentieri. Inviami nella tua verità, ed ammaestrami; Perciocchè tu [sei] l'Iddio della mia salute; Io ti attendo tuttodì.",
+        "reference": "Salmi 25:4-5"
+      },
+      {
+        "verse": "Io voglio ammaestrarti ed insegnarti la via, Per la quale devi camminare; E consigliarti, [avendo] l'occhio sopra te.",
+        "reference": "Salmi 32:8"
+      },
+      {
+        "verse": "Io ho cercato il Signore, ed egli mi ha risposto, E mi ha liberato da tutti i miei spaventi.",
+        "reference": "Salmi 34:4"
+      },
+      {
+        "verse": "Salmo di Davide, [dato] al Capo de' Musici IO ho lungamente e pazientemente aspettato il Signore; Ed egli si è inchinato a me, ed ha ascoltato il mio grido; E mi ha tratto fuor di una fossa ruinosa, Di un fango pantanoso; Ed ha rizzati i miei piedi sopra una roccia, [Ed] ha fermati i miei passi.",
+        "reference": "Salmi 40:1-2"
+      },
+      {
+        "verse": "O Dio, crea in me un cuor puro, E rinnovella dentro di me uno spirito diritto.",
+        "reference": "Salmi 51:10"
+      },
+      {
+        "verse": "Rimetti nel Signore il tuo peso, ed egli ti sosterrà; Egli non permetterà giammai che il giusto caggia.",
+        "reference": "Salmi 55:22"
+      },
+      {
+        "verse": "Salmo di Davide, [dato] al Capo de' Musici, sopra [i figliuoli di] Iedutun L'ANIMA mia si acqueta in Dio solo; Da lui [procede] la mia salute. Egli solo [è] la mia rocca e la mia salvezza, Il mio alto ricetto; io non sarò giammai grandemente smosso.",
+        "reference": "Salmi 62:1-2"
+      },
+      {
+        "verse": "La mia carne ed il mio cuore erano venuti meno: [Ma] Iddio [è] la rocca del mio cuore, e la mia parte in eterno.",
+        "reference": "Salmi 73:26"
+      },
+      {
+        "verse": "Perciocchè il Signore Iddio [è] sole e scudo; Il Signore darà grazia e gloria; Egli non divieterà il bene a quelli che camminano in integrità.",
+        "reference": "Salmi 84:11"
+      },
+      {
+        "verse": "Insegna[ci] adunque a contare i nostri dì; Acciocchè acquistiamo un cuor savio.",
+        "reference": "Salmi 90:12"
+      },
+      {
+        "verse": "Entrate nelle sue porte con ringraziamento, [E] ne' suoi cortili con lode; Celebratelo, benedite il suo Nome. Perciocchè il Signore [è] buono; la sua benignità [dura] in eterno, E la sua verità per ogni età.",
+        "reference": "Salmi 100:4-5"
+      },
+      {
+        "verse": "[Salmo] di Davide BENEDICI, anima mia, il Signore; E tutte le mie interiora [benedite] il Nome suo santo. Benedici, anima mia, il Signore, E non dimenticare alcuno dei suoi beneficii.",
+        "reference": "Salmi 103:1-2"
+      },
+      {
+        "verse": "Questo [è] il giorno [che] il Signore ha operato: Festeggiamo, e rallegriamoci in esso.",
+        "reference": "Salmi 118:24"
+      },
+      {
+        "verse": "La tua parola [è] una lampana al mio piè, Ed un lume al mio sentiero.",
+        "reference": "Salmi 119:105"
+      },
+      {
+        "verse": "Cantico di Maalot, di Salomone SE il Signore non edifica la casa, In vano vi si affaticano gli edificatori; Se il Signore non guarda la città, In vano vegghiano le guardie.",
+        "reference": "Salmi 127:1"
+      },
+      {
+        "verse": "Cantico di Maalot, di Davide ECCO, quant'[è] buono, e quant'è piacevole, Che fratelli dimorino insieme!",
+        "reference": "Salmi 133:1"
+      },
+      {
+        "verse": "Il Signore [è] presso di tutti quelli che l'invocano, Di tutti quelli che l'invocano in verità.",
+        "reference": "Salmi 145:18"
+      },
+      {
+        "verse": "Rimetti le tue opere nel Signore, E i tuoi pensieri saranno stabiliti.",
+        "reference": "Proverbi 16:3"
+      },
+      {
+        "verse": "Il cuor dell'uomo delibera della sua via; Ma il Signore dirizza i suoi passi.",
+        "reference": "Proverbi 16:9"
+      },
+      {
+        "verse": "Il Nome del Signore [è] una forte torre; Il giusto vi ricorrerà, e sarà in salvo in luogo elevato.",
+        "reference": "Proverbi 18:10"
+      },
+      {
+        "verse": "[Vi sarà] senza fine accrescimento d'imperio e di pace, sopra il trono di Davide, e sopra il suo regno; per istabilirlo, e per fermarlo in giudicio, e in giustizia, da ora fino in eterno. La gelosia del Signor degli eserciti farà questo.",
+        "reference": "Isaia 9:6"
+      },
+      {
+        "verse": "Ecco, Iddio [è] la mia salute; io avrò confidanza, e non sarò spaventato; perciocchè il Signore Iddio [è] la mia forza e il [mio] cantico; e mi è stato in salute.",
+        "reference": "Isaia 12:2"
+      },
+      {
+        "verse": "Il fieno si secca, il fiore si appassa; ma la parola di Dio dimora in eterno.",
+        "reference": "Isaia 40:8"
+      },
+      {
+        "verse": "Perciocchè io [sono] il Signore Iddio tuo, che ti tengo per la man destra; che ti dico: Non temere, io ti aiuto.",
+        "reference": "Isaia 41:13"
+      },
+      {
+        "verse": "Grida a me, ed io ti risponderò, e ti dichiarerò cose grandi, e riserbate, che tu non sai.",
+        "reference": "Geremia 33:3"
+      },
+      {
+        "verse": "E vi darò un cuor nuovo, e metterò uno spirito nuovo dentro di voi; e rimoverò il cuor di pietra dalla vostra carne, e vi darò un cuor di carne.",
+        "reference": "Ezechiele 36:26"
+      },
+      {
+        "verse": "[E] Daniele prese a dire: Sia il Nome di Dio benedetto di secolo in secolo; perciocchè a lui si appartiene la sapienza, e la potenza; ed egli muta i tempi, e le stagioni; egli rimuove i re, e [altresì] li stabilisce; egli dà la sapienza a' savi, e il conoscimento a quelli che son dotati d'intendimento.",
+        "reference": "Daniele 2:20-21"
+      },
+      {
+        "verse": "E conoscendo il Signore, proseguiremo a conoscerlo ancora; la sua uscita [sarà] stabilmente ordinata, come [quella del]l'alba; ed egli verrà a noi come la pioggia, come la pioggia della stagion della ricolta, [che] innaffia la terra.",
+        "reference": "Osea 6:3"
+      },
+      {
+        "verse": "Anzi corra il giudicio, a guisa d'acque; e la giustizia, a giusa di rapido torrente.",
+        "reference": "Amos 5:24"
+      },
+      {
+        "verse": "Così risplenda la vostra luce nel cospetto degli uomini, acciocchè veggano le vostre buone opere, e glorifichino il Padre vostro che [è] ne' cieli.",
+        "reference": "Matteo 5:16"
+      },
+      {
+        "verse": "Non siate adunque con ansietà solleciti del [giorno di] domani; perciocchè il [giorno di] domani sarà sollecito delle cose sue; basta a ciascun giorno il suo male.",
+        "reference": "Matteo 6:34"
+      },
+      {
+        "verse": "E Gesù, riguardatili, disse: Agli uomini è impossibile, ma non a Dio, perciocchè ogni cosa è possibile a Dio.",
+        "reference": "Marco 10:27"
+      },
+      {
+        "verse": "E, come voi volete che gli uomini vi facciano, fate ancor loro simigliantemente.",
+        "reference": "Luca 6:31"
+      },
+      {
+        "verse": "Ma, a tutti coloro che l'hanno ricevuto, i quali credono nel suo nome, egli ha data questa ragione, d'esser fatti figliuoli di Dio;",
+        "reference": "Giovanni 1:12"
+      },
+      {
+        "verse": "E Gesù disse loro: Io sono il pan della vità; chi viene a me non avrà fame, e chi crede in me non avrà giammai sete.",
+        "reference": "Giovanni 6:35"
+      },
+      {
+        "verse": "Io son la vite, voi [siete] i tralci; chi dimora in me, ed io in lui, esso porta molto frutto, poichè fuor di me non potete far nulla.",
+        "reference": "Giovanni 15:5"
+      },
+      {
+        "verse": "Ed essi dissero: Credi nel Signor Gesù Cristo, e sarai salvato tu, e la casa tua.",
+        "reference": "Atti 16:31"
+      },
+      {
+        "verse": "Ma Iddio commenda l'amor suo verso noi, in ciò che mentre eravamo ancor peccatori, Cristo è morto per noi.",
+        "reference": "Romani 5:8"
+      },
+      {
+        "verse": "Che se tu confessi con la tua bocca il Signore Gesù, e credi nel tuo cuore che Iddio l'ha risuscitato da' morti, sarai salvato.",
+        "reference": "Romani 10:9"
+      },
+      {
+        "verse": "Tentazione non vi ha [ancora] colti, se non umana; or Iddio [è] fedele, il qual non lascerà che siate tentati sopra le vostre forze; ma con la tentazione darà l'uscita, acciocchè [la] possiate sostenere.",
+        "reference": "1 Corinzi 10:13"
+      },
+      {
+        "verse": "Ma egli mi ha detto: La mia grazia ti basta; perciocchè la mia virtù si adempie in debolezza. Perciò molto volentieri mi glorierò più tosto nelle mie debolezze, acciocchè la virtù di Cristo mi ripari.",
+        "reference": "2 Corinzi 12:9"
+      },
+      {
+        "verse": "Ma siate gli uni inverso gli altri benigni, misericordiosi, perdonandovi gli uni gli altri, siccome ancora Iddio vi ha perdonati in Cristo.",
+        "reference": "Efesini 4:32"
+      },
+      {
+        "verse": "non [facendo] nulla per contenzione, o vanagloria; ma per umiltà, ciascun di voi pregiando altrui più che sè stesso. Non riguardate ciascuno al suo proprio, ma ciascuno [riguardi] eziandio all'altrui.",
+        "reference": "Filippesi 2:3-4"
+      },
+      {
+        "verse": "Ed egli è avanti ogni cosa, e tutte le cose consistono in lui.",
+        "reference": "Colossesi 1:17"
+      },
+      {
+        "verse": "Or [veramente] la pietà, con contentamento d'animo, è gran guadagno.",
+        "reference": "1 Timoteo 6:6"
+      },
+      {
+        "verse": "PERCIÒ, ancor noi, avendo intorno a noi un cotanto nuvolo di testimoni, deposto ogni fascio, e il peccato che è atto a dar[ci] impaccio, corriamo con perseveranza il palio propostoci, riguardando a Gesù, capo, e compitor della fede; il quale, per la letizia che gli era posta innanzi, sofferse la croce, avendo sprezzato il vituperio; e si è posto a sedere alla destra del trono di Dio.",
+        "reference": "Ebrei 12:1-2"
+      },
+      {
+        "verse": "REPUTATE compiuta allegrezza, fratelli miei, quando sarete caduti in diverse tentazioni; sapendo che la prova della vostra fede produce pazienza.",
+        "reference": "Giacomo 1:2-3"
+      },
+      {
+        "verse": "Ma voi [siete] la generazione eletta; il real sacerdozio, la gente santa, il popolo d'acquisto; acciocchè predichiate le virtù di colui che vi ha dalle tenebre chiamati alla sua maravigliosa luce.",
+        "reference": "1 Pietro 2:9"
+      },
+      {
+        "verse": "DILETTI, amiamoci gli uni gli altri; perciocchè la carità è da Dio; e chiunque ama è nato da dio, e conosce Iddio. Chi non ama non ha conosciuto Iddio; poichè Iddio è carità.",
+        "reference": "1 Giovanni 4:7-8"
+      },
+      {
+        "verse": "Ecco, io sto alla porta, e picchio; se alcuno ode la mia voce, ed apre la porta, io entrerò a lui, e cenerò con lui, ed egli meco.",
+        "reference": "Apocalisse 3:20"
+      },
+      {
+        "verse": "NEL principio Iddio creò il cielo e la terra.",
+        "reference": "Genesi 1:1"
+      },
+      {
+        "verse": "Voi certo avevate pensato del male contro a me; [ma] Iddio ha pensato [di convertir] quel [male] in bene, per far ciò che oggi [appare], per conservare in vita una gran gente.",
+        "reference": "Genesi 50:20"
+      },
+      {
+        "verse": "Il Signore ti benedica e ti guardi. Il Signore faccia risplendere le sua faccia verso te, e ti sia propizio. Alzi il Signore la sua faccia verso te, e ti stabilisca la pace.",
+        "reference": "Numeri 6:24-26"
+      },
+      {
+        "verse": "Ama dunque il Signore Iddio tuo con tutto il tuo cuore, con tutta l'anima tua, e con tutto il tuo maggior potere.",
+        "reference": "Deuteronomio 6:5"
+      },
+      {
+        "verse": "E se pur non vi aggrada di servire al Signore, sceglietevi oggi a cui volete servire; o agl'iddii, a' quali i padri vostri, che [furono] di là dal Fiume, servirono, ovvero agl'iddii degli Amorrei, nel cui paese abitate; ma io e la casa mia serviremo al Signore.",
+        "reference": "Giosuè 24:15"
+      },
+      {
+        "verse": "Ma il Signore disse a Samuele: Non riguardare al suo aspetto, nè all'altezza della sua statura; perciocchè io l'ho lasciato indietro; conciossiachè [il Signore] non [riguardi a ciò] a che l'uomo riguarda; perchè l'uomo riguarda [a ciò che è] davanti agli occhi, ma il Signore riguarda al cuore.",
+        "reference": "1 Samuele 16:7"
+      },
+      {
+        "verse": "La via di Dio [è] intiera; La parola del Signore [è] purgata col fuoco; Egli [è] scudo a tutti coloro che sperano in lui.",
+        "reference": "2 Samuele 22:31"
+      },
+      {
+        "verse": "Benedetto [sia] il Signore, il quale ha dato riposo al suo popolo Israele, interamente secondo ch'egli ne avea parlato; e' non è caduto a terra nulla di tutte le buone parole ch'egli avea pronunziate per Mosè, suo servitore.",
+        "reference": "1 Re 8:56"
+      },
+      {
+        "verse": "Celebrate il Signore; perciocchè [egli è] buono; Perciocchè la sua benignità [è] in eterno.",
+        "reference": "1 Cronache 16:34"
+      },
+      {
+        "verse": "Poi [Neemia] disse loro: Andate, mangiate [vivande] grasse, e bevete [vini] dolci, e mandate delle porzioni a quelli che non hanno nulla d'apparecchiato; perciocchè questo giorno [è] sacro al Signore nostro, e non vi contristate; conciossiachè l'allegrezza del Signore sia la vostra forza.",
+        "reference": "Neemia 8:10"
+      },
+      {
+        "verse": "Ora, quant'è a me, io so che il mio Redentore vive, E che nell'ultimo [giorno] egli si leverà sopra la polvere;",
+        "reference": "Giobbe 19:25"
+      },
+      {
+        "verse": "OGNI cosa ha la [sua] stagione, ed ogni azione sotto il cielo ha il [suo] tempo.",
+        "reference": "Ecclesiaste 3:1"
+      },
+      {
+        "verse": "Poi io udii la voce del Signore che diceva: Chi manderò? e chi andrà per noi? Ed io dissi: Eccomi, manda me.",
+        "reference": "Isaia 6:8"
+      },
+      {
+        "verse": "Egli abisserà la morte in eterno; e il Signore Iddio asciugherà le lagrime d'in su ogni faccia, e torrà via l'onta del suo popolo d'in su la terra; perciocchè il Signore ha parlato.",
+        "reference": "Isaia 25:8"
+      },
+      {
+        "verse": "Benedetto [sia] l'uomo che si confida nel Signore, e la cui confidanza [è] il Signore. Egli sarà come un albero piantato presso alle acque, e [che] stende le sue radici lungo un ruscello; e quando viene l'arsura, egli non [la] sente; anzi le sue fronde verdeggiano; e nell'anno della secchezza non se [ne] affanna, e non resta di far frutto.",
+        "reference": "Geremia 17:7-8"
+      },
+      {
+        "verse": "Ed io darò loro un medesimo cuore, e metterò un nuovo spirito dentro di loro, e torrò via dalla lor carne il cuor di pietra, e darò loro un cuor di carne;",
+        "reference": "Ezechiele 11:19"
+      },
+      {
+        "verse": "Ma egli, rispondendo, disse: Egli è scritto: L'uomo non vive di pan solo, ma d'ogni parola che procede dalla bocca di Dio.",
+        "reference": "Matteo 4:4"
+      },
+      {
+        "verse": "Chiedete, e vi sarà dato; cercate, e troverete; picchiate, e vi sarà aperto.",
+        "reference": "Matteo 7:7"
+      },
+      {
+        "verse": "Non temere, o piccola greggia, perciocchè al Padre vostro è piaciuto di darvi il regno.",
+        "reference": "Luca 12:32"
+      },
+      {
+        "verse": "Gesù le disse: Io son la risurrezione e la vita; chiunque crede in me, benchè sia morto, viverà.",
+        "reference": "Giovanni 11:25"
+      },
+      {
+        "verse": "Gesù gli disse: Io son la via, la verità, e la vita; niuno viene al Padre se non per me.",
+        "reference": "Giovanni 14:6"
+      },
+      {
+        "verse": "Poichè tutti hanno peccato, e son privi della gloria di Dio. Essendo gratuitamente giustificati per la grazia d'esso, per la redenzione ch' [è] in Cristo Gesù.",
+        "reference": "Romani 3:23-24"
+      },
+      {
+        "verse": "Perciocchè il salario del peccato [è] la morte, ma il dono di Dio [è] la vita eterna, in Cristo Gesù, nostro Signore.",
+        "reference": "Romani 6:23"
+      },
+      {
+        "verse": "Ma ringraziato sia Iddio, il qual ci dà la vittoria per lo Signor nostro Gesù Cristo.",
+        "reference": "1 Corinzi 15:57"
+      },
+      {
+        "verse": "PERCIÒ noi non veniam meno dell'animo; ma, benchè il nostro uomo esterno si disfaccia, pur si rinnova l'interno di giorno in giorno. Perciocchè la leggiera nostra afflizione, che è sol per un momento, ci produce un sopra modo eccellente peso eterno di gloria; mentre non abbiamo il riguardo fisso alle cose che si veggono, ma a quelle che non si veggono; poichè le cose che si veggono [sono] sol per un tempo; ma quelle che non si veggono [sono] eterne.",
+        "reference": "2 Corinzi 4:16-18"
+      },
+      {
+        "verse": "Io son crocifisso con Cristo; e vivo, non più io, ma Cristo vive in me; e ciò che ora vivo nella carne, vivo nella fede del Figliuol di Dio, che mi ha amato, e ha dato sè stesso per me.",
+        "reference": "Galati 2:20"
+      },
+      {
+        "verse": "NEL rimanente, fratelli miei, fortificatevi nel Signore, e nella forza della sua possanza.",
+        "reference": "Efesini 6:10"
+      },
+      {
+        "verse": "Or l'Iddio mio supplirà ogni vostro bisogno, secondo le ricchezze sue in gloria, in Cristo Gesù.",
+        "reference": "Filippesi 4:19"
+      },
+      {
+        "verse": "Come dunque voi avete ricevuto il Signor Cristo Gesù, [così] camminate in esso, essendo radicati, ed edificati in lui, e confermati nella fede; siccome siete stati insegnati, abbondando in essa con ringraziamento.",
+        "reference": "Colossesi 2:6-7"
+      },
+      {
+        "verse": "Fedele[è] colui che vi chiama, il quale ancora [lo] farà.",
+        "reference": "1 Tessalonicesi 5:24"
+      },
+      {
+        "verse": "Tu adunque, figliuol mio, fortificati nella grazia che [è] in Cristo Gesù.",
+        "reference": "2 Timoteo 2:1"
+      },
+      {
+        "verse": "Riteniamo ferma la confessione della [nostra] speranza; perciocchè fedele[è] colui che ha fatte le promesse.",
+        "reference": "Ebrei 10:23"
+      },
+      {
+        "verse": "Confessate i falli gli uni agli altri, ed orate gli uni per gli altri, acciocchè siate sanati; molto può l'orazione del giusto, fatta con efficacia.",
+        "reference": "Giacomo 5:16"
+      },
+      {
+        "verse": "BENEDETTO [sia] Iddio, e Padre del Signor nostro Gesù Cristo, il quale, secondo la sua gran misericordia, ci ha rigenerati in isperanza viva, per la risurrezione di Gesù Cristo da' morti;",
+        "reference": "1 Pietro 1:3"
+      },
+      {
+        "verse": "SICCOME la sua potenza divina ci ha donate tutte le cose, che [appartengono] alla vita ed alla pietà, per la conoscenza di colui che ci ha chiamati per la sua gloria e virtù;",
+        "reference": "2 Pietro 1:3"
+      },
+      {
+        "verse": "E QUESTA è la confidanza che abbiamo in lui: che se domandiamo alcuna cosa secondo la sua volontà, egli ci esaudisce.",
+        "reference": "1 Giovanni 5:14"
+      },
+      {
+        "verse": "Or a colui che è potente da conservarvi senza intoppo, e far[vi] comparir davanti alla gloria sua irreprensibili, con giubilo; a Dio sol savio, Salvator nostro, [sia] gloria e magnificenza; imperio, e podestà; ed ora e per tutti i secoli. Amen.",
+        "reference": "Giuda 1:24-25"
+      },
+      {
+        "verse": "La grazia del Signor Gesù Cristo [sia] con tutti voi. Amen.",
+        "reference": "Apocalisse 22:21"
+      },
+      {
+        "verse": "Avvegnachè io camminassi nella valle dell'ombra della morte, Io non temerei male [alcuno]; perciocchè tu [sei] meco; La tua bacchetta, e la tua verga mi consolano.",
+        "reference": "Salmi 23:4"
+      },
+      {
+        "verse": "Attendi il Signore, Fortificati; ed egli conforterà il tuo cuore; Spera pur nel Signore.",
+        "reference": "Salmi 27:14"
+      },
+      {
+        "verse": "Restate, e conoscete che io [son] Dio; Io sarò esaltato fra le genti, Io sarò esaltato nella terra.",
+        "reference": "Salmi 46:10"
+      },
+      {
+        "verse": "Perciocchè così avea detto il Signore Iddio, il Santo d'Israele: Voi sarete salvati per quiete, e riposo; la vostra forza sarà in quiete, ed in confidanza; ma voi non avete voluto.",
+        "reference": "Isaia 30:15"
+      },
+      {
+        "verse": "E la pace sarà l'effetto della giustizia; e ciò che la giustizia opererà [sarà] riposo e sicurtà, in perpetuo.",
+        "reference": "Isaia 32:17"
+      },
+      {
+        "verse": "Beati i pacifici, perciocchè saranno chiamati figliuoli di Dio.",
+        "reference": "Matteo 5:9"
+      },
+      {
+        "verse": "Io vi do un nuovo comandamento: che voi vi amiate gli uni gli altri; acciocchè, come io vi ho amati, voi ancora vi amiate gli uni gli altri.",
+        "reference": "Giovanni 13:34"
+      },
+      {
+        "verse": "allegri nella speranza, pazienti nell'afflizione, perseveranti nell'orazione;",
+        "reference": "Romani 12:12"
+      },
+      {
+        "verse": "Tutte le cose vostre facciansi con carità.",
+        "reference": "1 Corinzi 16:14"
+      },
+      {
+        "verse": "Or Iddio [è] potente, da fare abbondare in voi ogni grazia; acciocchè, avendo sempre ogni sufficienza in ogni cosa, voi abbondiate in ogni buona opera;",
+        "reference": "2 Corinzi 9:8"
+      },
+      {
+        "verse": "Quant'è al rimanente, fratelli, tutte le cose che son veraci, tutte le cose [che sono] oneste, tutte le cose [che son] giuste, tutte le cose [che sono] pure, tutte le cose [che sono] amabili, tutte le cose [che son] di buona fama, se [vi è] alcuna virtù, e se [vi è] alcuna lode, a queste cose pensate.",
+        "reference": "Filippesi 4:8"
+      },
+      {
+        "verse": "La parola di Cristo abiti in voi doviziosamente, in ogni sapienza; ammaestrandovi, ed ammonendovi gli uni gli altri, con salmi, ed inni, e canzoni spirituali; cantando con grazia del cuor vostro al Signore.",
+        "reference": "Colossesi 3:16"
+      },
+      {
+        "verse": "[Sieno] i costumi [vostri] senza avarizia, essendo contenti delle cose presenti; perciocchè egli stesso ha detto: Io non ti lascerò, e non ti abbandonerò.",
+        "reference": "Ebrei 13:5"
+      },
+      {
+        "verse": "E siate facitori della parola, e non solo uditori; ingannando voi stessi.",
+        "reference": "Giacomo 1:22"
+      },
+      {
+        "verse": "Avendo, innanzi ad ogni cosa, la carità intensa gli uni inverso gli altri; perciocchè la carità coprirà moltitudine di peccati.",
+        "reference": "1 Pietro 4:8"
+      },
+      {
+        "verse": "Figlioletti miei, non amiamo di parola, nè della lingua; ma d'opera, e in verità.",
+        "reference": "1 Giovanni 3:18"
+      },
+      {
+        "verse": "Il Signore [è] presso di quelli che hanno il cuor rotto, E salva quelli che hanno lo spirito contrito.",
+        "reference": "Salmi 34:18"
+      },
+      {
+        "verse": "E prendi il tuo diletto nel Signore, Ed egli ti darà le domande del tuo cuore.",
+        "reference": "Salmi 37:4"
+      },
+      {
+        "verse": "LO Spirito del Signore Iddio [è] sopra di me; perciocchè il Signore mi ha unto, per annunziar le buone novelle a' mansueti; mi ha mandato, per fasciar quelli che hanno il cuor rotto; per bandir libertà a quelli che sono in cattività, ed apertura di carcere a' prigioni;",
+        "reference": "Isaia 61:1"
+      },
+      {
+        "verse": "Anticamente avvenne che il Signore mi appariva. Anzi io ti ho amata d'un amore eterno; perciò anche ho usata continua benignità inverso te.",
+        "reference": "Geremia 31:3"
+      },
+      {
+        "verse": "E Gesù, riguardatili, disse loro: Questo è impossibile agli uomini, ma a Dio ogni cosa è possibile.",
+        "reference": "Matteo 19:26"
+      },
+      {
+        "verse": "Ma l'angelo disse loro: Non temiate; perciocchè io vi annunzio una grande allegrezza, che tutto il popolo avrà; [cioè] che oggi, nella città di Davide, vi è nato il Salvatore, che è Cristo, il Signore.",
+        "reference": "Luca 2:10-11"
+      },
+      {
+        "verse": "Niuno ha maggiore amor di questo: di metter la vita sua per i suoi amici.",
+        "reference": "Giovanni 15:13"
+      },
+      {
+        "verse": "E in niun altro è la salute; poichè non vi è alcun altro nome sotto il cielo, che sia dato agli uomini, per lo quale ci convenga esser salvati.",
+        "reference": "Atti 4:12"
+      },
+      {
+        "verse": "Perciocchè io son persuaso, che nè morte, nè vita, nè angeli, nè principati, nè podestà, nè cose presenti, nè cose future; nè altezza, nè profondità, nè alcuna altra creatura, non potrà separarci dall'amor di Dio, ch' [è] in Cristo Gesù, nostro Signore.",
+        "reference": "Romani 8:38-39"
+      },
+      {
+        "verse": "ch'egli vi dia, secondo le ricchezze della sua gloria, d'esser fortificati in virtù, per lo suo Spirito, nell'uomo interno; [e] che Cristo abiti ne' vostri cuori per la fede.",
+        "reference": "Efesini 3:16-17"
+      },
+      {
+        "verse": "Fratelli, io non reputo d'avere ancora ottenuto [il premio]; ma una cosa [fo:] dimenticando le cose che sono dietro, e distendendomi alle cose che son davanti, proseguo [il corso] verso il segno, al palio della superna vocazione di Dio, in Cristo Gesù.",
+        "reference": "Filippesi 3:13-14"
+      },
+      {
+        "verse": "Pensate alle cose di sopra, non a quelle [che son] sopra la terra.",
+        "reference": "Colossesi 3:2"
+      },
+      {
+        "verse": "Niuno sprezzi la tua giovanezza; ma sii esempio de' fedeli, in parola, in conversazione, in carità, in ispirito, in fede, in castità.",
+        "reference": "1 Timoteo 4:12"
+      },
+      {
+        "verse": "Ora, senza fede, è impossibile di piacer[gli]; perciocchè colui che si accosta a Dio deve credere ch'egli è, e che egli è premiatore di coloro che lo ricercano.",
+        "reference": "Ebrei 11:6"
+      },
+      {
+        "verse": "Ma la sapienza che [è] da alto prima è pura, poi pacifica, moderata, arrendevole, piena di misericordia e di frutti buoni, senza parzialità, e senza ipocrisia.",
+        "reference": "Giacomo 3:17"
+      },
+      {
+        "verse": "Anzi santificate il Signore Iddio ne' cuori vostri; e [siate] sempre pronti a rispondere a vostra difesa a chiunque vi domanda ragione della speranza ch' [è] in voi, con mansuetudine, e timore. Avendo buona coscienza;",
+        "reference": "1 Pietro 3:15"
+      },
+      {
+        "verse": "Anzi crescete nella grazia, e conoscenza del Signore e Salvator nostro Gesù Cristo. A lui [sia] la gloria, ed ora, ed in sempiterno. Amen.",
+        "reference": "2 Pietro 3:18"
+      },
+      {
+        "verse": "E il mondo, e la sua concupiscenza, passa via; ma chi fa la volontà di Dio dimora in eterno.",
+        "reference": "1 Giovanni 2:17"
+      },
+      {
+        "verse": "E colui che sedeva in sul trono disse: Ecco, io fo ogni cosa nuova. Poi mi disse: Scrivi; perciocchè queste parole son veraci e fedeli.",
+        "reference": "Apocalisse 21:5"
+      },
+      {
+        "verse": "Salmo di Davide, [dato] al Capo de' Musici sopra Almut-labben IO celebrerò, o Signore, con tutto il mio cuore; Io narrerò tutte le tue maraviglie.",
+        "reference": "Salmi 9:1"
+      },
+      {
+        "verse": "Io ho sempre posto il Signore davanti agli occhi miei; Perciocchè egli [è] alla mia destra, io non sarò giammai smosso.",
+        "reference": "Salmi 16:8"
+      },
+      {
+        "verse": "Perciocchè per la tua virtù io rompo tutta una schiera; E per la virtù dell'Iddio mio salgo sopra il muro.",
+        "reference": "Salmi 18:28"
+      },
+      {
+        "verse": "Gli uni [si fidano] in carri, e gli altri in cavalli; Ma noi ricorderemo il Nome del Signore Iddio nostro.",
+        "reference": "Salmi 20:7"
+      },
+      {
+        "verse": "Il Signore [è] la mia forza ed il mio scudo; In lui si è confidato il mio cuore, ed io sono stato soccorso; Onde il mio cuore festeggia Ed io lo celebrerò co' miei cantici.",
+        "reference": "Salmi 28:7"
+      },
+      {
+        "verse": "Il Signore darà forza al suo popolo; Il Signore benedirà il suo popolo in pace.",
+        "reference": "Salmi 29:11"
+      },
+      {
+        "verse": "Perciocchè la parola del Signore è diritta; E tutte le sue opere [son fatte] con verità.",
+        "reference": "Salmi 33:4"
+      },
+      {
+        "verse": "O Signore, la tua benignità [arriva] infino al cielo, [E] la tua verità infino alle nuvole.",
+        "reference": "Salmi 36:5"
+      },
+      {
+        "verse": "Anima mia, perchè ti abbatti, e perchè ti commovi in me? Aspetta Iddio; perciocchè ancora lo celebrerò; [Egli è] la compiuta salvezza della mia faccia, e il mio Dio.",
+        "reference": "Salmi 42:11"
+      },
+      {
+        "verse": "Salmo di Davide, [composto] quando egli era nel deserto di Giuda O DIO, tu [sei] l'Iddio mio, io ti cerco; L'anima mia è assetata di te; la mia carne ti brama In terra arida ed asciutta, senz'acqua.",
+        "reference": "Salmi 63:1"
+      },
+      {
+        "verse": "MA ora, così ha detto il Signore, tuo Creatore, o Giacobbe, e tuo Formatore, o Israele: Non temere; perciocchè io ti ho riscattato, io ti ho chiamato per lo tuo nome; tu [sei] mio.",
+        "reference": "Isaia 43:1"
+      },
+      {
+        "verse": "Ecco, io ti ho scolpita sopra le palme delle mani; le tue mura [son] del continuo nel mio cospetto.",
+        "reference": "Isaia 49:16"
+      },
+      {
+        "verse": "Perciocchè i miei pensieri non [sono] i vostri pensieri, nè le mie vie le vostre vie, dice il Signore. Conciossiachè, [quanto] i cieli son più alti che la terra, tanto sieno più alte le mie vie che le vostre vie, ed i miei pensieri che i vostri pensieri.",
+        "reference": "Isaia 55:8-9"
+      },
+      {
+        "verse": "Ahi Signore Iddio! ecco, tu hai fatto il cielo, e la terra, con la tua gran forza, e col tuo braccio steso; niente ti è difficile:",
+        "reference": "Geremia 32:17"
+      },
+      {
+        "verse": "E Gesù gli disse: Ama il Signore Iddio tuo con tutto il tuo cuore, e con tutta l'anima tua, e con tutta la mente tua.",
+        "reference": "Matteo 22:37"
+      },
+      {
+        "verse": "e: Ama il Signore Iddio tuo con tutto il tuo cuore, e con tutta l'anima tua, e con tutta la mente tua, e con tutta la tua forza. Quest' [è] il primo comandamento. E il secondo, simile, [è questo:] Ama il tuo prossimo come te stesso. Non vi è altro comandamento maggior di questi.",
+        "reference": "Marco 12:30-31"
+      },
+      {
+        "verse": "Io altresì vi dico: Chiedete, e vi sarà dato; cercate, e troverete; picchiate, e vi sarà aperto.",
+        "reference": "Luca 11:9"
+      },
+      {
+        "verse": "ma, chi berrà dell'acqua ch'io gli darò, non avrà giammai in eterno sete; anzi, l'acqua ch'io gli darò diverrà in lui una fonte d'acqua saliente in vita eterna.",
+        "reference": "Giovanni 4:14"
+      },
+      {
+        "verse": "Ed avverrà, che chiunque avrà invocato il nome del Signore sarà salvo.",
+        "reference": "Atti 2:21"
+      },
+      {
+        "verse": "ORA dunque non [vi è] alcuna condannazione per coloro [che sono] in Cristo Gesù, i quali non camminano secondo la carne, ma secondo lo Spirito.",
+        "reference": "Romani 8:1"
+      },
+      {
+        "verse": "Perciocchè la parola della croce è ben pazzia a coloro che periscono; ma a noi, che siam salvati, è la potenza di Dio.",
+        "reference": "1 Corinzi 1:18"
+      },
+      {
+        "verse": "BENEDETTO [sia] Iddio, e Padre del nostro Signor Gesù Cristo, il Padre delle misericordie, e l'Iddio d'ogni consolazione, il qual ci consola in ogni nostra afflizione; acciocchè, per la consolazione, con la quale noi stessi siamo da Dio consolati, possiamo consolar coloro [che sono] in qualunque afflizione.",
+        "reference": "2 Corinzi 1:3-4"
+      },
+      {
+        "verse": "Portate i carichi gli uni degli altri, e così adempiete la legge di Cristo.",
+        "reference": "Galati 6:2"
+      },
+      {
+        "verse": "Siate adunque imitatori di Dio, come figliuoli diletti. E camminate in carità, siccome ancora Cristo ci ha amati, e ha dato sè stesso per noi, in offerta e sacrificio a Dio, in odor soave.",
+        "reference": "Efesini 5:1-2"
+      },
+      {
+        "verse": "Fate ogni cosa senza mormorii, e quistioni; acciocchè siate irreprensibili, e sinceri, figliuoli di Dio senza biasimo, in mezzo della perversa e storta generazione, fra la quale risplendete come luminari nel mondo, portando [innanzi a quella] la parola della vita;",
+        "reference": "Filippesi 2:14-15"
+      },
+      {
+        "verse": "Perciocchè il Signore stesso, con acclamazion di conforto, con voce di arcangelo, e con tromba di Dio, discenderà dal cielo; e quelli che son morti in Cristo risusciteranno primieramente. Poi noi viventi, che saremo rimasti, saremo insieme con loro rapiti nelle nuvole, a scontrare il Signore nell'aria; e così saremo sempre col Signore.",
+        "reference": "1 Tessalonicesi 4:16-17"
+      },
+      {
+        "verse": "Io ho combattuto il buon combattimento, io ho finito il corso, io ho serbata la fede. Nel rimanente, mi è riposta la corona della giustizia, della quale mi farà in quel giorno retribuzione il Signore, il giusto Giudice; e non solo a me, ma a tutti coloro ancora che avranno amata la sua apparizione.",
+        "reference": "2 Timoteo 4:7-8"
+      },
+      {
+        "verse": "Talchè possiam dire in confidanza: Il Signore è il mio aiuto; ed io non temerò ciò che mi può far l'uomo.",
+        "reference": "Ebrei 13:6"
+      },
+      {
+        "verse": "Umiliatevi nel cospetto del Signore, ed egli v'innalzerà.",
+        "reference": "Giacomo 4:10"
+      },
+      {
+        "verse": "Siate sobri; vegliate; perciocchè il vostro avversario, il diavolo, a guisa di leon ruggente, va attorno, cercando chi egli possa divorare. Al quale resistete, essendo fermi nella fede; sapendo che le medesime sofferenze si compiono nella vostra fratellanza, che [è] per lo mondo.",
+        "reference": "1 Pietro 5:8-9"
+      },
+      {
+        "verse": "E noi abbiam conosciuta, e creduta la carità che Iddio ha inverso noi. Iddio è carità; e chi dimora nella carità, dimora in Dio, e Iddio dimora in lui.",
+        "reference": "1 Giovanni 4:16"
+      },
+      {
+        "verse": "Io son l'Alfa, e l'Omega; il principio, e la fine, dice il Signore Iddio, che è, e che era, e che ha da venire, l'Onnipotente.",
+        "reference": "Apocalisse 1:8"
+      },
+      {
+        "verse": "Perciocchè tu, Signore, [sei] buono e perdonatore; E di gran benignità inverso tutti quelli che t'invocano.",
+        "reference": "Salmi 86:5"
+      },
+      {
+        "verse": "Quando [io sono stato] in gran pensieri dentro di me, Le tue consolazioni han rallegrata l'anima mia.",
+        "reference": "Salmi 94:19"
+      },
+      {
+        "verse": "Egli non temerà di mal grido; Il suo cuore [è] fermo, egli si confida nel Signore.",
+        "reference": "Salmi 112:7"
+      },
+      {
+        "verse": "Quando tu giacerai, non avrai spavento; E [quando] tu ti riposerai, il tuo sonno sarà dolce.",
+        "reference": "Proverbi 3:24"
+      },
+      {
+        "verse": "Confidatevi nel Signore in perpetuo; perciocchè nel Signore Iddio [è] la Rocca eterna.",
+        "reference": "Isaia 26:4"
+      },
+      {
+        "verse": "Egli dà forza allo stanco, ed accresce vigore a chi è senza forze.",
+        "reference": "Isaia 40:29"
+      },
+      {
+        "verse": "Ma io vi dico: Amate i vostri nemici, benedite coloro che vi maledicono, fate bene a coloro che vi odiano, e pregate per coloro che vi fanno torto, e vi perseguitano;",
+        "reference": "Matteo 5:44"
+      },
+      {
+        "verse": "Ma voi, amate i vostri nemici, e fate bene, e prestate, non isperandone nulla; e il vostro premio sarà grande, e sarete i figliuoli dell'Altissimo; poichè egli è benigno inverso gl'ingrati, e malvagi.",
+        "reference": "Luca 6:35"
+      },
+      {
+        "verse": "In verità, in verità, io vi dico: Chi crede in me ha vita eterna.",
+        "reference": "Giovanni 6:47"
+      },
+      {
+        "verse": "In ogni cosa vi ho mostrato che affaticandosi, si convengono così sopportar gl'infermi; e ricordarsi delle parole del Signore Gesù, il qual disse che più felice cosa è il dare che il ricevere.",
+        "reference": "Atti 20:35"
+      },
+      {
+        "verse": "Perciocchè, se pur viviamo, viviamo al Signore; e se moriamo, moriamo al Signore; dunque, o che viviamo, o che moriamo, siamo del Signore.",
+        "reference": "Romani 14:8"
+      },
+      {
+        "verse": "La carità è lenta all'ira, è benigna; la carità non invidia, non procede perversamente, non si gonfia. Non opera disonestamente, non cerca le cose sue proprie, non s'inasprisce, non divisa il male. Non si rallegra dell'ingiustizia, ma congioisce della verità. Scusa ogni cosa, crede ogni cosa, spera ogni cosa, sopporta ogni cosa.",
+        "reference": "1 Corinzi 13:4-7"
+      },
+      {
+        "verse": "Or il Signore è quello Spirito; e dove [è] lo Spirito del Signore, ivi [è] libertà.",
+        "reference": "2 Corinzi 3:17"
+      },
+      {
+        "verse": "STATE adunque fermi nella libertà, della quale Cristo ci ha francati, e non siate di nuovo ristretti sotto il giogo della servitù.",
+        "reference": "Galati 5:1"
+      },
+      {
+        "verse": "con ogni umiltà, e mansuetudine; con pazienza, comportandovi gli uni gli altri in carità; studiandovi di serbar l'unità dello Spirito per il legame della pace.",
+        "reference": "Efesini 4:2-3"
+      },
+      {
+        "verse": "Pregando insieme ancora per noi, acciocchè Iddio apra eziandio a noi la porta della parola, per annunziare il misterio di Cristo, per lo quale anche sono prigione;",
+        "reference": "Colossesi 4:2"
+      },
+      {
+        "verse": "Certa [è] questa parola, e degna d'essere accettata per ogni maniera: che Cristo Gesù è venuto nel mondo, per salvare i peccatori, de' quali io sono il primo.",
+        "reference": "1 Timoteo 1:15"
+      },
+      {
+        "verse": "Perciocchè, ricevendo il regno che non può esser commosso riteniamo la grazia, per la quale serviamo gratamente a Dio, con riverenza, e timore.",
+        "reference": "Ebrei 12:28"
+      },
+      {
+        "verse": "Siate ancor voi pazienti; raffermate i cuori vostri; perciocchè l'avvenimento del Signore è vicino.",
+        "reference": "Giacomo 5:8"
+      },
+      {
+        "verse": "Il quale, benchè non l'abbiate veduto, voi amate; nel quale credendo, benchè ora nol veggiate, voi gioite d'un'allegrezza ineffabile e gloriosa;",
+        "reference": "1 Pietro 1:8"
+      },
+      {
+        "verse": "E la testimonianza è questa: che Iddio ci ha data la vita eterna, e che questa vita è nel suo Figliuolo. Chi ha il Figliuolo ha la vita; chi non ha il Figliuol di Dio non ha la vita.",
+        "reference": "1 Giovanni 5:11-12"
+      },
+      {
+        "verse": "E lo Spirito, e la sposa dicono: Vieni. Chi ode dica parimente: Vieni. E chi ha sete, venga; e chi vuole, prenda in dono dell'acqua della vita.",
+        "reference": "Apocalisse 22:17"
+      },
+      {
+        "verse": "Io ho riposta la tua parola nel mio cuore; Acciocchè io non pecchi contro a te.",
+        "reference": "Salmi 119:11"
+      },
+      {
+        "verse": "Questa [è] la mia consolazione nella mia afflizione, Che la tua parola mi ha vivificato.",
+        "reference": "Salmi 119:50"
+      },
+      {
+        "verse": "Sopra ogni guardia, guarda il tuo cuore; Perciocchè da esso procede la vita.",
+        "reference": "Proverbi 4:23"
+      },
+      {
+        "verse": "E gl'intendenti risplenderanno come lo splendor della distesa; e quelli che avranno giustificati molti, [risplenderanno] come le stelle in sempiterno.",
+        "reference": "Daniele 12:3"
+      },
+      {
+        "verse": "Togliete sopra voi il mio giogo, ed imparate da me ch'io son mansueto, ed umil di cuore; e voi troverete riposo alle anime vostre. Perciocchè il mio giogo [è] dolce, e il mio carico è leggiero.",
+        "reference": "Matteo 11:29-30"
+      },
+      {
+        "verse": "E colui, rispondendo, disse: Ama il Signore Iddio tuo con tutto il tuo cuore, e con tutta l'anima tua, e con tutta la forza tua, e con tutta la mente tua; e il tuo prossimo come te stesso.",
+        "reference": "Luca 10:27"
+      },
+      {
+        "verse": "Or questa è la vita eterna, che conoscano te, [che sei] il solo vero Iddio, e Gesù Cristo, che tu hai mandato.",
+        "reference": "Giovanni 17:3"
+      },
+      {
+        "verse": "GIUSTIFICATI adunque per fede, abbiam pace presso Iddio, per Gesù Cristo, nostro Signore.",
+        "reference": "Romani 5:1"
+      },
+      {
+        "verse": "Perciò, fratelli miei diletti, state saldi, immobili, abbondanti del continuo nell'opera del Signore, sapendo che la vostra fatica non è vana nel Signore.",
+        "reference": "1 Corinzi 15:58"
+      },
+      {
+        "verse": "Perciocchè egli ha fatto [esser] peccato per noi colui che non ha conosciuto peccato; acciocchè noi fossimo fatti giustizia di Dio in lui.",
+        "reference": "2 Corinzi 5:21"
+      },
+      {
+        "verse": "BENEDETTO [sia] Iddio, Padre del Signor nostro Gesù Cristo, il qual ci ha benedetti d'ogni benedizione spirituale nei [luoghi] celesti in Cristo.",
+        "reference": "Efesini 1:3"
+      },
+      {
+        "verse": "Perciocchè a me il vivere [è] Cristo, e il morire guadagno.",
+        "reference": "Filippesi 1:21"
+      },
+      {
+        "verse": "Il quale ci ha riscossi dalla podestà delle tenebre, e ci ha trasportati nel regno del Figliuolo dell'amor suo. In cui abbiamo la redenzione per lo suo sangue, la remission de' peccati.",
+        "reference": "Colossesi 1:13-14"
+      },
+      {
+        "verse": "Or l'Iddio della pace vi santifichi egli stesso tutti intieri; e sia conservato intiero il vostro spirito, e l'anima, e il corpo, senza biasimo, all'avvenimento del Signor nostro Gesù Cristo.",
+        "reference": "1 Tessalonicesi 5:23"
+      },
+      {
+        "verse": "Per la qual cagione ancora io soffro queste cose; ma non me ne vergogno; perciocchè io so a cui ho creduto, e son persuaso ch'egli è potente da guardare il mio deposito per quel giorno.",
+        "reference": "2 Timoteo 1:12"
+      },
+      {
+        "verse": "La quale noi abbiamo, a guisa d'ancora sicura e ferma dell'anima, e che entra fino al didentro della cortina;",
+        "reference": "Ebrei 6:19"
+      },
+      {
+        "verse": "Beato l'uomo che sopporta la tentazione; perciocchè, essendosi reso approvato, egli riceverà la corona della vita, la quale il Signore ha promessa a coloro che l'amano.",
+        "reference": "Giacomo 1:12"
+      },
+      {
+        "verse": "Il quale ha portato egli stesso i nostri peccati nel suo corpo, in sul legno; acciocchè, morti al peccato, viviamo a giustizia; per lo cui lividore voi siete stati sanati.",
+        "reference": "1 Pietro 2:24"
+      },
+      {
+        "verse": "VEDETE qual carità ci ha data il Padre, che noi siam chiamati figliuoli di Dio; perciò non ci conosce il mondo, perciocchè non ha conosciuto lui.",
+        "reference": "1 Giovanni 3:1"
+      },
+      {
+        "verse": "Poi io udii come la voce d'una gran moltitudine, e come il suono di molte acque, e come il romore di forti tuoni, che dicevano: Alleluia! perciocchè il Signore Iddio nostro, l'Onnipotente, ha preso a regnare.",
+        "reference": "Apocalisse 19:6"
+      },
+      {
+        "verse": "Il Signore compierà [l'opera sua] intorno a me; O Signore, la tua benignità [è] in eterno; Non lasciar le opere delle tue mani.",
+        "reference": "Salmi 138:8"
+      },
+      {
+        "verse": "E quelli che dal Signore saranno stati riscattati ritorneranno, e verranno in Sion con canto; ed allegrezza eterna [sarà] sopra il capo di loro; otterranno gioia e letizia; e il dolore ed i gemiti fuggiranno.",
+        "reference": "Isaia 35:10"
+      },
+      {
+        "verse": "E voi mi cercherete, e mi troverete, quando mi avrete ricercato di tutti il vostro cuore.",
+        "reference": "Geremia 29:13"
+      },
+      {
+        "verse": "E Gesù, accostatosi, parlò loro, dicendo: Ogni podestà mi è data in cielo, ed in terra. Andate adunque, ed ammaestrate tutti i popoli; battezzandoli nel nome del Padre, e del Figliuolo, e dello Spirito Santo;",
+        "reference": "Matteo 28:18-19"
+      },
+      {
+        "verse": "Il vostro cuore non sia turbato; voi credete in Dio, credete ancora in me. Nella casa del Padre mio vi son molte stanze; se no, io ve [l]'avrei detto; io vo ad apparecchiarvi il luogo. E quando io sarò andato, e vi avrò apparecchiato il luogo, verrò di nuovo, e vi accoglierò appresso di me, acciocchè dove io sono, siate ancora voi.",
+        "reference": "Giovanni 14:1-3"
+      },
+      {
+        "verse": "PERCIOCCHÈ io fo ragione che le sofferenze del tempo presente non [son] punto da agguagliare alla gloria che sarà manifestata inverso noi.",
+        "reference": "Romani 8:18"
+      },
+      {
+        "verse": "Ma [egli] è come è scritto: Le cose che occhio non ha vedute, ed orecchio non ha udite, e non son salite in cuor d'uomo, [son] quelle che Iddio ha preparate a quelli che l'amano.",
+        "reference": "1 Corinzi 2:9"
+      },
+      {
+        "verse": "Perciocchè Iddio, che disse che la luce risplendesse dalle tenebre, [è quel] che ha fatto schiarire il suo splendore ne' cuori nostri, per illuminarci nella conoscenza della gloria di Dio, [che splende] sul volto di Gesù Cristo.",
+        "reference": "2 Corinzi 4:6"
+      },
+      {
+        "verse": "OR io dico: Camminate secondo lo Spirito, e non adempiete la concupiscenza della carne.",
+        "reference": "Galati 5:16"
+      },
+      {
+        "verse": "Perciò, prendete tutta l'armatura di Dio, acciocchè possiate contrastare nel giorno malvagio; e dopo aver compiuta ogni cosa, restar ritti in piè.",
+        "reference": "Efesini 6:13"
+      },
+      {
+        "verse": "Rallegratevi del continuo nel Signore; da capo dico, rallegratevi.",
+        "reference": "Filippesi 4:4"
+      },
+      {
+        "verse": "E prendiam guardia gli uni agli altri, per incitar[ci] a carità, ed a buone opere; non abbandonando la comune nostra raunanza, come alcuni son usi [di fare]; ma esortandoci [gli uni gli altri]; e tanto più, che voi vedete approssimarsi il giorno.",
+        "reference": "Ebrei 10:24-25"
+      },
+      {
+        "verse": "Poichè, siccome il corpo senza spirito è morto, così ancora la fede senza le opere è morta.",
+        "reference": "Giacomo 2:26"
+      },
+      {
+        "verse": "Secondo che ciascuno ha ricevuto alcun dono, amministratelo gli uni agli altri, come buoni dispensatori della svariata grazia di Dio.",
+        "reference": "1 Pietro 4:10"
+      },
+      {
+        "verse": "Noi l'amiamo, perciocchè egli ci ha amati il primo.",
+        "reference": "1 Giovanni 4:19"
+      },
+      {
+        "verse": "Ed io udii una gran voce dal cielo, che diceva: Ecco il tabernacolo di Dio con gli uomini, ed egli abiterà con loro; ed essi saranno suo popolo, e Iddio stesso sarà con essi Iddio loro;",
+        "reference": "Apocalisse 21:3"
       }
     ]
   },

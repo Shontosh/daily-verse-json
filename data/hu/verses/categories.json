@@ -5,87 +5,10 @@
   "data": {
     "categories": [
       {
-        "id": "peace",
-        "name": "Béke",
-        "slug": "peace",
-        "accent": "0xFFE0FBFC",
-        "free": true
-      },
-      {
-        "id": "love",
-        "name": "Szeretet",
-        "slug": "love",
-        "accent": "0xFFFAE1DD",
-        "free": true
-      },
-      {
-        "id": "hope",
-        "name": "Remény",
-        "slug": "hope",
-        "accent": "0xFFFFECB8",
-        "free": true
-      },
-      {
-        "id": "faith",
-        "name": "Hit",
-        "slug": "faith",
-        "accent": "0xFFD8E2DC",
-        "free": true
-      },
-      {
-        "id": "healing",
-        "name": "Gyógyulás",
-        "slug": "healing",
-        "accent": "0xFFD6EBE4",
-        "free": true
-      },
-      {
-        "id": "psalm",
-        "name": "Zsoltárok",
-        "slug": "psalm",
-        "accent": "0xFFDFE7FD",
-        "free": true
-      },
-      {
-        "id": "proverbs",
-        "name": "Példabeszédek",
-        "slug": "proverbs",
-        "accent": "0xFFF0EFEB",
-        "free": true
-      },
-      {
-        "id": "morning",
-        "name": "Reggel",
-        "slug": "morning",
-        "accent": "0xFFFBF8EC",
-        "free": true
-      },
-      {
-        "id": "evening",
-        "name": "Este",
-        "slug": "evening",
-        "accent": "0xFFEAE4E9",
-        "free": true
-      },
-      {
-        "id": "strength",
-        "name": "Erő",
-        "slug": "strength",
-        "accent": "0xFFE6CCB2",
-        "free": true
-      },
-      {
-        "id": "wisdom",
-        "name": "Bölcsesség",
-        "slug": "wisdom",
-        "accent": "0xFFECE4DB",
-        "free": true
-      },
-      {
-        "id": "gratitude",
-        "name": "Háláság",
-        "slug": "gratitude",
-        "accent": "0xFFE8DAEF",
+        "id": "birthday",
+        "name": "Születésnap",
+        "slug": "birthday",
+        "accent": "0xFFFDE2E4",
         "free": true
       },
       {
@@ -103,10 +26,52 @@
         "free": true
       },
       {
-        "id": "birthday",
-        "name": "Születésnap",
-        "slug": "birthday",
-        "accent": "0xFFFDE2E4",
+        "id": "evening",
+        "name": "Este",
+        "slug": "evening",
+        "accent": "0xFFEAE4E9",
+        "free": true
+      },
+      {
+        "id": "faith",
+        "name": "Hit",
+        "slug": "faith",
+        "accent": "0xFFD8E2DC",
+        "free": true
+      },
+      {
+        "id": "gratitude",
+        "name": "Hála",
+        "slug": "gratitude",
+        "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "healing",
+        "name": "Gyógyulás",
+        "slug": "healing",
+        "accent": "0xFFD6EBE4",
+        "free": true
+      },
+      {
+        "id": "hope",
+        "name": "Remény",
+        "slug": "hope",
+        "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "love",
+        "name": "Szeretet",
+        "slug": "love",
+        "accent": "0xFFFAE1DD",
+        "free": true
+      },
+      {
+        "id": "morning",
+        "name": "Reggel",
+        "slug": "morning",
+        "accent": "0xFFFBF8EC",
         "free": true
       },
       {
@@ -114,6 +79,41 @@
         "name": "Újév",
         "slug": "new-year",
         "accent": "0xFFCDE4DA",
+        "free": true
+      },
+      {
+        "id": "peace",
+        "name": "Béke",
+        "slug": "peace",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "proverbs",
+        "name": "Példabeszédek",
+        "slug": "proverbs",
+        "accent": "0xFFF0EFEB",
+        "free": true
+      },
+      {
+        "id": "psalm",
+        "name": "Zsoltárok",
+        "slug": "psalm",
+        "accent": "0xFFDFE7FD",
+        "free": true
+      },
+      {
+        "id": "strength",
+        "name": "Erő",
+        "slug": "strength",
+        "accent": "0xFFE6CCB2",
+        "free": true
+      },
+      {
+        "id": "wisdom",
+        "name": "Bölcsesség",
+        "slug": "wisdom",
+        "accent": "0xFFECE4DB",
         "free": true
       }
     ]

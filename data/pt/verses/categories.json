@@ -5,87 +5,10 @@
   "data": {
     "categories": [
       {
-        "id": "peace",
-        "name": "Paz",
-        "slug": "peace",
-        "accent": "0xFFE0FBFC",
-        "free": true
-      },
-      {
-        "id": "love",
-        "name": "Amor",
-        "slug": "love",
-        "accent": "0xFFFAE1DD",
-        "free": true
-      },
-      {
-        "id": "hope",
-        "name": "Esperança",
-        "slug": "hope",
-        "accent": "0xFFFFECB8",
-        "free": true
-      },
-      {
-        "id": "faith",
-        "name": "Fé",
-        "slug": "faith",
-        "accent": "0xFFD8E2DC",
-        "free": true
-      },
-      {
-        "id": "healing",
-        "name": "Cura",
-        "slug": "healing",
-        "accent": "0xFFD6EBE4",
-        "free": true
-      },
-      {
-        "id": "psalm",
-        "name": "Salmos",
-        "slug": "psalm",
-        "accent": "0xFFDFE7FD",
-        "free": true
-      },
-      {
-        "id": "proverbs",
-        "name": "Provérbios",
-        "slug": "proverbs",
-        "accent": "0xFFF0EFEB",
-        "free": true
-      },
-      {
-        "id": "morning",
-        "name": "Manhã",
-        "slug": "morning",
-        "accent": "0xFFFBF8EC",
-        "free": true
-      },
-      {
-        "id": "evening",
-        "name": "Noite",
-        "slug": "evening",
-        "accent": "0xFFEAE4E9",
-        "free": true
-      },
-      {
-        "id": "strength",
-        "name": "Força",
-        "slug": "strength",
-        "accent": "0xFFE6CCB2",
-        "free": true
-      },
-      {
-        "id": "wisdom",
-        "name": "Sabedoria",
-        "slug": "wisdom",
-        "accent": "0xFFECE4DB",
-        "free": true
-      },
-      {
-        "id": "gratitude",
-        "name": "Gratidão",
-        "slug": "gratitude",
-        "accent": "0xFFE8DAEF",
+        "id": "birthday",
+        "name": "Aniversário",
+        "slug": "birthday",
+        "accent": "0xFFFDE2E4",
         "free": true
       },
       {
@@ -103,10 +26,52 @@
         "free": true
       },
       {
-        "id": "birthday",
-        "name": "Aniversário",
-        "slug": "birthday",
-        "accent": "0xFFFDE2E4",
+        "id": "evening",
+        "name": "Noite",
+        "slug": "evening",
+        "accent": "0xFFEAE4E9",
+        "free": true
+      },
+      {
+        "id": "faith",
+        "name": "Fé",
+        "slug": "faith",
+        "accent": "0xFFD8E2DC",
+        "free": true
+      },
+      {
+        "id": "gratitude",
+        "name": "Gratidão",
+        "slug": "gratitude",
+        "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "healing",
+        "name": "Cura",
+        "slug": "healing",
+        "accent": "0xFFD6EBE4",
+        "free": true
+      },
+      {
+        "id": "hope",
+        "name": "Esperança",
+        "slug": "hope",
+        "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "love",
+        "name": "Amor",
+        "slug": "love",
+        "accent": "0xFFFAE1DD",
+        "free": true
+      },
+      {
+        "id": "morning",
+        "name": "Manhã",
+        "slug": "morning",
+        "accent": "0xFFFBF8EC",
         "free": true
       },
       {
@@ -114,6 +79,41 @@
         "name": "Ano novo",
         "slug": "new-year",
         "accent": "0xFFCDE4DA",
+        "free": true
+      },
+      {
+        "id": "peace",
+        "name": "Paz",
+        "slug": "peace",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "proverbs",
+        "name": "Provérbios",
+        "slug": "proverbs",
+        "accent": "0xFFF0EFEB",
+        "free": true
+      },
+      {
+        "id": "psalm",
+        "name": "Salmos",
+        "slug": "psalm",
+        "accent": "0xFFDFE7FD",
+        "free": true
+      },
+      {
+        "id": "strength",
+        "name": "Força",
+        "slug": "strength",
+        "accent": "0xFFE6CCB2",
+        "free": true
+      },
+      {
+        "id": "wisdom",
+        "name": "Sabedoria",
+        "slug": "wisdom",
+        "accent": "0xFFECE4DB",
         "free": true
       }
     ]

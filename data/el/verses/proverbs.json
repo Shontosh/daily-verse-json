@@ -1,825 +1,745 @@
 {
   "status": "success",
-  "message": "Παροιμίες verses",
+  "message": "Παροιμίαι verses",
   "meta": {},
   "data": {
-    "category": "Παροιμίες",
+    "category": "Παροιμίαι",
     "verses": [
       {
-        "verse": "The fear of the Lord is the beginning of knowledge, but fools despise wisdom and instruction.",
-        "reference": "Proverbs 1:7"
+        "verse": "Αρχή σοφίας φόβος Κυρίου· οι άφρονες καταφρονούσι την σοφίαν και την διδασκαλίαν.",
+        "reference": "Παροιμίαι 1:7"
       },
       {
-        "verse": "Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Έλπιζε επί Κύριον εξ όλης σου της καρδίας, και μη επιστηρίζεσαι εις την σύνεσίν σου· εν πάσαις ταις οδοίς σου αυτόν γνώριζε, και αυτός θέλει διευθύνει τα διαβήματά σου.",
+        "reference": "Παροιμίαι 3:5-6"
       },
       {
-        "verse": "Do not be wise in your own eyes; fear the Lord and shun evil.",
-        "reference": "Proverbs 3:7"
+        "verse": "Μη φαντάζεσαι σεαυτόν σοφόν· φοβού τον Κύριον και έκκλινον από κακού.",
+        "reference": "Παροιμίαι 3:7"
       },
       {
-        "verse": "Honor the Lord with your wealth, with the firstfruits of all your crops.",
-        "reference": "Proverbs 3:9"
+        "verse": "Τίμα τον Κύριον από των υπαρχόντων σου και από των απαρχών πάντων των γεννημάτων σου·",
+        "reference": "Παροιμίαι 3:9"
       },
       {
-        "verse": "Blessed are those who find wisdom, those who gain understanding.",
-        "reference": "Proverbs 3:13"
+        "verse": "Μακάριος ο άνθρωπος, όστις εύρηκε σοφίαν, και ο άνθρωπος, όστις απέκτησε σύνεσιν·",
+        "reference": "Παροιμίαι 3:13"
       },
       {
-        "verse": "The Lord by wisdom founded the earth; by understanding he established the heavens.",
-        "reference": "Proverbs 3:19"
+        "verse": "Διά της σοφίας εθεμελίωσεν ο Κύριος, εστερέωσε τους ουρανούς εν συνέσει.",
+        "reference": "Παροιμίαι 3:19"
       },
       {
-        "verse": "Above all else, guard your heart, for everything you do flows from it.",
-        "reference": "Proverbs 4:23"
+        "verse": "Μετά πάσης φυλάξεως φύλαττε την καρδίαν σου· διότι εκ ταύτης προέρχονται αι εκβάσεις της ζωής.",
+        "reference": "Παροιμίαι 4:23"
       },
       {
-        "verse": "The lips of the righteous nourish many, but fools die for lack of sense.",
-        "reference": "Proverbs 10:21"
+        "verse": "Τα χείλη του δικαίου βόσκουσι πολλούς· οι δε άφρονες αποθνήσκουσι δι' έλλειψιν φρενών.",
+        "reference": "Παροιμίαι 10:21"
       },
       {
-        "verse": "Where there is strife, there is pride, but wisdom is found in those who take advice.",
-        "reference": "Proverbs 13:10"
+        "verse": "Μόνον από της υπερηφανίας προέρχεται η έρις· η δε σοφία είναι μετά των δεχομένων συμβουλάς.",
+        "reference": "Παροιμίαι 13:10"
       },
       {
-        "verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
-        "reference": "Proverbs 15:1"
+        "verse": "Η γλυκεία απόκρισις καταπραΰνει θυμόν· αλλ' ο λυπηρός λόγος διεγείρει οργήν.",
+        "reference": "Παροιμίαι 15:1"
       },
       {
-        "verse": "The eyes of the Lord are everywhere, keeping watch on the wicked and the good.",
-        "reference": "Proverbs 15:3"
+        "verse": "Οι οφθαλμοί του Κυρίου είναι εν παντί τόπω, παρατηρούντες κακούς και αγαθούς.",
+        "reference": "Παροιμίαι 15:3"
       },
       {
-        "verse": "Better a little with the fear of the Lord than great wealth with turmoil.",
-        "reference": "Proverbs 15:16"
+        "verse": "Καλήτερον το ολίγον εν φόβω Κυρίου, παρά θησαυροί πολλοί και ταραχή εν αυτοίς.",
+        "reference": "Παροιμίαι 15:16"
       },
       {
-        "verse": "Commit to the Lord whatever you do, and he will establish your plans.",
-        "reference": "Proverbs 16:3"
+        "verse": "Αφιέρονε τα έργα σου εις τον Κύριον, και αι βουλαί σου θέλουσι στερεωθή.",
+        "reference": "Παροιμίαι 16:3"
       },
       {
-        "verse": "Pride goes before destruction, a haughty spirit before a fall.",
-        "reference": "Proverbs 16:18"
+        "verse": "Η υπερηφανία προηγείται του ολέθρου, και υψηλοφροσύνη του πνεύματος προηγείται της πτώσεως.",
+        "reference": "Παροιμίαι 16:18"
       },
       {
-        "verse": "Gray hair is a crown of splendor; it is attained in the way of righteousness.",
-        "reference": "Proverbs 16:31"
+        "verse": "Η πολιά είναι στέφανος δόξης, ευρισκομένη εν τη οδώ της δικαιοσύνης.",
+        "reference": "Παροιμίαι 16:31"
       },
       {
-        "verse": "A friend loves at all times, and a brother is born for a time of adversity.",
-        "reference": "Proverbs 17:17"
+        "verse": "Εν παντί καιρώ αγαπά ο φίλος, και ο αδελφός γεννάται διά καιρόν ανάγκης.",
+        "reference": "Παροιμίαι 17:17"
       },
       {
-        "verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-        "reference": "Proverbs 17:28"
+        "verse": "Και αυτός ο άφρων, όταν σιωπά λογίζεται σοφός· και ο κλείων τα χείλη αυτού, συνετός.",
+        "reference": "Παροιμίαι 17:28"
       },
       {
-        "verse": "The name of the Lord is a fortified tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Το όνομα του Κυρίου είναι πύργος οχυρός· ο δίκαιος, καταφεύγων εις αυτόν, είναι εν ασφαλεία.",
+        "reference": "Παροιμίαι 18:10"
       },
       {
-        "verse": "A man of many companions may come to ruin, but there is a friend who sticks closer than a brother.",
-        "reference": "Proverbs 18:24"
+        "verse": "Ο άνθρωπος ο έχων φίλους πρέπει να φέρηται φιλικώς· και υπάρχει φίλος στενώτερος αδελφού.",
+        "reference": "Παροιμίαι 18:24"
       },
       {
-        "verse": "Wealth attracts many friends, but even the closest friend of the poor person deserts them.",
-        "reference": "Proverbs 19:4"
+        "verse": "Ο πλούτος προσθέτει φίλους πολλούς· ο δε πτωχός εγκαταλείπεται υπό του φίλου αυτού.",
+        "reference": "Παροιμίαι 19:4"
       },
       {
-        "verse": "Many are the plans in a person’s heart, but it is the Lord’s purpose that prevails.",
-        "reference": "Proverbs 19:21"
+        "verse": "Είναι πολλοί λογισμοί εν τη καρδία του ανθρώπου· η βουλή όμως του Κυρίου, εκείνη θέλει μένει.",
+        "reference": "Παροιμίαι 19:21"
       },
       {
-        "verse": "Whoever is kind to the poor lends to the Lord, and he will reward them for what they have done.",
-        "reference": "Proverbs 19:17"
+        "verse": "Ο ελεών πτωχόν δανείζει εις τον Κύριον· και θέλει γείνει εις αυτόν η ανταπόδοσις αυτού.",
+        "reference": "Παροιμίαι 19:17"
       },
       {
-        "verse": "Wine is a mocker and beer a brawler; whoever is led astray by them is not wise.",
-        "reference": "Proverbs 20:1"
+        "verse": "Ο οίνος είναι χλευαστής, και τα σίκερα στασιαστικά· και όστις δελεάζεται υπό τούτων, δεν είναι φρόνιμος.",
+        "reference": "Παροιμίαι 20:1"
       },
       {
-        "verse": "A person’s steps are directed by the Lord. How then can anyone understand their own way?",
-        "reference": "Proverbs 20:24"
+        "verse": "Τα διαβήματα του ανθρώπου διευθύνονται υπό του Κυρίου· πως λοιπόν ο άνθρωπος ήθελε γνωρίσει την εαυτού οδόν;",
+        "reference": "Παροιμίαι 20:24"
       },
       {
-        "verse": "The horse is made ready for the day of battle, but victory rests with the Lord.",
-        "reference": "Proverbs 21:31"
+        "verse": "Ο ίππος ετοιμάζεται διά την ημέραν της μάχης· η σωτηρία όμως είναι παρά Κυρίου.",
+        "reference": "Παροιμίαι 21:31"
       },
       {
-        "verse": "Train up a child in the way he should go; even when he is old he will not depart from it.",
-        "reference": "Proverbs 22:6"
+        "verse": "Δίδαξον το παιδίον εν αρχή της οδού αυτού· και δεν θέλει απομακρυνθή απ' αυτής ουδέ όταν γηράση.",
+        "reference": "Παροιμίαι 22:6"
       },
       {
-        "verse": "The rich and the poor meet together; the Lord is the maker of them all.",
-        "reference": "Proverbs 22:2"
+        "verse": "Πλούσιος και πτωχός συναπαντώνται· ο Κύριος είναι ο Ποιητής αμφοτέρων τούτων.",
+        "reference": "Παροιμίαι 22:2"
       },
       {
-        "verse": "Do not say, 'I’ll pay you back for this wrong!' Wait for the Lord, and he will avenge you.",
-        "reference": "Proverbs 20:22"
+        "verse": "Μη είπης, Θέλω ανταποδώσει κακόν· ανάμενε τον Κύριον και θέλει σε σώσει.",
+        "reference": "Παροιμίαι 20:22"
       },
       {
-        "verse": "Do not envy the wicked, do not desire their company.",
-        "reference": "Proverbs 24:1"
+        "verse": "Μη ζήλευε τους κακούς ανθρώπους, μηδέ επιθύμει να ήσαι μετ' αυτών·",
+        "reference": "Παροιμίαι 24:1"
       },
       {
-        "verse": "By wisdom a house is built, and through understanding it is established.",
-        "reference": "Proverbs 24:3"
+        "verse": "Διά της σοφίας οικοδομείται οίκος και διά της συνέσεως στερεόνεται.",
+        "reference": "Παροιμίαι 24:3"
       },
       {
-        "verse": "Like a muddied spring or a polluted well are the righteous who give way to the wicked.",
-        "reference": "Proverbs 25:26"
+        "verse": "Ο δίκαιος σφάλλων έμπροσθεν του ασεβούς είναι ως πηγή θολερά και βρύσις διαφθαρείσα.",
+        "reference": "Παροιμίαι 25:26"
       },
       {
-        "verse": "If your enemy is hungry, give him food to eat; if he is thirsty, give him water to drink.",
-        "reference": "Proverbs 25:21"
+        "verse": "Εάν πεινά ο εχθρός σου, δος εις αυτόν άρτον να φάγη· και εάν διψά, πότισον αυτόν ύδωρ·",
+        "reference": "Παροιμίαι 25:21"
       },
       {
-        "verse": "As iron sharpens iron, so one person sharpens another.",
-        "reference": "Proverbs 27:17"
+        "verse": "Ο σίδηρος ακονίζει τον σίδηρον· και ο άνθρωπος ακονίζει το πρόσωπον του φίλου αυτού.",
+        "reference": "Παροιμίαι 27:17"
       },
       {
-        "verse": "Do not boast about tomorrow, for you do not know what a day may bring.",
-        "reference": "Proverbs 27:1"
+        "verse": "Μη καυχάσαι εις την αύριον ημέραν· διότι δεν εξεύρεις τι θέλει γεννήσει η ημέρα.",
+        "reference": "Παροιμίαι 27:1"
       },
       {
-        "verse": "The wicked flee though no one pursues, but the righteous are as bold as a lion.",
-        "reference": "Proverbs 28:1"
+        "verse": "Οι ασεβείς φεύγουσιν ουδενός διώκοντος· οι δε δίκαιοι έχουσι θάρρος ως λέων.",
+        "reference": "Παροιμίαι 28:1"
       },
       {
-        "verse": "Whoever conceals their sins does not prosper, but the one who confesses and renounces them finds mercy.",
-        "reference": "Proverbs 28:13"
+        "verse": "Ο κρύπτων τας αμαρτίας αυτού δεν θέλει ευοδωθή· ο δε εξομολογούμενος και παραιτών αυτάς θέλει ελεηθή.",
+        "reference": "Παροιμίαι 28:13"
       },
       {
-        "verse": "Where there is no revelation, people cast off restraint; but blessed is the one who heeds wisdom’s instruction.",
-        "reference": "Proverbs 29:18"
+        "verse": "Όπου δεν υπάρχει όρασις, ο λαός διαφθείρεται· είναι δε μακάριος ο φυλάττων τον νόμον.",
+        "reference": "Παροιμίαι 29:18"
       },
       {
-        "verse": "The righteous care about justice for the poor, but the wicked have no such concern.",
-        "reference": "Proverbs 29:7"
+        "verse": "Ο δίκαιος λαμβάνει γνώσιν της κρίσεως των πενήτων· ο ασεβής δεν νοεί γνώσιν.",
+        "reference": "Παροιμίαι 29:7"
       },
       {
-        "verse": "Every word of God is flawless; he is a shield to those who take refuge in him.",
-        "reference": "Proverbs 30:5"
+        "verse": "Πας λόγος Θεού είναι δεδοκιμασμένος· είναι ασπίς εις τους πεποιθότας επ' αυτόν.",
+        "reference": "Παροιμίαι 30:5"
       },
       {
-        "verse": "Give her the reward she has earned, and let her works bring her praise at the city gate.",
-        "reference": "Proverbs 31:31"
+        "verse": "Δότε εις αυτήν εκ του καρπού των χειρών αυτής· και τα έργα αυτής ας επαινώσιν αυτήν εν ταις πύλαις.",
+        "reference": "Παροιμίαι 31:31"
       },
       {
-        "verse": "Charm is deceptive, and beauty is fleeting; but a woman who fears the Lord is to be praised.",
-        "reference": "Proverbs 31:30"
+        "verse": "Ψευδής είναι η χάρις και μάταιον το κάλλος· η γυνή η φοβουμένη τον Κύριον, αυτή θέλει επαινείσθαι.",
+        "reference": "Παροιμίαι 31:30"
       },
       {
-        "verse": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding.",
-        "reference": "Proverbs 9:10"
+        "verse": "Αρχή σοφίας φόβος Κυρίου· και επίγνωσις αγίων φρόνησις.",
+        "reference": "Παροιμίαι 9:10"
       },
       {
-        "verse": "A wise son brings joy to his father, but a foolish son brings grief to his mother.",
-        "reference": "Proverbs 10:1"
+        "verse": "Παροιμίαι Σολομώντος. Υιός σοφός ευφραίνει πατέρα· υιός δε άφρων είναι λύπη της μητρός αυτού.",
+        "reference": "Παροιμίαι 10:1"
       },
       {
-        "verse": "The blessing of the Lord brings wealth, without painful toil for it.",
-        "reference": "Proverbs 10:22"
+        "verse": "Η ευλογία του Κυρίου πλουτίζει, και λύπη δεν θέλει προστεθή εις αυτήν.",
+        "reference": "Παροιμίαι 10:22"
       },
       {
-        "verse": "The way of the Lord is a refuge for the blameless, but it is the ruin of those who do evil.",
-        "reference": "Proverbs 10:29"
+        "verse": "Η οδός του Κυρίου είναι οχύρωμα εις τον άμεμπτον, όλεθρος δε εις τους εργάτας της ανομίας.",
+        "reference": "Παροιμίαι 10:29"
       },
       {
-        "verse": "Whoever walks in integrity walks securely, but whoever takes crooked paths will be found out.",
-        "reference": "Proverbs 10:9"
+        "verse": "Ο περιπατών εν ακεραιότητι περιπατεί ασφαλώς· ο δε διαστρέφων τας οδούς αυτού θέλει γνωρισθή.",
+        "reference": "Παροιμίαι 10:9"
       },
       {
-        "verse": "Dishonest money dwindles away, but whoever gathers money little by little makes it grow.",
-        "reference": "Proverbs 13:11"
+        "verse": "Τα εκ ματαιότητος πλούτη θέλουσιν ελαττωθή· ο δε συνάγων με την χείρα αυτού θέλει αυξηνθή.",
+        "reference": "Παροιμίαι 13:11"
       },
       {
-        "verse": "Hope deferred makes the heart sick, but a longing fulfilled is a tree of life.",
-        "reference": "Proverbs 13:12"
+        "verse": "Η ελπίς αναβαλλομένη ατονίζει την καρδίαν· το δε ποθούμενον, όταν έρχηται, είναι δένδρον ζωής.",
+        "reference": "Παροιμίαι 13:12"
       },
       {
-        "verse": "Whoever spares the rod hates their children, but the one who loves their children is careful to discipline them.",
-        "reference": "Proverbs 13:24"
+        "verse": "Ο φειδόμενος της ράβδου αυτού μισεί τον υιόν αυτού· αλλ' ο αγαπών αυτόν παιδεύει αυτόν εν καιρώ.",
+        "reference": "Παροιμίαι 13:24"
       },
       {
-        "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-        "reference": "Proverbs 14:1"
+        "verse": "Αι σοφαί γυναίκες οικοδομούσι τον οίκον αυτών· η δε άφρων κατασκάπτει αυτόν διά των χειρών αυτής.",
+        "reference": "Παροιμίαι 14:1"
       },
       {
-        "verse": "There is a way that appears to be right, but in the end it leads to death.",
-        "reference": "Proverbs 14:12"
+        "verse": "Υπάρχει οδός, ήτις φαίνεται ορθή εις τον άνθρωπον, αλλά τα τέλη αυτής φέρουσιν εις θάνατον.",
+        "reference": "Παροιμίαι 14:12"
       },
       {
-        "verse": "A heart at peace gives life to the body, but envy rots the bones.",
-        "reference": "Proverbs 14:30"
+        "verse": "Η υγιαίνουσα καρδία είναι ζωή της σαρκός· ο δε φθόνος σαπρία των οστέων.",
+        "reference": "Παροιμίαι 14:30"
       },
       {
-        "verse": "The Lord is far from the wicked, but he hears the prayer of the righteous.",
-        "reference": "Proverbs 15:29"
+        "verse": "Ο Κύριος είναι μακράν από των ασεβών· εισακούει δε της δεήσεως των δικαίων.",
+        "reference": "Παροιμίαι 15:29"
       },
       {
-        "verse": "All a person’s ways seem pure to them, but motives are weighed by the Lord.",
-        "reference": "Proverbs 16:2"
+        "verse": "Πάσαι αι οδοί του ανθρώπου φαίνονται ορθαί εις τους οφθαλμούς αυτού· πλην ο Κύριος σταθμίζει τα πνεύματα.",
+        "reference": "Παροιμίαι 16:2"
       },
       {
-        "verse": "How much better to get wisdom than gold, to get insight rather than silver!",
-        "reference": "Proverbs 16:16"
+        "verse": "Πόσον καλητέρα είναι η απόκτησις της σοφίας παρά το χρυσίον και προκριτωτέρα η απόκτησις της συνέσεως παρά το αργύριον",
+        "reference": "Παροιμίαι 16:16"
       },
       {
-        "verse": "Whoever gives heed to instruction prospers, and blessed is the one who trusts in the Lord.",
-        "reference": "Proverbs 16:20"
+        "verse": "Ο συνετός εις τα πράγματα θέλει ευρεί καλόν· και ο ελπίζων επί τον Κύριον είναι μακάριος.",
+        "reference": "Παροιμίαι 16:20"
       },
       {
-        "verse": "Better a dry crust with peace and quiet than a house full of feasting, with strife.",
-        "reference": "Proverbs 17:1"
+        "verse": "Καλήτερον ξηρόν ψωμίον και ειρήνη μετ' αυτού, παρά οίκον πλήρη θυμάτων μετά έριδος.",
+        "reference": "Παροιμίαι 17:1"
       },
       {
-        "verse": "Starting a quarrel is like breaching a dam; so drop the matter before a dispute breaks out.",
-        "reference": "Proverbs 17:14"
+        "verse": "Όστις αρχίζει φιλονεικίαν, είναι ως ο εκφράττων ύδατα· όθεν παύσον από της φιλονεικίας πριν εξαφθή.",
+        "reference": "Παροιμίαι 17:14"
       },
       {
-        "verse": "One who has unreliable friends soon comes to ruin, but there is a friend who sticks closer than a brother.",
-        "reference": "Proverbs 18:24"
+        "verse": "Ο ιδιογνώμων ζητεί κατά την επιθυμίαν αυτού και εναντιόνεται εις παν ό,τι είναι ορθόν.",
+        "reference": "Παροιμίαι 18:1"
       },
       {
-        "verse": "An unfriendly person pursues selfish ends and against all sound judgment starts quarrels.",
-        "reference": "Proverbs 18:1"
+        "verse": "Το να αποκρίνηταί τις πριν ακούση, είναι εις αυτόν αφροσύνη και όνειδος.",
+        "reference": "Παροιμίαι 18:13"
       },
       {
-        "verse": "To answer before listening—that is folly and shame.",
-        "reference": "Proverbs 18:13"
+        "verse": "Ο πρωτολογών εν τη κρίσει αυτού φαίνεται δίκαιος· αλλ' ο αντίδικος αυτού έρχεται και εξελέγχει αυτόν.",
+        "reference": "Παροιμίαι 18:17"
       },
       {
-        "verse": "The first to present his case seems right, till another comes forward and questions him.",
-        "reference": "Proverbs 18:17"
+        "verse": "Ο άφρων υιός είναι όλεθρος εις τον πατέρα αυτού· και αι έριδες της γυναικός είναι ακατάπαυστον στάξιμον.",
+        "reference": "Παροιμίαι 19:13"
       },
       {
-        "verse": "A foolish son is his father’s ruin, and a quarrelsome wife is like the constant dripping of a leaky roof.",
-        "reference": "Proverbs 19:13"
+        "verse": "Παίδευε τον υιόν σου ενόσω είναι ελπίς· αλλά μη διεγείρης την ψυχήν σου, ώστε να θανατώσης αυτόν.",
+        "reference": "Παροιμίαι 19:18"
       },
       {
-        "verse": "Discipline your children, for in that there is hope; do not be a willing party to their death.",
-        "reference": "Proverbs 19:18"
+        "verse": "Άκουε συμβουλήν και δέχου διδασκαλίαν διά να γείνης σοφός εις τα έσχατά σου.",
+        "reference": "Παροιμίαι 19:20"
       },
       {
-        "verse": "Listen to advice and accept discipline, and at the end you will be counted among the wise.",
-        "reference": "Proverbs 19:20"
+        "verse": "Τιμή είναι εις τον άνθρωπον να παύη από της έριδος· πας δε άφρων εμπλέκεται εις ταύτην.",
+        "reference": "Παροιμίαι 20:3"
       },
       {
-        "verse": "It is to one’s honor to avoid strife, but every fool is quick to quarrel.",
-        "reference": "Proverbs 20:3"
+        "verse": "Η βουλή εν τη καρδία του ανθρώπου είναι ως ύδατα βαθέα· αλλ' ο συνετός άνθρωπος θέλει ανασύρει αυτήν.",
+        "reference": "Παροιμίαι 20:5"
       },
       {
-        "verse": "The purposes of a person’s heart are deep waters, but one who has insight draws them out.",
-        "reference": "Proverbs 20:5"
+        "verse": "Τις δύναται να είπη, Εκαθάρισα την καρδίαν μου, είμαι καθαρός από των αμαρτιών μου;",
+        "reference": "Παροιμίαι 20:9"
       },
       {
-        "verse": "Who can say, 'I have kept my heart pure; I am clean and without sin'?",
-        "reference": "Proverbs 20:9"
+        "verse": "Καύχημα των νέων είναι η δύναμις αυτών· και δόξα των γερόντων η πολιά.",
+        "reference": "Παροιμίαι 20:29"
       },
       {
-        "verse": "The glory of young men is their strength, gray hair the splendor of the old.",
-        "reference": "Proverbs 20:29"
+        "verse": "Η καρδία του βασιλέως είναι εν τη χειρί του Κυρίου ως ρεύματα υδάτων· όπου θέλει στρέφει αυτήν.",
+        "reference": "Παροιμίαι 21:1"
       },
       {
-        "verse": "The king’s heart is in the hand of the Lord; he directs it like a watercourse wherever he pleases.",
-        "reference": "Proverbs 21:1"
+        "verse": "Το επηρμένον όμμα και η αλαζών καρδία, ο λύχνος των ασεβών, είναι αμαρτία.",
+        "reference": "Παροιμίαι 21:4"
       },
       {
-        "verse": "Haughty eyes and a proud heart—the unplowed field of the wicked—produce sin.",
-        "reference": "Proverbs 21:4"
+        "verse": "Οι λογισμοί του επιμελούς φέρουσι βεβαίως εις αφθονίαν· παντός δε προπετούς βεβαίως εις ένδειαν.",
+        "reference": "Παροιμίαι 21:5"
       },
       {
-        "verse": "The plans of the diligent lead to profit as surely as haste leads to poverty.",
-        "reference": "Proverbs 21:5"
+        "verse": "Ο θηρεύων δικαιοσύνην και έλεος θέλει ευρεί ζωήν, δικαιοσύνην και δόξαν.",
+        "reference": "Παροιμίαι 21:21"
       },
       {
-        "verse": "Whoever pursues righteousness and love finds life, prosperity, and honor.",
-        "reference": "Proverbs 21:21"
+        "verse": "Θησαυρός πολύτιμος και μύρα ευρίσκονται εν τω οίκω του σοφού· ο δε άφρων άνθρωπος καταδαπανά αυτά.",
+        "reference": "Παροιμίαι 21:20"
       },
       {
-        "verse": "The wise store up choice food and olive oil, but fools gulp theirs down.",
-        "reference": "Proverbs 21:20"
+        "verse": "Ο έχων πονηρόν οφθαλμόν σπεύδει να πλουτήση, και δεν καταλαμβάνει ότι η ένδεια θέλει ελθεί επ' αυτόν.",
+        "reference": "Παροιμίαι 28:22"
       },
       {
-        "verse": "The stingy are eager to get rich and are unaware that poverty awaits them.",
-        "reference": "Proverbs 28:22"
+        "verse": "Ο αυξάνων την περιουσίαν αυτού διά τόκου και πλεονεξίας συνάγει αυτήν διά τον ελεούντα τους πτωχούς.",
+        "reference": "Παροιμίαι 28:8"
       },
       {
-        "verse": "Whoever increases wealth by taking interest or profit from the poor amasses it for another, who will be kind to the poor.",
-        "reference": "Proverbs 28:8"
+        "verse": "Οι κακοί άνθρωποι δεν θέλουσι νοήσει κρίσιν· αλλ' οι ζητούντες τον Κύριον θέλουσι νοήσει τα πάντα.",
+        "reference": "Παροιμίαι 28:5"
       },
       {
-        "verse": "Evildoers do not understand what is right, but those who seek the Lord understand it fully.",
-        "reference": "Proverbs 28:5"
+        "verse": "Καλήτερος ο πτωχός ο περιπατών εν τη ακεραιότητι αυτού, παρά τον διεστραμμένον τας οδούς αυτού, και αν ήναι πλούσιος.",
+        "reference": "Παροιμίαι 28:6"
       },
       {
-        "verse": "Better the poor whose walk is blameless than the rich whose ways are perverse.",
-        "reference": "Proverbs 28:6"
+        "verse": "Όστις ατιμάζει τον πατέρα και απωθεί την μητέρα, είναι υιός προξενών αισχύνην και όνειδος.",
+        "reference": "Παροιμίαι 19:26"
       },
       {
-        "verse": "Whoever robs their father and drives out their mother is a child who brings shame and disgrace.",
-        "reference": "Proverbs 19:26"
+        "verse": "Ο δωρολήπτης ταράττει τον οίκον αυτού· αλλ' όστις μισεί τα δώρα θέλει ζήσει.",
+        "reference": "Παροιμίαι 15:27"
       },
       {
-        "verse": "The greedy bring ruin to their households, but the one who hates bribes will live.",
-        "reference": "Proverbs 15:27"
+        "verse": "Βδέλυγμα είναι εις τον Κύριον η οδός του ασεβούς· αγαπά δε τον θηρεύοντα την δικαιοσύνην.",
+        "reference": "Παροιμίαι 15:9"
       },
       {
-        "verse": "The Lord detests the way of the wicked, but he loves those who pursue righteousness.",
-        "reference": "Proverbs 15:9"
+        "verse": "Ο σοφός υιός δέχεται την διδασκαλίαν του πατρός· ο δε χλευαστής δεν ακούει έλεγχον.",
+        "reference": "Παροιμίαι 13:1"
       },
       {
-        "verse": "A wise son heeds his father’s instruction, but a mocker does not respond to rebukes.",
-        "reference": "Proverbs 13:1"
+        "verse": "Εκ των καρπών του στόματος αυτού ο άνθρωπος θέλει φάγει αγαθά· η δε ψυχή των ανόμων αδικίαν.",
+        "reference": "Παροιμίαι 13:2"
       },
       {
-        "verse": "From the fruit of their lips people enjoy good things, but the unfaithful have an appetite for violence.",
-        "reference": "Proverbs 13:2"
+        "verse": "Ο φυλάττων το στόμα αυτού διαφυλάττει την ζωήν αυτού· ο δε ανοίγων προπετώς τα χείλη αυτού θέλει απολεσθή.",
+        "reference": "Παροιμίαι 13:3"
       },
       {
-        "verse": "Those who guard their lips preserve their lives, but those who speak rashly will come to ruin.",
-        "reference": "Proverbs 13:3"
+        "verse": "Το φως των δικαίων είναι φαιδρόν· ο δε λύχνος των ασεβών θέλει σβεσθή.",
+        "reference": "Παροιμίαι 13:9"
       },
       {
-        "verse": "The light of the righteous shines brightly, but the lamp of the wicked is snuffed out.",
-        "reference": "Proverbs 13:9"
+        "verse": "Ο καταφρονών τον λόγον θέλει αφανισθή· ο δε φοβούμενος την εντολήν, ούτος θέλει ανταμειφθή.",
+        "reference": "Παροιμίαι 13:13"
       },
       {
-        "verse": "Pride only breeds quarrels, but wisdom is found in those who take advice.",
-        "reference": "Proverbs 13:10"
+        "verse": "Ο νόμος του σοφού είναι πηγή ζωής, απομακρύνων από παγίδων θανάτου.",
+        "reference": "Παροιμίαι 13:14"
       },
       {
-        "verse": "Wealth gained hastily will dwindle, but whoever gathers little by little will increase it.",
-        "reference": "Proverbs 13:11"
+        "verse": "Ο κακός μηνυτής πίπτει εις δυστυχίαν· ο δε πιστός πρέσβυς είναι ίασις.",
+        "reference": "Παροιμίαι 13:17"
       },
       {
-        "verse": "Whoever scorns instruction will pay for it, but whoever respects a command is rewarded.",
-        "reference": "Proverbs 13:13"
+        "verse": "Πτωχεία και αισχύνη θέλουσιν είσθαι εις τον αποβάλλοντα την διδασκαλίαν· ο δε φυλάττων τον έλεγχον θέλει τιμηθή.",
+        "reference": "Παροιμίαι 13:18"
       },
       {
-        "verse": "The teaching of the wise is a fountain of life, turning a person from the snares of death.",
-        "reference": "Proverbs 13:14"
+        "verse": "Ο περιπατών μετά σοφών θέλει είσθαι σοφός· ο δε σύντροφος των αφρόνων θέλει απολεσθή.",
+        "reference": "Παροιμίαι 13:20"
       },
       {
-        "verse": "A wicked messenger falls into trouble, but a trustworthy envoy brings healing.",
-        "reference": "Proverbs 13:17"
+        "verse": "Ο δίκαιος τρώγει μέχρι χορτασμού της ψυχής αυτού· η δε κοιλία των ασεβών θέλει στερείσθαι.",
+        "reference": "Παροιμίαι 13:25"
       },
       {
-        "verse": "Whoever disregards discipline comes to poverty and shame, but whoever heeds correction is honored.",
-        "reference": "Proverbs 13:18"
+        "verse": "Ο περιπατών εν τη ευθύτητι αυτού φοβείται τον Κύριον· ο δε σκολιός τας οδούς αυτού καταφρονεί αυτόν.",
+        "reference": "Παροιμίαι 14:2"
       },
       {
-        "verse": "Walk with the wise and become wise, for a companion of fools suffers harm.",
-        "reference": "Proverbs 13:20"
+        "verse": "Εν στόματι άφρονος είναι η ράβδος της υπερηφανίας· τα δε χείλη των σοφών θέλουσι φυλάττει αυτούς.",
+        "reference": "Παροιμίαι 14:3"
       },
       {
-        "verse": "Whoever spares the rod hates their children, but the one who loves their children is careful to discipline them.",
-        "reference": "Proverbs 13:24"
+        "verse": "Όπου δεν είναι βόες, η αποθήκη είναι κενή· η δε αφθονία των γεννημάτων είναι εκ της δυνάμεως του βοός.",
+        "reference": "Παροιμίαι 14:4"
       },
       {
-        "verse": "The righteous eat to their hearts’ content, but the stomach of the wicked goes hungry.",
-        "reference": "Proverbs 13:25"
+        "verse": "Ο αληθής μάρτυς δεν θέλει ψεύδεσθαι· ο δε ψευδής μάρτυς εκχέει ψεύδη.",
+        "reference": "Παροιμίαι 14:5"
       },
       {
-        "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-        "reference": "Proverbs 14:1"
+        "verse": "Ο χλευαστής ζητεί σοφίαν και δεν ευρίσκει· εις δε τον συνετόν είναι εύκολος η μάθησις.",
+        "reference": "Παροιμίαι 14:6"
       },
       {
-        "verse": "Whoever fears the Lord walks uprightly, but those who despise him are devious in their ways.",
-        "reference": "Proverbs 14:2"
+        "verse": "Ύπαγε κατέναντι του άφρονος ανθρώπου και δεν θέλεις ευρεί χείλη συνέσεως.",
+        "reference": "Παροιμίαι 14:7"
       },
       {
-        "verse": "A fool’s mouth lashes out with pride, but the lips of the wise protect them.",
-        "reference": "Proverbs 14:3"
+        "verse": "Η σοφία του φρονίμου είναι να γνωρίζη την οδόν αυτού· η δε μωρία των αφρόνων αποπλάνησις.",
+        "reference": "Παροιμίαι 14:8"
       },
       {
-        "verse": "Where there are no oxen, the manger is empty, but from the strength of an ox come abundant harvests.",
-        "reference": "Proverbs 14:4"
+        "verse": "Οι άφρονες γελώσιν εις την ανομίαν· εν μέσω δε των ευθέων είναι χάρις.",
+        "reference": "Παροιμίαι 14:9"
       },
       {
-        "verse": "An honest witness does not deceive, but a false witness pours out lies.",
-        "reference": "Proverbs 14:5"
+        "verse": "Η καρδία του ανθρώπου γνωρίζει την πικρίαν της ψυχής αυτού· και ξένος δεν συμμετέχει της χαράς αυτής.",
+        "reference": "Παροιμίαι 14:10"
       },
       {
-        "verse": "The mocker seeks wisdom and finds none, but knowledge comes easily to the discerning.",
-        "reference": "Proverbs 14:6"
+        "verse": "Η οικία των ασεβών θέλει αφανισθή· η δε σκηνή των ευθέων θέλει ανθεί.",
+        "reference": "Παροιμίαι 14:11"
       },
       {
-        "verse": "Stay away from a fool, for you will not find knowledge on their lips.",
-        "reference": "Proverbs 14:7"
+        "verse": "Έτι και εις τον γέλωτα πονεί η καρδία· και το τέλος της χαράς είναι λύπη.",
+        "reference": "Παροιμίαι 14:13"
       },
       {
-        "verse": "The wisdom of the prudent is to give thought to their ways, but the folly of fools is deception.",
-        "reference": "Proverbs 14:8"
+        "verse": "Ο διεφθαρμένος την καρδίαν θέλει εμπλησθή από των οδών αυτού· ο δε αγαθός άνθρωπος αφ' εαυτού.",
+        "reference": "Παροιμίαι 14:14"
       },
       {
-        "verse": "Fools mock at making amends for sin, but goodwill is found among the upright.",
-        "reference": "Proverbs 14:9"
+        "verse": "Ο απλούς πιστεύει εις πάντα λόγον· ο δε φρόνιμος προσέχει εις τα βήματα αυτού.",
+        "reference": "Παροιμίαι 14:15"
       },
       {
-        "verse": "Each heart knows its own bitterness, and no one else can share its joy.",
-        "reference": "Proverbs 14:10"
+        "verse": "Ο σοφός φοβείται και φεύγει από του κακού· αλλ' ο άφρων προχωρεί και θρασύνεται.",
+        "reference": "Παροιμίαι 14:16"
       },
       {
-        "verse": "The house of the wicked will be destroyed, but the tent of the upright will flourish.",
-        "reference": "Proverbs 14:11"
+        "verse": "Ο οξύθυμος πράττει αστοχάστως· και ο κακόβουλος άνθρωπος είναι μισητός.",
+        "reference": "Παροιμίαι 14:17"
       },
       {
-        "verse": "There is a way that appears to be right, but in the end it leads to death.",
-        "reference": "Proverbs 14:12"
+        "verse": "Οι άφρονες κληρονομούσι μωρίαν· οι δε φρόνιμοι στεφανούνται σύνεσιν.",
+        "reference": "Παροιμίαι 14:18"
       },
       {
-        "verse": "Even in laughter the heart may ache, and rejoicing may end in grief.",
-        "reference": "Proverbs 14:13"
+        "verse": "Οι κακοί υποκλίνουσιν έμπροσθεν των αγαθών, και οι ασεβείς εις τας πύλας των δικαίων.",
+        "reference": "Παροιμίαι 14:19"
       },
       {
-        "verse": "The faithless will be fully repaid for their ways, and the good rewarded for theirs.",
-        "reference": "Proverbs 14:14"
+        "verse": "Ο πτωχός μισείται και υπό του πλησίον αυτού· του δε πλουσίου οι φίλοι πολλοί.",
+        "reference": "Παροιμίαι 14:20"
       },
       {
-        "verse": "The simple believe anything, but the prudent give thought to their steps.",
-        "reference": "Proverbs 14:15"
+        "verse": "Ο καταφρονών τον πλησίον αυτού αμαρτάνει· ο δε ελεών τους πτωχούς είναι μακάριος.",
+        "reference": "Παροιμίαι 14:21"
       },
       {
-        "verse": "The wise fear the Lord and shun evil, but a fool is hotheaded and yet feels secure.",
-        "reference": "Proverbs 14:16"
+        "verse": "Δεν πλανώνται οι βουλευόμενοι κακόν; έλεος όμως και αλήθεια θέλει είσθαι εις τους βουλευομένους αγαθόν.",
+        "reference": "Παροιμίαι 14:22"
       },
       {
-        "verse": "A quick-tempered person does foolish things, and the one who devises evil schemes is hated.",
-        "reference": "Proverbs 14:17"
+        "verse": "Εν παντί κόπω υπάρχει κέρδος· η δε φλυαρία των χειλέων φέρει μόνον εις ένδειαν.",
+        "reference": "Παροιμίαι 14:23"
       },
       {
-        "verse": "The simple inherit folly, but the prudent are crowned with knowledge.",
-        "reference": "Proverbs 14:18"
+        "verse": "Τα πλούτη των σοφών είναι στέφανος εις αυτούς· των δε αφρόνων η υπεροχή μωρία.",
+        "reference": "Παροιμίαι 14:24"
       },
       {
-        "verse": "Evildoers will bow down in the presence of the good, and the wicked at the gates of the righteous.",
-        "reference": "Proverbs 14:19"
+        "verse": "Ο αληθής μάρτυς ελευθερόνει ψυχάς· ο δε δόλιος εκχέει ψεύδη.",
+        "reference": "Παροιμίαι 14:25"
       },
       {
-        "verse": "The poor are shunned even by their neighbors, but the rich have many friends.",
-        "reference": "Proverbs 14:20"
+        "verse": "Εν τω φόβω του Κυρίου είναι ελπίς ισχυρά· και εις τα τέκνα αυτού θέλει υπάρχει καταφύγιον.",
+        "reference": "Παροιμίαι 14:26"
       },
       {
-        "verse": "It is a sin to despise one’s neighbor, but blessed is the one who is kind to the needy.",
-        "reference": "Proverbs 14:21"
+        "verse": "Ο φόβος του Κυρίου είναι πηγή ζωής, απομακρύνων από παγίδων θανάτου.",
+        "reference": "Παροιμίαι 14:27"
       },
       {
-        "verse": "Do not those who plot evil go astray? But those who plan what is good find love and faithfulness.",
-        "reference": "Proverbs 14:22"
+        "verse": "Εν τω πλήθει του λαού είναι η δόξα του βασιλέως· εν δε τη ελλείψει του λαού ο αφανισμός του ηγεμονεύοντος.",
+        "reference": "Παροιμίαι 14:28"
       },
       {
-        "verse": "All hard work brings a profit, but mere talk leads only to poverty.",
-        "reference": "Proverbs 14:23"
+        "verse": "Ο μακρόθυμος έχει μεγάλην φρόνησιν· ο δε οξύθυμος ανεγείρει την αφροσύνην αυτού.",
+        "reference": "Παροιμίαι 14:29"
       },
       {
-        "verse": "The wealth of the wise is their crown, but the folly of fools yields folly.",
-        "reference": "Proverbs 14:24"
+        "verse": "Ο καταθλίβων τον πένητα ονειδίζει τον Ποιητήν αυτού· ο δε τιμών αυτόν ελεεί τον πτωχόν.",
+        "reference": "Παροιμίαι 14:31"
       },
       {
-        "verse": "A truthful witness saves lives, but a false witness is deceitful.",
-        "reference": "Proverbs 14:25"
+        "verse": "Ο ασεβής εκτινάσσεται εν τη ασεβεία αυτού· ο δε δίκαιος και εν τω θανάτω αυτού έχει ελπίδα.",
+        "reference": "Παροιμίαι 14:32"
       },
       {
-        "verse": "Whoever fears the Lord has a secure fortress, and for their children it will be a refuge.",
-        "reference": "Proverbs 14:26"
+        "verse": "Εν τη καρδία του συνετού επαναπαύεται σοφία· εν μέσω δε των αφρόνων φανερούται.",
+        "reference": "Παροιμίαι 14:33"
       },
       {
-        "verse": "The fear of the Lord is a fountain of life, turning a person from the snares of death.",
-        "reference": "Proverbs 14:27"
+        "verse": "Η δικαιοσύνη υψόνει έθνος· η δε αμαρτία είναι όνειδος λαών.",
+        "reference": "Παροιμίαι 14:34"
       },
       {
-        "verse": "A large population is a king’s glory, but without subjects a prince is ruined.",
-        "reference": "Proverbs 14:28"
+        "verse": "Εύνοια του βασιλέως είναι προς φρόνιμον δούλον· θυμός δε αυτού προς τον προξενούντα αισχύνην.",
+        "reference": "Παροιμίαι 14:35"
       },
       {
-        "verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-        "reference": "Proverbs 14:29"
+        "verse": "Η γλώσσα των σοφών καλλωπίζει την γνώσιν· το στόμα δε των αφρόνων εξερεύγεται μωρίαν.",
+        "reference": "Παροιμίαι 15:2"
       },
       {
-        "verse": "A heart at peace gives life to the body, but envy rots the bones.",
-        "reference": "Proverbs 14:30"
+        "verse": "Η υγιαίνουσα γλώσσα είναι δένδρον ζωής· η δε διεστραμμένη, σύντριψις εις το πνεύμα.",
+        "reference": "Παροιμίαι 15:4"
       },
       {
-        "verse": "Whoever oppresses the poor shows contempt for their Maker, but whoever is kind to the needy honors God.",
-        "reference": "Proverbs 14:31"
+        "verse": "Ο άφρων καταφρονεί την διδασκαλίαν του πατρός αυτού· ο δε φυλάττων έλεγχον είναι φρόνιμος.",
+        "reference": "Παροιμίαι 15:5"
       },
       {
-        "verse": "When calamity comes, the wicked are brought down, but even in death the righteous seek refuge in God.",
-        "reference": "Proverbs 14:32"
+        "verse": "Εν τω οίκω του δικαίου είναι θησαυρός πολύς· εις δε το εισόδημα του ασεβούς διασκορπισμός.",
+        "reference": "Παροιμίαι 15:6"
       },
       {
-        "verse": "Wisdom reposes in the heart of the discerning and even among fools she lets herself be known.",
-        "reference": "Proverbs 14:33"
+        "verse": "Τα χείλη των σοφών διαδίδουσι γνώσιν· αλλ' η καρδία των αφρόνων δεν είναι ούτως.",
+        "reference": "Παροιμίαι 15:7"
       },
       {
-        "verse": "Righteousness exalts a nation, but sin condemns any people.",
-        "reference": "Proverbs 14:34"
+        "verse": "Η θυσία των ασεβών είναι βδέλυγμα εις τον Κύριον· αλλ' η δέησις των ευθέων ευπρόσδεκτος εις αυτόν.",
+        "reference": "Παροιμίαι 15:8"
       },
       {
-        "verse": "A king delights in a wise servant, but a shameful servant arouses his fury.",
-        "reference": "Proverbs 14:35"
+        "verse": "Η διδασκαλία είναι δυσάρεστος εις τον εγκαταλείποντα την οδόν· ο μισών τον έλεγχον θέλει τελευτήσει.",
+        "reference": "Παροιμίαι 15:10"
       },
       {
-        "verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
-        "reference": "Proverbs 15:1"
+        "verse": "Ο άδης και η απώλεια είναι έμπροσθεν του Κυρίου· πόσω μάλλον αι καρδίαι των υιών των ανθρώπων;",
+        "reference": "Παροιμίαι 15:11"
       },
       {
-        "verse": "The tongue of the wise adorns knowledge, but the mouth of the fool gushes folly.",
-        "reference": "Proverbs 15:2"
+        "verse": "Ο χλευαστής δεν αγαπά τον ελέγχοντα αυτόν, ουδέ θέλει υπάγει προς τους σοφούς.",
+        "reference": "Παροιμίαι 15:12"
       },
       {
-        "verse": "The eyes of the Lord are everywhere, keeping watch on the wicked and the good.",
-        "reference": "Proverbs 15:3"
+        "verse": "Καρδία ευφραινομένη ιλαρύνει το πρόσωπον· υπό δε της λύπης της καρδίας καταθλίβεται το πνεύμα.",
+        "reference": "Παροιμίαι 15:13"
       },
       {
-        "verse": "The soothing tongue is a tree of life, but a perverse tongue crushes the spirit.",
-        "reference": "Proverbs 15:4"
+        "verse": "Η καρδία του συνετού ζητεί γνώσιν· το δε στόμα των αφρόνων βόσκει μωρίαν.",
+        "reference": "Παροιμίαι 15:14"
       },
       {
-        "verse": "A fool spurns a parent’s discipline, but whoever heeds correction shows prudence.",
-        "reference": "Proverbs 15:5"
+        "verse": "Πάσαι αι ημέραι του τεθλιμμένου είναι κακαί· ο δε ευφραινόμενος την καρδίαν έχει ευωχίαν παντοτεινήν.",
+        "reference": "Παροιμίαι 15:15"
       },
       {
-        "verse": "The house of the righteous contains great treasure, but the income of the wicked brings ruin.",
-        "reference": "Proverbs 15:6"
+        "verse": "Καλήτερον ξενισμός λαχάνων μετά αγάπης, παρά μόσχος σιτευτός μετά μίσους.",
+        "reference": "Παροιμίαι 15:17"
       },
       {
-        "verse": "The lips of the wise spread knowledge, but the hearts of fools are not upright.",
-        "reference": "Proverbs 15:7"
+        "verse": "Ο θυμώδης άνθρωπος διεγείρει μάχας· ο δε μακρόθυμος καταπαύει έριδας.",
+        "reference": "Παροιμίαι 15:18"
       },
       {
-        "verse": "The Lord detests the sacrifice of the wicked, but the prayer of the upright pleases him.",
-        "reference": "Proverbs 15:8"
+        "verse": "Η οδός του οκνηρού είναι ως πεφραγμένη από ακάνθας· αλλ' η οδός των ευθέων είναι εξωμαλισμένη.",
+        "reference": "Παροιμίαι 15:19"
       },
       {
-        "verse": "The Lord detests the way of the wicked, but he loves those who pursue righteousness.",
-        "reference": "Proverbs 15:9"
+        "verse": "Υιός σοφός ευφραίνει πατέρα· ο δε μωρός άνθρωπος καταφρονεί την μητέρα αυτού.",
+        "reference": "Παροιμίαι 15:20"
       },
       {
-        "verse": "Stern discipline awaits anyone who leaves the path; the one who hates correction will die.",
-        "reference": "Proverbs 15:10"
+        "verse": "Η μωρία είναι χαρά εις τον ενδεή φρενών· ο δε συνετός άνθρωπος περιπατεί ορθώς.",
+        "reference": "Παροιμίαι 15:21"
       },
       {
-        "verse": "Death and Destruction lie open before the Lord—how much more do human hearts!",
-        "reference": "Proverbs 15:11"
+        "verse": "Όπου συμβούλιον δεν υπάρχει, οι σκοποί ματαιόνονται· εν δε τω πλήθει των συμβούλων στερεόνονται.",
+        "reference": "Παροιμίαι 15:22"
       },
       {
-        "verse": "Mockers resent correction, so they avoid the wise.",
-        "reference": "Proverbs 15:12"
+        "verse": "Χαρά εις τον άνθρωπον διά την απόκρισιν του στόματος αυτού, και λόγος εν καιρώ, πόσον καλός είναι.",
+        "reference": "Παροιμίαι 15:23"
       },
       {
-        "verse": "A happy heart makes the face cheerful, but heartache crushes the spirit.",
-        "reference": "Proverbs 15:13"
+        "verse": "Η οδός της ζωής εις τον συνετόν είναι προς τα άνω, διά να εκκλίνη από του άδου κάτω.",
+        "reference": "Παροιμίαι 15:24"
       },
       {
-        "verse": "The discerning heart seeks knowledge, but the mouth of a fool feeds on folly.",
-        "reference": "Proverbs 15:14"
+        "verse": "Ο Κύριος καταστρέφει τον οίκον των υπερηφάνων· στερεόνει δε το όριον της χήρας.",
+        "reference": "Παροιμίαι 15:25"
       },
       {
-        "verse": "All the days of the oppressed are wretched, but the cheerful heart has a continual feast.",
-        "reference": "Proverbs 15:15"
+        "verse": "Οι λογισμοί του πονηρού είναι βδέλυγμα εις τον Κύριον· των δε καθαρών οι λόγοι ευάρεστοι.",
+        "reference": "Παροιμίαι 15:26"
       },
       {
-        "verse": "Better a little with the fear of the Lord than great wealth with turmoil.",
-        "reference": "Proverbs 15:16"
+        "verse": "Η καρδία του δικαίου προμελετά διά να αποκριθή· το δε στόμα των ασεβών εξερεύγεται κακά.",
+        "reference": "Παροιμίαι 15:28"
       },
       {
-        "verse": "Better a small serving of vegetables with love than a fattened calf with hatred.",
-        "reference": "Proverbs 15:17"
+        "verse": "Το φως των οφθαλμών ευφραίνει την καρδίαν· και η καλή φήμη παχύνει τα οστά.",
+        "reference": "Παροιμίαι 15:30"
       },
       {
-        "verse": "A hot-tempered person stirs up conflict, but the one who is patient calms a quarrel.",
-        "reference": "Proverbs 15:18"
+        "verse": "Το ωτίον, το οποίον ακούει τον έλεγχον της ζωής, διατρίβει μεταξύ των σοφών.",
+        "reference": "Παροιμίαι 15:31"
       },
       {
-        "verse": "The way of the sluggard is blocked with thorns, but the path of the upright is a highway.",
-        "reference": "Proverbs 15:19"
+        "verse": "Όστις απωθεί την διδασκαλίαν, αποστρέφεται την ψυχήν αυτού· αλλ' όστις ακούει τον έλεγχον, αποκτά σύνεσιν.",
+        "reference": "Παροιμίαι 15:32"
       },
       {
-        "verse": "A wise son brings joy to his father, but a foolish man despises his mother.",
-        "reference": "Proverbs 15:20"
+        "verse": "Ο φόβος του Κυρίου είναι διδασκαλία σοφίας· και η ταπείνωσις προπορεύεται της δόξης.",
+        "reference": "Παροιμίαι 15:33"
       },
       {
-        "verse": "Folly brings joy to one who has no sense, but whoever has understanding keeps a straight course.",
-        "reference": "Proverbs 15:21"
+        "verse": "Του ανθρώπου είναι αι προπαρασκευαί της καρδίας· παρά δε του Κυρίου η απόκρισις της γλώσσης.",
+        "reference": "Παροιμίαι 16:1"
       },
       {
-        "verse": "Plans fail for lack of counsel, but with many advisers they succeed.",
-        "reference": "Proverbs 15:22"
+        "verse": "Ο Κύριος έκαμε τα πάντα δι' εαυτόν, έτι και τον ασεβή διά την ημέραν την κακήν.",
+        "reference": "Παροιμίαι 16:4"
       },
       {
-        "verse": "A person finds joy in giving an apt reply—and how good is a timely word!",
-        "reference": "Proverbs 15:23"
+        "verse": "Βδέλυγμα εις τον Κύριον είναι πας υψηλοκάρδιος· και χειρ με χείρα αν συνάπτηται, δεν θέλει μένει ατιμώρητος.",
+        "reference": "Παροιμίαι 16:5"
       },
       {
-        "verse": "The path of life leads upward for the prudent to keep them from going down to the realm of the dead.",
-        "reference": "Proverbs 15:24"
+        "verse": "Διά χάριτος και αληθείας καθαρίζεται η ανομία· και διά του φόβου του Κυρίου εκκλίνουσιν οι άνθρωποι από του κακού.",
+        "reference": "Παροιμίαι 16:6"
       },
       {
-        "verse": "The Lord tears down the house of the proud, but he sets the widow’s boundary stones in place.",
-        "reference": "Proverbs 15:25"
+        "verse": "Όταν ο Κύριος αρέσκηται εις τας οδούς του ανθρώπου, και τους εχθρούς αυτού ειρηνεύει μετ' αυτού.",
+        "reference": "Παροιμίαι 16:7"
       },
       {
-        "verse": "The Lord detests the thoughts of the wicked, but gracious words are pure in his sight.",
-        "reference": "Proverbs 15:26"
+        "verse": "Καλήτερον ολίγον μετά δικαιοσύνης, παρά εισοδήματα μεγάλα μετά αδικίας.",
+        "reference": "Παροιμίαι 16:8"
       },
       {
-        "verse": "The greedy bring ruin to their households, but the one who hates bribes will live.",
-        "reference": "Proverbs 15:27"
+        "verse": "Η καρδία του ανθρώπου βουλεύεται την οδόν αυτού· αλλ' ο Κύριος διευθύνει τα βήματα αυτού.",
+        "reference": "Παροιμίαι 16:9"
       },
       {
-        "verse": "The heart of the righteous weighs its answers, but the mouth of the wicked gushes evil.",
-        "reference": "Proverbs 15:28"
+        "verse": "Χρησμός είναι εις τα χείλη του βασιλέως· το στόμα αυτού δεν σφάλλει εν τη κρίσει.",
+        "reference": "Παροιμίαι 16:10"
       },
       {
-        "verse": "The Lord is far from the wicked, but he hears the prayer of the righteous.",
-        "reference": "Proverbs 15:29"
+        "verse": "Δικαία στάθμη και πλάστιγξ είναι του Κυρίου· πάντα τα ζύγια του σακκίου είναι έργου αυτού.",
+        "reference": "Παροιμίαι 16:11"
       },
       {
-        "verse": "Light in a messenger’s eyes brings joy to the heart, and good news gives health to the bones.",
-        "reference": "Proverbs 15:30"
+        "verse": "Βδέλυγμα είναι εις τους βασιλείς να πράττωσιν ανομίαν· διότι ο θρόνος στερεόνεται μετά της δικαιοσύνης.",
+        "reference": "Παροιμίαι 16:12"
       },
       {
-        "verse": "Whoever heeds life-giving correction will be at home among the wise.",
-        "reference": "Proverbs 15:31"
+        "verse": "Τα δίκαια χείλη είναι ευπρόσδεκτα εις τους βασιλείς, και αγαπώσι τον λαλούντα ορθά.",
+        "reference": "Παροιμίαι 16:13"
       },
       {
-        "verse": "Those who disregard discipline despise themselves, but the one who heeds correction gains understanding.",
-        "reference": "Proverbs 15:32"
+        "verse": "Θυμός βασιλέως είναι άγγελος θανάτου· αλλ' ο σοφός άνθρωπος καταπραΰνει αυτόν.",
+        "reference": "Παροιμίαι 16:14"
       },
       {
-        "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-        "reference": "Proverbs 15:33"
+        "verse": "Εις το φως του προσώπου του βασιλέως είναι ζωή· και η εύνοια αυτού είναι ως νέφος οψίμου βροχής.",
+        "reference": "Παροιμίαι 16:15"
       },
       {
-        "verse": "To humans belong the plans of the heart, but from the Lord comes the proper answer of the tongue.",
-        "reference": "Proverbs 16:1"
+        "verse": "Η οδός των ευθέων είναι να εκκλίνωσιν από του κακού· όστις φυλάττει την οδόν αυτού, διατηρεί την ψυχήν αυτού.",
+        "reference": "Παροιμίαι 16:17"
       },
       {
-        "verse": "All a person’s ways seem pure to them, but motives are weighed by the Lord.",
-        "reference": "Proverbs 16:2"
+        "verse": "Καλήτερον να ήναι τις ταπεινόφρων μετά των ταπεινών, παρά να μοιράζη λάφυρα μετά των υπερηφάνων.",
+        "reference": "Παροιμίαι 16:19"
       },
       {
-        "verse": "Commit to the Lord whatever you do, and he will establish your plans.",
-        "reference": "Proverbs 16:3"
+        "verse": "Ο σοφός την καρδίαν θέλει ονομάζεσθαι φρόνιμος· και η γλυκύτης των χειλέων προσθέτει μάθησιν.",
+        "reference": "Παροιμίαι 16:21"
       },
       {
-        "verse": "The Lord works out everything to its proper end—even the wicked for a day of disaster.",
-        "reference": "Proverbs 16:4"
+        "verse": "Η σύνεσις είναι πηγή ζωής εις τον έχοντα αυτήν· η δε παιδεία των αφρόνων μωρία.",
+        "reference": "Παροιμίαι 16:22"
       },
       {
-        "verse": "The Lord detests all the proud of heart. Be sure of this: They will not go unpunished.",
-        "reference": "Proverbs 16:5"
+        "verse": "Η καρδία του σοφού συνετίζει το στόμα αυτού, και εις τα χείλη αυτού προσθέτει μάθησιν.",
+        "reference": "Παροιμίαι 16:23"
       },
       {
-        "verse": "Through love and faithfulness sin is atoned for; through the fear of the Lord evil is avoided.",
-        "reference": "Proverbs 16:6"
+        "verse": "Κηρήθρα μέλιτος οι ευάρεστοι λόγοι· γλυκύτης εις την ψυχήν και ίασις εις τα οστά.",
+        "reference": "Παροιμίαι 16:24"
       },
       {
-        "verse": "When the Lord takes pleasure in anyone’s way, he causes their enemies to make peace with them.",
-        "reference": "Proverbs 16:7"
+        "verse": "Υπάρχει οδός ήτις φαίνεται ορθή εις τον άνθρωπον, αλλά τα τέλη αυτής είναι οδοί θανάτου.",
+        "reference": "Παροιμίαι 16:25"
       },
       {
-        "verse": "Better a little with righteousness than much gain with injustice.",
-        "reference": "Proverbs 16:8"
+        "verse": "Ο εργαζόμενος εργάζεται δι' εαυτόν· διότι το στόμα αυτού αναγκάζει αυτόν.",
+        "reference": "Παροιμίαι 16:26"
       },
       {
-        "verse": "In their hearts humans plan their course, but the Lord establishes their steps.",
-        "reference": "Proverbs 16:9"
+        "verse": "Ο αχρείος άνθρωπος σκάπτει κακόν· και εις τα χείλη αυτού είναι ως πυρ καίον.",
+        "reference": "Παροιμίαι 16:27"
       },
       {
-        "verse": "The lips of a king speak as an oracle, and his mouth does not betray justice.",
-        "reference": "Proverbs 16:10"
+        "verse": "Ο διεστραμμένος άνθρωπος διασπείρει έριδας· και ο ψιθυριστής διαχωρίζει τους στενωτέρους φίλους.",
+        "reference": "Παροιμίαι 16:28"
       },
       {
-        "verse": "Honest scales and balances belong to the Lord; all the weights in the bag are of his making.",
-        "reference": "Proverbs 16:11"
+        "verse": "Ο βίαιος άνθρωπος αποπλανά τον πλησίον αυτού και φέρει αυτόν εις οδόν ουχί καλήν·",
+        "reference": "Παροιμίαι 16:29"
       },
       {
-        "verse": "Kings detest wrongdoing, for a throne is established through righteousness.",
-        "reference": "Proverbs 16:12"
+        "verse": "Κλείων τους οφθαλμούς αυτού μηχανάται διεστραμμένα· δαγκάνων τα χείλη αυτού εκτελεί το κακόν.",
+        "reference": "Παροιμίαι 16:30"
       },
       {
-        "verse": "Kings take pleasure in honest lips; they value the one who speaks what is right.",
-        "reference": "Proverbs 16:13"
+        "verse": "Καλήτερος ο μακρόθυμος παρά τον δυνατόν· και ο εξουσιάζων το πνεύμα αυτού παρά τον εκπορθούντα πόλιν.",
+        "reference": "Παροιμίαι 16:32"
       },
       {
-        "verse": "A king’s wrath is a messenger of death, but the wise will appease it.",
-        "reference": "Proverbs 16:14"
+        "verse": "Ο κλήρος ρίπτεται εις την κάλπην· όλη όμως η κρίσις αυτού είναι παρά Κυρίου.",
+        "reference": "Παροιμίαι 16:33"
       },
       {
-        "verse": "When a king’s face brightens, it means life; his favor is like a rain cloud in spring.",
-        "reference": "Proverbs 16:15"
+        "verse": "Ο φρόνιμος υπηρέτης θέλει εξουσιάζει επί υιού αισχύνης και θέλει συμμοιρασθή την κληρονομίαν μεταξύ αδελφών.",
+        "reference": "Παροιμίαι 17:2"
       },
       {
-        "verse": "How much better to get wisdom than gold, to get insight rather than silver!",
-        "reference": "Proverbs 16:16"
+        "verse": "Το χωνευτήριον δοκιμάζει τον άργυρον και η κάμινος τον χρυσόν, ο δε Κύριος τας καρδίας.",
+        "reference": "Παροιμίαι 17:3"
       },
       {
-        "verse": "The highway of the upright avoids evil; those who guard their ways preserve their lives.",
-        "reference": "Proverbs 16:17"
+        "verse": "Ο κακοποιός υπακούει εις τα άνομα χείλη· ο ψεύστης δίδει ακρόασιν εις την κακήν γλώσσαν.",
+        "reference": "Παροιμίαι 17:4"
       },
       {
-        "verse": "Pride goes before destruction, a haughty spirit before a fall.",
-        "reference": "Proverbs 16:18"
+        "verse": "Όστις περιγελά τον πτωχόν, ονειδίζει τον Ποιητήν αυτού· όστις χαίρει εις συμφοράς, δεν θέλει μείνει ατιμώρητος.",
+        "reference": "Παροιμίαι 17:5"
       },
       {
-        "verse": "Better to be lowly in spirit along with the oppressed than to share plunder with the proud.",
-        "reference": "Proverbs 16:19"
+        "verse": "Τέκνα τέκνων είναι ο στέφανος των γερόντων· και η δόξα των τέκνων οι πατέρες αυτών.",
+        "reference": "Παροιμίαι 17:6"
       },
       {
-        "verse": "Whoever gives heed to instruction prospers, and blessed is the one who trusts in the Lord.",
-        "reference": "Proverbs 16:20"
+        "verse": "Χείλη υπεροχής δεν αρμόζουσιν εις τον άφρονα· πολύ ολιγώτερον χείλη ψεύδους εις τον άρχοντα.",
+        "reference": "Παροιμίαι 17:7"
       },
       {
-        "verse": "The wise in heart are called discerning, and gracious words promote instruction.",
-        "reference": "Proverbs 16:21"
+        "verse": "Το δώρον είναι ως λίθος πολύτιμος εις τους οφθαλμούς του δωροδοκουμένου· όπου τούτο εμφανισθή, κατορθόνει.",
+        "reference": "Παροιμίαι 17:8"
       },
       {
-        "verse": "Prudence is a fountain of life to the prudent, but folly brings punishment to fools.",
-        "reference": "Proverbs 16:22"
-      },
-      {
-        "verse": "The hearts of the wise make their mouths prudent, and their lips promote instruction.",
-        "reference": "Proverbs 16:23"
-      },
-      {
-        "verse": "Gracious words are a honeycomb, sweet to the soul and healing to the bones.",
-        "reference": "Proverbs 16:24"
-      },
-      {
-        "verse": "There is a way that appears to be right, but in the end it leads to death.",
-        "reference": "Proverbs 16:25"
-      },
-      {
-        "verse": "The appetite of laborers works for them; their hunger drives them on.",
-        "reference": "Proverbs 16:26"
-      },
-      {
-        "verse": "A scoundrel plots evil, and on their lips it is like a scorching fire.",
-        "reference": "Proverbs 16:27"
-      },
-      {
-        "verse": "A perverse person stirs up conflict, and a gossip separates close friends.",
-        "reference": "Proverbs 16:28"
-      },
-      {
-        "verse": "A violent person entices their neighbor and leads them down a path that is not good.",
-        "reference": "Proverbs 16:29"
-      },
-      {
-        "verse": "Whoever winks with their eye is plotting perversity; whoever purses their lips is bent on evil.",
-        "reference": "Proverbs 16:30"
-      },
-      {
-        "verse": "Gray hair is a crown of splendor; it is attained in the way of righteousness.",
-        "reference": "Proverbs 16:31"
-      },
-      {
-        "verse": "Better a patient person than a warrior, one with self-control than one who takes a city.",
-        "reference": "Proverbs 16:32"
-      },
-      {
-        "verse": "The lot is cast into the lap, but its every decision is from the Lord.",
-        "reference": "Proverbs 16:33"
-      },
-      {
-        "verse": "Better a dry crust with peace and quiet than a house full of feasting, with strife.",
-        "reference": "Proverbs 17:1"
-      },
-      {
-        "verse": "A prudent servant will rule over a disgraceful son and will share the inheritance as one of the family.",
-        "reference": "Proverbs 17:2"
-      },
-      {
-        "verse": "The crucible for silver and the furnace for gold, but the Lord tests the heart.",
-        "reference": "Proverbs 17:3"
-      },
-      {
-        "verse": "A wicked person listens to deceitful lips; a liar pays attention to a destructive tongue.",
-        "reference": "Proverbs 17:4"
-      },
-      {
-        "verse": "Whoever mocks the poor shows contempt for their Maker; whoever gloats over disaster will not go unpunished.",
-        "reference": "Proverbs 17:5"
-      },
-      {
-        "verse": "Children’s children are a crown to the aged, and parents are the pride of their children.",
-        "reference": "Proverbs 17:6"
-      },
-      {
-        "verse": "Eloquent lips are unsuited to a godless fool—how much worse lying lips to a ruler!",
-        "reference": "Proverbs 17:7"
-      },
-      {
-        "verse": "A bribe is seen as a charm by the one who gives it; they think success will come at every turn.",
-        "reference": "Proverbs 17:8"
-      },
-      {
-        "verse": "Whoever would foster love covers over an offense, but whoever repeats the matter separates close friends.",
-        "reference": "Proverbs 17:9"
+        "verse": "Όστις κρύπτει παράβασιν, ζητεί φιλίαν· αλλ' όστις επαναλέγει το πράγμα, χωρίζει τους στενωτέρους φίλους.",
+        "reference": "Παροιμίαι 17:9"
       }
     ]
   },

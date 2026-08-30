@@ -1,1943 +1,255 @@
-
 {
   "status": "success",
-  "message": "homepage data",
+  "message": "Christmas verses",
   "meta": {},
-  "data":
-  {
-  "category": "Christmas",
-  "verses": [
-    {
-      "verse": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
-      "reference": "Isaiah 9:6"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord.'",
-      "reference": "Luke 2:10-11"
-    },
-    {
-      "verse": "And she gave birth to her firstborn son and wrapped him in swaddling cloths and laid him in a manger, because there was no place for them in the inn.",
-      "reference": "Luke 2:7"
-    },
-    {
-      "verse": "Glory to God in the highest, and on earth peace among those with whom he is pleased!",
-      "reference": "Luke 2:14"
-    },
-    {
-      "verse": "Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel (which means, God with us).",
-      "reference": "Matthew 1:23"
-    },
-    {
-      "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-      "reference": "John 3:16"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14"
-    },
-    {
-      "verse": "But when the fullness of time had come, God sent forth his Son, born of woman, born under the law.",
-      "reference": "Galatians 4:4"
-    },
-    {
-      "verse": "For there is born to you this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11"
-    },
-    {
-      "verse": "The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone.",
-      "reference": "Isaiah 9:2"
-    },
-    {
-      "verse": "And this will be a sign for you: you will find a baby wrapped in swaddling cloths and lying in a manger.",
-      "reference": "Luke 2:12"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20"
-    },
-    {
-      "verse": "Thanks be to God for his indescribable gift!",
-      "reference": "2 Corinthians 9:15"
-    },
-    {
-      "verse": "For the grace of God has appeared, bringing salvation for all people.",
-      "reference": "Titus 2:11"
-    },
-    {
-      "verse": "He is the image of the invisible God, the firstborn of all creation.",
-      "reference": "Colossians 1:15"
-    },
-    {
-      "verse": "And suddenly there was with the angel a multitude of the heavenly host praising God and saying, 'Glory to God in the highest!'",
-      "reference": "Luke 2:13-14"
-    },
-    {
-      "verse": "The true light, which gives light to everyone, was coming into the world.",
-      "reference": "John 1:9"
-    },
-    {
-      "verse": "And his name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace.",
-      "reference": "Isaiah 9:6 (KJV)"
-    },
-    {
-      "verse": "And Mary said, 'My soul magnifies the Lord, and my spirit rejoices in God my Savior.'",
-      "reference": "Luke 1:46-47"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    },
-    {
-      "verse": "But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.",
-      "reference": "Micah 5:2 (ESV)"
-    },
-    {
-      "verse": "And the child grew and became strong, filled with wisdom. And the favor of God was upon him.",
-      "reference": "Luke 2:40 (ESV)"
-    },
-    {
-      "verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-      "reference": "1 John 4:14 (ESV)"
-    },
-    {
-      "verse": "In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him.",
-      "reference": "1 John 4:9 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-      "reference": "Luke 2:11 (ESV)"
-    },
-    {
-      "verse": "And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'",
-      "reference": "Luke 2:10 (ESV)"
-    },
-    {
-      "verse": "And they shall call his name Immanuel, which means, God with us.",
-      "reference": "Matthew 1:23 (ESV)"
-    },
-    {
-      "verse": "For the Son of Man came to seek and to save the lost.",
-      "reference": "Luke 19:10 (ESV)"
-    },
-    {
-      "verse": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.",
-      "reference": "Luke 2:20 (ESV)"
-    },
-    {
-      "verse": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
-      "reference": "John 1:14 (ESV)"
-    },
-    {
-      "verse": "For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.",
-      "reference": "John 3:17 (ESV)"
-    },
-    {
-      "verse": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God.'",
-      "reference": "Luke 1:35 (ESV)"
-    },
-    {
-      "verse": "And they came with haste and found Mary and Joseph, and the babe lying in a manger.",
-      "reference": "Luke 2:16 (ESV)"
-    }]},
+  "data": {
+    "category": "Christmas",
+    "verses": [
+      {
+        "verse": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+        "reference": "Isaiah 9:6"
+      },
+      {
+        "verse": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+        "reference": "Luke 2:10-11"
+      },
+      {
+        "verse": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.",
+        "reference": "Luke 2:7"
+      },
+      {
+        "verse": "“Glory to God in the highest, on earth peace, good will toward men.”",
+        "reference": "Luke 2:14"
+      },
+      {
+        "verse": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”",
+        "reference": "Matthew 1:23"
+      },
+      {
+        "verse": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+        "reference": "John 3:16"
+      },
+      {
+        "verse": "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
+        "reference": "John 1:14"
+      },
+      {
+        "verse": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law,",
+        "reference": "Galatians 4:4"
+      },
+      {
+        "verse": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+        "reference": "Luke 2:11"
+      },
+      {
+        "verse": "The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death.",
+        "reference": "Isaiah 9:2"
+      },
+      {
+        "verse": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”",
+        "reference": "Luke 2:12"
+      },
+      {
+        "verse": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.",
+        "reference": "Luke 2:20"
+      },
+      {
+        "verse": "Now thanks be to God for his unspeakable gift!",
+        "reference": "2 Corinthians 9:15"
+      },
+      {
+        "verse": "For the grace of God has appeared, bringing salvation to all men,",
+        "reference": "Titus 2:11"
+      },
+      {
+        "verse": "He is the image of the invisible God, the firstborn of all creation.",
+        "reference": "Colossians 1:15"
+      },
+      {
+        "verse": "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying, “Glory to God in the highest, on earth peace, good will toward men.”",
+        "reference": "Luke 2:13-14"
+      },
+      {
+        "verse": "The true light that enlightens everyone was coming into the world.",
+        "reference": "John 1:9"
+      },
+      {
+        "verse": "Mary said, “My soul magnifies the Lord. My spirit has rejoiced in God my Savior,",
+        "reference": "Luke 1:46-47"
+      },
+      {
+        "verse": "The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God.",
+        "reference": "Luke 1:35"
+      },
+      {
+        "verse": "They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough.",
+        "reference": "Luke 2:16"
+      },
+      {
+        "verse": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.",
+        "reference": "Micah 5:2"
+      },
+      {
+        "verse": "The child was growing, and was becoming strong in spirit, being filled with wisdom, and the grace of God was upon him.",
+        "reference": "Luke 2:40"
+      },
+      {
+        "verse": "We have seen and testify that the Father has sent the Son as the Savior of the world.",
+        "reference": "1 John 4:14"
+      },
+      {
+        "verse": "By this God’s love was revealed in us, that God has sent his only born Son into the world that we might live through him.",
+        "reference": "1 John 4:9"
+      },
+      {
+        "verse": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+        "reference": "Luke 2:10"
+      },
+      {
+        "verse": "For the Son of Man came to seek and to save that which was lost.”",
+        "reference": "Luke 19:10"
+      },
+      {
+        "verse": "For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.",
+        "reference": "John 3:17"
+      },
+      {
+        "verse": "Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.",
+        "reference": "Isaiah 7:14"
+      },
+      {
+        "verse": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of the LORD of Armies will perform this.",
+        "reference": "Isaiah 9:6-7"
+      },
+      {
+        "verse": "A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit.",
+        "reference": "Isaiah 11:1"
+      },
+      {
+        "verse": "Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.",
+        "reference": "Matthew 1:18"
+      },
+      {
+        "verse": "She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.”",
+        "reference": "Matthew 1:21"
+      },
+      {
+        "verse": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying, “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”",
+        "reference": "Matthew 2:1-2"
+      },
+      {
+        "verse": "‘You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel.’”",
+        "reference": "Matthew 2:6"
+      },
+      {
+        "verse": "When they saw the star, they rejoiced with exceedingly great joy. They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh.",
+        "reference": "Matthew 2:10-11"
+      },
+      {
+        "verse": "The angel said to her, “Don’t be afraid, Mary, for you have found favor with God. Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’ He will be great and will be called the Son of the Most High. The Lord God will give him the throne of his father David, and he will reign over the house of Jacob forever. There will be no end to his Kingdom.”",
+        "reference": "Luke 1:30-33"
+      },
+      {
+        "verse": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David, to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant. While they were there, the day had come for her to give birth. She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.",
+        "reference": "Luke 2:4-7"
+      },
+      {
+        "verse": "There were shepherds in the same country staying in the field, and keeping watch by night over their flock. Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified. The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+        "reference": "Luke 2:8-11"
+      },
+      {
+        "verse": "When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.” They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough.",
+        "reference": "Luke 2:15-16"
+      },
+      {
+        "verse": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption as children.",
+        "reference": "Galatians 4:4-5"
+      },
+      {
+        "verse": "God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds.",
+        "reference": "Hebrews 1:1-2"
+      },
+      {
+        "verse": "You who tell good news to Zion, go up on a high mountain. You who tell good news to Jerusalem, lift up your voice with strength! Lift it up! Don’t be afraid! Say to the cities of Judah, “Behold, your God!”",
+        "reference": "Isaiah 40:9"
+      },
+      {
+        "verse": "Rejoice greatly, daughter of Zion! Shout, daughter of Jerusalem! Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey, even on a colt, the foal of a donkey.",
+        "reference": "Zechariah 9:9"
+      },
+      {
+        "verse": "They, having heard the king, went their way; and behold, the star, which they saw in the east, went before them until it came and stood over where the young child was.",
+        "reference": "Matthew 2:9"
+      },
+      {
+        "verse": "You will have joy and gladness, and many will rejoice at his birth.",
+        "reference": "Luke 1:14"
+      },
+      {
+        "verse": "“Blessed be the Lord, the God of Israel, for he has visited and redeemed his people;",
+        "reference": "Luke 1:68"
+      },
+      {
+        "verse": "“Now you are releasing your servant, Master, according to your word, in peace; for my eyes have seen your salvation, which you have prepared before the face of all peoples; a light for revelation to the nations, and the glory of your people Israel.”",
+        "reference": "Luke 2:29-32"
+      },
+      {
+        "verse": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+        "reference": "Romans 6:23"
+      },
+      {
+        "verse": "who, existing in the form of God, didn’t consider equality with God a thing to be grasped, but emptied himself, taking the form of a servant, being made in the likeness of men. And being found in human form, he humbled himself, becoming obedient to the point of death, yes, the death of the cross.",
+        "reference": "Philippians 2:6-8"
+      },
+      {
+        "verse": "The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.",
+        "reference": "1 Timothy 1:15"
+      },
+      {
+        "verse": "Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.",
+        "reference": "1 Timothy 3:16"
+      },
+      {
+        "verse": "Since then the children have shared in flesh and blood, he also himself in the same way partook of the same, that through death he might bring to nothing him who had the power of death, that is, the devil,",
+        "reference": "Hebrews 2:14"
+      },
+      {
+        "verse": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron. Her child was caught up to God and to his throne.",
+        "reference": "Revelation 12:5"
+      },
+      {
+        "verse": "I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”",
+        "reference": "Genesis 3:15"
+      },
+      {
+        "verse": "I see him, but not now. I see him, but not near. A star will come out of Jacob. A scepter will rise out of Israel, and shall strike through the corners of Moab, and crush all the sons of Sheth.",
+        "reference": "Numbers 24:17"
+      },
+      {
+        "verse": "Yes, all kings shall fall down before him. All nations shall serve him.",
+        "reference": "Psalm 72:11"
+      },
+      {
+        "verse": "“Arise, shine; for your light has come, and the LORD’s glory has risen on you!",
+        "reference": "Isaiah 60:1"
+      },
+      {
+        "verse": "“Behold, the days come,” says the LORD, “that I will raise to David a righteous Branch; and he will reign as king and deal wisely, and will execute justice and righteousness in the land.",
+        "reference": "Jeremiah 23:5"
+      },
+      {
+        "verse": "and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.",
+        "reference": "Matthew 1:25"
+      },
+      {
+        "verse": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+        "reference": "John 1:1"
+      },
+      {
+        "verse": "Again, Isaiah says, “There will be the root of Jesse, he who arises to rule over the Gentiles; in him the Gentiles will hope.”",
+        "reference": "Romans 15:12"
+      }
+    ]
+  },
   "error": []
 }

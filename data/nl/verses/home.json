@@ -3,43 +3,1155 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Statenvertaling.",
+    "attribution": "De Heilige Schrift 1917 (publiek domein).",
     "daily_verse": {
-      "verse": "Wees sterk en moedig. Vrees niet, want de HEERE uw God is met u.",
+      "verse": "Heb Ik het u niet bevolen? wees sterk en heb goeden moed, en verschrik niet, en ontzet u niet; want de HEERE, uw God, is met u alom, waar gij heengaat.",
       "reference": "Jozua 1:9"
     },
     "weekly_verse": {
-      "verse": "De HEERE zal voor u strijden, en gij zult stil zijn.",
+      "verse": "De HEERE zal voor ulieden strijden, en gij zult stil zijn.",
       "reference": "Exodus 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Wees sterk en moedig. Vrees niet, want de HEERE uw God is met u.",
+        "verse": "Heb Ik het u niet bevolen? wees sterk en heb goeden moed, en verschrik niet, en ontzet u niet; want de HEERE, uw God, is met u alom, waar gij heengaat.",
         "reference": "Jozua 1:9"
       },
       {
-        "verse": "De HEERE zal voor u strijden, en gij zult stil zijn.",
+        "verse": "De HEERE zal voor ulieden strijden, en gij zult stil zijn.",
         "reference": "Exodus 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Een psalm van David. De HEERE is mijn Herder, mij zal niets ontbreken.",
+        "reference": "Psalmen 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Ik vermag alle dingen door Christus, Die mij kracht geeft.",
+        "reference": "Filippenzen 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Werpt al uw bekommernis op Hem, want Hij zorgt voor u.",
+        "reference": "1 Petrus 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Het is een bevestigd voornemen, Gij zult allerlei vrede bewaren, want men heeft op U vertrouwd.",
+        "reference": "Jesaja 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Want Ik weet de gedachten, die Ik over u denk, spreekt de HEERE, gedachten des vredes, en niet des kwaads, dat Ik u geve het einde en de verwachting.",
+        "reference": "Jeremia 29:11"
+      },
+      {
+        "verse": "Want alzo lief heeft God de wereld gehad, dat Hij Zijn eniggeboren Zoon gegeven heeft, opdat een iegelijk die in Hem gelooft, niet verderve, maar het eeuwige leven hebbe.",
+        "reference": "Johannes 3:16"
+      },
+      {
+        "verse": "En wij weten, dat dengenen, die God liefhebben, alle dingen medewerken ten goede, namelijk dengenen, die naar Zijn voornemen geroepen zijn.",
+        "reference": "Romeinen 8:28"
+      },
+      {
+        "verse": "Een lied op Alamoth, voor den opperzangmeester, onder de kinderen van Korach. (46:2) God is ons een Toevlucht en Sterkte; Hij is krachtelijk bevonden een Hulp in benauwdheden.",
+        "reference": "Psalmen 46:1"
+      },
+      {
+        "verse": "Vrees niet, want Ik ben met u; zijt niet verbaasd, want Ik ben uw God; Ik sterk u, ook help Ik u, ook ondersteun Ik u met de rechterhand Mijner gerechtigheid.",
+        "reference": "Jesaja 41:10"
+      },
+      {
+        "verse": "Komt herwaarts tot Mij, allen die vermoeid en belast zijt, en Ik zal u rust geven.",
+        "reference": "Mattheüs 11:28"
+      },
+      {
+        "verse": "Weest in geen ding bezorgd; maar laat uw begeerten in alles, door bidden en smeken, met dankzegging bekend worden bij God; En de vrede Gods, die alle verstand te boven gaat, zal uw harten en uw zinnen bewaren in Christus Jezus.",
+        "reference": "Filippenzen 4:6-7"
+      },
+      {
+        "verse": "Een psalm van David. De HEERE is mijn Licht en mijn Heil, voor wien zou ik vrezen? De HEERE is mijns levens kracht, voor wien zou ik vervaard zijn?",
+        "reference": "Psalmen 27:1"
+      },
+      {
+        "verse": "Vrede laat Ik u, Mijn vrede geef Ik u; niet gelijkerwijs de wereld hem geeft, geef Ik hem u. Uw hart worde niet ontroerd en zij niet versaagd.",
+        "reference": "Johannes 14:27"
+      },
+      {
+        "verse": "De God nu der hoop vervulle ulieden met alle blijdschap en vrede in het geloven, opdat gij overvloedig moogt zijn in de hoop, door de kracht des Heiligen Geestes.",
+        "reference": "Romeinen 15:13"
+      },
+      {
+        "verse": "Want God heeft ons niet gegeven een geest der vreesachtigheid, maar der kracht, en der liefde, en der gematigdheid.",
+        "reference": "2 Timotheüs 1:7"
+      },
+      {
+        "verse": "(34:9) Teth. Smaakt en ziet, dat de HEERE goed is; welgelukzalig is de man, die op Hem betrouwt.",
+        "reference": "Psalmen 34:8"
+      },
+      {
+        "verse": "Maar dien den HEERE verwachten, zullen de kracht vernieuwen; zij zullen opvaren met vleugelen, gelijk de arenden; zij zullen lopen, en niet moede worden; zij zullen wandelen, en niet mat worden.",
+        "reference": "Jesaja 40:31"
+      },
+      {
+        "verse": "Vertrouw op den HEERE met uw ganse hart, en steun op uw verstand niet. Ken Hem in al uw wegen, en Hij zal uw paden recht maken.",
+        "reference": "Spreuken 3:5-6"
+      },
+      {
+        "verse": "Maar zoekt eerst het Koninkrijk Gods en Zijn gerechtigheid, en al deze dingen zullen u toegeworpen worden.",
+        "reference": "Mattheüs 6:33"
+      },
+      {
+        "verse": "Deze dingen heb Ik tot u gesproken, opdat gij in Mij vrede hebt. In de wereld zult gij verdrukking hebben, maar hebt goeden moed, Ik heb de wereld overwonnen.",
+        "reference": "Johannes 16:33"
+      },
+      {
+        "verse": "Gimel. Wentel uw weg op den HEERE, en vertrouw op Hem; Hij zal het maken;",
+        "reference": "Psalmen 37:5"
+      },
+      {
+        "verse": "Cheth. Het zijn de goedertierenheden des HEEREN, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben; Cheth. Zij zijn allen morgen nieuw, Uw trouw is groot.",
+        "reference": "Klaagliederen 3:22-23"
+      },
+      {
+        "verse": "Jezus Christus is gisteren en heden dezelfde en in der eeuwigheid.",
+        "reference": "Hebreeën 13:8"
+      },
+      {
+        "verse": "Alle goede gave, en alle volmaakte gifte is van boven, van den Vader der lichten afkomende, bij Welken geen verandering is, of schaduw van omkering.",
+        "reference": "Jakobus 1:17"
+      },
+      {
+        "verse": "Die in de schuilplaats des Allerhoogsten is gezeten, die zal vernachten in de schaduw des Almachtigen. Ik zal tot den HEERE zeggen: Mijn Toevlucht en mijn Burg! mijn God, op Welken ik vertrouw!",
+        "reference": "Psalmen 91:1-2"
+      },
+      {
+        "verse": "Wanneer gij zult gaan door het water, Ik zal bij u zijn, en door de rivieren, zij zullen u niet overstromen; wanneer gij door het vuur zult gaan, zult gij niet verbranden, en de vlam zal u niet aansteken.",
+        "reference": "Jesaja 43:2"
+      },
+      {
+        "verse": "Weest sterk en hebt goeden moed, en vreest niet, en verschrikt niet voor hun aangezicht; want het is de HEERE, uw God, Die met u gaat; Hij zal u niet begeven, noch u verlaten.",
+        "reference": "Deuteronomium 31:6"
+      },
+      {
+        "verse": "Een lied Hammaaloth. Ik hef mijn ogen op naar de bergen, vanwaar mijn hulp komen zal. Mijn hulp is van den HEERE, Die hemel en aarde gemaakt heeft.",
+        "reference": "Psalmen 121:1-2"
+      },
+      {
+        "verse": "Wat zullen wij dan tot deze dingen zeggen? Zo God voor ons is, wie zal tegen ons zijn?",
+        "reference": "Romeinen 8:31"
+      },
+      {
+        "verse": "Er is in de liefde geen vrees, maar de volmaakte liefde drijft de vrees buiten; want de vrees heeft pijn, en die vreest, is niet volmaakt in de liefde.",
+        "reference": "1 Johannes 4:18"
+      },
+      {
+        "verse": "Maar de vrucht des Geestes is liefde, blijdschap, vrede, lankmoedigheid, goedertierenheid, goedheid, geloof, (5:22) zachtmoedigheid, matigheid. (5:23) Tegen de zodanigen is de wet niet.",
+        "reference": "Galaten 5:22-23"
+      },
+      {
+        "verse": "Want uit genade zijt gij zalig geworden door het geloof; en dat niet uit u, het is Gods gave; Niet uit de werken, opdat niemand roeme.",
+        "reference": "Efeze 2:8-9"
+      },
+      {
+        "verse": "Hij heeft u bekend gemaakt, o mens! wat goed is; en wat eist de HEERE van u, dan recht te doen, en weldadigheid lief te hebben, en ootmoediglijk te wandelen met uw God?",
+        "reference": "Micha 6:8"
+      },
+      {
+        "verse": "De HEERE, uw God, is in het midden van u, een Held, Die verlossen zal; Hij zal over u vrolijk zijn met blijdschap, Hij zal zwijgen in Zijn liefde, Hij zal Zich over u verheugen met gejuich.",
+        "reference": "Zefanja 3:17"
+      },
+      {
+        "verse": "Ik loof U, omdat ik op een heel vreselijke wijze wonderbaarlijk gemaakt ben; wonderlijk zijn Uw werken! ook weet het mijn ziel zeer wel.",
+        "reference": "Psalmen 139:14"
+      },
+      {
+        "verse": "Want bergen zullen wijken, en heuvelen wankelen; maar Mijn goedertierenheid zal van u niet wijken, en het verbond Mijns vredes zal niet wankelen, zegt de HEERE, uw Ontfermer.",
+        "reference": "Jesaja 54:10"
+      },
+      {
+        "verse": "Jezus dan sprak wederom tot henlieden, zeggende: Ik ben het licht der wereld; die Mij volgt, zal in de duisternis niet wandelen, maar zal het licht des levens hebben.",
+        "reference": "Johannes 8:12"
+      },
+      {
+        "verse": "Gij zijt het licht der wereld; een stad boven op een berg liggende, kan niet verborgen zijn.",
+        "reference": "Mattheüs 5:14"
+      },
+      {
+        "verse": "(19:15) Laat de redenen mijns monds, en de overdenking mijns harten welbehagelijk zijn voor Uw aangezicht, o HEERE, mijn Rotssteen en mijn Verlosser!",
+        "reference": "Psalmen 19:14"
+      },
+      {
+        "verse": "En de vrede Gods heerse in uw harten, tot welken gij ook geroepen zijt in een lichaam; en weest dankbaar.",
+        "reference": "Kolossenzen 3:15"
+      },
+      {
+        "verse": "Verblijdt u te allen tijd. Bidt zonder ophouden. Dankt God in alles; want dit is de wil van God in Christus Jezus over u.",
+        "reference": "1 Thessalonicenzen 5:16-18"
+      },
+      {
+        "verse": "Het geloof nu is een vaste grond der dingen, die men hoopt, en een bewijs der zaken, die men niet ziet.",
+        "reference": "Hebreeën 11:1"
+      },
+      {
+        "verse": "Naakt tot God, en Hij zal tot u naken. Reinigt de handen, gij zondaars, en zuivert de harten, gij dubbelhartigen!",
+        "reference": "Jakobus 4:8"
+      },
+      {
+        "verse": "Vernedert u dan onder de krachtige hand Gods, opdat Hij u verhoge te Zijner tijd.",
+        "reference": "1 Petrus 5:6"
+      },
+      {
+        "verse": "En God zal alle tranen van hun ogen afwissen; en de dood zal niet meer zijn; noch rouw, noch gekrijt, noch moeite zal meer zijn; want de eerste dingen zijn weggegaan.",
+        "reference": "Openbaring 21:4"
+      },
+      {
+        "verse": "Gij zult mij het pad des levens bekend maken; verzadiging der vreugde is bij Uw aangezicht; liefelijkheden zijn in Uw rechterhand, eeuwiglijk.",
+        "reference": "Psalmen 16:11"
+      },
+      {
+        "verse": "Zoekt den HEERE, terwijl Hij te vinden is; roept Hem aan, terwijl Hij nabij is.",
+        "reference": "Jesaja 55:6"
+      },
+      {
+        "verse": "Alzo zal Ik ulieden de jaren vergelden, die de sprinkhaan, de kever, en de kruidworm, en de rups heeft afgegeten; Mijn groot heir, dat Ik onder u gezonden heb.",
+        "reference": "Joël 2:25"
+      },
+      {
+        "verse": "De HEERE is goed, Hij is ter sterkte in den dag der benauwdheid, en Hij kent hen, die op Hem betrouwen.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "De Heere HEERE is mijn Sterkte; en Hij zal mijn voeten maken als der hinden, en Hij zal mij doen treden op mijn hoogten. Voor den opperzangmeester op mijn Neginoth.",
+        "reference": "Habakuk 3:19"
+      },
+      {
+        "verse": "(28:19) lerende hen onderhouden alles, wat Ik u geboden heb. (28:20) En ziet, Ik ben met ulieden al de dagen tot de voleinding der wereld. Amen.",
+        "reference": "Mattheüs 28:20"
+      },
+      {
+        "verse": "Want geen ding zal bij God onmogelijk zijn.",
+        "reference": "Lukas 1:37"
+      },
+      {
+        "verse": "De dief komt niet, dan opdat hij stele, en slachte, en verderve; Ik ben gekomen, opdat zij het leven hebben, en overvloed hebben.",
+        "reference": "Johannes 10:10"
+      },
+      {
+        "verse": "Maar gij zult ontvangen de kracht des Heiligen Geestes, Die over u komen zal; en gij zult Mijn getuigen zijn, zo te Jeruzalem, als in geheel Judea en Samaria, en tot aan het uiterste der aarde.",
+        "reference": "Handelingen 1:8"
+      },
+      {
+        "verse": "En wordt dezer wereld niet gelijkvormig; maar wordt veranderd door de vernieuwing uws gemoeds, opdat gij moogt beproeven, welke de goede, en welbehagelijke en volmaakte wil van God zij.",
+        "reference": "Romeinen 12:2"
+      },
+      {
+        "verse": "En nu blijft geloof, hoop en liefde, deze drie; doch de meeste van deze is de liefde.",
+        "reference": "1 Korinthe 13:13"
+      },
+      {
+        "verse": "Zo dan, indien iemand in Christus is, die is een nieuw schepsel; het oude is voorbijgegaan, ziet, het is alles nieuw geworden.",
+        "reference": "2 Korinthe 5:17"
+      },
+      {
+        "verse": "Doch laat ons, goed doende, niet vertragen; want te zijner tijd zullen wij maaien, zo wij niet verslappen.",
+        "reference": "Galaten 6:9"
+      },
+      {
+        "verse": "Hem nu, Die machtig is meer dan overvloediglijk te doen, boven al wat wij bidden of denken, naar de kracht, die in ons werkt,",
+        "reference": "Efeze 3:20"
+      },
+      {
+        "verse": "Vertrouwende ditzelve, dat Hij, Die in u een goed werk begonnen heeft, dat voleindigen zal tot op den dag van Jezus Christus;",
+        "reference": "Filippenzen 1:6"
+      },
+      {
+        "verse": "En al wat gij doet, doet dat van harte als den Heere en niet den mensen;",
+        "reference": "Kolossenzen 3:23"
+      },
+      {
+        "verse": "Al de Schrift is van God ingegeven, en is nuttig tot lering, tot wederlegging, tot verbetering, tot onderwijzing, die in de rechtvaardigheid is;",
+        "reference": "2 Timotheüs 3:16"
+      },
+      {
+        "verse": "Want de zaligmakende genade Gods is verschenen aan alle mensen.",
+        "reference": "Titus 2:11"
+      },
+      {
+        "verse": "Laat ons dan met vrijmoedigheid toegaan tot den troon der genade, opdat wij barmhartigheid mogen verkrijgen, en genade vinden, om geholpen te worden ter bekwamer tijd.",
+        "reference": "Hebreeën 4:16"
+      },
+      {
+        "verse": "En indien iemand van u wijsheid ontbreekt, dat hij ze van God begere, Die een iegelijk mildelijk geeft, en niet verwijt; en zij zal hem gegeven worden.",
+        "reference": "Jakobus 1:5"
+      },
+      {
+        "verse": "Indien wij onze zonden belijden, Hij is getrouw en rechtvaardig, dat Hij ons de zonden vergeve, en ons reinige van alle ongerechtigheid.",
+        "reference": "1 Johannes 1:9"
+      },
+      {
+        "verse": "Welgelukzalig is de man, die niet wandelt in den raad der goddelozen, noch staat op den weg der zondaren, noch zit in het gestoelte der spotters; Maar zijn lust is in des HEEREN wet, en hij overdenkt Zijn wet dag en nacht.",
+        "reference": "Psalmen 1:1-2"
+      },
+      {
+        "verse": "(4:9) Ik zal in vrede te zamen nederliggen en slapen; want Gij, o HEERE! alleen zult mij doen zeker wonen.",
+        "reference": "Psalmen 4:8"
+      },
+      {
+        "verse": "(18:3) De HEERE is mijn Steenrots, en mijn Burg, en mijn Uithelper; mijn God, mijn Rots, op Welken ik betrouw; mijn Schild, en de Hoorn mijns heils, mijn Hoog Vertrek.",
+        "reference": "Psalmen 18:2"
+      },
+      {
+        "verse": "Daleth. HEERE! maak mij Uw wegen bekend, leer mij Uw paden. He. Vau. Leid mij in Uw waarheid, en leer mij, want Gij zijt de God mijns heils; U verwacht ik den gansen dag.",
+        "reference": "Psalmen 25:4-5"
+      },
+      {
+        "verse": "Ik zal u onderwijzen, en u leren van den weg, dien gij gaan zult; Ik zal raad geven, Mijn oog zal op u zijn.",
+        "reference": "Psalmen 32:8"
+      },
+      {
+        "verse": "(34:5) Daleth. Ik heb den HEERE gezocht, en Hij heeft mij geantwoord, en mij uit al mijn vrezen gered.",
+        "reference": "Psalmen 34:4"
+      },
+      {
+        "verse": "Davids psalm, voor den opperzangmeester. (40:2) Ik heb den HEERE lang verwacht; en Hij heeft Zich tot mij geneigd, en mijn geroep gehoord. (40:3) En Hij heeft mij uit een ruisenden kuil, uit modderig slijk opgehaald, en heeft mijn voeten op een rotssteen gesteld, Hij heeft mijn gangen vastgemaakt.",
+        "reference": "Psalmen 40:1-2"
+      },
+      {
+        "verse": "(51:12) Schep mij een rein hart, o God! en vernieuw in het binnenste van mij een vasten geest.",
+        "reference": "Psalmen 51:10"
+      },
+      {
+        "verse": "(55:23) Werp uw zorg op den HEERE, en Hij zal u onderhouden; Hij zal in eeuwigheid niet toelaten, dat de rechtvaardige wankele.",
+        "reference": "Psalmen 55:22"
+      },
+      {
+        "verse": "Een psalm van David, voor den opperzangmeester, over Jeduthun. (62:2) Immers is mijn ziel stil tot God; van Hem is mijn heil. (62:3) Immers is Hij mijn Rotssteen en mijn Heil, mijn Hoog Vertrek, ik zal niet grotelijks wankelen.",
+        "reference": "Psalmen 62:1-2"
+      },
+      {
+        "verse": "Bezwijkt mijn vlees en mijn hart, zo is God de Rotssteen mijns harten, en mijn Deel in eeuwigheid.",
+        "reference": "Psalmen 73:26"
+      },
+      {
+        "verse": "(84:12) Want God, de HEERE, is een Zon en Schild; de HEERE zal genade en eer geven; Hij zal het goede niet onthouden dengenen, die in oprechtheid wandelen.",
+        "reference": "Psalmen 84:11"
+      },
+      {
+        "verse": "Leer ons alzo onze dagen tellen, dat wij een wijs hart bekomen.",
+        "reference": "Psalmen 90:12"
+      },
+      {
+        "verse": "Gaat in tot Zijn poorten met lof, in Zijn voorhoven met lofgezang; looft Hem, prijst Zijn Naam. Want de HEERE is goed; Zijn goedertierenheid is in der eeuwigheid, en Zijn getrouwheid van geslacht tot geslacht.",
+        "reference": "Psalmen 100:4-5"
+      },
+      {
+        "verse": "Een psalm van David. Loof den HEERE, mijn ziel, en al wat binnen in mij is, Zijn heiligen Naam. Loof den HEERE, mijn ziel, en vergeet geen van Zijn weldaden;",
+        "reference": "Psalmen 103:1-2"
+      },
+      {
+        "verse": "Dit is de dag, dien de HEERE gemaakt heeft; laat ons op denzelven ons verheugen, en verblijd zijn.",
+        "reference": "Psalmen 118:24"
+      },
+      {
+        "verse": "Nun. Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.",
+        "reference": "Psalmen 119:105"
+      },
+      {
+        "verse": "Een lied Hammaaloth, van Salomo. Zo de HEERE het huis niet bouwt, te vergeefs arbeiden deszelfs bouwlieden daaraan; zo de HEERE de stad niet bewaart, te vergeefs waakt de wachter.",
+        "reference": "Psalmen 127:1"
+      },
+      {
+        "verse": "Een lied Hammaaloth, van David. Ziet, hoe goed en hoe liefelijk is het, dat broeders ook samenwonen!",
+        "reference": "Psalmen 133:1"
+      },
+      {
+        "verse": "Koph. De HEERE is nabij allen, die Hem aanroepen, allen, die Hem aanroepen in der waarheid.",
+        "reference": "Psalmen 145:18"
+      },
+      {
+        "verse": "Wentel uw werken op den HEERE, en uw gedachten zullen bevestigd worden.",
+        "reference": "Spreuken 16:3"
+      },
+      {
+        "verse": "Het hart des mensen overdenkt zijn weg; maar de HEERE stiert zijn gang.",
+        "reference": "Spreuken 16:9"
+      },
+      {
+        "verse": "De Naam des HEEREN is een Sterke Toren; de rechtvaardige zal daarhenen lopen, en in een Hoog Vertrek gesteld worden.",
+        "reference": "Spreuken 18:10"
+      },
+      {
+        "verse": "(9:5) Want een Kind is ons geboren, een Zoon is ons gegeven, en de heerschappij is op Zijn schouder; en men noemt Zijn naam Wonderlijk, Raad, Sterke God, Vader der eeuwigheid, Vredevorst;",
+        "reference": "Jesaja 9:6"
+      },
+      {
+        "verse": "Ziet, God is mijn Heil, ik zal vertrouwen en niet vrezen; want de Heere HEERE is mijn Sterkte en mijn Psalm, en Hij is mij tot Heil geworden.",
+        "reference": "Jesaja 12:2"
+      },
+      {
+        "verse": "Het gras verdort, de bloem valt af; maar het Woord onzes Gods bestaat in der eeuwigheid.",
+        "reference": "Jesaja 40:8"
+      },
+      {
+        "verse": "Want Ik, de HEERE, uw God, grijp uw rechterhand aan, Die tot u zeg: Vrees niet, Ik help u.",
+        "reference": "Jesaja 41:13"
+      },
+      {
+        "verse": "Roep tot Mij, en Ik zal u antwoorden, en Ik zal u bekend maken grote en vaste dingen, die gij niet weet.",
+        "reference": "Jeremia 33:3"
+      },
+      {
+        "verse": "En Ik zal u een nieuw hart geven, en zal een nieuwen geest geven in het binnenste van u; en Ik zal het stenen hart uit uw vlees wegnemen, en zal u een vlesen hart geven.",
+        "reference": "Ezechiël 36:26"
+      },
+      {
+        "verse": "Daniel antwoordde en zeide: De Naam Gods zij geloofd van eeuwigheid tot in eeuwigheid, want Zijn is de wijsheid en de kracht. Want Hij verandert de tijden en stonden; Hij zet de koningen af, en Hij bevestigt de koningen; Hij geeft den wijzen wijsheid, en wetenschap dengenen, die verstand hebben;",
+        "reference": "Daniël 2:20-21"
+      },
+      {
+        "verse": "Dan zullen wij kennen, wij zullen vervolgen, om den HEERE te kennen; Zijn uitgang is bereid als de dageraad; en Hij zal tot ons komen als een regen, als de spade regen en vroege regen des lands.",
+        "reference": "Hosea 6:3"
+      },
+      {
+        "verse": "Maar laat het oordeel zich daarhenen wenden als de wateren, en de gerechtigheid als een sterke beek.",
+        "reference": "Amos 5:24"
+      },
+      {
+        "verse": "Laat uw licht alzo schijnen voor de mensen, dat zij uw goede werken mogen zien, en uw Vader, Die in de hemelen is, verheerlijken.",
+        "reference": "Mattheüs 5:16"
+      },
+      {
+        "verse": "Zijt dan niet bezorgd tegen den morgen; want de morgen zal voor het zijne zorgen; elke dag heeft genoeg aan zijn zelfs kwaad.",
+        "reference": "Mattheüs 6:34"
+      },
+      {
+        "verse": "Doch Jezus, hen aanziende, zeide: Bij de mensen is het onmogelijk, maar niet bij God; want alle dingen zijn mogelijk bij God.",
+        "reference": "Markus 10:27"
+      },
+      {
+        "verse": "En gelijk gij wilt, dat u de mensen doen zullen, doet gij hun ook desgelijks.",
+        "reference": "Lukas 6:31"
+      },
+      {
+        "verse": "Maar zovelen Hem aangenomen hebben, dien heeft Hij macht gegeven kinderen Gods te worden, namelijk die in Zijn Naam geloven;",
+        "reference": "Johannes 1:12"
+      },
+      {
+        "verse": "En Jezus zeide tot hen: Ik ben het Brood des levens; die tot Mij komt, zal geenszins hongeren, en die in Mij gelooft, zal nimmermeer dorsten.",
+        "reference": "Johannes 6:35"
+      },
+      {
+        "verse": "Ik ben de Wijnstok, en gij de ranken; die in Mij blijft, en Ik in hem, die draagt veel vrucht; want zonder Mij kunt gij niets doen.",
+        "reference": "Johannes 15:5"
+      },
+      {
+        "verse": "En zij zeiden: Geloof in den Heere Jezus Christus, en gij zult zalig worden, gij en uw huis.",
+        "reference": "Handelingen 16:31"
+      },
+      {
+        "verse": "Maar God bevestigt Zijn liefde jegens ons, dat Christus voor ons gestorven is, als wij nog zondaars waren.",
+        "reference": "Romeinen 5:8"
+      },
+      {
+        "verse": "Namelijk, indien gij met uw mond zult belijden den Heere Jezus, en met uw hart geloven, dat God Hem uit de doden opgewekt heeft, zo zult gij zalig worden.",
+        "reference": "Romeinen 10:9"
+      },
+      {
+        "verse": "Ulieden heeft geen verzoeking bevangen dan menselijke; doch God is getrouw, Die u niet zal laten verzocht worden boven hetgeen gij vermoogt; maar Hij zal met de verzoeking ook de uitkomst geven, opdat gij ze kunt verdragen.",
+        "reference": "1 Korinthe 10:13"
+      },
+      {
+        "verse": "En Hij heeft tot mij gezegd: Mijn genade is u genoeg; want Mijn kracht wordt in zwakheid volbracht. Zo zal ik dan veel liever roemen in mijn zwakheden, opdat de kracht van Christus in mij wone.",
+        "reference": "2 Korinthe 12:9"
+      },
+      {
+        "verse": "Maar zijt jegens elkander goedertieren, barmhartig, vergevende elkander, gelijkerwijs ook God in Christus ulieden vergeven heeft.",
+        "reference": "Efeze 4:32"
+      },
+      {
+        "verse": "Doet geen ding door twisting of ijdele eer, maar door ootmoedigheid achte de een den ander uitnemender dan zichzelven. Een iegelijk zie niet op het zijne, maar een iegelijk zie ook op hetgeen der anderen is.",
+        "reference": "Filippenzen 2:3-4"
+      },
+      {
+        "verse": "En Hij is voor alle dingen, en alle dingen bestaan te zamen door Hem;",
+        "reference": "Kolossenzen 1:17"
+      },
+      {
+        "verse": "Doch de godzaligheid is een groot gewin met vergenoeging.",
+        "reference": "1 Timotheüs 6:6"
+      },
+      {
+        "verse": "Daarom dan ook, alzo wij zo groot een wolk der getuigen rondom ons hebben liggende, laat ons afleggen allen last, en de zonde, die ons lichtelijk omringt, en laat ons met lijdzaamheid lopen de loopbaan, die ons voorgesteld is; Ziende op den oversten Leidsman en Voleinder des geloofs, Jezus, Dewelke, voor de vreugde, die Hem voorgesteld was, het kruis heeft verdragen, en schande veracht, en is gezeten aan de rechter hand des troons van God.",
+        "reference": "Hebreeën 12:1-2"
+      },
+      {
+        "verse": "Acht het voor grote vreugde, mijn broeders, wanneer gij in velerlei verzoekingen valt; Wetende, dat de beproeving uws geloofs lijdzaamheid werkt.",
+        "reference": "Jakobus 1:2-3"
+      },
+      {
+        "verse": "Maar gij zijt een uitverkoren geslacht, een koninklijk priesterdom, een heilig volk, een verkregen volk; opdat gij zoudt verkondigen de deugden Desgenen, Die u uit de duisternis geroepen heeft tot Zijn wonderbaar licht;",
+        "reference": "1 Petrus 2:9"
+      },
+      {
+        "verse": "Geliefden! Laat ons elkander liefhebben, want de liefde is uit God; en een iegelijk, die liefheeft, is uit God geboren, en kent God; Die niet liefheeft, die heeft God niet gekend; want God is liefde.",
+        "reference": "1 Johannes 4:7-8"
+      },
+      {
+        "verse": "Zie, Ik sta aan de deur, en Ik klop; indien iemand Mijn stem zal horen, en de deur opendoen, Ik zal tot hem inkomen, en Ik zal met hem avondmaal houden, en hij met Mij.",
+        "reference": "Openbaring 3:20"
+      },
+      {
+        "verse": "In den beginne schiep God den hemel en de aarde.",
+        "reference": "Genesis 1:1"
+      },
+      {
+        "verse": "Gijlieden wel, gij hebt kwaad tegen mij gedacht; doch God heeft dat ten goede gedacht; opdat Hij deed, gelijk het te dezen dage is, om een groot volk in het leven te behouden.",
+        "reference": "Genesis 50:20"
+      },
+      {
+        "verse": "De HEERE zegene u, en behoede u! De HEERE doe Zijn aangezicht over u lichten, en zij u genadig! De HEERE verheffe Zijn aangezicht over u, en geve u vrede!",
+        "reference": "Numeri 6:24-26"
+      },
+      {
+        "verse": "Zo zult gij den HEERE, uw God, liefhebben, met uw ganse hart, en met uw ganse ziel, en met al uw vermogen.",
+        "reference": "Deuteronomium 6:5"
+      },
+      {
+        "verse": "Doch zo het kwaad is in uw ogen den HEERE te dienen, kiest u heden, wien gij dienen zult; hetzij de goden, welke uw vaders, die aan de andere zijde der rivier waren, gediend hebben, of de goden der Amorieten, in welker land gij woont; maar aangaande mij, en mijn huis, wij zullen den HEERE dienen!",
+        "reference": "Jozua 24:15"
+      },
+      {
+        "verse": "Doch de HEERE zeide tot Samuel: Zie zijn gestalte niet aan, noch de hoogte zijner statuur, want Ik heb hem verworpen; want het is niet gelijk de mens ziet; want de mens ziet aan, wat voor ogen is, maar de HEERE ziet het hart aan.",
+        "reference": "1 Samuël 16:7"
+      },
+      {
+        "verse": "Gods weg is volmaakt; de rede des HEEREN is doorlouterd; Hij is een Schild allen, die op Hem betrouwen.",
+        "reference": "2 Samuël 22:31"
+      },
+      {
+        "verse": "Geloofd zij de HEERE, Die aan Zijn volk Israel rust gegeven heeft, naar alles, wat Hij gesproken heeft! Niet een enig woord is er gevallen van al Zijn goede woorden, die Hij gesproken heeft door den dienst van Mozes, Zijn knecht.",
+        "reference": "1 Koningen 8:56"
+      },
+      {
+        "verse": "Looft den HEERE, want Hij is goed, want Zijn goedertierenheid is tot in eeuwigheid.",
+        "reference": "1 Kronieken 16:34"
+      },
+      {
+        "verse": "(8:11) Voorts zeide hij tot hen: Gaat, eet het vette, en drinkt het zoete, en zendt delen dengenen, voor welken niets bereid is, want deze dag is onzen HEERE heilig; zo bedroeft u niet, want de blijdschap des HEEREN, die is uw sterkte.",
+        "reference": "Nehemia 8:10"
+      },
+      {
+        "verse": "Want ik weet: mijn Verlosser leeft, en Hij zal de laatste over het stof opstaan;",
+        "reference": "Job 19:25"
+      },
+      {
+        "verse": "Alles heeft een bestemden tijd, en alle voornemen onder den hemel heeft zijn tijd.",
+        "reference": "Prediker 3:1"
+      },
+      {
+        "verse": "Daarna hoorde ik de stem des Heeren, dewelke zeide: Wien zal Ik zenden, en wie zal voor Ons henengaan? Toen zeide ik: Zie, hier ben ik, zend mij henen.",
+        "reference": "Jesaja 6:8"
+      },
+      {
+        "verse": "Hij zal den dood verslinden tot overwinning, en de Heere HEERE zal de tranen van alle aangezichten afwissen; en Hij zal de smaadheid Zijns volks van de ganse aarde wegnemen; want de HEERE heeft het gesproken.",
+        "reference": "Jesaja 25:8"
+      },
+      {
+        "verse": "Gezegend daarentegen is de man, die op den HEERE vertrouwt, en wiens vertrouwen de HEERE is! Want hij zal zijn als een boom, die aan het water geplant is, en zijn wortelen uitschiet aan een rivier, en gevoelt het niet, wanneer er een hitte komt, maar zijn loof blijft groen; en in een jaar van droogte zorgt hij niet, en houdt niet op van vrucht te dragen.",
+        "reference": "Jeremia 17:7-8"
+      },
+      {
+        "verse": "En Ik zal hun enerlei hart geven, en zal een nieuwen geest in het binnenste van u geven; en Ik zal het stenen hart uit hun vlees wegnemen, en zal hun een vlesen hart geven;",
+        "reference": "Ezechiël 11:19"
+      },
+      {
+        "verse": "Doch Hij, antwoordende, zeide: Er is geschreven: De mens zal bij brood alleen niet leven, maar bij alle woord, dat door den mond Gods uitgaat.",
+        "reference": "Mattheüs 4:4"
+      },
+      {
+        "verse": "Bidt, en u zal gegeven worden; zoekt, en gij zult vinden; klopt, en u zal opengedaan worden.",
+        "reference": "Mattheüs 7:7"
+      },
+      {
+        "verse": "Vreest niet, gij klein kuddeken, want het is uws Vaders welbehagen, ulieden het Koninkrijk te geven.",
+        "reference": "Lukas 12:32"
+      },
+      {
+        "verse": "Jezus zeide tot haar: Ik ben de Opstanding en het Leven; die in Mij gelooft zal leven, al ware hij ook gestorven;",
+        "reference": "Johannes 11:25"
+      },
+      {
+        "verse": "Jezus zeide tot hem: Ik ben de Weg, en de Waarheid, en het Leven. Niemand komt tot den Vader, dan door Mij.",
+        "reference": "Johannes 14:6"
+      },
+      {
+        "verse": "Want zij hebben allen gezondigd, en derven de heerlijkheid Gods; En worden om niet gerechtvaardigd, uit Zijn genade, door de verlossing, die in Christus Jezus is;",
+        "reference": "Romeinen 3:23-24"
+      },
+      {
+        "verse": "Want de bezoldiging der zonde is de dood, maar de genadegift Gods is het eeuwige leven, door Jezus Christus, onzen Heere.",
+        "reference": "Romeinen 6:23"
+      },
+      {
+        "verse": "Maar Gode zij dank, Die ons de overwinning geeft door onzen Heere Jezus Christus.",
+        "reference": "1 Korinthe 15:57"
+      },
+      {
+        "verse": "Daarom vertragen wij niet; maar hoewel onze uitwendige mens verdorven wordt, zo wordt nochtans de inwendige vernieuwd van dag tot dag. Want onze lichte verdrukking, die zeer haast voorbij gaat, werkt ons een gans zeer uitnemend eeuwig gewicht der heerlijkheid; Dewijl wij niet aanmerken de dingen, die men ziet, maar de dingen, die men niet ziet; want de dingen, die men ziet, zijn tijdelijk, maar de dingen, die men niet ziet, zijn eeuwig.",
+        "reference": "2 Korinthe 4:16-18"
+      },
+      {
+        "verse": "Ik ben met Christus gekruist; en ik leef, doch niet meer ik, maar Christus leeft in mij; en hetgeen ik nu in het vlees leef, dat leef ik door het geloof des Zoons van God, Die mij liefgehad heeft, en Zichzelven voor mij overgegeven heeft.",
+        "reference": "Galaten 2:20"
+      },
+      {
+        "verse": "Voorts, mijn broeders, wordt krachtig in den Heere, en in de sterkte Zijner macht.",
+        "reference": "Efeze 6:10"
+      },
+      {
+        "verse": "Doch mijn God zal naar Zijn rijkdom vervullen al uw nooddruft, in heerlijkheid, door Christus Jezus.",
+        "reference": "Filippenzen 4:19"
+      },
+      {
+        "verse": "Gelijk gij dan Christus Jezus, den Heere, hebt aangenomen, wandelt alzo in Hem; Geworteld en opgebouwd in Hem, en bevestigd in het geloof, gelijkerwijs gij geleerd zijt, overvloedig zijnde in hetzelve, met dankzegging.",
+        "reference": "Kolossenzen 2:6-7"
+      },
+      {
+        "verse": "Hij, Die u roept, is getrouw, Die het ook doen zal.",
+        "reference": "1 Thessalonicenzen 5:24"
+      },
+      {
+        "verse": "Gij dan, mijn zoon, word gesterkt in de genade, die in Christus Jezus is;",
+        "reference": "2 Timotheüs 2:1"
+      },
+      {
+        "verse": "Laat ons de onwankelbare belijdenis der hoop vast houden; (want Die het beloofd heeft, is getrouw);",
+        "reference": "Hebreeën 10:23"
+      },
+      {
+        "verse": "Belijdt elkander de misdaden, en bidt voor elkander, opdat gij gezond wordt; een krachtig gebed des rechtvaardigen vermag veel.",
+        "reference": "Jakobus 5:16"
+      },
+      {
+        "verse": "Geloofd zij de God en Vader van onzen Heere Jezus Christus, Die naar Zijn grote barmhartigheid ons heeft wedergeboren, tot een levende hoop, door de opstanding van Jezus Christus uit de doden.",
+        "reference": "1 Petrus 1:3"
+      },
+      {
+        "verse": "Gelijk ons Zijn Goddelijke kracht alles, wat tot het leven en de godzaligheid behoort, geschonken heeft, door de kennis Desgenen, Die ons geroepen heeft tot heerlijkheid en deugd;",
+        "reference": "2 Petrus 1:3"
+      },
+      {
+        "verse": "En dit is de vrijmoedigheid, die wij tot Hem hebben, dat zo wij iets bidden naar Zijn wil, Hij ons verhoort.",
+        "reference": "1 Johannes 5:14"
+      },
+      {
+        "verse": "Hem nu, Die machtig is u van struikelen te bewaren, en onstraffelijk te stellen voor Zijn heerlijkheid, in vreugde, Den alleen wijzen God, onzen Zaligmaker, zij heerlijkheid en majesteit, kracht en macht, beide nu en in alle eeuwigheid. Amen.",
+        "reference": "Judas 1:24-25"
+      },
+      {
+        "verse": "De genade van onzen Heere Jezus Christus zij met u allen. Amen.",
+        "reference": "Openbaring 22:21"
+      },
+      {
+        "verse": "Al ging ik ook in een dal der schaduw des doods, ik zou geen kwaad vrezen, want Gij zijt met mij; Uw stok en Uw staf, die vertroosten mij.",
+        "reference": "Psalmen 23:4"
+      },
+      {
+        "verse": "Wacht op den HEERE, zijt sterk, en Hij zal uw hart versterken, ja, wacht op den HEERE.",
+        "reference": "Psalmen 27:14"
+      },
+      {
+        "verse": "(46:11) Laat af, en weet, dat Ik God ben; Ik zal verhoogd worden onder de heidenen, Ik zal verhoogd worden op de aarde.",
+        "reference": "Psalmen 46:10"
+      },
+      {
+        "verse": "Want alzo zegt de Heere HEERE, de Heilige Israels: Door wederkering en rust zoudt gijlieden behouden worden, in stilheid en in vertrouwen zou uw sterkte zijn; doch gij hebt niet gewild.",
+        "reference": "Jesaja 30:15"
+      },
+      {
+        "verse": "En het werk der gerechtigheid zal vrede zijn; en de werking der gerechtigheid zal zijn gerustheid en zekerheid tot in eeuwigheid.",
+        "reference": "Jesaja 32:17"
+      },
+      {
+        "verse": "Zalig zijn de vreedzamen; want zij zullen Gods kinderen genaamd worden.",
+        "reference": "Mattheüs 5:9"
+      },
+      {
+        "verse": "Een nieuw gebod geef Ik u, dat gij elkander liefhebt; gelijk Ik u liefgehad heb, dat ook gij elkander liefhebt.",
+        "reference": "Johannes 13:34"
+      },
+      {
+        "verse": "Verblijdt u in de hoop. Zijt geduldig in de verdrukking. Volhardt in het gebed.",
+        "reference": "Romeinen 12:12"
+      },
+      {
+        "verse": "Dat al uw dingen in de liefde geschieden.",
+        "reference": "1 Korinthe 16:14"
+      },
+      {
+        "verse": "En God is machtig alle genade te doen overvloedig zijn in u; opdat gij in alles te allen tijd, alle genoegzaamheid hebbende, tot alle goed werk overvloedig moogt zijn.",
+        "reference": "2 Korinthe 9:8"
+      },
+      {
+        "verse": "Voorts, broeders, al wat waarachtig is, al wat eerlijk is, al wat rechtvaardig is, al wat rein is, al wat liefelijk is, al wat wel luidt, zo er enige deugd is, en zo er enige lof is, bedenkt datzelve;",
+        "reference": "Filippenzen 4:8"
+      },
+      {
+        "verse": "Het woord van Christus wone rijkelijk in u, in alle wijsheid; leert en vermaant elkander, met psalmen en lofzangen, en geestelijke liederen, zingende den Heere met aangenaamheid in uw hart.",
+        "reference": "Kolossenzen 3:16"
+      },
+      {
+        "verse": "Uw wandel zij zonder geldgierigheid; en zijt vergenoegd met het tegenwoordige; want Hij heeft gezegd: Ik zal u niet begeven, en Ik zal u niet verlaten.",
+        "reference": "Hebreeën 13:5"
+      },
+      {
+        "verse": "En zijt daders des Woords, en niet alleen hoorders, uzelven met valse overlegging bedriegende.",
+        "reference": "Jakobus 1:22"
+      },
+      {
+        "verse": "Maar vooral hebt vurige liefde tot elkander; want de liefde zal menigte van zonden bedekken.",
+        "reference": "1 Petrus 4:8"
+      },
+      {
+        "verse": "Mijn kinderkens, laat ons niet liefhebben met den woorde, noch met de tong, maar met de daad en waarheid.",
+        "reference": "1 Johannes 3:18"
+      },
+      {
+        "verse": "Want het Lam, Dat in het midden des troons is, zal hen weiden, en zal hun een Leidsman zijn tot levende fonteinen der wateren; en God zal alle tranen van hun ogen afwissen.",
+        "reference": "Openbaring 7:17"
+      },
+      {
+        "verse": "(34:19) Koph. De HEERE is nabij de gebrokenen van harte, en Hij behoudt de verslagenen van geest.",
+        "reference": "Psalmen 34:18"
+      },
+      {
+        "verse": "En verlustig u in den HEERE, zo zal Hij u geven de begeerten uws harten.",
+        "reference": "Psalmen 37:4"
+      },
+      {
+        "verse": "De Geest des Heeren HEEREN is op Mij, omdat de Heere Mij gezalfd heeft, om een blijde boodschap te brengen den zachtmoedigen; Hij heeft Mij gezonden om te verbinden de gebrokenen van harte, om den gevangenen vrijheid uit te roepen, en den gebondenen opening der gevangenis;",
+        "reference": "Jesaja 61:1"
+      },
+      {
+        "verse": "De HEERE is mij verschenen van verre tijden! Ja, Ik heb u liefgehad met een eeuwige liefde; daarom heb Ik u getrokken met goedertierenheid.",
+        "reference": "Jeremia 31:3"
+      },
+      {
+        "verse": "En Jezus, hen aanziende, zeide tot hen: Bij de mensen is dat onmogelijk, maar bij God zijn alle dingen mogelijk.",
+        "reference": "Mattheüs 19:26"
+      },
+      {
+        "verse": "En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal; Namelijk dat u heden geboren is de Zaligmaker, welke is Christus, de Heere, in de stad Davids.",
+        "reference": "Lukas 2:10-11"
+      },
+      {
+        "verse": "Niemand heeft meerder liefde dan deze, dat iemand zijn leven zette voor zijn vrienden.",
+        "reference": "Johannes 15:13"
+      },
+      {
+        "verse": "En de zaligheid is in geen Anderen; want er is ook onder den hemel geen andere Naam, Die onder de mensen gegeven is, door Welken wij moeten zalig worden.",
+        "reference": "Handelingen 4:12"
+      },
+      {
+        "verse": "Want ik ben verzekerd, dat noch dood, noch leven, noch engelen, noch overheden, noch machten, noch tegenwoordige, noch toekomende dingen, Noch hoogte, noch diepte, noch enig ander schepsel ons zal kunnen scheiden van de liefde Gods, welke is in Christus Jezus, onzen Heere.",
+        "reference": "Romeinen 8:38-39"
+      },
+      {
+        "verse": "Opdat Hij u geve, naar den rijkdom Zijner heerlijkheid, met kracht versterkt te worden door Zijn Geest in den inwendigen mens; Opdat Christus door het geloof in uw harten wone, en gij in de liefde geworteld en gegrond zijt;",
+        "reference": "Efeze 3:16-17"
+      },
+      {
+        "verse": "Broeders, ik acht niet, dat ik zelf het gegrepen heb. (3:14) Maar een ding doe ik, vergetende, hetgeen achter is, en strekkende mij tot hetgeen voor is, jaag ik naar het wit, tot den prijs der roeping Gods, die van boven is in Christus Jezus.",
+        "reference": "Filippenzen 3:13-14"
+      },
+      {
+        "verse": "Bedenkt de dingen, die boven zijn, niet die op de aarde zijn.",
+        "reference": "Kolossenzen 3:2"
+      },
+      {
+        "verse": "Niemand verachte uw jonkheid, maar zijt een voorbeeld der gelovigen in woord, in wandel, in liefde, in den geest, in geloof, in reinheid.",
+        "reference": "1 Timotheüs 4:12"
+      },
+      {
+        "verse": "Maar zonder geloof is het onmogelijk Gode te behagen. Want die tot God komt, moet geloven, dat Hij is, en een Beloner is dergenen, die Hem zoeken.",
+        "reference": "Hebreeën 11:6"
+      },
+      {
+        "verse": "Maar de wijsheid, die van boven is, die is ten eerste zuiver, daarna vreedzaam, bescheiden, gezeggelijk, vol van barmhartigheid en van goede vruchten, niet partijdig oordelende, en ongeveinsd.",
+        "reference": "Jakobus 3:17"
+      },
+      {
+        "verse": "Maar heiligt God, den Heere, in uw harten; en zijt altijd bereid tot verantwoording aan een iegelijk, die u rekenschap afeist van de hoop, die in u is, met zachtmoedigheid en vreze.",
+        "reference": "1 Petrus 3:15"
+      },
+      {
+        "verse": "Maar wast op in de genade en kennis van onzen Heere en Zaligmaker Jezus Christus. Hem zij de heerlijkheid, beide nu en in den dag der eeuwigheid. Amen.",
+        "reference": "2 Petrus 3:18"
+      },
+      {
+        "verse": "En de wereld gaat voorbij, en haar begeerlijkheid; maar die den wil van God doet, blijft in der eeuwigheid.",
+        "reference": "1 Johannes 2:17"
+      },
+      {
+        "verse": "En Die op den troon zat, zeide: Ziet, Ik maak alle dingen nieuw. En Hij zeide tot mij: Schrijf, want deze woorden zijn waarachtig en getrouw.",
+        "reference": "Openbaring 21:5"
+      },
+      {
+        "verse": "Een psalm van David, voor den opperzangmeester, op Muth-Labben. (9:2) Ik zal den HEERE loven met mijn ganse hart; ik zal al Uw wonderen vertellen.",
+        "reference": "Psalmen 9:1"
+      },
+      {
+        "verse": "Ik stel den HEERE geduriglijk voor mij, omdat Hij aan mijn rechterhand is, zal ik niet wankelen.",
+        "reference": "Psalmen 16:8"
+      },
+      {
+        "verse": "(18:29) Want Gij doet mijn lamp lichten; de HEERE, mijn God, doet mijn duisternis opklaren.",
+        "reference": "Psalmen 18:28"
+      },
+      {
+        "verse": "(20:8) Dezen vermelden van wagens, en die van paarden; maar wij zullen vermelden van den Naam des HEEREN, onzes Gods.",
+        "reference": "Psalmen 20:7"
+      },
+      {
+        "verse": "De HEERE is mijn Sterkte en mijn Schild; op Hem heeft mijn hart vertrouwd, en ik ben geholpen; dies springt mijn hart van vreugde, en ik zal Hem met mijn gezang loven.",
+        "reference": "Psalmen 28:7"
+      },
+      {
+        "verse": "De HEERE zal Zijn volk sterkte geven; de HEERE zal Zijn volk zegenen met vrede.",
+        "reference": "Psalmen 29:11"
+      },
+      {
+        "verse": "Want des HEEREN woord is recht, en al Zijn werk getrouw.",
+        "reference": "Psalmen 33:4"
+      },
+      {
+        "verse": "(36:6) O HEERE! Uw goedertierenheid is tot in de hemelen; Uw waarheid tot de bovenste wolken toe.",
+        "reference": "Psalmen 36:5"
+      },
+      {
+        "verse": "(42:12) Wat buigt gij u neder, o mijn ziel! en wat zijt gij onrustig in mij? Hoop op God, want ik zal Hem nog loven; Hij is de menigvuldige Verlossing mijns aangezichts, en mijn God.",
+        "reference": "Psalmen 42:11"
+      },
+      {
+        "verse": "Een psalm van David, als hij was in de woestijn van Juda. (63:2) O God! Gij zijt mijn God! ik zoek U in den dageraad; mijn ziel dorst naar U; mijn vlees verlangt naar U, in een land, dor en mat, zonder water.",
+        "reference": "Psalmen 63:1"
+      },
+      {
+        "verse": "Maar nu, alzo zegt de HEERE, uw Schepper, o Jakob! en uw Formeerder, o Israel! vrees niet, want Ik heb u verlost; Ik heb u bij uw naam geroepen, gij zijt Mijn.",
+        "reference": "Jesaja 43:1"
+      },
+      {
+        "verse": "Zie, Ik heb u in de beide handpalmen gegraveerd; uw muren zijn steeds voor Mij.",
+        "reference": "Jesaja 49:16"
+      },
+      {
+        "verse": "Want Mijn gedachten zijn niet ulieder gedachten, en uw wegen zijn niet Mijn wegen, spreekt de HEERE. Want gelijk de hemelen hoger zijn dan de aarde, alzo zijn Mijn wegen hoger dan uw wegen, en Mijn gedachten dan ulieder gedachten.",
+        "reference": "Jesaja 55:8-9"
+      },
+      {
+        "verse": "Ach, Heere HEERE! Zie, Gij hebt de hemelen en de aarde gemaakt, door Uw grote kracht en door Uw uitgestrekten arm; geen ding is U te wonderlijk.",
+        "reference": "Jeremia 32:17"
+      },
+      {
+        "verse": "En Jezus zeide tot hem: Gij zult liefhebben den Heere, uw God, met geheel uw hart, en met geheel uw ziel, en met geheel uw verstand.",
+        "reference": "Mattheüs 22:37"
+      },
+      {
+        "verse": "En gij zult den Heere, uw God, liefhebben uit geheel uw hart, en uit geheel uw ziel, en uit geheel uw verstand, en uit geheel uw kracht. Dit is het eerste gebod. En het tweede aan dit gelijk, is dit: Gij zult uw naaste liefhebben als uzelven. Er is geen ander gebod, groter dan deze.",
+        "reference": "Markus 12:30-31"
+      },
+      {
+        "verse": "En Ik zeg ulieden: Bidt, en u zal gegeven worden; zoekt, en gij zult vinden; klopt, en u zal opengedaan worden.",
+        "reference": "Lukas 11:9"
+      },
+      {
+        "verse": "Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, dien zal in eeuwigheid niet dorsten; maar het water, dat Ik hem zal geven, zal in hem worden een fontein van water, springende tot in het eeuwige leven.",
+        "reference": "Johannes 4:14"
+      },
+      {
+        "verse": "En het zal zijn, dat een iegelijk, die den Naam des Heeren zal aanroepen, zalig zal worden.",
+        "reference": "Handelingen 2:21"
+      },
+      {
+        "verse": "Zo is er dan nu geen verdoemenis voor degenen, die in Christus Jezus zijn, die niet naar het vlees wandelen, maar naar den Geest.",
+        "reference": "Romeinen 8:1"
+      },
+      {
+        "verse": "Want het woord des kruises is wel dengenen, die verloren gaan, dwaasheid; maar ons, die behouden worden, is het een kracht Gods;",
+        "reference": "1 Korinthe 1:18"
+      },
+      {
+        "verse": "Geloofd zij de God en Vader van onzen Heere Jezus Christus, de Vader der barmhartigheden, en de God aller vertroosting; Die ons vertroost in al onze verdrukking, opdat wij zouden kunnen vertroosten degenen, die in allerlei verdrukking zijn, door de vertroosting, met welke wij zelven van God vertroost worden.",
+        "reference": "2 Korinthe 1:3-4"
+      },
+      {
+        "verse": "Draagt elkanders lasten, en vervult alzo de wet van Christus.",
+        "reference": "Galaten 6:2"
+      },
+      {
+        "verse": "Zijt dan navolgers Gods, als geliefde kinderen; En wandelt in de liefde, gelijkerwijs ook Christus ons liefgehad heeft, en Zichzelven voor ons heeft overgegeven tot een offerande en een slachtoffer, Gode tot een welriekenden reuk.",
+        "reference": "Efeze 5:1-2"
+      },
+      {
+        "verse": "Doet alle dingen zonder murmureren en tegenspreken; Opdat gij moogt onberispelijk en oprecht zijn, kinderen Gods zijnde, onstraffelijk in het midden van een krom en verdraaid geslacht, onder welke gij schijnt als lichten in de wereld;",
+        "reference": "Filippenzen 2:14-15"
+      },
+      {
+        "verse": "Want de Heere Zelf zal met een geroep, met de stem des archangels, en met de bazuin Gods nederdalen van den hemel; en die in Christus gestorven zijn, zullen eerst opstaan; Daarna wij, die levend overgebleven zijn, zullen te zamen met hen opgenomen worden in de wolken, den Heere tegemoet, in de lucht; en alzo zullen wij altijd met den Heere wezen.",
+        "reference": "1 Thessalonicenzen 4:16-17"
+      },
+      {
+        "verse": "Ik heb den goeden strijd gestreden, ik heb den loop geeindigd, ik heb het geloof behouden; Voorts is mij weggelegd de kroon der rechtvaardigheid, welke mij de Heere, de rechtvaardige Rechter, in dien dag geven zal; en niet alleen mij, maar ook allen, die Zijn verschijning liefgehad hebben.",
+        "reference": "2 Timotheüs 4:7-8"
+      },
+      {
+        "verse": "Zodat wij vrijmoediglijk durven zeggen: De Heere is mij een Helper, en ik zal niet vrezen, wat mij een mens zal doen.",
+        "reference": "Hebreeën 13:6"
+      },
+      {
+        "verse": "Vernedert u voor den Heere, en Hij zal u verhogen.",
+        "reference": "Jakobus 4:10"
+      },
+      {
+        "verse": "Zijt nuchteren, en waakt; want uw tegenpartij, de duivel, gaat om als een briesende leeuw, zoekende, wien hij zou mogen verslinden; Denwelken wederstaat, vast zijnde in het geloof, wetende, dat hetzelfde lijden aan uw broederschap, die in de wereld is, volbracht wordt.",
+        "reference": "1 Petrus 5:8-9"
+      },
+      {
+        "verse": "En wij hebben gekend en geloofd de liefde, die God tot ons heeft. God is liefde; en die in de liefde blijft, blijft in God, en God in hem.",
+        "reference": "1 Johannes 4:16"
+      },
+      {
+        "verse": "Ik ben de Alfa en de Omega, het Begin en het Einde, zegt de Heere, Die is, en Die was, en Die komen zal, de Almachtige.",
+        "reference": "Openbaring 1:8"
+      },
+      {
+        "verse": "Want Gij, HEERE! zijt goed, en gaarne vergevende, en van grote goedertierenheid allen, die U aanroepen, HEERE!",
+        "reference": "Psalmen 86:5"
+      },
+      {
+        "verse": "Als mijn gedachten binnen in mij vermenigvuldigd werden, hebben Uw vertroostingen mijn ziel verkwikt.",
+        "reference": "Psalmen 94:19"
+      },
+      {
+        "verse": "Mem. Hij zal voor geen kwaad gerucht vrezen; Nun. zijn hart is vast, betrouwende op den HEERE.",
+        "reference": "Psalmen 112:7"
+      },
+      {
+        "verse": "Zo gij nederligt, zult gij niet schrikken; maar gij zult nederliggen en uw slaap zal zoet wezen.",
+        "reference": "Spreuken 3:24"
+      },
+      {
+        "verse": "Vertrouwt op den HEERE tot in der eeuwigheid; want in den Heere HEERE is een eeuwige rotssteen.",
+        "reference": "Jesaja 26:4"
+      },
+      {
+        "verse": "Hij geeft den moeden kracht, en Hij vermenigvuldigt de sterkte dien, die geen krachten heeft.",
+        "reference": "Jesaja 40:29"
+      },
+      {
+        "verse": "Maar Ik zeg u: Hebt uw vijanden lief; zegent ze, die u vervloeken; doet wel dengenen, die u haten; en bidt voor degenen, die u geweld doen, en die u vervolgen;",
+        "reference": "Mattheüs 5:44"
+      },
+      {
+        "verse": "Maar hebt uw vijanden lief, en doet goed, en leent, zonder iets weder te hopen; en uw loon zal groot zijn, en gij zult kinderen des Allerhoogsten zijn; want Hij is goedertieren over de ondankbaren en bozen.",
+        "reference": "Lukas 6:35"
+      },
+      {
+        "verse": "Voorwaar, voorwaar zeg Ik u: Die in Mij gelooft, heeft het eeuwige leven.",
+        "reference": "Johannes 6:47"
+      },
+      {
+        "verse": "Ik heb u in alles getoond, dat men, alzo arbeidende, de zwakken moet opnemen, en gedenken aan de woorden van den Heere Jezus, dat Hij gezegd heeft: Het is zaliger te geven, dan te ontvangen.",
+        "reference": "Handelingen 20:35"
+      },
+      {
+        "verse": "Want hetzij dat wij leven, wij leven den Heere; hetzij dat wij sterven, wij sterven den Heere. Hetzij dan dat wij leven, hetzij dat wij sterven, wij zijn des Heeren.",
+        "reference": "Romeinen 14:8"
+      },
+      {
+        "verse": "De liefde is lankmoedig, zij is goedertieren; de liefde is niet afgunstig; de liefde handelt niet lichtvaardiglijk, zij is niet opgeblazen; Zij handelt niet ongeschiktelijk, zij zoekt zichzelve niet, zij wordt niet verbitterd, zij denkt geen kwaad; Zij verblijdt zich niet in de ongerechtigheid, maar zij verblijdt zich in de waarheid; Zij bedekt alle dingen, zij gelooft alle dingen, zij hoopt alle dingen, zij verdraagt alle dingen.",
+        "reference": "1 Korinthe 13:4-7"
+      },
+      {
+        "verse": "De Heere nu is de Geest; en waar de Geest des Heeren is, aldaar is vrijheid.",
+        "reference": "2 Korinthe 3:17"
+      },
+      {
+        "verse": "Staat dan in de vrijheid, met welke ons Christus vrijgemaakt heeft, en wordt niet wederom met het juk der dienstbaarheid bevangen.",
+        "reference": "Galaten 5:1"
+      },
+      {
+        "verse": "Met alle ootmoedigheid en zachtmoedigheid, met lankmoedigheid, verdragende elkander in liefde; U benaarstigende te behouden de enigheid des Geestes door den band des vredes.",
+        "reference": "Efeze 4:2-3"
+      },
+      {
+        "verse": "Houdt sterk aan in het gebed, en waakt in hetzelve met dankzegging;",
+        "reference": "Kolossenzen 4:2"
+      },
+      {
+        "verse": "Dit is een getrouw woord, en alle aanneming waardig, dat Christus Jezus in de wereld gekomen is, om de zondaren zalig te maken, van welke ik de voornaamste ben.",
+        "reference": "1 Timotheüs 1:15"
+      },
+      {
+        "verse": "Daarom, alzo wij een onbewegelijk Koninkrijk ontvangen, laat ons de genade vast houden, door dewelke wij welbehagelijk Gode mogen dienen, met eerbied en godvruchtigheid.",
+        "reference": "Hebreeën 12:28"
+      },
+      {
+        "verse": "Weest gij ook lankmoedig, versterkt uw harten; want de toekomst des Heeren genaakt.",
+        "reference": "Jakobus 5:8"
+      },
+      {
+        "verse": "Denwelken gij niet gezien hebt, en nochtans liefhebt, in Denwelken gij nu, hoewel Hem niet ziende, maar gelovende, u verheugt met een onuitsprekelijke en heerlijke vreugde;",
+        "reference": "1 Petrus 1:8"
+      },
+      {
+        "verse": "En dit is de getuigenis, namelijk dat ons God het eeuwige leven gegeven heeft; en ditzelve leven is in Zijn Zoon. Die den Zoon heeft, die heeft het leven; die den Zoon van God niet heeft, die heeft het leven niet.",
+        "reference": "1 Johannes 5:11-12"
+      },
+      {
+        "verse": "En de Geest en de Bruid zeggen: Kom! En die het hoort, zegge: Kom! En die dorst heeft, kome; en die wil, neme het water des levens om niet.",
+        "reference": "Openbaring 22:17"
+      },
+      {
+        "verse": "Ik heb Uw rede in mijn hart verborgen, opdat ik tegen U niet zondigen zou.",
+        "reference": "Psalmen 119:11"
+      },
+      {
+        "verse": "Dit is mijn troost in mijn ellende, want Uw toezegging heeft mij levend gemaakt.",
+        "reference": "Psalmen 119:50"
+      },
+      {
+        "verse": "Behoed uw hart boven al wat te bewaren is, want daaruit zijn de uitgangen des levens.",
+        "reference": "Spreuken 4:23"
+      },
+      {
+        "verse": "De leraars nu zullen blinken, als de glans des uitspansels, en die er velen rechtvaardigen, gelijk de sterren, altoos en eeuwiglijk.",
+        "reference": "Daniël 12:3"
+      },
+      {
+        "verse": "Neemt Mijn juk op u, en leert van Mij, dat Ik zachtmoedig ben en nederig van hart; en gij zult rust vinden voor uw zielen. Want Mijn juk is zacht, en Mijn last is licht.",
+        "reference": "Mattheüs 11:29-30"
+      },
+      {
+        "verse": "En hij, antwoordende, zeide: Gij zult den Heere, uw God, liefhebben, uit geheel uw hart, en uit geheel uw ziel, en uit geheel uw kracht, en uit geheel uw verstand; en uw naaste als uzelven.",
+        "reference": "Lukas 10:27"
+      },
+      {
+        "verse": "En dit is het eeuwige leven, dat zij U kennen, den enigen waarachtigen God, en Jezus Christus, Dien Gij gezonden hebt.",
+        "reference": "Johannes 17:3"
+      },
+      {
+        "verse": "Wij dan, gerechtvaardigd zijnde uit het geloof, hebben vrede bij God, door onzen Heere Jezus Christus;",
+        "reference": "Romeinen 5:1"
+      },
+      {
+        "verse": "Zo dan, mijn geliefde broeders! Zijt standvastig, onbewegelijk, altijd overvloedig zijnde in het werk des Heeren, als die weet, dat uw arbeid niet ijdel is in den Heere.",
+        "reference": "1 Korinthe 15:58"
+      },
+      {
+        "verse": "Want Dien, Die geen zonde gekend heeft, heeft Hij zonde voor ons gemaakt, opdat wij zouden worden rechtvaardigheid Gods in Hem.",
+        "reference": "2 Korinthe 5:21"
+      },
+      {
+        "verse": "Gezegend zij de God en Vader van onzen Heere Jezus Christus, Die ons gezegend heeft met alle geestelijke zegening in den hemel in Christus.",
+        "reference": "Efeze 1:3"
+      },
+      {
+        "verse": "Want het leven is mij Christus, en het sterven is mij gewin.",
+        "reference": "Filippenzen 1:21"
+      },
+      {
+        "verse": "Die ons getrokken heeft uit de macht der duisternis, en overgezet heeft in het Koninkrijk van den Zoon Zijner liefde; In Denwelken wij de verlossing hebben door Zijn bloed, namelijk de vergeving der zonden;",
+        "reference": "Kolossenzen 1:13-14"
+      },
+      {
+        "verse": "En de God des vredes Zelf heilige u geheel en al; en uw geheel oprechte geest, en ziel, en lichaam worde onberispelijk bewaard in de toekomst van onzen Heere Jezus Christus.",
+        "reference": "1 Thessalonicenzen 5:23"
+      },
+      {
+        "verse": "Om welke oorzaak ik ook deze dingen lijde, maar word niet beschaamd; want ik weet, Wien ik geloofd heb, en ik ben verzekerd, dat Hij machtig is, mijn pand, bij Hem weggelegd, te bewaren tot dien dag.",
+        "reference": "2 Timotheüs 1:12"
+      },
+      {
+        "verse": "Welke wij hebben als een anker der ziel, hetwelk zeker en vast is, en ingaat in het binnenste van het voorhangsel;",
+        "reference": "Hebreeën 6:19"
+      },
+      {
+        "verse": "Zalig is de man, die verzoeking verdraagt; want als hij beproefd zal geweest zijn, zal hij de kroon des levens ontvangen, welke de Heere beloofd heeft dengenen, die Hem liefhebben.",
+        "reference": "Jakobus 1:12"
+      },
+      {
+        "verse": "Die Zelf onze zonden in Zijn lichaam gedragen heeft op het hout; opdat wij, der zonden afgestorven zijnde, der gerechtigheid leven zouden; door Wiens striemen gij genezen zijt.",
+        "reference": "1 Petrus 2:24"
+      },
+      {
+        "verse": "Ziet, hoe grote liefde ons de Vader gegeven heeft, namelijk dat wij kinderen Gods genaamd zouden worden. Daarom kent ons de wereld niet, omdat zij Hem niet kent.",
+        "reference": "1 Johannes 3:1"
+      },
+      {
+        "verse": "En ik hoorde als een stem ener grote schare, en als een stem veler wateren, en als een stem van sterke donderslagen, zeggende: Halleluja, want de Heere, de almachtige God, heeft als Koning geheerst.",
+        "reference": "Openbaring 19:6"
+      },
+      {
+        "verse": "De HEERE zal het voor mij voleinden; Uw goedertierenheid, HEERE! is in eeuwigheid; en laat niet varen de werken Uwer handen.",
+        "reference": "Psalmen 138:8"
+      },
+      {
+        "verse": "En de vrijgekochten des HEEREN zullen wederkeren, en tot Sion komen met gejuich, en eeuwige blijdschap zal op hun hoofd wezen; vrolijkheid en blijdschap zullen zij verkrijgen, maar droefenis en zuchting zullen wegvlieden.",
+        "reference": "Jesaja 35:10"
+      },
+      {
+        "verse": "En gij zult Mij zoeken en vinden, wanneer gij naar Mij zult vragen met uw ganse hart.",
+        "reference": "Jeremia 29:13"
+      },
+      {
+        "verse": "En Jezus, bij hen komende, sprak tot hen, zeggende: Mij is gegeven alle macht in hemel en op aarde. Gaat dan henen, onderwijst al de volken, dezelve dopende in den Naam des Vaders, en des Zoons, en des Heiligen Geestes;",
+        "reference": "Mattheüs 28:18-19"
+      },
+      {
+        "verse": "Uw hart worde niet ontroerd; gijlieden gelooft in God, gelooft ook in Mij. In het huis Mijns Vaders zijn vele woningen; anderszins zo zou Ik het u gezegd hebben; Ik ga heen om u plaats te bereiden. En zo wanneer Ik heen zal gegaan zijn, en u plaats zal bereid hebben, zo kome Ik weder en zal u tot Mij nemen, opdat gij ook zijn moogt, waar Ik ben.",
+        "reference": "Johannes 14:1-3"
+      },
+      {
+        "verse": "Want ik houde het daarvoor, dat het lijden dezes tegenwoordigen tijds niet is te waarderen tegen de heerlijkheid, die aan ons zal geopenbaard worden.",
+        "reference": "Romeinen 8:18"
+      },
+      {
+        "verse": "Maar gelijk geschreven is: Hetgeen het oog niet heeft gezien, en het oor niet heeft gehoord, en in het hart des mensen niet is opgeklommen, hetgeen God bereid heeft dien, die Hem liefhebben.",
+        "reference": "1 Korinthe 2:9"
+      },
+      {
+        "verse": "Want God, Die gezegd heeft, dat het licht uit de duisternis zou schijnen, is Degene, Die in onze harten geschenen heeft, om te geven verlichting der kennis der heerlijkheid Gods in het aangezicht van Jezus Christus.",
+        "reference": "2 Korinthe 4:6"
+      },
+      {
+        "verse": "En ik zeg: Wandelt door den Geest en volbrengt de begeerlijkheden des vleses niet.",
+        "reference": "Galaten 5:16"
+      },
+      {
+        "verse": "Daarom neemt aan de gehele wapenrusting Gods, opdat gij kunt wederstaan in den bozen dag, en alles verricht hebbende, staande blijven.",
+        "reference": "Efeze 6:13"
+      },
+      {
+        "verse": "Verblijdt u in den Heere te allen tijd; wederom zeg ik: Verblijdt u.",
+        "reference": "Filippenzen 4:4"
+      },
+      {
+        "verse": "En laat ons op elkander acht nemen, tot opscherping der liefde en der goede werken; En laat ons onze onderlinge bijeenkomst niet nalaten, gelijk sommigen de gewoonte hebben, maar elkander vermanen; en dat zoveel te meer, als gij ziet, dat de dag nadert.",
+        "reference": "Hebreeën 10:24-25"
+      },
+      {
+        "verse": "Want gelijk het lichaam zonder geest dood is, alzo is ook het geloof zonder de werken dood.",
+        "reference": "Jakobus 2:26"
+      },
+      {
+        "verse": "Een iegelijk, gelijk hij gave ontvangen heeft, alzo bediene hij dezelve aan de anderen, als goede uitdelers der menigerlei genade Gods.",
+        "reference": "1 Petrus 4:10"
+      },
+      {
+        "verse": "Wij hebben Hem lief, omdat Hij ons eerst liefgehad heeft.",
+        "reference": "1 Johannes 4:19"
+      },
+      {
+        "verse": "En ik hoorde een grote stem uit den hemel, zeggende: Ziet, de tabernakel Gods is bij de mensen, en Hij zal bij hen wonen, en zij zullen Zijn volk zijn, en God Zelf zal bij hen en hun God zijn.",
+        "reference": "Openbaring 21:3"
       }
     ]
   },

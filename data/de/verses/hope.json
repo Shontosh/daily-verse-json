@@ -6,824 +6,236 @@
     "category": "Hoffnung",
     "verses": [
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet.",
+        "reference": "Jeremia 29:11"
       },
       {
-        "verse": "May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope.",
-        "reference": "Romans 15:13"
+        "verse": "Der Gott aber der Hoffnung erfülle euch mit aller Freude und Frieden im Glauben, daß ihr völlige Hoffnung habet durch die Kraft des heiligen Geistes.",
+        "reference": "Römer 15:13"
       },
       {
-        "verse": "Now faith is the assurance of things hoped for, the conviction of things not seen.",
-        "reference": "Hebrews 11:1"
+        "verse": "Es ist aber der Glaube eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht.",
+        "reference": "Hebräer 11:1"
       },
       {
-        "verse": "Rejoice in hope, be patient in tribulation, be constant in prayer.",
-        "reference": "Romans 12:12"
+        "verse": "Seid fröhlich in Hoffnung, geduldig in Trübsal, haltet an am Gebet.",
+        "reference": "Römer 12:12"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "aber die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden.",
+        "reference": "Jesaja 40:31"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Der HERR ist mein Teil, spricht meine Seele; darum will ich auf ihn hoffen.",
+        "reference": "Klagelieder 3:24"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
+        "verse": "Nun, Herr, wes soll ich mich trösten? Ich hoffe auf dich.",
         "reference": "Psalm 39:7"
       },
       {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
+        "verse": "Denn wir sind wohl selig, doch in der Hoffnung. Die Hoffnung aber, die man sieht, ist nicht Hoffnung; denn wie kann man des hoffen, das man sieht?",
+        "reference": "Römer 8:24"
       },
       {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
+        "verse": "So wir aber des hoffen, das wir nicht sehen, so warten wir sein durch Geduld.",
+        "reference": "Römer 8:25"
       },
       {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
+        "verse": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der uns nach seiner Barmherzigkeit wiedergeboren hat zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten,",
+        "reference": "1. Petrus 1:3"
       },
       {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
+        "verse": "Das Warten der Gerechten wird Freude werden; aber der Gottlosen Hoffnung wird verloren sein.",
+        "reference": "Sprüche 10:28"
       },
       {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
+        "verse": "Seid getrost und unverzagt, alle, die ihr des HERRN harret!",
         "reference": "Psalm 31:24"
       },
       {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
+        "verse": "Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er meines Angesichts Hilfe und mein Gott ist.",
         "reference": "Psalm 42:11"
       },
       {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
+        "verse": "Ich aber will auf den HERRN schauen und des Gottes meines Heils warten; mein Gott wird mich hören.",
+        "reference": "Micha 7:7"
       },
       {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
+        "verse": "Denn du bist meine Zuversicht, Herr HERR, meine Hoffnung von meiner Jugend an.",
         "reference": "Psalm 71:5"
       },
       {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
+        "verse": "Der HERR hat Gefallen an denen, die ihn fürchten, die auf seine Güte hoffen.",
         "reference": "Psalm 147:11"
       },
       {
-        "verse": "But I will hope continually and will praise you yet more and more.",
+        "verse": "Ich aber will immer harren und will immer deines Ruhmes mehr machen.",
         "reference": "Psalm 71:14"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "Wir wissen aber, daß denen, die Gott lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind.",
+        "reference": "Römer 8:28"
       },
       {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
+        "verse": "Was aber zuvor geschrieben ist, das ist uns zur Lehre geschrieben, auf daß wir durch Geduld und Trost der Schrift Hoffnung haben.",
+        "reference": "Römer 15:4"
       },
       {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
+        "verse": "welche wir haben als einen sichern und festen Anker unsrer Seele, der auch hineingeht in das Inwendige des Vorhangs,",
+        "reference": "Hebräer 6:19"
       },
       {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
+        "verse": "Denn der HERR ist freundlich dem, der auf sie harrt, und der Seele, die nach ihm fragt.",
+        "reference": "Klagelieder 3:25"
       },
       {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
+        "verse": "Das nehme ich zu Herzen, darum hoffe ich noch. Die Güte des HERRN ist's, daß wir nicht gar aus sind; seine Barmherzigkeit hat noch kein Ende, sondern sie ist alle Morgen neu, und deine Treue ist groß.",
+        "reference": "Klagelieder 3:21-23"
       },
       {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
+        "verse": "Und ein jeglicher, der solche Hoffnung hat zu ihm, der reinigt sich, gleichwie er auch rein ist.",
+        "reference": "1. Johannes 3:3"
       },
       {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
+        "verse": "Aber sei nur stille zu Gott, meine Seele; denn er ist meine Hoffnung.",
         "reference": "Psalm 62:5"
       },
       {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
+        "verse": "Erhalte mich durch dein Wort, daß ich lebe; und laß mich nicht zu Schanden werden über meiner Hoffnung.",
         "reference": "Psalm 119:116"
       },
       {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
+        "verse": "Siehe, des HERRN Auge sieht auf die, so ihn fürchten, die auf seine Güte hoffen,",
         "reference": "Psalm 33:18"
       },
       {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
+        "verse": "durch welchen wir auch den Zugang haben im Glauben zu dieser Gnade, darin wir stehen, und rühmen uns der Hoffnung der zukünftigen Herrlichkeit, die Gott geben soll.",
+        "reference": "Römer 5:2"
       },
       {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
+        "verse": "Denn dahin arbeiten wir auch und werden geschmäht, daß wir auf den lebendigen Gott gehofft haben, welcher ist der Heiland aller Menschen, sonderlich der Gläubigen.",
+        "reference": "1. Timotheus 4:10"
       },
       {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
+        "verse": "wir aber, die wir des Tages sind, sollen nüchtern sein, angetan mit dem Panzer des Glaubens und der Liebe und mit dem Helm der Hoffnung zur Seligkeit.",
+        "reference": "1. Thessalonicher 5:8"
       },
       {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
+        "verse": "Denn ich halte es dafür, daß dieser Zeit Leiden der Herrlichkeit nicht wert sei, die an uns soll offenbart werden.",
+        "reference": "Römer 8:18"
       },
       {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
+        "verse": "Der Gott aber aller Gnade, der uns berufen hat zu seiner ewigen Herrlichkeit in Christo Jesu, der wird euch, die ihr eine kleine Zeit leidet, vollbereiten, stärken, kräftigen, gründen.",
+        "reference": "1. Petrus 5:10"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
+        "verse": "Der HERR ist gütig und eine Feste zur Zeit der Not und kennt die, die auf ihn trauen.",
         "reference": "Nahum 1:7"
       },
       {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
+        "verse": "Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er mir hilft mit seinem Angesicht.",
+        "reference": "Psalm 42:5"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Gedenke deinem Knechte an dein Wort, auf welches du mich lässest hoffen.",
+        "reference": "Psalm 119:49"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
+        "verse": "Meine Seele verlangt nach deinem Heil; ich hoffe auf dein Wort.",
+        "reference": "Psalm 119:81"
       },
       {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
+        "verse": "Ich harre des HERRN; meine Seele harret, und ich hoffe auf sein Wort.",
+        "reference": "Psalm 130:5"
       },
       {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
+        "verse": "Wohl dem, des Hilfe der Gott Jakobs ist; des Hoffnung auf den HERRN, seinem Gott, steht;",
+        "reference": "Psalm 146:5"
       },
       {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
+        "verse": "Denn es wird dir hernach gut sein, und dein Warten wird nicht trügen.",
+        "reference": "Sprüche 23:18"
       },
       {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
+        "verse": "Gesegnet aber ist der Mann, der sich auf den HERRN verläßt und des Zuversicht der HERR ist.",
+        "reference": "Jeremia 17:7"
       },
       {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
-        "reference": "Psalm 31:24"
+        "verse": "[4:16] Und der HERR wird aus Zion brüllen und aus Jerusalem seine Stimme lassen hören, daß Himmel und Erde beben wird. Aber der HERR wird seinem Volk eine Zuflucht sein und eine Feste den Kindern Israel.",
+        "reference": "Joel 3:16"
       },
       {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
-        "reference": "Psalm 42:11"
+        "verse": "So kehrt euch nun zu der Festung, ihr, die ihr auf Hoffnung gefangen liegt; denn auch heute verkündige ich, daß ich dir Zwiefältiges vergelten will.",
+        "reference": "Sacharja 9:12"
       },
       {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
+        "verse": "Nicht allein aber das, sondern wir rühmen uns auch der Trübsale, dieweil wir wissen, daß Trübsal Geduld bringt; Geduld aber bringt Erfahrung; Erfahrung aber bringt Hoffnung; Hoffnung aber läßt nicht zu Schanden werden. Denn die Liebe Gottes ist ausgegossen in unser Herz durch den heiligen Geist, welcher uns gegeben ist.",
+        "reference": "Römer 5:3-5"
       },
       {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
-        "reference": "Psalm 71:5"
+        "verse": "Denn wir sind wohl selig, doch in der Hoffnung. Die Hoffnung aber, die man sieht, ist nicht Hoffnung; denn wie kann man des hoffen, das man sieht? So wir aber des hoffen, das wir nicht sehen, so warten wir sein durch Geduld.",
+        "reference": "Römer 8:24-25"
       },
       {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
-        "reference": "Psalm 147:11"
+        "verse": "Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; aber die Liebe ist die größte unter ihnen.",
+        "reference": "1. Korinther 13:13"
       },
       {
-        "verse": "But I will hope continually and will praise you yet more and more.",
-        "reference": "Psalm 71:14"
+        "verse": "Darum werden wir nicht müde; sondern, ob unser äußerlicher Mensch verdirbt, so wird doch der innerliche von Tag zu Tag erneuert. Denn unsre Trübsal, die zeitlich und leicht ist, schafft eine ewige und über alle Maßen wichtige Herrlichkeit uns, die wir nicht sehen auf das Sichtbare, sondern auf das Unsichtbare. Denn was sichtbar ist, das ist zeitlich; was aber unsichtbar ist, das ist ewig.",
+        "reference": "2. Korinther 4:16-18"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "Wir aber warten im Geist durch den Glauben der Gerechtigkeit, auf die man hoffen muß.",
+        "reference": "Galater 5:5"
       },
       {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
+        "verse": "und erleuchtete Augen eures Verständnisses, daß ihr erkennen möget, welche da sei die Hoffnung eurer Berufung, und welcher sei der Reichtum seines herrlichen Erbes bei seinen Heiligen,",
+        "reference": "Epheser 1:18"
       },
       {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
+        "verse": "denen Gott gewollt hat kundtun, welcher da sei der herrliche Reichtum dieses Geheimnisses unter den Heiden, welches ist Christus in euch, der da ist die Hoffnung der Herrlichkeit.",
+        "reference": "Kolosser 1:27"
       },
       {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
+        "verse": "und denken an euer Werk im Glauben und an eure Arbeit in der Liebe und an eure Geduld in der Hoffnung, welche ist unser HERR Jesus Christus, vor Gott und unserm Vater.",
+        "reference": "1. Thessalonicher 1:3"
       },
       {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
+        "verse": "Wir wollen euch aber, liebe Brüder, nicht verhalten von denen, die da schlafen, auf daß ihr nicht traurig seid wie die andern, die keine Hoffnung haben. Denn so wir glauben, daß Jesus gestorben und auferstanden ist, also wird Gott auch, die da entschlafen sind, durch Jesum mit ihm führen.",
+        "reference": "1. Thessalonicher 4:13-14"
       },
       {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
+        "verse": "Paulus, ein Apostel Jesu Christi nach dem Befehl Gottes, unsers Heilandes, und des HERRN Jesu Christi, der unsre Hoffnung ist,",
+        "reference": "1. Timotheus 1:1"
       },
       {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
-        "reference": "Psalm 62:5"
+        "verse": "und warten auf die selige Hoffnung und Erscheinung der Herrlichkeit des großen Gottes und unsers Heilandes, Jesu Christi,",
+        "reference": "Titus 2:13"
       },
       {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
-        "reference": "Psalm 119:116"
+        "verse": "und lasset uns halten an dem Bekenntnis der Hoffnung und nicht wanken; denn er ist treu, der sie verheißen hat;",
+        "reference": "Hebräer 10:23"
       },
       {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
-        "reference": "Psalm 33:18"
+        "verse": "Darum so begürtet die Lenden eures Gemütes, seid nüchtern und setzet eure Hoffnung ganz auf die Gnade, die euch angeboten wird durch die Offenbarung Jesu Christi,",
+        "reference": "1. Petrus 1:13"
       },
       {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
+        "verse": "heiligt aber Gott den HERRN in euren Herzen. Seid allezeit bereit zur Verantwortung jedermann, der Grund fordert der Hoffnung, die in euch ist,",
+        "reference": "1. Petrus 3:15"
       },
       {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
+        "verse": "und Gott wird abwischen alle Tränen von ihren Augen, und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz wird mehr sein; denn das Erste ist vergangen.",
+        "reference": "Offenbarung 21:4"
       },
       {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
+        "verse": "Ein Baum hat Hoffnung, wenn er schon abgehauen ist, daß er sich wieder erneue, und seine Schößlinge hören nicht auf.",
+        "reference": "Hiob 14:7"
       },
       {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
-      },
-      {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
-      },
-      {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
-      },
-      {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
-      },
-      {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
-      },
-      {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
-      },
-      {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
-        "reference": "Psalm 31:24"
-      },
-      {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
-        "reference": "Psalm 42:11"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
-        "reference": "Psalm 71:5"
-      },
-      {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
-        "reference": "Psalm 147:11"
-      },
-      {
-        "verse": "But I will hope continually and will praise you yet more and more.",
-        "reference": "Psalm 71:14"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
-      },
-      {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
-      },
-      {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
-      },
-      {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
-      },
-      {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
-      },
-      {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
-        "reference": "Psalm 62:5"
-      },
-      {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
-        "reference": "Psalm 119:116"
-      },
-      {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
-        "reference": "Psalm 33:18"
-      },
-      {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
-      },
-      {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
-      },
-      {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
-      },
-      {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
-      },
-      {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
-      },
-      {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
-      },
-      {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
-      },
-      {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
-      },
-      {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
-      },
-      {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
-        "reference": "Psalm 31:24"
-      },
-      {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
-        "reference": "Psalm 42:11"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
-        "reference": "Psalm 71:5"
-      },
-      {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
-        "reference": "Psalm 147:11"
-      },
-      {
-        "verse": "But I will hope continually and will praise you yet more and more.",
-        "reference": "Psalm 71:14"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
-      },
-      {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
-      },
-      {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
-      },
-      {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
-      },
-      {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
-      },
-      {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
-        "reference": "Psalm 62:5"
-      },
-      {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
-        "reference": "Psalm 119:116"
-      },
-      {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
-        "reference": "Psalm 33:18"
-      },
-      {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
-      },
-      {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
-      },
-      {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
-      },
-      {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
-      },
-      {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
-      },
-      {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
-      },
-      {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
-      },
-      {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
-      },
-      {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
-      },
-      {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
-        "reference": "Psalm 31:24"
-      },
-      {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
-        "reference": "Psalm 42:11"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
-        "reference": "Psalm 71:5"
-      },
-      {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
-        "reference": "Psalm 147:11"
-      },
-      {
-        "verse": "But I will hope continually and will praise you yet more and more.",
-        "reference": "Psalm 71:14"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
-      },
-      {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
-      },
-      {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
-      },
-      {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
-      },
-      {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
-      },
-      {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
-        "reference": "Psalm 62:5"
-      },
-      {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
-        "reference": "Psalm 119:116"
-      },
-      {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
-        "reference": "Psalm 33:18"
-      },
-      {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
-      },
-      {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
-      },
-      {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
-      },
-      {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
-      },
-      {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
-      },
-      {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
-      },
-      {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
-      },
-      {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
-      },
-      {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
-      },
-      {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
-        "reference": "Psalm 31:24"
-      },
-      {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
-        "reference": "Psalm 42:11"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
-        "reference": "Psalm 71:5"
-      },
-      {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
-        "reference": "Psalm 147:11"
-      },
-      {
-        "verse": "But I will hope continually and will praise you yet more and more.",
-        "reference": "Psalm 71:14"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
-      },
-      {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
-      },
-      {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
-      },
-      {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
-      },
-      {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
-      },
-      {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
-        "reference": "Psalm 62:5"
-      },
-      {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
-        "reference": "Psalm 119:116"
-      },
-      {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
-        "reference": "Psalm 33:18"
-      },
-      {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
-      },
-      {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
-      },
-      {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
-      },
-      {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
-      },
-      {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
-      },
-      {
-        "verse": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?",
-        "reference": "Romans 8:24"
-      },
-      {
-        "verse": "But if we hope for what we do not see, we wait for it with patience.",
-        "reference": "Romans 8:25"
-      },
-      {
-        "verse": "Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.",
-        "reference": "1 Peter 1:3"
-      },
-      {
-        "verse": "The hope of the righteous brings joy, but the expectation of the wicked will perish.",
-        "reference": "Proverbs 10:28"
-      },
-      {
-        "verse": "Be strong and let your heart take courage, all you who wait for the Lord!",
-        "reference": "Psalm 31:24"
-      },
-      {
-        "verse": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.",
-        "reference": "Psalm 42:11"
-      },
-      {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation; my God will hear me.",
-        "reference": "Micah 7:7"
-      },
-      {
-        "verse": "For you, O Lord, are my hope, my trust, O Lord, from my youth.",
-        "reference": "Psalm 71:5"
-      },
-      {
-        "verse": "The Lord takes pleasure in those who fear him, in those who hope in his steadfast love.",
-        "reference": "Psalm 147:11"
-      },
-      {
-        "verse": "But I will hope continually and will praise you yet more and more.",
-        "reference": "Psalm 71:14"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope.",
-        "reference": "Romans 15:4"
-      },
-      {
-        "verse": "Having this hope as an anchor for the soul, firm and secure.",
-        "reference": "Hebrews 6:19"
-      },
-      {
-        "verse": "The Lord is good to those who wait for him, to the soul who seeks him.",
-        "reference": "Lamentations 3:25"
-      },
-      {
-        "verse": "But this I call to mind, and therefore I have hope: The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:21-23"
-      },
-      {
-        "verse": "And everyone who thus hopes in him purifies himself as he is pure.",
-        "reference": "1 John 3:3"
-      },
-      {
-        "verse": "For God alone, O my soul, wait in silence, for my hope is from him.",
-        "reference": "Psalm 62:5"
-      },
-      {
-        "verse": "Uphold me according to your promise, that I may live, and let me not be put to shame in my hope!",
-        "reference": "Psalm 119:116"
-      },
-      {
-        "verse": "But the eyes of the Lord are on those who fear him, on those whose hope is in his unfailing love.",
-        "reference": "Psalm 33:18"
-      },
-      {
-        "verse": "Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in hope of the glory of God.",
-        "reference": "Romans 5:2"
-      },
-      {
-        "verse": "For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.",
-        "reference": "1 Timothy 4:10"
-      },
-      {
-        "verse": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.",
-        "reference": "1 Thessalonians 5:8"
-      },
-      {
-        "verse": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
-        "reference": "Romans 8:18"
-      },
-      {
-        "verse": "And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.",
-        "reference": "1 Peter 5:10"
+        "verse": "Denn er wird des Armen nicht so ganz vergessen, und die Hoffnung der Elenden wird nicht verloren sein ewiglich.",
+        "reference": "Psalm 9:18"
       }
     ]
   },

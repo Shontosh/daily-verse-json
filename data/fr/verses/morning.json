@@ -6,836 +6,660 @@
     "category": "Matin",
     "verses": [
       {
-        "verse": "This is the day that the Lord has made; let us rejoice and be glad in it.",
-        "reference": "Psalm 118:24"
+        "verse": "C'est ici la journée que l'Eternel a faite: Qu'elle soit pour nous un sujet d'allégresse et de joie!",
+        "reference": "Psaumes 118:24"
       },
       {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
+        "verse": "Les bontés de l'Eternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme; Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
         "reference": "Lamentations 3:22-23"
       },
       {
-        "verse": "In the morning, Lord, you hear my voice; in the morning I lay my requests before you and wait expectantly.",
-        "reference": "Psalm 5:3"
+        "verse": "Eternel! le matin tu entends ma voix; Le matin je me tourne vers toi, et je regarde.",
+        "reference": "Psaumes 5:3"
       },
       {
-        "verse": "Awake, my soul! Awake, harp and lyre! I will awaken the dawn.",
-        "reference": "Psalm 57:8"
+        "verse": "Réveille-toi, mon âme! réveillez-vous, mon luth et ma harpe! Je réveillerai l'aurore.",
+        "reference": "Psaumes 57:8"
       },
       {
-        "verse": "Let the morning bring me word of your unfailing love, for I have put my trust in you. Show me the way I should go, for to you I entrust my life.",
-        "reference": "Psalm 143:8"
+        "verse": "Fais-moi dès le matin entendre ta bonté! Car je me confie en toi. Fais-moi connaître le chemin où je dois marcher! Car j'élève à toi mon âme.",
+        "reference": "Psaumes 143:8"
       },
       {
-        "verse": "Satisfy us in the morning with your unfailing love, that we may sing for joy and be glad all our days.",
-        "reference": "Psalm 90:14"
+        "verse": "Rassasie-nous chaque matin de ta bonté, Et nous serons toute notre vie dans la joie et l'allégresse.",
+        "reference": "Psaumes 90:14"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "De David. L'Eternel est ma lumière et mon salut: De qui aurais-je crainte? L'Eternel est le soutien de ma vie: De qui aurais-je peur?",
+        "reference": "Psaumes 27:1"
       },
       {
-        "verse": "But I will sing of your strength, in the morning I will sing of your love; for you are my fortress, my refuge in times of trouble.",
-        "reference": "Psalm 59:16"
+        "verse": "Et moi, je chanterai ta force; Dès le matin, je célébrerai ta bonté. Car tu es pour moi une haute retraite, Un refuge au jour de ma détresse.",
+        "reference": "Psaumes 59:16"
       },
       {
-        "verse": "Because of the Lord’s great love we are not consumed, for his compassions never fail.",
+        "verse": "Les bontés de l'Eternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme;",
         "reference": "Lamentations 3:22"
       },
       {
-        "verse": "The path of the righteous is like the morning sun, shining ever brighter till the full light of day.",
-        "reference": "Proverbs 4:18"
+        "verse": "Le sentier des justes est comme la lumière resplendissante, Dont l'éclat va croissant jusqu'au milieu du jour.",
+        "reference": "Proverbes 4:18"
       },
       {
-        "verse": "I rise before dawn and cry for help; I have put my hope in your word.",
-        "reference": "Psalm 119:147"
+        "verse": "Je devance l'aurore et je crie; J'espère en tes promesses.",
+        "reference": "Psaumes 119:147"
       },
       {
-        "verse": "The Sovereign Lord has given me a well-instructed tongue, to know the word that sustains the weary. He wakens me morning by morning, wakens my ear to listen like one being instructed.",
-        "reference": "Isaiah 50:4"
+        "verse": "Le Seigneur, l'Eternel, m'a donné une langue exercée, Pour que je sache soutenir par la parole celui qui est abattu; Il éveille, chaque matin, il éveille mon oreille, Pour que j'écoute comme écoutent des disciples.",
+        "reference": "Ésaïe 50:4"
       },
       {
-        "verse": "But as for me, I will sing about your power. Each morning I will sing with joy about your unfailing love. For you have been my refuge, a place of safety when I am in distress.",
-        "reference": "Psalm 59:16 (NLT)"
+        "verse": "Lève-toi, sois éclairée, car ta lumière arrive, Et la gloire de l'Eternel se lève sur toi.",
+        "reference": "Ésaïe 60:1"
       },
       {
-        "verse": "The Lord’s lovingkindnesses indeed never cease, for His compassions never fail.",
-        "reference": "Lamentations 3:22 (NASB)"
-      },
-      {
-        "verse": "My voice shalt thou hear in the morning, O Lord; in the morning will I direct my prayer unto thee, and will look up.",
-        "reference": "Psalm 5:3 (KJV)"
-      },
-      {
-        "verse": "Arise, shine, for your light has come, and the glory of the Lord rises upon you.",
-        "reference": "Isaiah 60:1"
-      },
-      {
-        "verse": "Morning by morning He wakens me and opens my understanding to His will.",
-        "reference": "Isaiah 50:4 (NLT)"
-      },
-      {
-        "verse": "The Lord is good to those who wait for Him, to the soul who seeks Him.",
+        "verse": "L'Eternel a de la bonté pour qui espère en lui, Pour l'âme qui le cherche.",
         "reference": "Lamentations 3:25"
       },
       {
-        "verse": "It is good to give thanks to the Lord, to sing praises to your name, O Most High; to declare your steadfast love in the morning, and your faithfulness by night.",
-        "reference": "Psalm 92:1-2"
+        "verse": "Psaume. Cantique pour le jour du sabbat. Il est beau de louer l'Eternel, Et de célébrer ton nom, ô Très-Haut! D'annoncer le matin ta bonté, Et ta fidélité pendant les nuits,",
+        "reference": "Psaumes 92:1-2"
       },
       {
-        "verse": "O God, You are my God; early will I seek You; my soul thirsts for You; my flesh longs for You in a dry and thirsty land where there is no water.",
-        "reference": "Psalm 63:1 (NKJV)"
+        "verse": "L'Eternel est ma force et mon bouclier; En lui mon coeur se confie, et je suis secouru; J'ai de l'allégresse dans le coeur, Et je le loue par mes chants.",
+        "reference": "Psaumes 28:7"
       },
       {
-        "verse": "But I will sing of Your power; yes, I will sing aloud of Your mercy in the morning; for You have been my defense and refuge in the day of my trouble.",
-        "reference": "Psalm 59:16 (NKJV)"
+        "verse": "Car sa colère dure un instant, Mais sa grâce toute la vie; Le soir arrivent les pleurs, Et le matin l'allégresse.",
+        "reference": "Psaumes 30:5"
       },
       {
-        "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-        "reference": "Psalm 28:7"
+        "verse": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+        "reference": "Matthieu 6:33"
       },
       {
-        "verse": "For his anger lasts only a moment, but his favor lasts a lifetime; weeping may stay for the night, but rejoicing comes in the morning.",
-        "reference": "Psalm 30:5"
+        "verse": "J'aime ceux qui m'aiment, Et ceux qui me cherchent me trouvent.",
+        "reference": "Proverbes 8:17"
       },
       {
-        "verse": "But seek first his kingdom and his righteousness, and all these things will be given to you as well.",
-        "reference": "Matthew 6:33"
+        "verse": "Cantique de David. L'Eternel est mon berger: je ne manquerai de rien. Il me fait reposer dans de verts pâturages, Il me dirige près des eaux paisibles. Il restaure mon âme, Il me conduit dans les sentiers de la justice, A cause de son nom.",
+        "reference": "Psaumes 23:1-3"
       },
       {
-        "verse": "I love those who love me, and those who seek me find me.",
-        "reference": "Proverbs 8:17"
+        "verse": "Confie-toi en l'Eternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+        "reference": "Proverbes 3:5-6"
       },
       {
-        "verse": "The Lord is my shepherd, I lack nothing. He makes me lie down in green pastures, he leads me beside quiet waters, he refreshes my soul.",
-        "reference": "Psalm 23:1-3"
+        "verse": "Arrêtez, et sachez que je suis Dieu: Je domine sur les nations, je domine sur la terre. -",
+        "reference": "Psaumes 46:10"
       },
       {
-        "verse": "Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Le nom de l'Eternel est une tour forte; Le juste s'y réfugie, et se trouve en sûreté.",
+        "reference": "Proverbes 18:10"
       },
       {
-        "verse": "Be still, and know that I am God; I will be exalted among the nations, I will be exalted in the earth.",
-        "reference": "Psalm 46:10"
+        "verse": "Mais toi, ô Eternel! tu es mon bouclier, Tu es ma gloire, et tu relèves ma tête.",
+        "reference": "Psaumes 3:3"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "L'Eternel donne la force à son peuple; L'Eternel bénit son peuple et le rend heureux.",
+        "reference": "Psaumes 29:11"
       },
       {
-        "verse": "But you, Lord, are a shield around me, my glory, the One who lifts my head high.",
-        "reference": "Psalm 3:3"
+        "verse": "et déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.",
+        "reference": "1 Pierre 5:7"
       },
       {
-        "verse": "The Lord gives strength to his people; the Lord blesses his people with peace.",
-        "reference": "Psalm 29:11"
+        "verse": "Je puis tout par celui qui me fortifie.",
+        "reference": "Philippiens 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+        "reference": "Romains 8:28"
       },
       {
-        "verse": "I can do all this through him who gives me strength.",
-        "reference": "Philippians 4:13"
+        "verse": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+        "reference": "Philippiens 4:6"
       },
       {
-        "verse": "And we know that in all things God works for the good of those who love him, who have been called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "L'Eternel est près de ceux qui ont le coeur brisé, Et il sauve ceux qui ont l'esprit dans l'abattement.",
+        "reference": "Psaumes 34:18"
       },
       {
-        "verse": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.",
-        "reference": "Philippians 4:6"
+        "verse": "Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.",
+        "reference": "Ésaïe 40:29"
       },
       {
-        "verse": "The Lord is close to the brokenhearted and saves those who are crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Mais ceux qui se confient en l'Eternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+        "reference": "Ésaïe 40:31"
       },
       {
-        "verse": "He gives power to the faint, and to him who has no might he increases strength.",
-        "reference": "Isaiah 40:29"
+        "verse": "L'Eternel combattra pour vous; et vous, gardez le silence.",
+        "reference": "Exode 14:14"
       },
       {
-        "verse": "But those who hope in the Lord will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Eternel, mon rocher, ma forteresse, mon libérateur! Mon Dieu, mon rocher, où je trouve un abri! Mon bouclier, la force qui me sauve, ma haute retraite!",
+        "reference": "Psaumes 18:2"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+        "reference": "Matthieu 11:28"
       },
       {
-        "verse": "The Lord will fight for you; you need only to be still.",
-        "reference": "Exodus 14:14"
+        "verse": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+        "reference": "2 Timothée 1:7"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
+        "verse": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
+        "reference": "2 Corinthiens 5:17"
       },
       {
-        "verse": "Come to me, all you who are weary and burdened, and I will give you rest.",
-        "reference": "Matthew 11:28"
+        "verse": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance; la loi n'est pas contre ces choses.",
+        "reference": "Galates 5:22-23"
       },
       {
-        "verse": "For the Spirit God gave us does not make us timid, but gives us power, love and self-discipline.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Soyez toujours joyeux. Priez sans cesse. Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ.",
+        "reference": "1 Thessaloniciens 5:16-18"
       },
       {
-        "verse": "Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!",
-        "reference": "2 Corinthians 5:17"
+        "verse": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Eternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point.",
+        "reference": "Deutéronome 31:6"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control. Against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Eternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+        "reference": "Josué 1:9"
       },
       {
-        "verse": "Rejoice always, pray continually, give thanks in all circumstances; for this is God’s will for you in Christ Jesus.",
-        "reference": "1 Thessalonians 5:16-18"
-      },
-      {
-        "verse": "Be strong and courageous. Do not be afraid or terrified because of them, for the Lord your God goes with you; he will never leave you nor forsake you.",
-        "reference": "Deuteronomy 31:6"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "The Lord is good, a refuge in times of trouble. He cares for those who trust in him.",
+        "verse": "L'Eternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui.",
         "reference": "Nahum 1:7"
       },
       {
-        "verse": "The Lord your God is with you, the Mighty Warrior who saves. He will take great delight in you; in his love he will no longer rebuke you, but will rejoice over you with singing.",
-        "reference": "Zephaniah 3:17"
+        "verse": "L'Eternel, ton Dieu, est au milieu de toi, comme un héros qui sauve; Il fera de toi sa plus grande joie; Il gardera le silence dans son amour; Il aura pour toi des transports d'allégresse.",
+        "reference": "Sophonie 3:17"
       },
       {
-        "verse": "But you, Lord, are a compassionate and gracious God, slow to anger, abounding in love and faithfulness.",
-        "reference": "Psalm 86:15"
+        "verse": "Mais toi, Seigneur, tu es un Dieu miséricordieux et compatissant, Lent à la colère, riche en bonté et en fidélité;",
+        "reference": "Psaumes 86:15"
       },
       {
-        "verse": "The Lord is gracious and righteous; our God is full of compassion.",
-        "reference": "Psalm 116:5"
+        "verse": "L'Eternel est miséricordieux et juste, Notre Dieu est plein de compassion;",
+        "reference": "Psaumes 116:5"
       },
       {
-        "verse": "Taste and see that the Lord is good; blessed is the one who takes refuge in him.",
-        "reference": "Psalm 34:8"
+        "verse": "Sentez et voyez combien l'Eternel est bon! Heureux l'homme qui cherche en lui son refuge!",
+        "reference": "Psaumes 34:8"
       },
       {
-        "verse": "Every good and perfect gift is from above, coming down from the Father of the heavenly lights, who does not change like shifting shadows.",
-        "reference": "James 1:17"
+        "verse": "toute grâce excellente et tout don parfait descendent d'en haut, du Père des lumières, chez lequel il n'y a ni changement ni ombre de variation.",
+        "reference": "Jacques 1:17"
       },
       {
-        "verse": "The Lord is my strength and my song; he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "L'Eternel est ma force et le sujet de mes louanges; C'est lui qui m'a sauvé.",
+        "reference": "Psaumes 118:14"
       },
       {
-        "verse": "I will praise you, Lord, with all my heart; I will tell of all the marvelous things you have done.",
-        "reference": "Psalm 9:1"
+        "verse": "Au chef des chantres. Sur Meurs pour le fils. Psaume de David. Je louerai l'Eternel de tout mon coeur, Je raconterai toutes tes merveilles.",
+        "reference": "Psaumes 9:1"
       },
       {
-        "verse": "Great is the Lord and most worthy of praise; his greatness no one can fathom.",
-        "reference": "Psalm 145:3"
+        "verse": "L'Eternel est grand et très digne de louange, Et sa grandeur est insondable.",
+        "reference": "Psaumes 145:3"
       },
       {
-        "verse": "Oh, how abundant is your goodness, which you have stored up for those who fear you and worked for those who take refuge in you, in the sight of the children of mankind!",
-        "reference": "Psalm 31:19"
+        "verse": "Oh! combien est grande ta bonté, Que tu tiens en réserve pour ceux qui te craignent, Que tu témoignes à ceux qui cherchent en toi leur refuge, A la vue des fils de l'homme!",
+        "reference": "Psaumes 31:19"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
+        "verse": "L'Eternel est mon partage, dit mon âme; C'est pourquoi je veux espérer en lui.",
         "reference": "Lamentations 3:24"
       },
       {
-        "verse": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
-        "reference": "John 3:16"
+        "verse": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+        "reference": "Jean 3:16"
       },
       {
-        "verse": "But God demonstrates his own love for us in this: While we were still sinners, Christ died for us.",
-        "reference": "Romans 5:8"
+        "verse": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+        "reference": "Romains 5:8"
       },
       {
-        "verse": "See what great love the Father has lavished on us, that we should be called children of God! And that is what we are!",
-        "reference": "1 John 3:1"
+        "verse": "Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu! Et nous le sommes. Si le monde ne nous connaît pas, c'est qu'il ne l'a pas connu.",
+        "reference": "1 Jean 3:1"
       },
       {
-        "verse": "And so we know and rely on the love God has for us. God is love. Whoever lives in love lives in God, and God in them.",
-        "reference": "1 John 4:16"
+        "verse": "Et nous, nous avons connu l'amour que Dieu a pour nous, et nous y avons cru. Dieu est amour; et celui qui demeure dans l'amour demeure en Dieu, et Dieu demeure en lui.",
+        "reference": "1 Jean 4:16"
       },
       {
-        "verse": "There is no fear in love. But perfect love drives out fear, because fear has to do with punishment. The one who fears is not made perfect in love.",
-        "reference": "1 John 4:18"
+        "verse": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour.",
+        "reference": "1 Jean 4:18"
       },
       {
-        "verse": "We love because he first loved us.",
-        "reference": "1 John 4:19"
+        "verse": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
+        "reference": "1 Jean 4:19"
       },
       {
-        "verse": "And now these three remain: faith, hope and love. But the greatest of these is love.",
-        "reference": "1 Corinthians 13:13"
+        "verse": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité.",
+        "reference": "1 Corinthiens 13:13"
       },
       {
-        "verse": "Above all, love each other deeply, because love covers over a multitude of sins.",
-        "reference": "1 Peter 4:8"
+        "verse": "Avant tout, ayez les uns pour les autres une ardente charité, car La charité couvre une multitude de péchés.",
+        "reference": "1 Pierre 4:8"
       },
       {
-        "verse": "Dear friends, let us love one another, for love comes from God. Everyone who loves has been born of God and knows God.",
-        "reference": "1 John 4:7"
+        "verse": "Bien-aimés, aimons nous les uns les autres; car l'amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu.",
+        "reference": "1 Jean 4:7"
       },
       {
-        "verse": "A friend loves at all times, and a brother is born for a time of adversity.",
-        "reference": "Proverbs 17:17"
+        "verse": "L'ami aime en tout temps, Et dans le malheur il se montre un frère.",
+        "reference": "Proverbes 17:17"
       },
       {
-        "verse": "Love must be sincere. Hate what is evil; cling to what is good.",
-        "reference": "Romans 12:9"
+        "verse": "Que la charité soit sans hypocrisie. Ayez le mal en horreur; attachez-vous fortement au bien.",
+        "reference": "Romains 12:9"
       },
       {
-        "verse": "Be completely humble and gentle; be patient, bearing with one another in love.",
-        "reference": "Ephesians 4:2"
+        "verse": "en toute humilité et douceur, avec patience, vous supportant les uns les autres avec charité,",
+        "reference": "Éphésiens 4:2"
       },
       {
-        "verse": "And over all these virtues put on love, which binds them all together in perfect unity.",
-        "reference": "Colossians 3:14"
+        "verse": "Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection.",
+        "reference": "Colossiens 3:14"
       },
       {
-        "verse": "No one has ever seen God; but if we love one another, God lives in us and his love is made complete in us.",
-        "reference": "1 John 4:12"
+        "verse": "Personne n'a jamais vu Dieu; si nous nous aimons les uns les autres, Dieu demeure en nous, et son amour est parfait en nous.",
+        "reference": "1 Jean 4:12"
       },
       {
-        "verse": "Let all that you do be done in love.",
-        "reference": "1 Corinthians 16:14"
+        "verse": "Que tout ce que vous faites se fasse avec charité!",
+        "reference": "1 Corinthiens 16:14"
       },
       {
-        "verse": "Whoever does not love does not know God, because God is love.",
-        "reference": "1 John 4:8"
+        "verse": "Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour.",
+        "reference": "1 Jean 4:8"
       },
       {
-        "verse": "Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.",
-        "reference": "Mark 12:30"
+        "verse": "et: Tu aimeras le Seigneur, ton Dieu, de tout ton coeur, de toute ton âme, de toute ta pensée, et de toute ta force.",
+        "reference": "Marc 12:30"
       },
       {
-        "verse": "The second is this: ‘Love your neighbor as yourself.’ There is no commandment greater than these.",
-        "reference": "Mark 12:31"
+        "verse": "Voici le second: Tu aimeras ton prochain comme toi-même. Il n'y a pas d'autre commandement plus grand que ceux-là.",
+        "reference": "Marc 12:31"
       },
       {
-        "verse": "Do everything in love.",
-        "reference": "1 Corinthians 16:14"
+        "verse": "Maris, aimez vos femmes, comme Christ a aimé l'Eglise, et s'est livré lui-même pour elle,",
+        "reference": "Éphésiens 5:25"
       },
       {
-        "verse": "Husbands, love your wives, just as Christ loved the church and gave himself up for her.",
-        "reference": "Ephesians 5:25"
+        "verse": "Mais aimez vos ennemis, faites du bien, et prêtez sans rien espérer. Et votre récompense sera grande, et vous serez fils du Très-Haut, car il est bon pour les ingrats et pour les méchants.",
+        "reference": "Luc 6:35"
       },
       {
-        "verse": "But love your enemies, do good to them, and lend to them without expecting to get anything back. Then your reward will be great, and you will be children of the Most High, because he is kind to the ungrateful and wicked.",
-        "reference": "Luke 6:35"
+        "verse": "L'amour ne fait point de mal au prochain: l'amour est donc l'accomplissement de la loi.",
+        "reference": "Romains 13:10"
       },
       {
-        "verse": "Love does no harm to a neighbor. Therefore love is the fulfillment of the law.",
-        "reference": "Romans 13:10"
+        "verse": "Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes oeuvres.",
+        "reference": "Hébreux 10:24"
       },
       {
-        "verse": "And let us consider how we may spur one another on toward love and good deeds.",
-        "reference": "Hebrews 10:24"
+        "verse": "Petits enfants, n'aimons pas en paroles et avec la langue, mais en actions et avec vérité.",
+        "reference": "1 Jean 3:18"
       },
       {
-        "verse": "Dear children, let us not love with words or speech but with actions and in truth.",
-        "reference": "1 John 3:18"
+        "verse": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
+        "reference": "Jean 15:13"
       },
       {
-        "verse": "Greater love has no one than this: to lay down one’s life for one’s friends.",
-        "reference": "John 15:13"
+        "verse": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
+        "reference": "Éphésiens 4:32"
       },
       {
-        "verse": "Be kind and compassionate to one another, forgiving each other, just as in Christ God forgave you.",
-        "reference": "Ephesians 4:32"
+        "verse": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.",
+        "reference": "Philippiens 4:8"
       },
       {
-        "verse": "Finally, brothers and sisters, whatever is true, whatever is noble, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think about such things.",
-        "reference": "Philippians 4:8"
+        "verse": "Qu'il ne sorte de votre bouche aucune parole mauvaise, mais, s'il y a lieu, quelque bonne parole, qui serve à l'édification et communique une grâce à ceux qui l'entendent.",
+        "reference": "Éphésiens 4:29"
       },
       {
-        "verse": "Do not let any unwholesome talk come out of your mouths, but only what is helpful for building others up according to their needs, that it may benefit those who listen.",
-        "reference": "Ephesians 4:29"
+        "verse": "Que votre parole soit toujours accompagnée de grâce, assaisonnée de sel, afin que vous sachiez comment il faut répondre à chacun.",
+        "reference": "Colossiens 4:6"
       },
       {
-        "verse": "Let your conversation be always full of grace, seasoned with salt, so that you may know how to answer everyone.",
-        "reference": "Colossians 4:6"
+        "verse": "Une réponse douce calme la fureur, Mais une parole dure excite la colère.",
+        "reference": "Proverbes 15:1"
       },
       {
-        "verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
-        "reference": "Proverbs 15:1"
+        "verse": "Eternel, mets une garde à ma bouche, Veille sur la porte de mes lèvres!",
+        "reference": "Psaumes 141:3"
       },
       {
-        "verse": "Set a guard over my mouth, Lord; keep watch over the door of my lips.",
-        "reference": "Psalm 141:3"
+        "verse": "Celui qui veille sur sa bouche et sur sa langue Préserve son âme des angoisses.",
+        "reference": "Proverbes 21:23"
       },
       {
-        "verse": "Those who guard their mouths and their tongues keep themselves from calamity.",
-        "reference": "Proverbs 21:23"
+        "verse": "La mort et la vie sont au pouvoir de la langue; Quiconque l'aime en mangera les fruits.",
+        "reference": "Proverbes 18:21"
       },
       {
-        "verse": "The tongue has the power of life and death, and those who love it will eat its fruit.",
-        "reference": "Proverbs 18:21"
+        "verse": "Ne rendez point mal pour mal, ou injure pour injure; bénissez, au contraire, car c'est à cela que vous avez été appelés, afin d'hériter la bénédiction.",
+        "reference": "1 Pierre 3:9"
       },
       {
-        "verse": "Do not repay evil with evil or insult with insult. On the contrary, repay evil with blessing, because to this you were called so that you may inherit a blessing.",
-        "reference": "1 Peter 3:9"
+        "verse": "Mais maintenant, renoncez à toutes ces choses, à la colère, à l'animosité, à la méchanceté, à la calomnie, aux paroles déshonnêtes qui pourraient sortir de votre bouche.",
+        "reference": "Colossiens 3:8"
       },
       {
-        "verse": "But now you must also rid yourselves of all such things as these: anger, rage, malice, slander, and filthy language from your lips.",
-        "reference": "Colossians 3:8"
+        "verse": "Reçois favorablement les paroles de ma bouche Et les sentiments de mon coeur, O Eternel, mon rocher et mon libérateur!",
+        "reference": "Psaumes 19:14"
       },
       {
-        "verse": "May these words of my mouth and this meditation of my heart be pleasing in your sight, Lord, my Rock and my Redeemer.",
-        "reference": "Psalm 19:14"
+        "verse": "On éprouve de la joie à donner une réponse de sa bouche; Et combien est agréable une parole dite à propos!",
+        "reference": "Proverbes 15:23"
       },
       {
-        "verse": "A person finds joy in giving an apt reply—and how good is a timely word!",
-        "reference": "Proverbs 15:23"
+        "verse": "Tel, qui parle légèrement, blesse comme un glaive; Mais la langue des sages apporte la guérison.",
+        "reference": "Proverbes 12:18"
       },
       {
-        "verse": "The words of the reckless pierce like swords, but the tongue of the wise brings healing.",
-        "reference": "Proverbs 12:18"
+        "verse": "Les paroles agréables sont un rayon de miel, Douces pour l'âme et salutaires pour le corps.",
+        "reference": "Proverbes 16:24"
       },
       {
-        "verse": "Gracious words are a honeycomb, sweet to the soul and healing to the bones.",
-        "reference": "Proverbs 16:24"
+        "verse": "Je vous le dis: au jour du jugement, les hommes rendront compte de toute parole vaine qu'ils auront proférée.",
+        "reference": "Matthieu 12:36"
       },
       {
-        "verse": "Do not let any unwholesome talk come out of your mouths, but only what is helpful for building others up according to their needs, that it may benefit those who listen.",
-        "reference": "Ephesians 4:29"
+        "verse": "La langue douce est un arbre de vie, Mais la langue perverse brise l'âme.",
+        "reference": "Proverbes 15:4"
       },
       {
-        "verse": "But I tell you that everyone will have to give account on the day of judgment for every empty word they have spoken.",
-        "reference": "Matthew 12:36"
+        "verse": "L'insensé même, quand il se tait, passe pour sage; Celui qui ferme ses lèvres est un homme intelligent.",
+        "reference": "Proverbes 17:28"
       },
       {
-        "verse": "The soothing tongue is a tree of life, but a perverse tongue crushes the spirit.",
-        "reference": "Proverbs 15:4"
+        "verse": "Celui qui retient ses paroles connaît la science, Et celui qui a l'esprit calme est un homme intelligent.",
+        "reference": "Proverbes 17:27"
       },
       {
-        "verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-        "reference": "Proverbs 17:28"
+        "verse": "Dans la bouche de l'insensé est une verge pour son orgueil, Mais les lèvres des sages les gardent.",
+        "reference": "Proverbes 14:3"
       },
       {
-        "verse": "The one who has knowledge uses words with restraint, and whoever has understanding is even-tempered.",
-        "reference": "Proverbs 17:27"
+        "verse": "Le coeur du juste médite pour répondre, Mais la bouche des méchants répand des méchancetés.",
+        "reference": "Proverbes 15:28"
       },
       {
-        "verse": "A fool’s mouth lashes out with pride, but the lips of the wise protect them.",
-        "reference": "Proverbs 14:3"
+        "verse": "Si quelqu'un, en effet, veut aimer la vie Et voir des jours heureux, Qu'il préserve sa langue du mal Et ses lèvres des paroles trompeuses,",
+        "reference": "1 Pierre 3:10"
       },
       {
-        "verse": "The heart of the righteous weighs its answers, but the mouth of the wicked gushes evil.",
-        "reference": "Proverbs 15:28"
+        "verse": "Par elle nous bénissons le Seigneur notre Père, et par elle nous maudissons les hommes faits à l'image de Dieu.",
+        "reference": "Jacques 3:9"
       },
       {
-        "verse": "Whoever would love life and see good days must keep their tongue from evil and their lips from deceitful speech.",
-        "reference": "1 Peter 3:10"
+        "verse": "Si quelqu'un croit être religieux, sans tenir sa langue en bride, mais en trompant son coeur, la religion de cet homme est vaine.",
+        "reference": "Jacques 1:26"
       },
       {
-        "verse": "With the tongue we praise our Lord and Father, and with it we curse human beings, who have been made in God’s likeness.",
-        "reference": "James 3:9"
+        "verse": "mais la langue, aucun homme ne peut la dompter; c'est un mal qu'on ne peut réprimer; elle est pleine d'un venin mortel.",
+        "reference": "Jacques 3:8"
       },
       {
-        "verse": "Those who consider themselves religious and yet do not keep a tight rein on their tongues deceive themselves, and their religion is worthless.",
-        "reference": "James 1:26"
+        "verse": "De même, la langue est un petit membre, et elle se vante de grandes choses. Voici, comme un petit feu peut embraser une grande forêt!",
+        "reference": "Jacques 3:5"
       },
       {
-        "verse": "But no human being can tame the tongue. It is a restless evil, full of deadly poison.",
-        "reference": "James 3:8"
+        "verse": "De la même bouche sortent la bénédiction et la malédiction. Il ne faut pas, mes frères, qu'il en soit ainsi.",
+        "reference": "Jacques 3:10"
       },
       {
-        "verse": "Likewise, the tongue is a small part of the body, but it makes great boasts. Consider what a great forest is set on fire by a small spark.",
-        "reference": "James 3:5"
+        "verse": "Celui qui répand la calomnie dévoile les secrets, Mais celui qui a l'esprit fidèle les garde.",
+        "reference": "Proverbes 11:13"
       },
       {
-        "verse": "Out of the same mouth come praise and cursing. My brothers and sisters, this should not be.",
-        "reference": "James 3:10"
+        "verse": "Faute de bois, le feu s'éteint; Et quand il n'y a point de rapporteur, la querelle s'apaise.",
+        "reference": "Proverbes 26:20"
       },
       {
-        "verse": "For, 'Whoever would love life and see good days must keep their tongue from evil and their lips from deceitful speech.'",
-        "reference": "1 Peter 3:10"
+        "verse": "L'homme pervers excite des querelles, Et le rapporteur divise les amis.",
+        "reference": "Proverbes 16:28"
       },
       {
-        "verse": "A gossip betrays a confidence, but a trustworthy person keeps a secret.",
-        "reference": "Proverbs 11:13"
+        "verse": "Les paroles du rapporteur sont comme des friandises, Elles descendent jusqu'au fond des entrailles.",
+        "reference": "Proverbes 18:8"
       },
       {
-        "verse": "Without wood a fire goes out; without a gossip a quarrel dies down.",
-        "reference": "Proverbs 26:20"
+        "verse": "Celui qui répand la calomnie dévoile les secrets; Ne te mêle pas avec celui qui ouvre ses lèvres.",
+        "reference": "Proverbes 20:19"
       },
       {
-        "verse": "A perverse person stirs up conflict, and a gossip separates close friends.",
-        "reference": "Proverbs 16:28"
+        "verse": "Ne permets pas à ta bouche de faire pécher ta chair, et ne dis pas en présence de l'envoyé que c'est une inadvertance. Pourquoi Dieu s'irriterait-il de tes paroles, et détruirait-il l'ouvrage de tes mains?",
+        "reference": "Ecclésiaste 5:6"
       },
       {
-        "verse": "The words of a gossip are like choice morsels; they go down to the inmost parts.",
-        "reference": "Proverbs 18:8"
+        "verse": "Ne te presse pas d'ouvrir la bouche, et que ton coeur ne se hâte pas d'exprimer une parole devant Dieu; car Dieu est au ciel, et toi sur la terre: que tes paroles soient donc peu nombreuses.",
+        "reference": "Ecclésiaste 5:2"
       },
       {
-        "verse": "A gossip betrays a confidence; so avoid anyone who talks too much.",
-        "reference": "Proverbs 20:19"
+        "verse": "Celui qui parle beaucoup ne manque pas de pécher, Mais celui qui retient ses lèvres est un homme prudent.",
+        "reference": "Proverbes 10:19"
       },
       {
-        "verse": "Do not let your mouth lead you into sin. And do not protest to the temple messenger, 'My vow was a mistake.' Why should God be angry at what you say and destroy the work of your hands?",
-        "reference": "Ecclesiastes 5:6"
+        "verse": "Celui qui veille sur sa bouche garde son âme; Celui qui ouvre de grandes lèvres court à sa perte.",
+        "reference": "Proverbes 13:3"
       },
       {
-        "verse": "Do not be quick with your mouth, do not be hasty in your heart to utter anything before God. God is in heaven and you are on earth, so let your words be few.",
-        "reference": "Ecclesiastes 5:2"
+        "verse": "L'insensé met en dehors toute sa passion, Mais le sage la contient.",
+        "reference": "Proverbes 29:11"
       },
       {
-        "verse": "When words are many, sin is not absent, but he who holds his tongue is wise.",
-        "reference": "Proverbs 10:19"
+        "verse": "Ne te hâte pas en ton esprit de t'irriter, car l'irritation repose dans le sein des insensés.",
+        "reference": "Ecclésiaste 7:9"
       },
       {
-        "verse": "The one who guards his mouth preserves his life; the one who opens wide his lips comes to ruin.",
-        "reference": "Proverbs 13:3"
+        "verse": "Sachez-le, mes frères bien-aimés. Ainsi, que tout homme soit prompt à écouter, lent à parler, lent à se mettre en colère;",
+        "reference": "Jacques 1:19"
       },
       {
-        "verse": "Even a fool is thought wise if he keeps silent, and discerning if he holds his tongue.",
-        "reference": "Proverbs 17:28"
+        "verse": "Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous.",
+        "reference": "Éphésiens 4:31"
       },
       {
-        "verse": "A fool gives full vent to his anger, but a wise man keeps himself under control.",
-        "reference": "Proverbs 29:11"
+        "verse": "Si vous vous mettez en colère, ne péchez point; que le soleil ne se couche pas sur votre colère,",
+        "reference": "Éphésiens 4:26"
       },
       {
-        "verse": "Do not be quickly provoked in your spirit, for anger resides in the lap of fools.",
-        "reference": "Ecclesiastes 7:9"
+        "verse": "Un homme violent excite des querelles, Mais celui qui est lent à la colère apaise les disputes.",
+        "reference": "Proverbes 15:18"
       },
       {
-        "verse": "My dear brothers and sisters, take note of this: Everyone should be quick to listen, slow to speak and slow to become angry.",
-        "reference": "James 1:19"
+        "verse": "Celui qui est lent à la colère vaut mieux qu'un héros, Et celui qui est maître de lui-même, que celui qui prend des villes.",
+        "reference": "Proverbes 16:32"
       },
       {
-        "verse": "Get rid of all bitterness, rage and anger, brawling and slander, along with every form of malice.",
-        "reference": "Ephesians 4:31"
+        "verse": "Celui qui est lent à la colère a une grande intelligence, Mais celui qui est prompt à s'emporter proclame sa folie.",
+        "reference": "Proverbes 14:29"
       },
       {
-        "verse": "In your anger do not sin: Do not let the sun go down while you are still angry.",
-        "reference": "Ephesians 4:26"
+        "verse": "L'homme qui a de la sagesse est lent à la colère, Et il met sa gloire à oublier les offenses.",
+        "reference": "Proverbes 19:11"
       },
       {
-        "verse": "A hot-tempered person stirs up conflict, but the one who is patient calms a quarrel.",
-        "reference": "Proverbs 15:18"
+        "verse": "Ne dis pas: Je rendrai le mal. Espère en l'Eternel, et il te délivrera.",
+        "reference": "Proverbes 20:22"
       },
       {
-        "verse": "Better a patient person than a warrior, one with self-control than one who takes a city.",
-        "reference": "Proverbs 16:32"
+        "verse": "Ne vous vengez point vous-mêmes, bien-aimés, mais laissez agir la colère; car il est écrit: A moi la vengeance, à moi la rétribution, dit le Seigneur.",
+        "reference": "Romains 12:19"
       },
       {
-        "verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-        "reference": "Proverbs 14:29"
+        "verse": "Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien.",
+        "reference": "Romains 12:21"
       },
       {
-        "verse": "A person’s wisdom yields patience; it is to one’s glory to overlook an offense.",
-        "reference": "Proverbs 19:11"
+        "verse": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience.",
+        "reference": "Colossiens 3:12"
       },
       {
-        "verse": "Do not say, 'I’ll pay you back for this wrong!' Wait for the Lord, and he will avenge you.",
-        "reference": "Proverbs 20:22"
+        "verse": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+        "reference": "Galates 6:9"
       },
       {
-        "verse": "Do not take revenge, my dear friends, but leave room for God’s wrath, for it is written: 'It is mine to avenge; I will repay,' says the Lord.",
-        "reference": "Romans 12:19"
+        "verse": "La sagesse d'en haut est premièrement pure, ensuite pacifique, modérée, conciliante, pleine de miséricorde et de bons fruits, exempte de duplicité, d'hypocrisie.",
+        "reference": "Jacques 3:17"
       },
       {
-        "verse": "Do not be overcome by evil, but overcome evil with good.",
-        "reference": "Romans 12:21"
+        "verse": "Le fruit de la justice est semé dans la paix par ceux qui recherchent la paix.",
+        "reference": "Jacques 3:18"
       },
       {
-        "verse": "But now you must also rid yourselves of all such things as these: anger, rage, malice, slander, and filthy language from your lips.",
-        "reference": "Colossians 3:8"
+        "verse": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!",
+        "reference": "Matthieu 5:9"
       },
       {
-        "verse": "Therefore, as God’s chosen people, holy and dearly loved, clothe yourselves with compassion, kindness, humility, gentleness and patience.",
-        "reference": "Colossians 3:12"
+        "verse": "S'il est possible, autant que cela dépend de vous, soyez en paix avec tous les hommes.",
+        "reference": "Romains 12:18"
       },
       {
-        "verse": "Be completely humble and gentle; be patient, bearing with one another in love.",
-        "reference": "Ephesians 4:2"
+        "verse": "Eloigne-toi du mal, et fais le bien; Recherche et poursuis la paix.",
+        "reference": "Psaumes 34:14"
       },
       {
-        "verse": "Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos coeurs. Et soyez reconnaissants.",
+        "reference": "Colossiens 3:15"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control. Against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+        "reference": "Romains 15:13"
       },
       {
-        "verse": "But the wisdom that comes from heaven is first of all pure; then peace-loving, considerate, submissive, full of mercy and good fruit, impartial and sincere.",
-        "reference": "James 3:17"
+        "verse": "Que le Seigneur de la paix vous donne lui-même la paix en tout temps, de toute manière! Que le Seigneur soit avec vous tous!",
+        "reference": "2 Thessaloniciens 3:16"
       },
       {
-        "verse": "Peacemakers who sow in peace reap a harvest of righteousness.",
-        "reference": "James 3:18"
+        "verse": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+        "reference": "Jean 16:33"
       },
       {
-        "verse": "Blessed are the peacemakers, for they will be called children of God.",
-        "reference": "Matthew 5:9"
+        "verse": "A celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu'il se confie en toi.",
+        "reference": "Ésaïe 26:3"
       },
       {
-        "verse": "If it is possible, as far as it depends on you, live at peace with everyone.",
-        "reference": "Romans 12:18"
+        "verse": "Il y a beaucoup de paix pour ceux qui aiment ta loi, Et il ne leur arrive aucun malheur.",
+        "reference": "Psaumes 119:165"
       },
       {
-        "verse": "Turn from evil and do good; seek peace and pursue it.",
-        "reference": "Psalm 34:14"
+        "verse": "Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+        "reference": "Philippiens 4:7"
       },
       {
-        "verse": "Let the peace of Christ rule in your hearts, since as members of one body you were called to peace. And be thankful.",
-        "reference": "Colossians 3:15"
+        "verse": "Les misérables possèdent le pays, Et ils jouissent abondamment de la paix.",
+        "reference": "Psaumes 37:11"
       },
       {
-        "verse": "May the God of hope fill you with all joy and peace as you trust in him, so that you may overflow with hope by the power of the Holy Spirit.",
-        "reference": "Romans 15:13"
+        "verse": "Car il est notre paix, lui qui des deux n'en a fait qu'un, et qui a renversé le mur de séparation,",
+        "reference": "Éphésiens 2:14"
       },
       {
-        "verse": "Now may the Lord of peace himself give you peace at all times and in every way. The Lord be with all of you.",
-        "reference": "2 Thessalonians 3:16"
+        "verse": "Etant donc justifiés par la foi, nous avons la paix avec Dieu par notre Seigneur Jésus-Christ,",
+        "reference": "Romains 5:1"
       },
       {
-        "verse": "I have told you these things, so that in me you may have peace. In this world you will have trouble. But take heart! I have overcome the world.",
-        "reference": "John 16:33"
+        "verse": "L'oeuvre de la justice sera la paix, Et le fruit de la justice le repos et la sécurité pour toujours.",
+        "reference": "Ésaïe 32:17"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Car un enfant nous est né, un fils nous est donné, Et la domination reposera sur son épaule; On l'appellera Admirable, Conseiller, Dieu puissant, Père éternel, Prince de la paix.",
+        "reference": "Ésaïe 9:6"
       },
       {
-        "verse": "The Lord gives strength to his people; the Lord blesses his people with peace.",
-        "reference": "Psalm 29:11"
+        "verse": "Que l'Eternel te bénisse, et qu'il te garde! Que l'Eternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Eternel tourne sa face vers toi, et qu'il te donne la paix!",
+        "reference": "Nombres 6:24-26"
       },
       {
-        "verse": "Great peace have those who love your law, and nothing can make them stumble.",
-        "reference": "Psalm 119:165"
+        "verse": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre coeur ne se trouble point, et ne s'alarme point.",
+        "reference": "Jean 14:27"
       },
       {
-        "verse": "And the peace of God, which transcends all understanding, will guard your hearts and your minds in Christ Jesus.",
-        "reference": "Philippians 4:7"
+        "verse": "Ainsi donc, recherchons ce qui contribue à la paix et à l'édification mutuelle.",
+        "reference": "Romains 14:19"
       },
       {
-        "verse": "But the meek will inherit the land and enjoy peace and prosperity.",
-        "reference": "Psalm 37:11"
+        "verse": "La tromperie est dans le coeur de ceux qui méditent le mal, Mais la joie est pour ceux qui conseillent la paix.",
+        "reference": "Proverbes 12:20"
       },
       {
-        "verse": "For he himself is our peace, who has made the two groups one and has destroyed the barrier, the dividing wall of hostility.",
-        "reference": "Ephesians 2:14"
+        "verse": "Au reste, frères, soyez dans la joie, perfectionnez-vous, consolez-vous, ayez un même sentiment, vivez en paix; et le Dieu d'amour et de paix sera avec vous.",
+        "reference": "2 Corinthiens 13:11"
       },
       {
-        "verse": "Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ.",
-        "reference": "Romans 5:1"
+        "verse": "vous efforçant de conserver l'unité de l'esprit par le lien de la paix.",
+        "reference": "Éphésiens 4:3"
       },
       {
-        "verse": "And the effect of righteousness will be peace, and the result of righteousness, quietness and trust forever.",
-        "reference": "Isaiah 32:17"
+        "verse": "Mais sanctifiez dans vos coeurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,",
+        "reference": "1 Pierre 3:15"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control. Against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Enfin, soyez tous animés des mêmes pensées et des mêmes sentiments, pleins d'amour fraternel, de compassion, d'humilité.",
+        "reference": "1 Pierre 3:8"
       },
       {
-        "verse": "For to us a child is born, to us a son is given, and the government will be on his shoulders. And he will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
-        "reference": "Isaiah 9:6"
+        "verse": "Ayez les mêmes sentiments les uns envers les autres. N'aspirez pas à ce qui est élevé, mais laissez-vous attirer par ce qui est humble. Ne soyez point sages à vos propres yeux.",
+        "reference": "Romains 12:16"
       },
       {
-        "verse": "The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you; the Lord turn his face toward you and give you peace.",
-        "reference": "Numbers 6:24-26"
+        "verse": "C'est pourquoi exhortez-vous réciproquement, et édifiez-vous les uns les autres, comme en réalité vous le faites.",
+        "reference": "1 Thessaloniciens 5:11"
       },
       {
-        "verse": "But the wisdom that comes from heaven is first of all pure; then peace-loving, considerate, submissive, full of mercy and good fruit, impartial and sincere.",
-        "reference": "James 3:17"
+        "verse": "Ainsi donc, pendant que nous en avons l'occasion, pratiquons le bien envers tous, et surtout envers les frères en la foi.",
+        "reference": "Galates 6:10"
       },
       {
-        "verse": "Peace I leave with you; my peace I give you. I do not give to you as the world gives. Do not let your hearts be troubled and do not be afraid.",
-        "reference": "John 14:27"
+        "verse": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+        "reference": "Galates 6:2"
       },
       {
-        "verse": "Let us therefore make every effort to do what leads to peace and to mutual edification.",
-        "reference": "Romans 14:19"
+        "verse": "Nous vous en prions aussi, frères, avertissez ceux qui vivent dans le désordre, consolez ceux qui sont abattus, supportez les faibles, usez de patience envers tous.",
+        "reference": "1 Thessaloniciens 5:14"
       },
       {
-        "verse": "Deceit is in the hearts of those who plot evil, but those who promote peace have joy.",
-        "reference": "Proverbs 12:20"
+        "verse": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.",
+        "reference": "Jacques 5:16"
       },
       {
-        "verse": "Finally, brothers and sisters, rejoice! Strive for full restoration, encourage one another, be of one mind, live in peace. And the God of love and peace will be with you.",
-        "reference": "2 Corinthians 13:11"
+        "verse": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes.",
+        "reference": "Philippiens 2:3"
       },
       {
-        "verse": "Make every effort to keep the unity of the Spirit through the bond of peace.",
-        "reference": "Ephesians 4:3"
+        "verse": "Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres.",
+        "reference": "Philippiens 2:4"
       },
       {
-        "verse": "But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect.",
-        "reference": "1 Peter 3:15"
+        "verse": "Par amour fraternel, soyez pleins d'affection les uns pour les autres; par honneur, usez de prévenances réciproques.",
+        "reference": "Romains 12:10"
       },
       {
-        "verse": "Aim for restoration, comfort one another, agree with one another, live in peace; and the God of love and peace will be with you.",
-        "reference": "2 Corinthians 13:11"
+        "verse": "Accueillez-vous donc les uns les autres, comme Christ vous a accueillis, pour la gloire de Dieu.",
+        "reference": "Romains 15:7"
       },
       {
-        "verse": "And over all these virtues put on love, which binds them all together in perfect unity.",
-        "reference": "Colossians 3:14"
+        "verse": "Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres.",
+        "reference": "1 Jean 4:11"
       },
       {
-        "verse": "Be completely humble and gentle; be patient, bearing with one another in love.",
-        "reference": "Ephesians 4:2"
+        "verse": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
+        "reference": "Jean 13:34"
       },
       {
-        "verse": "Finally, all of you, be like-minded, be sympathetic, love one another, be compassionate and humble.",
-        "reference": "1 Peter 3:8"
+        "verse": "C'est ici mon commandement: Aimez-vous les uns les autres, comme je vous ai aimés.",
+        "reference": "Jean 15:12"
       },
       {
-        "verse": "Live in harmony with one another. Do not be proud, but be willing to associate with people of low position. Do not be conceited.",
-        "reference": "Romans 12:16"
-      },
-      {
-        "verse": "Therefore encourage one another and build each other up, just as in fact you are doing.",
-        "reference": "1 Thessalonians 5:11"
-      },
-      {
-        "verse": "And let us consider how we may spur one another on toward love and good deeds.",
-        "reference": "Hebrews 10:24"
-      },
-      {
-        "verse": "Be kind and compassionate to one another, forgiving each other, just as in Christ God forgave you.",
-        "reference": "Ephesians 4:32"
-      },
-      {
-        "verse": "Therefore, as we have opportunity, let us do good to all people, especially to those who belong to the family of believers.",
-        "reference": "Galatians 6:10"
-      },
-      {
-        "verse": "Carry each other’s burdens, and in this way you will fulfill the law of Christ.",
-        "reference": "Galatians 6:2"
-      },
-      {
-        "verse": "And we urge you, brothers and sisters, warn those who are idle and disruptive, encourage the disheartened, help the weak, be patient with everyone.",
-        "reference": "1 Thessalonians 5:14"
-      },
-      {
-        "verse": "Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous person is powerful and effective.",
-        "reference": "James 5:16"
-      },
-      {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
-      },
-      {
-        "verse": "Let no corrupting talk come out of your mouths, but only such as is good for building up, as fits the occasion, that it may give grace to those who hear.",
-        "reference": "Ephesians 4:29"
-      },
-      {
-        "verse": "Do nothing out of selfish ambition or vain conceit. Rather, in humility value others above yourselves.",
-        "reference": "Philippians 2:3"
-      },
-      {
-        "verse": "Each of you should look not only to your own interests, but also to the interests of others.",
-        "reference": "Philippians 2:4"
-      },
-      {
-        "verse": "Be devoted to one another in love. Honor one another above yourselves.",
-        "reference": "Romans 12:10"
-      },
-      {
-        "verse": "Therefore welcome one another as Christ has welcomed you, for the glory of God.",
-        "reference": "Romans 15:7"
-      },
-      {
-        "verse": "Above all, love each other deeply, because love covers over a multitude of sins.",
-        "reference": "1 Peter 4:8"
-      },
-      {
-        "verse": "Dear friends, since God so loved us, we also ought to love one another.",
-        "reference": "1 John 4:11"
-      },
-      {
-        "verse": "No one has ever seen God; but if we love one another, God lives in us and his love is made complete in us.",
-        "reference": "1 John 4:12"
-      },
-      {
-        "verse": "And now these three remain: faith, hope and love. But the greatest of these is love.",
-        "reference": "1 Corinthians 13:13"
-      },
-      {
-        "verse": "Let all that you do be done in love.",
-        "reference": "1 Corinthians 16:14"
-      },
-      {
-        "verse": "Be kind and compassionate to one another, forgiving each other, just as in Christ God forgave you.",
-        "reference": "Ephesians 4:32"
-      },
-      {
-        "verse": "And over all these virtues put on love, which binds them all together in perfect unity.",
-        "reference": "Colossians 3:14"
-      },
-      {
-        "verse": "Finally, all of you, be like-minded, be sympathetic, love one another, be compassionate and humble.",
-        "reference": "1 Peter 3:8"
-      },
-      {
-        "verse": "A new command I give you: Love one another. As I have loved you, so you must love one another.",
-        "reference": "John 13:34"
-      },
-      {
-        "verse": "My command is this: Love each other as I have loved you.",
-        "reference": "John 15:12"
-      },
-      {
-        "verse": "Greater love has no one than this: to lay down one’s life for one’s friends.",
-        "reference": "John 15:13"
-      },
-      {
-        "verse": "This is how we know what love is: Jesus Christ laid down his life for us. And we ought to lay down our lives for our brothers and sisters.",
-        "reference": "1 John 3:16"
-      },
-      {
-        "verse": "Dear children, let us not love with words or speech but with actions and in truth.",
-        "reference": "1 John 3:18"
-      },
-      {
-        "verse": "We love because he first loved us.",
-        "reference": "1 John 4:19"
-      },
-      {
-        "verse": "And now these three remain: faith, hope and love. But the greatest of these is love.",
-        "reference": "1 Corinthians 13:13"
-      },
-      {
-        "verse": "Let all that you do be done in love.",
-        "reference": "1 Corinthians 16:14"
-      },
-      {
-        "verse": "Be completely humble and gentle; be patient, bearing with one another in love.",
-        "reference": "Ephesians 4:2"
-      },
-      {
-        "verse": "And over all these virtues put on love, which binds them all together in perfect unity.",
-        "reference": "Colossians 3:14"
-      },
-      {
-        "verse": "Above all, love each other deeply, because love covers over a multitude of sins.",
-        "reference": "1 Peter 4:8"
-      },
-      {
-        "verse": "Dear friends, let us love one another, for love comes from God. Everyone who loves has been born of God and knows God.",
-        "reference": "1 John 4:7"
-      },
-      {
-        "verse": "No one has ever seen God; but if we love one another, God lives in us and his love is made complete in us.",
-        "reference": "1 John 4:12"
-      },
-      {
-        "verse": "We love because he first loved us.",
-        "reference": "1 John 4:19"
-      },
-      {
-        "verse": "And now these three remain: faith, hope and love. But the greatest of these is love.",
-        "reference": "1 Corinthians 13:13"
-      },
-      {
-        "verse": "Let all that you do be done in love.",
-        "reference": "1 Corinthians 16:14"
+        "verse": "Nous avons connu l'amour, en ce qu'il a donné sa vie pour nous; nous aussi, nous devons donner notre vie pour les frères.",
+        "reference": "1 Jean 3:16"
       }
     ]
   },

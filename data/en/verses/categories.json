@@ -4,22 +4,118 @@
   "meta": {},
   "data": {
     "categories": [
-      { "id": "peace", "name": "Peace", "slug": "peace", "accent": "0xFFE0FBFC", "free": true },
-      { "id": "love", "name": "Love", "slug": "love", "accent": "0xFFFAE1DD", "free": true },
-      { "id": "hope", "name": "Hope", "slug": "hope", "accent": "0xFFFFECB8", "free": true },
-      { "id": "faith", "name": "Faith", "slug": "faith", "accent": "0xFFD8E2DC", "free": true },
-      { "id": "healing", "name": "Healing", "slug": "healing", "accent": "0xFFD6EBE4", "free": true },
-      { "id": "psalm", "name": "Psalms", "slug": "psalm", "accent": "0xFFDFE7FD", "free": true },
-      { "id": "proverbs", "name": "Proverbs", "slug": "proverbs", "accent": "0xFFF0EFEB", "free": true },
-      { "id": "morning", "name": "Morning", "slug": "morning", "accent": "0xFFFBF8EC", "free": true },
-      { "id": "evening", "name": "Evening", "slug": "evening", "accent": "0xFFEAE4E9", "free": true },
-      { "id": "strength", "name": "Strength", "slug": "strength", "accent": "0xFFE6CCB2", "free": true },
-      { "id": "wisdom", "name": "Wisdom", "slug": "wisdom", "accent": "0xFFECE4DB", "free": true },
-      { "id": "gratitude", "name": "Gratitude", "slug": "gratitude", "accent": "0xFFE8DAEF", "free": true },
-      { "id": "christmas", "name": "Christmas", "slug": "christmas", "accent": "0xFFFFDAD6", "free": true },
-      { "id": "easter", "name": "Easter", "slug": "easter", "accent": "0xFFFFF1E6", "free": true },
-      { "id": "birthday", "name": "Birthday", "slug": "birthday", "accent": "0xFFFDE2E4", "free": true },
-      { "id": "new-year", "name": "New Year", "slug": "new-year", "accent": "0xFFCDE4DA", "free": true }
+      {
+        "id": "birthday",
+        "name": "Birthday",
+        "slug": "birthday",
+        "accent": "0xFFFDE2E4",
+        "free": true
+      },
+      {
+        "id": "christmas",
+        "name": "Christmas",
+        "slug": "christmas",
+        "accent": "0xFFFFDAD6",
+        "free": true
+      },
+      {
+        "id": "easter",
+        "name": "Easter",
+        "slug": "easter",
+        "accent": "0xFFFFF1E6",
+        "free": true
+      },
+      {
+        "id": "evening",
+        "name": "Evening",
+        "slug": "evening",
+        "accent": "0xFFEAE4E9",
+        "free": true
+      },
+      {
+        "id": "faith",
+        "name": "Faith",
+        "slug": "faith",
+        "accent": "0xFFD8E2DC",
+        "free": true
+      },
+      {
+        "id": "gratitude",
+        "name": "Gratitude",
+        "slug": "gratitude",
+        "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "healing",
+        "name": "Healing",
+        "slug": "healing",
+        "accent": "0xFFD6EBE4",
+        "free": true
+      },
+      {
+        "id": "hope",
+        "name": "Hope",
+        "slug": "hope",
+        "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "love",
+        "name": "Love",
+        "slug": "love",
+        "accent": "0xFFFAE1DD",
+        "free": true
+      },
+      {
+        "id": "morning",
+        "name": "Morning",
+        "slug": "morning",
+        "accent": "0xFFFBF8EC",
+        "free": true
+      },
+      {
+        "id": "new-year",
+        "name": "New Year",
+        "slug": "new-year",
+        "accent": "0xFFCDE4DA",
+        "free": true
+      },
+      {
+        "id": "peace",
+        "name": "Peace",
+        "slug": "peace",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "proverbs",
+        "name": "Proverbs",
+        "slug": "proverbs",
+        "accent": "0xFFF0EFEB",
+        "free": true
+      },
+      {
+        "id": "psalm",
+        "name": "Psalms",
+        "slug": "psalm",
+        "accent": "0xFFDFE7FD",
+        "free": true
+      },
+      {
+        "id": "strength",
+        "name": "Strength",
+        "slug": "strength",
+        "accent": "0xFFE6CCB2",
+        "free": true
+      },
+      {
+        "id": "wisdom",
+        "name": "Wisdom",
+        "slug": "wisdom",
+        "accent": "0xFFECE4DB",
+        "free": true
+      }
     ]
   },
   "error": []

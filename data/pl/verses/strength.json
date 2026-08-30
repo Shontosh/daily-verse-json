@@ -6,2176 +6,320 @@
     "category": "Siła",
     "verses": [
       {
-        "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me.",
-        "reference": "Psalm 28:7"
+        "verse": "Pan jest mocą moją i tarczą moją, w nim, nadzieję ma serce moje, a jestem poratowany; przetoż się rozweseliło serce moje, a pieśnią moją chwalić go będę.",
+        "reference": "Psalmów 28:7"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Wszystko mogę w Chrystusie, który mię posila.",
+        "reference": "Filipian 4:13"
       },
       {
-        "verse": "But those who hope in the Lord will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Ale którzy oczekują Pana, nabywają nowej siły; podnoszą się piórami jako orły, bieżą a nie spracują się, chodzą a nie ustawają.",
+        "reference": "Izajasza 40:31"
       },
       {
-        "verse": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Psalm Dawidowy. Pan jest światłością moją, i zbawieniem mojem, kogóż się bać będę? Pan jest mocą żywota mego, kogóż się mam lękać?",
+        "reference": "Psalmów 27:1"
       },
       {
-        "verse": "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Azażemci nie rozkazał: Zmocnij się, i mężnie sobie poczynaj, nie lękaj się, a nie trwóż sobą, albowiem z tobą jest Pan, Bóg twój, we wszystkiem, do czegokolwiek się obrócisz?",
+        "reference": "Jozuego 1:9"
       },
       {
-        "verse": "God is our refuge and strength, an ever-present help in trouble.",
-        "reference": "Psalm 46:1"
+        "verse": "Przedniejszemu śpiewakowi z synów Korego, na Alamot pieśń.",
+        "reference": "Psalmów 46:1"
       },
       {
-        "verse": "Finally, be strong in the Lord and in his mighty power.",
-        "reference": "Ephesians 6:10"
+        "verse": "Na ostatek, bracia moi! zmacniajcie się w Panu i w sile mocy jego;",
+        "reference": "Efezjan 6:10"
       },
       {
-        "verse": "The Lord gives strength to his people; the Lord blesses his people with peace.",
-        "reference": "Psalm 29:11"
+        "verse": "Pan doda mocy ludowi swojemu; Pan będzie błogosławił ludowi swemu w pokoju.",
+        "reference": "Psalmów 29:11"
       },
       {
-        "verse": "My flesh and my heart may fail, but God is the strength of my heart and my portion forever.",
-        "reference": "Psalm 73:26"
+        "verse": "Choć ciało moje, i serce moje ustanie, jednak Bóg jest skałą serca mego, i działem moim na wieki.",
+        "reference": "Psalmów 73:26"
       },
       {
-        "verse": "He gives power to the faint, and to him who has no might he increases strength.",
-        "reference": "Isaiah 40:29"
+        "verse": "Który dodaje spracowanemu siły, a tego, który nie ma żadnej siły, moc rozmnaża.",
+        "reference": "Izajasza 40:29"
       },
       {
-        "verse": "The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge, my shield and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
+        "verse": "Rozmiłuję się ciebie, Panie, mocy moja!",
+        "reference": "Psalmów 18:2"
       },
       {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "Nie bój się! bom Ja z tobą. Nie lękaj się! bom Ja Bogiem twoim. Zmocnię cię, a dam ci pomoc, i podeprę cię prawicą sprawiedliwości swojej.",
+        "reference": "Izajasza 41:10"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous run to it and are safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Imię Pańskie jest mocną wieżą; sprawiedliwy się do niej uciecze, a wywyższony będzie.",
+        "reference": "Przypowieści 18:10"
       },
       {
-        "verse": "For the Spirit God gave us does not make us timid, but gives us power, love, and self-discipline.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Albowiem nie dał nam Bóg Ducha bojaźni, ale mocy i miłości, i zdrowego zmysłu.",
+        "reference": "2 Tymoteusza 1:7"
       },
       {
-        "verse": "The joy of the Lord is your strength.",
-        "reference": "Nehemiah 8:10"
+        "verse": "I rzekł im: Idźcież, jedzcie rzeczy tłuste a pijcie napój słodki, a posyłajcie cząstki tym, którzy sobie nic nie nagotowali; albowiem święty jest dzień Panu naszemu. Przetoż się nie frasujcie; albowiem wesele Pańskie jest siłą waszą,",
+        "reference": "Nehemiasza 8:10"
       },
       {
-        "verse": "The Lord is my strength and my song; he has become my salvation.",
-        "reference": "Exodus 15:2"
+        "verse": "Moc moja i chwała moja Pan, bo mi się stał zbawieniem; ten jest Bogiem moim, przetoż przybytek wystawię mu; Bóg ojca mego, przetoż wywyższać go będę.",
+        "reference": "Wyjścia 15:2"
       },
       {
-        "verse": "But the Lord stood at my side and gave me strength.",
-        "reference": "2 Timothy 4:17"
+        "verse": "Ale Pan przy mnie stał i umocnił mię, aby przez mię zupełnie utwierdzone było kazanie, a iżby je słyszeli wszyscy poganie, i byłem wyrwany z paszczęki lwiej.",
+        "reference": "2 Tymoteusza 4:17"
       },
       {
-        "verse": "You then, my child, be strengthened by the grace that is in Christ Jesus.",
-        "reference": "2 Timothy 2:1"
+        "verse": "Przetoż ty, synu mój! zmacniaj się w łasce, która jest w Chrystusie Jezusie;",
+        "reference": "2 Tymoteusza 2:1"
       },
       {
-        "verse": "The Sovereign Lord is my strength; he makes my feet like the feet of a deer, he enables me to tread on the heights.",
-        "reference": "Habakkuk 3:19"
+        "verse": "Panujący Pan jest siłą moją, który czyni nogi moje, jako nogi łani, i po miejscach wysokich poprowadzi mię. Przedniejszemu nad śpiewakami na muzycznem naczyniu mojem.",
+        "reference": "Habakuka 3:19"
       },
       {
-        "verse": "Wait for the Lord; be strong, and let your heart take courage; wait for the Lord!",
-        "reference": "Psalm 27:14"
+        "verse": "Oczekujże Pana, zmacniaj się, a on utwierdzi serce twoje; przetoż oczekuj Pana.",
+        "reference": "Psalmów 27:14"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "Dobry jest Pan, i posila w dzień uciśnienia, a zna tych, którzy ufają w nim;",
+        "reference": "Nahuma 1:7"
       },
       {
-        "verse": "Behold, God is my salvation; I will trust, and will not be afraid; for the Lord God is my strength and my song, and he has become my salvation.",
-        "reference": "Isaiah 12:2"
+        "verse": "Oto Bóg zbawienie moje, ufać będę, a nie ulęknę się; albowiem Pan, Bóg mój, jest mocą moją, i pieśnią moją, i zbawieniem mojem.",
+        "reference": "Izajasza 12:2"
       },
       {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
+        "verse": "Albowiem Pan, Bóg wasz, idzie z wami, aby walczył za was z nieprzyjacioły waszymi, a iżby was wybawił.",
+        "reference": "Powtórzonego Prawa 20:4"
       },
       {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
+        "verse": "Ty zaiste rozświecisz pochodnię moję; Pan, Bóg mój, oświeci ciemności moje.",
+        "reference": "Psalmów 18:29"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
+        "verse": "Wiele ich mówią o duszy mojej: Niemać ten ratunku od Boga. Sela.",
+        "reference": "Psalmów 3:3"
       },
       {
-        "verse": "The Lord is my strength and my might, and he has become my salvation; this is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
+        "verse": "Albowiem lepszy jest dzień w sieniach twoich, niż gdzie indziej tysiąc; obrałem sobie raczej w progu siedzieć w domu Boga swego, niżeli mieszkać w przybytkach niezbożników.",
+        "reference": "Psalmów 84:11"
       },
       {
-        "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor. No good thing does he withhold from those who walk uprightly.",
-        "reference": "Psalm 84:11"
+        "verse": "Gładsze niż masło były słowa ust jego, ale walka w sercu jego: a mię kciejsze słowa jego niż olej, wszakże były jako miecze dobyte:",
+        "reference": "Psalmów 55:22"
       },
       {
-        "verse": "Cast your burden on the Lord, and he will sustain you; he will never permit the righteous to be moved.",
-        "reference": "Psalm 55:22"
+        "verse": "Przedniejszemu śpiewakowi pieśń Dawida, sługi Pańskiego, który mówił do Pana słowa tej pieśni onego dnia, gdy go Pan wyrwał z rąk wszystkich nieprzyjaciół jego, i z ręki Saulowej; i rzekł:",
+        "reference": "Psalmów 18:1"
       },
       {
-        "verse": "I love you, O Lord, my strength.",
-        "reference": "Psalm 18:1"
+        "verse": "Psalm Dawidowy. Pan jest pasterzem moim, na niczem mi nie zejdzie.",
+        "reference": "Psalmów 23:1"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Bom ja Pan, Bóg twój, trzymam cię za prawicę twoję, a mówięć: Nie bój się! Ja cię wspomogę.",
+        "reference": "Izajasza 41:13"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Pan będzie walczył za was, a wy milczeć będziecie.",
+        "reference": "Wyjścia 14:14"
       },
       {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
+        "verse": "Ty przecież na Bogu spolegaj, duszo moja! bo od niego jest oczekiwanie moje.",
+        "reference": "Psalmów 62:6"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Pan jest mocą moją, i pieśnią moją; on był moim wybawicielem.",
+        "reference": "Psalmów 118:14"
       },
       {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
+        "verse": "Wołają sprawiedliwi, a Pan ich wysłuchiwa, i ze wszystkich trudności ich wybawia ich.",
+        "reference": "Psalmów 34:18"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Albowiem oczy Pańskie przepatrują wszystkę ziemię, aby dokazywał mocy swej przy tych, którzy przy nim stoją sercem doskonałem. Głupioś to uczynił: przetoż od tego czasu powstaną przeciwko tobie wojny.",
+        "reference": "2 Kronik 16:9"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Aleć wierny jest Pan, który was utwierdzi i strzec będzie od złego.",
+        "reference": "2 Tesaloniczan 3:3"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "A Pan on pójdzie przed tobą, on będzie z tobą, nie odstąpi cię, ani cię opuści; nie bójże się, ani się lękaj.",
+        "reference": "Powtórzonego Prawa 31:8"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
+        "verse": "Zmacniajże się i mężnie sobie poczynaj; albowiem ty podasz w dziedzictwo ludowi temu ziemię, o którąm przysiągł ojcom ich, że im ją dam.",
+        "reference": "Jozuego 1:6"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
+        "verse": "Tylko się zmacniaj, i bardzo mężnie sobie poczynaj, abyś strzegł, i czynił wszystko według zakonu, któryć rozkazał Mojżesz, sługa mój; nie uchylaj się od niego ani na prawo ani na lewo, żebyś się roztropnie sprawował we wszystkiem, do czego się udasz.",
+        "reference": "Jozuego 1:7"
       },
       {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
+        "verse": "I był utrapiony Dawid bardzo; bo się zmawiał lud ukamionować go, gdyż gorzkości pełna była dusza wszystkiego ludu, każdego dla synów swych, i dla córek swych; wszakże Dawid zmocnił się w Panu, Bogu swoim.",
+        "reference": "1 Samuela 30:6"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Bóg jest mocą moją w wojsku, on czyni doskonałą drogę moję.",
+        "reference": "2 Samuela 22:33"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Szukajcie Pana, i mocy jego; szukajcie oblicza jego zawżdy.",
+        "reference": "1 Kronik 16:11"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "I bogactwa, i sława od ciebie są, a ty panujesz nad wszystkimi, a w rękach twych jest moc i siła, i w ręce twojej jest wywyższyć i utwierdzić wszystko.",
+        "reference": "1 Kronik 29:12"
       },
       {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Dopieroż u Pana jest mądrość, i siła, i rada, i umiejętność.",
+        "reference": "Hioba 12:13"
       },
       {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
+        "verse": "Przedniejszemu śpiewakowi pieśń Dawida, sługi Pańskiego, który mówił do Pana słowa tej pieśni onego dnia, gdy go Pan wyrwał z rąk wszystkich nieprzyjaciół jego, i z ręki Saulowej; i rzekł: Rozmiłuję się ciebie, Panie, mocy moja!",
+        "reference": "Psalmów 18:1-2"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "Bo któż jest Bóg, oprócz Pana? a kto opoką, oprócz Boga naszego?",
+        "reference": "Psalmów 18:32"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
+        "verse": "Pan jest mocą moją i tarczą moją, w nim, nadzieję ma serce moje, a jestem poratowany; przetoż się rozweseliło serce moje, a pieśnią moją chwalić go będę. Pan jest mocą swych, i mocą zbawienia pomazańca swego on jest.",
+        "reference": "Psalmów 28:7-8"
       },
       {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
+        "verse": "Miłujcież Pana wszyscy święci jego; boć Pan wiernych strzeże, oddaje sowicie hardzie postępującemu. Zmacniajcie się (a posili Bóg serca wasze) wszyscy, którzy nadzieję macie w Panu.",
+        "reference": "Psalmów 31:24"
       },
       {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
+        "verse": "Niech oni ciekają, chcąc się najeść, wszakże głodni będąc ukłaść się muszą.",
+        "reference": "Psalmów 59:16"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Przyznajcie moc Bogu, nad Izraelem dostojność jego, a wielmożność jego na obłokach. Strasznyś jest, o Boże! z świętych przybytków twoich; Bóg Izraelski sam daje moc i siły ludowi swemu. Niechajże będzie Bóg błogosławiony.",
+        "reference": "Psalmów 68:35"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Błogosławieni, którzy mieszkają w domu twoim; będą cię na wieki chwalić. Sela.",
+        "reference": "Psalmów 84:5"
       },
       {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
+        "verse": "W imieniu twojem weselić się będą każdego dnia, a w sprwiedliwości twojej wywyższać się będą.",
+        "reference": "Psalmów 89:17"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Szukajcież Pana i mocy jego; szukajcie oblicza jego zawsze.",
+        "reference": "Psalmów 105:4"
       },
       {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
+        "verse": "W dzień, któregom cię wzywał, wysłuchałeś mię, a posiliłeś mocą duszę moję.",
+        "reference": "Psalmów 138:3"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Pieśń Dawidowa. Błogosławiony Pan, skała moja, który ćwiczy ręce moje do bitwy, a palce moje do wojny.",
+        "reference": "Psalmów 144:1"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Człowiek mądry mocny jest, a mąż umiejętny przydaje siły.",
+        "reference": "Przypowieści 24:5"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Albowiemeś ty był twierdzą ubogiemu, zamkiem nędznemu w ucisku jego, ucieczką przed powodzią, zasłoną przed gorącem, gdyż wściekłość okrutników była jako powódź podwracająca ścianę.",
+        "reference": "Izajasza 25:4"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
+        "verse": "Albowiem tak mówi panujący Pan, Święty, Izraelski: Jeźli się nawrócicie i uspokoicie się, zachowani będziecie; w milczeniu i w nadziei będzie moc wasza. Ale nie chcecie;",
+        "reference": "Izajasza 30:15"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
+        "verse": "Umacniajcie ręce osłabiałe, a kolana zemdlałe posilajcie. Mówcie do zatrwożonych w sercu: Zmocnijcie się, nie bójcie się; oto Bóg wasz z pomstą przyjdzie; z nagrodą Bóg sam przyjdzie, i zbawi was.",
+        "reference": "Izajasza 35:3-4"
       },
       {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
+        "verse": "Który dodaje spracowanemu siły, a tego, który nie ma żadnej siły, moc rozmnaża. Młódź ustaje i omdlewa, a młodzieńcy w młodości upadają: Ale którzy oczekują Pana, nabywają nowej siły; podnoszą się piórami jako orły, bieżą a nie spracują się, chodzą a nie ustawają.",
+        "reference": "Izajasza 40:29-31"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Mówiąc: Tylko w Panu mam wszelką sprawiedliwość i siłę. Takowi aż do niego przyjdą; ale pohańbieni będą wszyscy, którzy się gniewem zapalają przeciwko niemu.",
+        "reference": "Izajasza 45:24"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Ocuć się, ocuć się, oblecz się w moc twoję, Syonie! oblecz się w szatę ochędóstwa twego, o Jeruzalemie, miasto święte! Albowiem nie natrze na cię nieobrzezany i nieczysty.",
+        "reference": "Izajasza 52:1"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "Panie, mocy moja i siło moja, i ucieczko moja w dzień utrapienia! do ciebie przyjdą narody od kończyn ziemi, i rzekną: Zaiste się fałszu trzymali ojcowie nasi, i marności, w których żadnego pożytku nie było.",
+        "reference": "Jeremiasza 16:19"
       },
       {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Tedy odpowiadając rzekł do mnie, mówiąc: Toć jest słowo Pańskie do Zorobabela mówiące: Nie wojskiem ani siłą stanie się to, ale duchem moim, mówi Pan zastępów.",
+        "reference": "Zachariasza 4:6"
       },
       {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
+        "verse": "A Jezus wejrzawszy na nie, rzekł im: U ludzić to nie można; lecz u Boga wszystko jest możebne.",
+        "reference": "Mateusza 19:26"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "Przetoż będziesz miłował Pana, Boga twego, ze wszystkiego serca twego, i ze wszystkiej duszy twojej, i ze wszystkiej myśli twojej, i ze wszystkiej siły twojej; toć jest pierwsze przykazanie.",
+        "reference": "Marka 12:30"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
+        "verse": "A on odpowiadając rzekł: Będziesz miłował Pana, Boga twego, ze wszystkiego serca twego, i ze wszystkiej duszy twojej, i ze wszystkiej siły twojej, i ze wszystkiej myśli twojej; a bliźniego twego, jako samego siebie.",
+        "reference": "Łukasza 10:27"
       },
       {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
+        "verse": "Tomci wam powiedział, abyście we mnie pokój mieli. Na świecie ucisk mieć będziecie; ale ufajcie, jam zwyciężył świat.",
+        "reference": "Jana 16:33"
       },
       {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
+        "verse": "Ale przyjmiecie moc Ducha Świętego, który przyjdzie na was; i będziecie mi świadkami i w Jeruzalemie, i we wszystkiej Judzkiej ziemi, i w Samaryi, aż do ostatniego kraju ziemi.",
+        "reference": "Dzieje 1:8"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Ale w tem wszystkiem przezwyciężamy przez tego, który nas umiłował.",
+        "reference": "Rzymian 8:37"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Czujcież, stójcie w wierze, mężnie sobie poczynajcie, zmacniajcie się.",
+        "reference": "1 Korintian 16:13"
       },
       {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
+        "verse": "A mamy ten skarb w naczyniu glinianem, aby dostojność tej mocy była z Boga, a nie z nas.",
+        "reference": "2 Korintian 4:7"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Ale mi rzekł: Dosyć masz na łasce mojej; albowiem moc moja wykonywa się w słabości. Raczej się tedy więcej chlubić będę z krewkości moich, aby we mnie mieszkała moc Chrystusowa. Dlatego się kocham w krewkościach, w potwarzach, w niedostatkach, w prześladowaniach, i w uciskach dla Chrystusa; bo gdym jest słaby, tedym jest mocny.",
+        "reference": "2 Korintian 12:9-10"
       },
       {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
+        "verse": "Aby wam dał według bogactwa chwały swej, żebyście byli mocą utwierdzeni przez Ducha jego w wewnętrznym człowieku;",
+        "reference": "Efezjan 3:16"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Wszelką mocą umocnieni będąc według chwalebnej mocy jego, ku wszelkiej cierpliwości i nieskwapliwości z radością,",
+        "reference": "Kolosan 1:11"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Zagaszali moc ognia, uchodzili ostrza mieczów, mocnymi się stawali z niemocnych, mężnymi bywali na wojnie, wojska cudzoziemców do uciekania przywodzili.",
+        "reference": "Hebrajczyków 11:34"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Jeźli kto mówi, niech mówi jako wyroki Boże, jeźli kto posługuje, niech to czyni jako z siły, której Bóg dodaje, aby we wszystkiem chwalony był Bóg przez Jezusa Chrystusa, któremu należy chwała i panowanie na wieki wieków. Amen.",
+        "reference": "1 Piotra 4:11"
       },
       {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
+        "verse": "A Bóg wszelkiej łaski, który nas powołał do wiecznej chwały swojej w Chrystusie Jezusie, gdy maluczko ucierpicie, ten niech was doskonałymi uczyni, utwierdzi, umocni i ugruntuje;",
+        "reference": "1 Piotra 5:10"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "The Lord is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-        "reference": "Exodus 15:2"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "For the Lord your God is he who goes with you to fight for you against your enemies, to give you the victory.",
-        "reference": "Deuteronomy 20:4"
-      },
-      {
-        "verse": "In your strength I can crush an army; with my God I can scale any wall.",
-        "reference": "Psalm 18:29"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
-      },
-      {
-        "verse": "For I, the Lord your God, hold your right hand; it is I who say to you, 'Fear not, I am the one who helps you.'",
-        "reference": "Isaiah 41:13"
-      },
-      {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
-      },
-      {
-        "verse": "He only is my rock and my salvation, my fortress; I shall not be shaken.",
-        "reference": "Psalm 62:6"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "He gives strength to the weary and increases the power of the weak.",
-        "reference": "Isaiah 40:29"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "For the eyes of the Lord run to and fro throughout the whole earth, to give strong support to those whose heart is blameless toward him.",
-        "reference": "2 Chronicles 16:9"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "Ale go oni zwyciężyli przez krew Baranka i przez słowa świadectwa swego, a nie umiłowali duszy swojej aż do śmierci.",
+        "reference": "Objawienie 12:11"
       }
     ]
   },

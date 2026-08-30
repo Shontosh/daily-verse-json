@@ -6,680 +6,472 @@
     "category": "Újév",
     "verses": [
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Mert én tudom az én gondolatimat, a melyeket én felőletek gondolok, azt mondja az Úr; békességnek és nem háborúságnak gondolata, hogy kivánatos véget adjak néktek.",
+        "reference": "Jeremiás 29:11"
       },
       {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:22-23"
+        "verse": "Az Úr kegyelmessége az, hogy még nincsen végünk; mivel nem fogyatkozik el az ő irgalmassága! Minden reggel meg-megújul; nagy a te hűséged!",
+        "reference": "Jeremiás siralmai 3:22-23"
       },
       {
-        "verse": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "reference": "2 Corinthians 5:17"
+        "verse": "Azért ha valaki Krisztusban van, új teremtés az; a régiek elmúltak, ímé, újjá lett minden.",
+        "reference": "2 Korinthus 5:17"
       },
       {
-        "verse": "Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-        "reference": "Isaiah 43:19"
+        "verse": "Ímé, újat cselekszem; most készül, avagy nem tudjátok még? Igen, a pusztában utat szerzek, és a kietlenben folyóvizeket.",
+        "reference": "Ézsaiás 43:19"
       },
       {
-        "verse": "Commit your work to the Lord, and your plans will be established.",
-        "reference": "Proverbs 16:3"
+        "verse": "Bízzad az Úrra a te dolgaidat; és a te gondolatid véghez mennek.",
+        "reference": "Példabeszédek 16:3"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Bizodalmad legyen az Úrban teljes elmédből; a magad értelmére pedig ne támaszkodjál. Minden te útaidban megismered őt; akkor ő igazgatja a te útaidat.",
+        "reference": "Példabeszédek 3:5-6"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "De a kik az Úrban bíznak, erejök megújul, szárnyra kelnek, mint a saskeselyűk, futnak és nem lankadnak meg, járnak és nem fáradnak el!",
+        "reference": "Ézsaiás 40:31"
       },
       {
-        "verse": "The Lord will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-        "reference": "Isaiah 58:11"
+        "verse": "És vezérel téged az Úr szüntelen, megelégíti lelkedet nagy szárazságban is, és csontjaidat megerősíti, és olyan leszel, mint a megöntözött kert, és mint vízforrás, a melynek vize el nem fogy.",
+        "reference": "Ézsaiás 58:11"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "Tudjuk pedig, hogy azoknak, a kik Istent szeretik, minden javokra van, mint a kik az ő végzése szerint hivatalosak.",
+        "reference": "Róma 8:28"
       },
       {
-        "verse": "May he grant you your heart's desire and fulfill all your plans!",
-        "reference": "Psalm 20:4"
+        "verse": "Emlékezzék meg minden ételáldozatodról, és égőáldozataidat találja kövéreknek. Szela.",
+        "reference": "Zsoltárok 20:4"
       },
       {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Mert nem félelemnek lelkét adott nékünk az Isten; hanem erőnek és szeretetnek és józanságnak lelkét.",
+        "reference": "2 Timóteus 1:7"
       },
       {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Mindenre van erőm a Krisztusban, a ki engem megerősít.",
+        "reference": "Filippi 4:13"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "Az Úr az én erőm és paizsom, ő benne bízott szívem és megsegíttettem; örvend szívem és énekemmel dicsérem őt.",
+        "reference": "Zsoltárok 28:7"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "Hanem keressétek először Istennek országát, és az ő igazságát; és ezek mind megadatnak néktek.",
+        "reference": "Máté 6:33"
       },
       {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
+        "verse": "Mert az Istennél semmi sem lehetetlen.",
+        "reference": "Lukács 1:37"
       },
       {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "A jótéteményben pedig meg ne restüljünk, mert a maga idejében aratunk, ha el nem lankadunk.",
+        "reference": "Galata 6:9"
       },
       {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
+        "verse": "Gyönyörködjél az Úrban, és megadja néked szíved kéréseit.",
+        "reference": "Zsoltárok 37:4"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Dávid zsoltára. Az Úr az én pásztorom; nem szűkölködöm.",
+        "reference": "Zsoltárok 23:1"
       },
       {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "Ne félj, mert én veled vagyok; ne csüggedj, mert én vagyok Istened; megerősítelek, sőt megsegítlek, és igazságom jobbjával támogatlak.",
+        "reference": "Ézsaiás 41:10"
       },
       {
-        "verse": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
-        "reference": "Philippians 4:7"
+        "verse": "És az Istennek békessége, mely minden értelmet felül halad, meg fogja őrizni szíveiteket és gondolataitokat a Krisztus Jézusban.",
+        "reference": "Filippi 4:7"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Avagy nem parancsoltam-é meg néked: légy bátor és erős? Ne félj, és ne rettegj, mert veled lesz az Úr, a te Istened mindenben, a miben jársz.",
+        "reference": "Józsué 1:9"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "De a Léleknek gyümölcse: szeretet, öröm, békesség, béketűrés, szívesség, jóság, hűség, szelídség, mértékletesség. Az ilyenek ellen nincs törvény.",
+        "reference": "Galata 5:22-23"
       },
       {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
+        "verse": "Mindenkor örüljetek. Szüntelen imádkozzatok. Mindenben hálákat adjatok; mert ez az Isten akarata a Krisztus Jézus által ti hozzátok.",
+        "reference": "1 Thesszalonika 5:16-18"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Ha igazak kiáltnak, az Úr meghallgatja, és minden bajukból kimenti őket.",
+        "reference": "Zsoltárok 34:18"
       },
       {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
+        "verse": "Ti pedig választott nemzetség, királyi papság, szent nemzet, megtartásra való nép vagytok, hogy hirdessétek Annak hatalmas dolgait, a ki a sötétségből az ő csodálatos világosságára hívott el titeket;",
+        "reference": "1 Péter 2:9"
       },
       {
-        "verse": "Let us hold fast the confession of our hope without wavering, for he who promised is faithful.",
-        "reference": "Hebrews 10:23"
+        "verse": "És testök meg van mosva tiszta vízzel; tartsuk meg a reménységnek vallását tántoríthatatlanul, mert hű az, a ki ígéretet tett,",
+        "reference": "Zsidók 10:23"
       },
       {
-        "verse": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.",
-        "reference": "Ephesians 2:10"
+        "verse": "Mert az Ő alkotása vagyunk, teremtetvén Általa a Krisztus Jézusban jó cselekedetekre, a melyeket előre elkészített az Isten, hogy azokban járjunk.",
+        "reference": "Efézus 2:10"
       },
       {
-        "verse": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
-        "reference": "Philippians 4:19"
+        "verse": "Az én Istenem pedig be fogja tölteni minden szükségeteket az Ő gazdagsága szerint dicsőségesen a Krisztus Jézusban.",
+        "reference": "Filippi 4:19"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "Jó az Úr, erősség a szorongatás idején, és ő ismeri a benne bízókat.",
+        "reference": "Náhum 1:7"
       },
       {
-        "verse": "Blessed is the man who trusts in the Lord, whose trust is the Lord.",
-        "reference": "Jeremiah 17:7"
+        "verse": "Áldott az a férfi, a ki az Úrban bízik, és a kinek bizodalma az Úr;",
+        "reference": "Jeremiás 17:7"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Dávidé. Az Úr az én világosságom és üdvösségem: kitől féljek? Az Úr az én életemnek erőssége: kitől remegjek?",
+        "reference": "Zsoltárok 27:1"
       },
       {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.",
-        "reference": "Ephesians 2:8-9"
+        "verse": "Mert kegyelemből tartattatok meg, hit által; és ez nem tőletek van: Isten ajándéka ez; Nem cselekedetekből, hogy senki ne kérkedjék.",
+        "reference": "Efézus 2:8-9"
       },
       {
-        "verse": "He has made everything beautiful in its time. Also, he has put eternity into man's heart, yet so that he cannot find out what God has done from the beginning to the end.",
-        "reference": "Ecclesiastes 3:11"
+        "verse": "Mindent szépen csinált az ő idejében, e világot is adta az emberek elméjébe, csakhogy úgy, hogy az ember meg nem foghatja mindazt a dolgot, a mit az Isten cselekszik kezdettől fogva mindvégig.",
+        "reference": "Prédikátor 3:11"
       },
       {
-        "verse": "But as for you, be strong and do not give up, for your work will be rewarded.",
-        "reference": "2 Chronicles 15:7"
+        "verse": "Ti azért bátorságosok legyetek, kezeiteket le ne ereszszétek, mert a ti munkátoknak jutalma van.",
+        "reference": "2 Krónika 15:7"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
+        "verse": "Bizony árnyékként jár az ember; bizony csak hiába szorgalmatoskodik; rakásra gyűjt, de nem tudja, ki takarítja be azokat!",
+        "reference": "Zsoltárok 39:7"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Az Úr hadakozik ti érettetek; ti pedig veszteg legyetek.",
+        "reference": "2 Mózes 14:14"
       },
       {
-        "verse": "And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.",
-        "reference": "Colossians 3:15"
+        "verse": "És az Istennek békessége uralkodjék a ti szívetekben, amelyre el is hívattatok egy testben; és háládatosak legyetek.",
+        "reference": "Kolossé 3:15"
       },
       {
-        "verse": "He gives power to the faint, and to him who has no might he increases strength.",
-        "reference": "Isaiah 40:29"
+        "verse": "Erőt ad a megfáradottnak, és az erőtlen erejét megsokasítja.",
+        "reference": "Ézsaiás 40:29"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous man runs into it and is safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Erős torony az Úrnak neve, ahhoz folyamodik az igaz, és bátorságos lészen.",
+        "reference": "Példabeszédek 18:10"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "De hű az Úr, a ki megerősít titeket és megőriz a gonosztól.",
+        "reference": "2 Thesszalonika 3:3"
       },
       {
-        "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change.",
-        "reference": "James 1:17"
+        "verse": "Minden jó adomány és minden tökéletes ajándék felülről való, és a világosságok Atyjától száll alá, a kinél nincs változás, vagy változásnak árnyéka.",
+        "reference": "Jakab 1:17"
       },
       {
-        "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor. No good thing does he withhold from those who walk uprightly.",
-        "reference": "Psalm 84:11"
+        "verse": "Mert jobb egy nap a te tornáczaidban, hogysem ezer másutt; inkább akarnék az én Istenem házának küszöbén ülni, hogysem lakni a gonosznak sátorában!",
+        "reference": "Zsoltárok 84:11"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
+        "verse": "Sokan mondják az én lelkem felől: Nincs számára segítség Istennél, Szela.",
+        "reference": "Zsoltárok 3:3"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
+        "verse": "És monda: Szeretlek Uram, én erősségem!",
+        "reference": "Zsoltárok 18:2"
       },
       {
-        "verse": "But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere.",
-        "reference": "James 3:17"
+        "verse": "A felülről való bölcsesség pedig először is tiszta, azután békeszerető, méltányos, engedelmes, irgalmassággal és jó gyümölcsökkel teljes, nem kételkedő és nem képmutató.",
+        "reference": "Jakab 3:17"
       },
       {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
+        "verse": "A bölcseségnek kezdete az Úrnak félelme; és a Szentnek ismerete az eszesség.",
+        "reference": "Példabeszédek 9:10"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Az Úr az én örökségem, mondja az én lelkem, azért benne bízom.",
+        "reference": "Jeremiás siralmai 3:24"
       },
       {
-        "verse": "For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart.",
-        "reference": "Hebrews 4:12"
+        "verse": "Mert az Istennek beszéde élő és ható, és élesebb minden kétélű fegyvernél, és elhat a szívnek és léleknek, az ízeknek és a velőknek megoszlásáig, és megítéli a gondolatokat és a szívnek indulatait.",
+        "reference": "Zsidók 4:12"
       },
       {
-        "verse": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.",
-        "reference": "Acts 1:8"
+        "verse": "Hanem vesztek erőt, minekutána a Szent Lélek eljő reátok: és lesztek nékem tanúim úgy Jeruzsálemben, mint az egész Júdeában és Samariában és a földnek mind végső határáig.",
+        "reference": "Apostolok cselekedetei 1:8"
       },
       {
-        "verse": "And we all, with unveiled face, beholding the glory of the Lord, are being transformed into the same image from one degree of glory to another. For this comes from the Lord who is the Spirit.",
-        "reference": "2 Corinthians 3:18"
+        "verse": "Mi pedig az Úrnak dicsőségét mindnyájan fedetlen arczczal szemlélvén, ugyanazon ábrázatra elváltozunk, dicsőségről dicsőségre, úgy mint az Úrnak Lelkétől.",
+        "reference": "2 Korinthus 3:18"
       },
       {
-        "verse": "For to me to live is Christ, and to die is gain.",
-        "reference": "Philippians 1:21"
+        "verse": "Mert nékem az élet Krisztus, és a meghalás nyereség.",
+        "reference": "Filippi 1:21"
       },
       {
-        "verse": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
-        "reference": "Romans 6:23"
+        "verse": "Mert a bűn zsoldja halál; az Isten kegyelmi ajándéka pedig örök élet a mi Urunk Krisztus Jézusban.",
+        "reference": "Róma 6:23"
       },
       {
-        "verse": "And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he rewards those who seek him.",
-        "reference": "Hebrews 11:6"
+        "verse": "Hit nélkül pedig lehetetlen Istennek tetszeni; mert a ki Isten elé járul, hinnie kell, hogy ő létezik és megjutalmazza azokat, a kik őt keresik.",
+        "reference": "Zsidók 11:6"
       },
       {
-        "verse": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen.",
-        "reference": "2 Peter 3:18"
+        "verse": "Hanem növekedjetek a kegyelemben és a mi Urunknak és megtartó Jézus Krisztusunknak ismeretében. Néki legyen dicsőség, mind most, mind örökkön-örökké. Ámen.",
+        "reference": "2 Péter 3:18"
       },
       {
-        "verse": "For 'everyone who calls on the name of the Lord will be saved.'",
-        "reference": "Romans 10:13"
+        "verse": "Mert minden, a ki segítségül hívja az Úr nevét, megtartatik.",
+        "reference": "Róma 10:13"
       },
       {
-        "verse": "For all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus.",
-        "reference": "Romans 3:23-24"
+        "verse": "Mert mindnyájan vétkeztek, és szűkölködnek az Isten dicsősége nélkül. Megigazulván ingyen az ő kegyelméből a Krisztus Jézusban való váltság által,",
+        "reference": "Róma 3:23-24"
       },
       {
-        "verse": "But God shows his love for us in that while we were still sinners, Christ died for us.",
-        "reference": "Romans 5:8"
+        "verse": "Az Isten pedig a mi hozzánk való szerelmét abban mutatta meg, hogy mikor még bűnösök voltunk, Krisztus érettünk meghalt.",
+        "reference": "Róma 5:8"
       },
       {
-        "verse": "For the love of Christ controls us, because we have concluded this: that one has died for all, therefore all have died; and he died for all, that those who live might no longer live for themselves but for him who for their sake died and was raised.",
-        "reference": "2 Corinthians 5:14-15"
+        "verse": "Mert a Krisztusnak szerelme szorongat minket, Úgy vélekedvén, hogy ha egy meghalt mindenkiért, tehát mindazok meghaltak; és azért halt meg mindenkiért, hogy a kik élnek, ezután ne magoknak éljenek, hanem annak, a ki érettök meghalt és feltámasztatott.",
+        "reference": "2 Korinthus 5:14-15"
       },
       {
-        "verse": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord.",
-        "reference": "Romans 8:38-39"
+        "verse": "És ügyeljünk egymásra, a szeretetre és jó cselekedetekre való felbuzdulás végett, El nem hagyván a magunk gyülekezetét, a miképen szokásuk némelyeknek, hanem intvén egymást annyival inkább, mivel látjátok, hogy ama nap közelget.",
+        "reference": "Zsidók 10:24-25"
       },
       {
-        "verse": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.",
-        "reference": "Hebrews 10:24-25"
+        "verse": "Mert azt mondja az írás: Valaki hisz ő benne, meg nem szégyenül.",
+        "reference": "Róma 10:11"
       },
       {
-        "verse": "For the Scripture says, 'Everyone who believes in him will not be put to shame.'",
-        "reference": "Romans 10:11"
+        "verse": "De hála az Istennek, a ki a diadalmat adja nékünk a mi Urunk Jézus Krisztus által.",
+        "reference": "1 Korinthus 15:57"
       },
       {
-        "verse": "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
-        "reference": "1 Corinthians 15:57"
+        "verse": "Mert úgy szerette Isten e világot, hogy az ő egyszülött Fiát adta, hogy valaki hiszen ő benne, el ne vesszen, hanem örök élete legyen.",
+        "reference": "János 3:16"
       },
       {
-        "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-        "reference": "John 3:16"
+        "verse": "Monda néki Jézus: Én vagyok az út, az igazság és az élet; senki sem mehet az Atyához, hanemha én általam.",
+        "reference": "János 14:6"
       },
       {
-        "verse": "Jesus said to him, 'I am the way, and the truth, and the life. No one comes to the Father except through me.'",
-        "reference": "John 14:6"
+        "verse": "Az pedig az örök élet, hogy megismerjenek téged, az egyedül igaz Istent, és a kit elküldtél, a Jézus Krisztust.",
+        "reference": "János 17:3"
       },
       {
-        "verse": "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent.",
-        "reference": "John 17:3"
+        "verse": "Valakik pedig befogadák őt, hatalmat ada azoknak, hogy Isten fiaivá legyenek, azoknak, a kik az ő nevében hisznek;",
+        "reference": "János 1:12"
       },
       {
-        "verse": "But to all who did receive him, who believed in his name, he gave the right to become children of God.",
-        "reference": "John 1:12"
+        "verse": "De tudjuk azt is, hogy az Isten Fia eljött, és értelmet adott nékünk arra, hogy megismerjük az igazat, és hogy mi az igazban, az ő Fiában, a Jézus Krisztusban vagyunk. Ez az igaz Isten és az örök élet.",
+        "reference": "1 János 5:20"
       },
       {
-        "verse": "And we know that the Son of God has come and has given us understanding, so that we may know him who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life.",
-        "reference": "1 John 5:20"
+        "verse": "Szeretteim, szeressük egymást: mert a szeretet az Istentől van; és mindaz, a ki szeret, az Istentől született, és ismeri az Istent.",
+        "reference": "1 János 4:7"
       },
       {
-        "verse": "Beloved, let us love one another, for love is from God, and whoever loves has been born of God and knows God.",
-        "reference": "1 John 4:7"
+        "verse": "Nincsen azért immár semmi kárhoztatásuk azoknak, a kik Krisztus Jézusban vannak, kik nem test szerint járnak, hanem Lélek szerint.",
+        "reference": "Róma 8:1"
       },
       {
-        "verse": "There is therefore now no condemnation for those who are in Christ Jesus.",
-        "reference": "Romans 8:1"
+        "verse": "Mert kegyelemből tartattatok meg, hit által; és ez nem tőletek van: Isten ajándéka ez;",
+        "reference": "Efézus 2:8"
       },
       {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God.",
-        "reference": "Ephesians 2:8"
+        "verse": "Kezdetben teremté Isten az eget és a földet.",
+        "reference": "1 Mózes 1:1"
       },
       {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
+        "verse": "Ez a hónap legyen néktek a hónapok elseje; első legyen ez néktek az esztendő hónapjai között.",
+        "reference": "2 Mózes 12:2"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Oly föld az, a melyre az Úr, a te Istened visel gondot; mindenkor rajta függenek az Úrnak, a te Istenednek szemei az esztendő kezdetétől az esztendő végéig.",
+        "reference": "5 Mózes 11:12"
       },
       {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "El ne távozzék e törvénynek könyve a te szádtól, hanem gondolkodjál arról éjjel és nappal, hogy vigyázz és mindent úgy cselekedjél, a mint írva van abban, mert akkor leszel jó szerencsés a te utaidon és akkor boldogulsz. Avagy nem parancsoltam-é meg néked: légy bátor és erős? Ne félj, és ne rettegj, mert veled lesz az Úr, a te Istened mindenben, a miben jársz.",
+        "reference": "Józsué 1:8-9"
       },
       {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
+        "verse": "Sámuel pedig vett egy követ, és felállítá Mispa és Sén között, és Ében-Háézernek nevezte el, mert mondá: Mindeddig megsegített minket az Úr!",
+        "reference": "1 Sámuel 7:12"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "És megalázza magát az én népem, a mely nevemről neveztetik, s könyörög és keresi az én arczomat, és felhagy az ő bűnös életmódjával: én is meghallgatom őket a mennyből, megbocsátom bűneiket, és megszabadítom földjüket.",
+        "reference": "2 Krónika 7:14"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Mert Ezsdrás erős szívvel törekedett keresni és cselekedni az Úr törvényét, és tanítani Izráelben a rendeléseket és ítéleteket.",
+        "reference": "Ezsdrás 7:10"
       },
       {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:22-23"
+        "verse": "És ha előbbi állapotod szegényes volt, ez utáni állapotod boldog lesz nagyon.",
+        "reference": "Jób 8:7"
       },
       {
-        "verse": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "reference": "2 Corinthians 5:17"
+        "verse": "Megitatod barázdáit, göröngyeit meglapítod; záporesővel meglágyítod azt, termését megáldod.",
+        "reference": "Zsoltárok 65:11"
       },
       {
-        "verse": "Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-        "reference": "Isaiah 43:19"
+        "verse": "Taníts minket úgy számlálni napjainkat, hogy bölcs szívhez jussunk.",
+        "reference": "Zsoltárok 90:12"
       },
       {
-        "verse": "Commit your work to the Lord, and your plans will be established.",
-        "reference": "Proverbs 16:3"
+        "verse": "És legyen az Úrnak, a mi Istenünknek jó kedve mi rajtunk, és a mi kezünknek munkáját tedd állandóvá nékünk, és a mi kezünknek munkáját tedd állandóvá!",
+        "reference": "Zsoltárok 90:17"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-        "reference": "Proverbs 3:5-6"
+        "verse": "Énekeljetek az Úrnak új éneket; énekelj az Úrnak te egész föld!",
+        "reference": "Zsoltárok 96:1"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
+        "verse": "Zsoltár. Énekeljetek az Úrnak új éneket, mert csodadolgokat cselekedett; megsegítette őt az ő jobbkeze és az ő szentséges karja.",
+        "reference": "Zsoltárok 98:1"
       },
       {
-        "verse": "The Lord will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-        "reference": "Isaiah 58:11"
+        "verse": "Az embernek elméje gondolja meg az ő útát; de az Úr igazgatja annak járását.",
+        "reference": "Példabeszédek 16:9"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
+        "verse": "Mindennek rendelt ideje van, és ideje van az ég alatt minden akaratnak.",
+        "reference": "Prédikátor 3:1"
       },
       {
-        "verse": "May he grant you your heart's desire and fulfill all your plans!",
-        "reference": "Psalm 20:4"
+        "verse": "A régiek ímé beteltek, és most újakat hirdetek, mielőtt meglennének, tudatom veletek.",
+        "reference": "Ézsaiás 42:9"
       },
       {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
+        "verse": "Ne emlékezzetek a régiekről, és az előbbiekről ne gondolkodjatok! Ímé, újat cselekszem; most készül, avagy nem tudjátok még? Igen, a pusztában utat szerzek, és a kietlenben folyóvizeket.",
+        "reference": "Ézsaiás 43:18-19"
       },
       {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Emlékezzetek meg a messze régi dolgokról, hogy én vagyok Isten és nincsen több; Isten vagyok, és nincs hozzám hasonlatos. Ki megjelentem kezdettől fogva a véget, és előre azokat, a mik még meg nem történtek, mondván: tanácsom megáll, és véghez viszem minden akaratomat;",
+        "reference": "Ézsaiás 46:9-10"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
+        "verse": "És adok néktek új szívet, és új lelket adok belétek, és elveszem a kőszívet testetekből, és adok néktek hússzívet.",
+        "reference": "Ezékiel 36:26"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "És kipótolom néktek az esztendőket, a melyeket tönkre tett a szöcskő, a cserebogár és a hernyó és a sáska; az én nagy seregem, a melyet reátok küldöttem.",
+        "reference": "Jóel 2:25"
       },
       {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
+        "verse": "Van-é még mag a csűrben? És bizony, a szőlő, a füge, a gránátalma és az olajfa sem termett! E naptól fogva megáldalak.",
+        "reference": "Aggeus 2:19"
       },
       {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
+        "verse": "Hanem keressétek először Istennek országát, és az ő igazságát; és ezek mind megadatnak néktek. Ne aggodalmaskodjatok tehát a holnap felől; mert a holnap majd aggodalmaskodik a maga dolgai felől. Elég minden napnak a maga baja.",
+        "reference": "Máté 6:33-34"
       },
       {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
+        "verse": "Hanem az új bort új tömlőkbe kell tölteni, és mind a kettő megmarad.",
+        "reference": "Lukács 5:38"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Új parancsolatot adok néktek, hogy egymást szeressétek; a mint én szerettelek titeket, úgy szeressétek ti is egymást.",
+        "reference": "János 13:34"
       },
       {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "És ne szabjátok magatokat e világhoz, hanem változzatok el a ti elméteknek megújulása által, hogy megvizsgáljátok, mi az Istennek jó, kedves és tökéletes akarata.",
+        "reference": "Róma 12:2"
       },
       {
-        "verse": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
-        "reference": "Philippians 4:7"
+        "verse": "Hogy levetkezzétek ama régi élet szerint való ó embert, mely meg van romolva a csalárdság kívánságai miatt; Megújuljatok pedig a ti elméteknek lelke szerint, És felöltözzétek amaz új embert, mely Isten szerint teremtetett igazságban és valóságos szentségben.",
+        "reference": "Efézus 4:22-24"
       },
       {
-        "verse": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-        "reference": "Joshua 1:9"
+        "verse": "Atyámfiai, én enmagamról nem gondolom, hogy már elértem volna: De egyet cselekszem, azokat, a melyek hátam megett vannak, elfelejtvén, azoknak pedig, a melyek előttem vannak, nékik dőlvén, czélegyenest igyekszem az Istennek a Krisztus Jézusban onnét felülről való elhívása jutalmára.",
+        "reference": "Filippi 3:13-14"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
+        "verse": "Annakokáért ha feltámadtatok a Krisztussal, az odafelvalókat keressétek, a hol a Krisztus van, az Istennek jobbján ülvén, Az odafelvalókkal törődjetek, nem a földiekkel.",
+        "reference": "Kolossé 3:1-2"
       },
       {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
+        "verse": "Jézus Krisztus tegnap és ma és örökké ugyanaz.",
+        "reference": "Zsidók 13:8"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Nosza immár ti, a kik azt mondjátok: Ma vagy holnap elmegyünk ama városba, és ott töltünk egy esztendőt, és kalmárkodunk, és nyerünk; A kik nem tudjátok mit hoz a holnap: mert micsoda a ti életetek? Bizony pára az, a mely rövid ideig látszik, azután pedig eltűnik. Holott ezt kellene mondanotok: Ha az Úr akarja és élünk, ím ezt, vagy amazt fogjuk cselekedni.",
+        "reference": "Jakab 4:13-15"
       },
       {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
+        "verse": "Áldott az Isten és a mi Urunk Jézus Krisztusnak Atyja, a ki az ő nagy irgalmassága szerint újonnan szűlt minket élő reménységre Jézus Krisztusnak a halálból való feltámadása által,",
+        "reference": "1 Péter 1:3"
       },
       {
-        "verse": "Let us hold fast the confession of our hope without wavering, for he who promised is faithful.",
-        "reference": "Hebrews 10:23"
+        "verse": "És monda az, a ki a királyiszéken ül vala: Ímé mindent újjá teszek. És monda nékem: Írd meg, mert e beszédek hívek és igazak.",
+        "reference": "Jelenések 21:5"
       },
       {
-        "verse": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.",
-        "reference": "Ephesians 2:10"
+        "verse": "Hagyjad az Úrra a te útadat, és bízzál benne, majd ő teljesíti.",
+        "reference": "Zsoltárok 37:5"
       },
       {
-        "verse": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
-        "reference": "Philippians 4:19"
+        "verse": "Így szólt az Úr: Álljatok az utakra, és nézzetek szét, és kérdezősködjetek a régi ösvények felől, melyik a jó út, és azon járjatok, hogy nyugodalmat találjatok a ti lelketeknek! És azt mondták: Nem megyünk!",
+        "reference": "Jeremiás 6:16"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble; he knows those who take refuge in him.",
-        "reference": "Nahum 1:7"
+        "verse": "És adok nékik egy szívet, és új lelket adok belétek, és eltávolítom a kőszívet az ő testökből, és adok nékik hússzívet;",
+        "reference": "Ezékiel 11:19"
       },
       {
-        "verse": "Blessed is the man who trusts in the Lord, whose trust is the Lord.",
-        "reference": "Jeremiah 17:7"
+        "verse": "Megjelentette néked, oh ember, mi légyen a jó, és mit kiván az Úr te tőled! Csak azt, hogy igazságot cselekedjél, szeressed az irgalmasságot, és hogy alázatosan járj a te Isteneddel.",
+        "reference": "Mikeás 6:8"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
-        "reference": "Psalm 27:1"
+        "verse": "Mert e látomás bizonyos időre szól, de vége felé siet és meg nem csal; ha késik is, bízzál benne; mert eljön, el fog jőni, nem marad el!",
+        "reference": "Habakuk 2:3"
       },
       {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.",
-        "reference": "Ephesians 2:8-9"
+        "verse": "Az Úr, a te Istened közötted van; erős ő, megtart; örül te rajtad örömmel, hallgat az ő szerelmében, énekléssel örvendez néked.",
+        "reference": "Sofóniás 3:17"
       },
       {
-        "verse": "He has made everything beautiful in its time. Also, he has put eternity into man's heart, yet so that he cannot find out what God has done from the beginning to the end.",
-        "reference": "Ecclesiastes 3:11"
+        "verse": "Új bort sem töltenek ó tömlőkbe; máskülönben a tömlők szétszakadoznak, és a bor kiömöl, a tömlők is elvesznek; hanem az új bort új tömlőkbe töltik, és mindkettő megmarad.",
+        "reference": "Máté 9:17"
       },
       {
-        "verse": "But as for you, be strong and do not give up, for your work will be rewarded.",
-        "reference": "2 Chronicles 15:7"
+        "verse": "És monda néki Jézus: Valaki az eke szarvára veti kezét, és hátra tekint, nem alkalmas az Isten országára.",
+        "reference": "Lukács 9:62"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
+        "verse": "Én vagyok a szőlőtő, ti a szőlővesszők: A ki én bennem marad, én pedig ő benne, az terem sok gyümölcsöt: mert nálam nélkül semmit sem cselekedhettek.",
+        "reference": "János 15:5"
       },
       {
-        "verse": "The Lord will fight for you, and you have only to be silent.",
-        "reference": "Exodus 14:14"
+        "verse": "Bánjátok meg azért és térjetek meg, hogy eltöröltessenek a ti bűneitek, hogy így eljőjjenek a felüdülés idei az Úrnak színétől.",
+        "reference": "Apostolok cselekedetei 3:19"
       },
       {
-        "verse": "And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.",
-        "reference": "Colossians 3:15"
+        "verse": "Azért nem csüggedünk; sőt ha a mi külső emberünk megromol is, a belső mindazáltal napról-napra újul.",
+        "reference": "2 Korinthus 4:16"
       },
       {
-        "verse": "He gives power to the faint, and to him who has no might he increases strength.",
-        "reference": "Isaiah 40:29"
+        "verse": "Meg lévén győződve arról, hogy a ki elkezdette bennetek a jó dolgot, elvégezi a Krisztus Jézusnak napjáig:",
+        "reference": "Filippi 1:6"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous man runs into it and is safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Hogy járjatok méltóan az Úrhoz, teljes tetszésére, minden jó cselekedettel gyümölcsöt teremvén és nevekedvén az Isten megismerésében;",
+        "reference": "Kolossé 1:10"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you against the evil one.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Hű az, a ki elhivott titeket és ő meg is cselekszi azt.",
+        "reference": "1 Thesszalonika 5:24"
       },
       {
-        "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change.",
-        "reference": "James 1:17"
+        "verse": "A kitartásban pedig tökéletes cselekedet legyen, hogy tökéletesek és épek legyetek minden fogyatkozás nélkül.",
+        "reference": "Jakab 1:4"
       },
       {
-        "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor. No good thing does he withhold from those who walk uprightly.",
-        "reference": "Psalm 84:11"
-      },
-      {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer, my God, my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere.",
-        "reference": "James 3:17"
-      },
-      {
-        "verse": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-        "reference": "Proverbs 9:10"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart.",
-        "reference": "Hebrews 4:12"
-      },
-      {
-        "verse": "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.",
-        "reference": "Acts 1:8"
-      },
-      {
-        "verse": "And we all, with unveiled face, beholding the glory of the Lord, are being transformed into the same image from one degree of glory to another. For this comes from the Lord who is the Spirit.",
-        "reference": "2 Corinthians 3:18"
-      },
-      {
-        "verse": "For to me to live is Christ, and to die is gain.",
-        "reference": "Philippians 1:21"
-      },
-      {
-        "verse": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
-        "reference": "Romans 6:23"
-      },
-      {
-        "verse": "And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he rewards those who seek him.",
-        "reference": "Hebrews 11:6"
-      },
-      {
-        "verse": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen.",
-        "reference": "2 Peter 3:18"
-      },
-      {
-        "verse": "For 'everyone who calls on the name of the Lord will be saved.'",
-        "reference": "Romans 10:13"
-      },
-      {
-        "verse": "For all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus.",
-        "reference": "Romans 3:23-24"
-      },
-      {
-        "verse": "But God shows his love for us in that while we were still sinners, Christ died for us.",
-        "reference": "Romans 5:8"
-      },
-      {
-        "verse": "For the love of Christ controls us, because we have concluded this: that one has died for all, therefore all have died; and he died for all, that those who live might no longer live for themselves but for him who for their sake died and was raised.",
-        "reference": "2 Corinthians 5:14-15"
-      },
-      {
-        "verse": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord.",
-        "reference": "Romans 8:38-39"
-      },
-      {
-        "verse": "And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.",
-        "reference": "Hebrews 10:24-25"
-      },
-      {
-        "verse": "For the Scripture says, 'Everyone who believes in him will not be put to shame.'",
-        "reference": "Romans 10:11"
-      },
-      {
-        "verse": "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
-        "reference": "1 Corinthians 15:57"
-      },
-      {
-        "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-        "reference": "John 3:16"
-      },
-      {
-        "verse": "Jesus said to him, 'I am the way, and the truth, and the life. No one comes to the Father except through me.'",
-        "reference": "John 14:6"
-      },
-      {
-        "verse": "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent.",
-        "reference": "John 17:3"
-      },
-      {
-        "verse": "But to all who did receive him, who believed in his name, he gave the right to become children of God.",
-        "reference": "John 1:12"
-      },
-      {
-        "verse": "And we know that the Son of God has come and has given us understanding, so that we may know him who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life.",
-        "reference": "1 John 5:20"
-      },
-      {
-        "verse": "Beloved, let us love one another, for love is from God, and whoever loves has been born of God and knows God.",
-        "reference": "1 John 4:7"
-      },
-      {
-        "verse": "There is therefore now no condemnation for those who are in Christ Jesus.",
-        "reference": "Romans 8:1"
-      },
-      {
-        "verse": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God.",
-        "reference": "Ephesians 2:8"
-      },
-      {
-        "verse": "But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
-        "reference": "1 Peter 2:9"
-      },
-      {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.",
-        "reference": "Galatians 5:22-23"
-      },
-      {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
-      },
-      {
-        "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-        "reference": "1 Thessalonians 5:16-18"
-      },
-      {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
-      },
-      {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
-      },
-      {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-        "reference": "Lamentations 3:22-23"
-      },
-      {
-        "verse": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-        "reference": "2 Corinthians 5:17"
-      },
-      {
-        "verse": "Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-        "reference": "Isaiah 43:19"
-      },
-      {
-        "verse": "Commit your work to the Lord, and your plans will be established.",
-        "reference": "Proverbs 16:3"
-      },
-      {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-        "reference": "Proverbs 3:5-6"
-      },
-      {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-        "reference": "Isaiah 40:31"
-      },
-      {
-        "verse": "The Lord will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-        "reference": "Isaiah 58:11"
-      },
-      {
-        "verse": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-        "reference": "Romans 8:28"
-      },
-      {
-        "verse": "May he grant you your heart's desire and fulfill all your plans!",
-        "reference": "Psalm 20:4"
-      },
-      {
-        "verse": "For God gave us a spirit not of fear but of power and love and self-control.",
-        "reference": "2 Timothy 1:7"
-      },
-      {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped; my heart exults, and with my song I give thanks to him.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
-      },
-      {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
-      },
-      {
-        "verse": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
-        "reference": "Galatians 6:9"
-      },
-      {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
-        "reference": "Isaiah 41:10"
+        "verse": "Viszont új parancsolatot írok néktek, a mi igaz ő benne és ti bennetek; mert a sötétség szűnni kezd, és az igaz világosság már fénylik.",
+        "reference": "1 János 2:8"
       }
     ]
   },

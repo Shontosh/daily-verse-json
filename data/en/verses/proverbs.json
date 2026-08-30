@@ -1,834 +1,747 @@
-
 {
   "status": "success",
-  "message": "homepage data",
+  "message": "Proverbs verses",
   "meta": {},
-  "data":
-  {
-  "category": "Proverbs",
-  "verses": [
-    {
-      "verse": "The fear of the Lord is the beginning of knowledge, but fools despise wisdom and instruction.",
-      "reference": "Proverbs 1:7"
-    },
-    {
-      "verse": "Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.",
-      "reference": "Proverbs 3:5-6"
-    },
-    {
-      "verse": "Do not be wise in your own eyes; fear the Lord and shun evil.",
-      "reference": "Proverbs 3:7"
-    },
-    {
-      "verse": "Honor the Lord with your wealth, with the firstfruits of all your crops.",
-      "reference": "Proverbs 3:9"
-    },
-    {
-      "verse": "Blessed are those who find wisdom, those who gain understanding.",
-      "reference": "Proverbs 3:13"
-    },
-    {
-      "verse": "The Lord by wisdom founded the earth; by understanding he established the heavens.",
-      "reference": "Proverbs 3:19"
-    },
-    {
-      "verse": "Above all else, guard your heart, for everything you do flows from it.",
-      "reference": "Proverbs 4:23"
-    },
-    {
-      "verse": "The lips of the righteous nourish many, but fools die for lack of sense.",
-      "reference": "Proverbs 10:21"
-    },
-    {
-      "verse": "Where there is strife, there is pride, but wisdom is found in those who take advice.",
-      "reference": "Proverbs 13:10"
-    },
-    {
-      "verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
-      "reference": "Proverbs 15:1"
-    },
-    {
-      "verse": "The eyes of the Lord are everywhere, keeping watch on the wicked and the good.",
-      "reference": "Proverbs 15:3"
-    },
-    {
-      "verse": "Better a little with the fear of the Lord than great wealth with turmoil.",
-      "reference": "Proverbs 15:16"
-    },
-    {
-      "verse": "Commit to the Lord whatever you do, and he will establish your plans.",
-      "reference": "Proverbs 16:3"
-    },
-    {
-      "verse": "Pride goes before destruction, a haughty spirit before a fall.",
-      "reference": "Proverbs 16:18"
-    },
-    {
-      "verse": "Gray hair is a crown of splendor; it is attained in the way of righteousness.",
-      "reference": "Proverbs 16:31"
-    },
-    {
-      "verse": "A friend loves at all times, and a brother is born for a time of adversity.",
-      "reference": "Proverbs 17:17"
-    },
-    {
-      "verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-      "reference": "Proverbs 17:28"
-    },
-    {
-      "verse": "The name of the Lord is a fortified tower; the righteous run to it and are safe.",
-      "reference": "Proverbs 18:10"
-    },
-    {
-      "verse": "A man of many companions may come to ruin, but there is a friend who sticks closer than a brother.",
-      "reference": "Proverbs 18:24"
-    },
-    {
-      "verse": "Wealth attracts many friends, but even the closest friend of the poor person deserts them.",
-      "reference": "Proverbs 19:4"
-    },
-    {
-      "verse": "Many are the plans in a person’s heart, but it is the Lord’s purpose that prevails.",
-      "reference": "Proverbs 19:21"
-    },
-    {
-      "verse": "Whoever is kind to the poor lends to the Lord, and he will reward them for what they have done.",
-      "reference": "Proverbs 19:17"
-    },
-    {
-      "verse": "Wine is a mocker and beer a brawler; whoever is led astray by them is not wise.",
-      "reference": "Proverbs 20:1"
-    },
-    {
-      "verse": "A person’s steps are directed by the Lord. How then can anyone understand their own way?",
-      "reference": "Proverbs 20:24"
-    },
-    {
-      "verse": "The horse is made ready for the day of battle, but victory rests with the Lord.",
-      "reference": "Proverbs 21:31"
-    },
-    {
-      "verse": "Train up a child in the way he should go; even when he is old he will not depart from it.",
-      "reference": "Proverbs 22:6"
-    },
-    {
-      "verse": "The rich and the poor meet together; the Lord is the maker of them all.",
-      "reference": "Proverbs 22:2"
-    },
-    {
-      "verse": "Do not say, 'I’ll pay you back for this wrong!' Wait for the Lord, and he will avenge you.",
-      "reference": "Proverbs 20:22"
-    },
-    {
-      "verse": "Do not envy the wicked, do not desire their company.",
-      "reference": "Proverbs 24:1"
-    },
-    {
-      "verse": "By wisdom a house is built, and through understanding it is established.",
-      "reference": "Proverbs 24:3"
-    },
-    {
-      "verse": "Like a muddied spring or a polluted well are the righteous who give way to the wicked.",
-      "reference": "Proverbs 25:26"
-    },
-    {
-      "verse": "If your enemy is hungry, give him food to eat; if he is thirsty, give him water to drink.",
-      "reference": "Proverbs 25:21"
-    },
-    {
-      "verse": "As iron sharpens iron, so one person sharpens another.",
-      "reference": "Proverbs 27:17"
-    },
-    {
-      "verse": "Do not boast about tomorrow, for you do not know what a day may bring.",
-      "reference": "Proverbs 27:1"
-    },
-    {
-      "verse": "The wicked flee though no one pursues, but the righteous are as bold as a lion.",
-      "reference": "Proverbs 28:1"
-    },
-    {
-      "verse": "Whoever conceals their sins does not prosper, but the one who confesses and renounces them finds mercy.",
-      "reference": "Proverbs 28:13"
-    },
-    {
-      "verse": "Where there is no revelation, people cast off restraint; but blessed is the one who heeds wisdom’s instruction.",
-      "reference": "Proverbs 29:18"
-    },
-    {
-      "verse": "The righteous care about justice for the poor, but the wicked have no such concern.",
-      "reference": "Proverbs 29:7"
-    },
-    {
-      "verse": "Every word of God is flawless; he is a shield to those who take refuge in him.",
-      "reference": "Proverbs 30:5"
-    },
-    {
-      "verse": "Give her the reward she has earned, and let her works bring her praise at the city gate.",
-      "reference": "Proverbs 31:31"
-    },
-    {
-      "verse": "Charm is deceptive, and beauty is fleeting; but a woman who fears the Lord is to be praised.",
-      "reference": "Proverbs 31:30"
-    },
-    {
-      "verse": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding.",
-      "reference": "Proverbs 9:10"
-    },
-    {
-      "verse": "A wise son brings joy to his father, but a foolish son brings grief to his mother.",
-      "reference": "Proverbs 10:1"
-    },
-    {
-      "verse": "The blessing of the Lord brings wealth, without painful toil for it.",
-      "reference": "Proverbs 10:22"
-    },
-    {
-      "verse": "The way of the Lord is a refuge for the blameless, but it is the ruin of those who do evil.",
-      "reference": "Proverbs 10:29"
-    },
-    {
-      "verse": "Whoever walks in integrity walks securely, but whoever takes crooked paths will be found out.",
-      "reference": "Proverbs 10:9"
-    },
-    {
-      "verse": "Dishonest money dwindles away, but whoever gathers money little by little makes it grow.",
-      "reference": "Proverbs 13:11"
-    },
-    {
-      "verse": "Hope deferred makes the heart sick, but a longing fulfilled is a tree of life.",
-      "reference": "Proverbs 13:12"
-    },
-    {
-      "verse": "Whoever spares the rod hates their children, but the one who loves their children is careful to discipline them.",
-      "reference": "Proverbs 13:24"
-    },
-    {
-      "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-      "reference": "Proverbs 14:1"
-    },
-    {
-      "verse": "There is a way that appears to be right, but in the end it leads to death.",
-      "reference": "Proverbs 14:12"
-    },
-    {
-      "verse": "A heart at peace gives life to the body, but envy rots the bones.",
-      "reference": "Proverbs 14:30"
-    },
-    {
-      "verse": "The Lord is far from the wicked, but he hears the prayer of the righteous.",
-      "reference": "Proverbs 15:29"
-    },
-    {
-      "verse": "All a person’s ways seem pure to them, but motives are weighed by the Lord.",
-      "reference": "Proverbs 16:2"
-    },
-    {
-      "verse": "How much better to get wisdom than gold, to get insight rather than silver!",
-      "reference": "Proverbs 16:16"
-    },
-    {
-      "verse": "Whoever gives heed to instruction prospers, and blessed is the one who trusts in the Lord.",
-      "reference": "Proverbs 16:20"
-    },
-    {
-      "verse": "Better a dry crust with peace and quiet than a house full of feasting, with strife.",
-      "reference": "Proverbs 17:1"
-    },
-    {
-      "verse": "Starting a quarrel is like breaching a dam; so drop the matter before a dispute breaks out.",
-      "reference": "Proverbs 17:14"
-    },
-    {
-      "verse": "One who has unreliable friends soon comes to ruin, but there is a friend who sticks closer than a brother.",
-      "reference": "Proverbs 18:24"
-    },
-    {
-      "verse": "An unfriendly person pursues selfish ends and against all sound judgment starts quarrels.",
-      "reference": "Proverbs 18:1"
-    },
-    {
-      "verse": "To answer before listening—that is folly and shame.",
-      "reference": "Proverbs 18:13"
-    },
-    {
-      "verse": "The first to present his case seems right, till another comes forward and questions him.",
-      "reference": "Proverbs 18:17"
-    },
-    {
-      "verse": "A foolish son is his father’s ruin, and a quarrelsome wife is like the constant dripping of a leaky roof.",
-      "reference": "Proverbs 19:13"
-    },
-    {
-      "verse": "Discipline your children, for in that there is hope; do not be a willing party to their death.",
-      "reference": "Proverbs 19:18"
-    },
-    {
-      "verse": "Listen to advice and accept discipline, and at the end you will be counted among the wise.",
-      "reference": "Proverbs 19:20"
-    },
-    {
-      "verse": "It is to one’s honor to avoid strife, but every fool is quick to quarrel.",
-      "reference": "Proverbs 20:3"
-    },
-    {
-      "verse": "The purposes of a person’s heart are deep waters, but one who has insight draws them out.",
-      "reference": "Proverbs 20:5"
-    },
-    {
-      "verse": "Who can say, 'I have kept my heart pure; I am clean and without sin'?",
-      "reference": "Proverbs 20:9"
-    },
-    {
-      "verse": "The glory of young men is their strength, gray hair the splendor of the old.",
-      "reference": "Proverbs 20:29"
-    },
-    {
-      "verse": "The king’s heart is in the hand of the Lord; he directs it like a watercourse wherever he pleases.",
-      "reference": "Proverbs 21:1"
-    },
-    {
-      "verse": "Haughty eyes and a proud heart—the unplowed field of the wicked—produce sin.",
-      "reference": "Proverbs 21:4"
-    },
-    {
-      "verse": "The plans of the diligent lead to profit as surely as haste leads to poverty.",
-      "reference": "Proverbs 21:5"
-    },
-    {
-      "verse": "Whoever pursues righteousness and love finds life, prosperity, and honor.",
-      "reference": "Proverbs 21:21"
-    },
-    {
-      "verse": "The wise store up choice food and olive oil, but fools gulp theirs down.",
-      "reference": "Proverbs 21:20"
-    },
-    {
-      "verse": "The stingy are eager to get rich and are unaware that poverty awaits them.",
-      "reference": "Proverbs 28:22"
-    },
-    {
-      "verse": "Whoever increases wealth by taking interest or profit from the poor amasses it for another, who will be kind to the poor.",
-      "reference": "Proverbs 28:8"
-    },
-    {
-      "verse": "Evildoers do not understand what is right, but those who seek the Lord understand it fully.",
-      "reference": "Proverbs 28:5"
-    },
-    {
-      "verse": "Better the poor whose walk is blameless than the rich whose ways are perverse.",
-      "reference": "Proverbs 28:6"
-    },
-    {
-      "verse": "Whoever robs their father and drives out their mother is a child who brings shame and disgrace.",
-      "reference": "Proverbs 19:26"
-    },
-    {
-      "verse": "The greedy bring ruin to their households, but the one who hates bribes will live.",
-      "reference": "Proverbs 15:27"
-    },
-    {
-      "verse": "The Lord detests the way of the wicked, but he loves those who pursue righteousness.",
-      "reference": "Proverbs 15:9"
-    },
-    {
-      "verse": "A wise son heeds his father’s instruction, but a mocker does not respond to rebukes.",
-      "reference": "Proverbs 13:1"
-    },
-    {
-      "verse": "From the fruit of their lips people enjoy good things, but the unfaithful have an appetite for violence.",
-      "reference": "Proverbs 13:2"
-    },
-    {
-      "verse": "Those who guard their lips preserve their lives, but those who speak rashly will come to ruin.",
-      "reference": "Proverbs 13:3"
-    },
-    {
-      "verse": "The light of the righteous shines brightly, but the lamp of the wicked is snuffed out.",
-      "reference": "Proverbs 13:9"
-    },
-    {
-      "verse": "Pride only breeds quarrels, but wisdom is found in those who take advice.",
-      "reference": "Proverbs 13:10"
-    },
-    {
-      "verse": "Wealth gained hastily will dwindle, but whoever gathers little by little will increase it.",
-      "reference": "Proverbs 13:11"
-    },
-    {
-      "verse": "Whoever scorns instruction will pay for it, but whoever respects a command is rewarded.",
-      "reference": "Proverbs 13:13"
-    },
-    {
-      "verse": "The teaching of the wise is a fountain of life, turning a person from the snares of death.",
-      "reference": "Proverbs 13:14"
-    },
-    {
-      "verse": "A wicked messenger falls into trouble, but a trustworthy envoy brings healing.",
-      "reference": "Proverbs 13:17"
-    },
-    {
-      "verse": "Whoever disregards discipline comes to poverty and shame, but whoever heeds correction is honored.",
-      "reference": "Proverbs 13:18"
-    },
-    {
-      "verse": "Walk with the wise and become wise, for a companion of fools suffers harm.",
-      "reference": "Proverbs 13:20"
-    },
-    {
-      "verse": "Whoever spares the rod hates their children, but the one who loves their children is careful to discipline them.",
-      "reference": "Proverbs 13:24"
-    },
-    {
-      "verse": "The righteous eat to their hearts’ content, but the stomach of the wicked goes hungry.",
-      "reference": "Proverbs 13:25"
-    },
-    {
-      "verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-      "reference": "Proverbs 14:1"
-    },
-    {
-      "verse": "Whoever fears the Lord walks uprightly, but those who despise him are devious in their ways.",
-      "reference": "Proverbs 14:2"
-    },
-    {
-      "verse": "A fool’s mouth lashes out with pride, but the lips of the wise protect them.",
-      "reference": "Proverbs 14:3"
-    },
-    {
-      "verse": "Where there are no oxen, the manger is empty, but from the strength of an ox come abundant harvests.",
-      "reference": "Proverbs 14:4"
-    },
-    {
-      "verse": "An honest witness does not deceive, but a false witness pours out lies.",
-      "reference": "Proverbs 14:5"
-    },
-    {
-      "verse": "The mocker seeks wisdom and finds none, but knowledge comes easily to the discerning.",
-      "reference": "Proverbs 14:6"
-    },
-    {
-      "verse": "Stay away from a fool, for you will not find knowledge on their lips.",
-      "reference": "Proverbs 14:7"
-    },
-    {
-      "verse": "The wisdom of the prudent is to give thought to their ways, but the folly of fools is deception.",
-      "reference": "Proverbs 14:8"
-    },
-    {
-      "verse": "Fools mock at making amends for sin, but goodwill is found among the upright.",
-      "reference": "Proverbs 14:9"
-    },
-    {
-      "verse": "Each heart knows its own bitterness, and no one else can share its joy.",
-      "reference": "Proverbs 14:10"
-    },
-    {
-      "verse": "The house of the wicked will be destroyed, but the tent of the upright will flourish.",
-      "reference": "Proverbs 14:11"
-    },
-    {
-      "verse": "There is a way that appears to be right, but in the end it leads to death.",
-      "reference": "Proverbs 14:12"
-    },
-    {
-      "verse": "Even in laughter the heart may ache, and rejoicing may end in grief.",
-      "reference": "Proverbs 14:13"
-    },
-    {
-      "verse": "The faithless will be fully repaid for their ways, and the good rewarded for theirs.",
-      "reference": "Proverbs 14:14"
-    },
-    {
-      "verse": "The simple believe anything, but the prudent give thought to their steps.",
-      "reference": "Proverbs 14:15"
-    },
-    {
-      "verse": "The wise fear the Lord and shun evil, but a fool is hotheaded and yet feels secure.",
-      "reference": "Proverbs 14:16"
-    },
-    {
-      "verse": "A quick-tempered person does foolish things, and the one who devises evil schemes is hated.",
-      "reference": "Proverbs 14:17"
-    },
-    {
-      "verse": "The simple inherit folly, but the prudent are crowned with knowledge.",
-      "reference": "Proverbs 14:18"
-    },
-    {
-      "verse": "Evildoers will bow down in the presence of the good, and the wicked at the gates of the righteous.",
-      "reference": "Proverbs 14:19"
-    },
-    {
-      "verse": "The poor are shunned even by their neighbors, but the rich have many friends.",
-      "reference": "Proverbs 14:20"
-    },
-    {
-      "verse": "It is a sin to despise one’s neighbor, but blessed is the one who is kind to the needy.",
-      "reference": "Proverbs 14:21"
-    },
-    {
-      "verse": "Do not those who plot evil go astray? But those who plan what is good find love and faithfulness.",
-      "reference": "Proverbs 14:22"
-    },
-    {
-      "verse": "All hard work brings a profit, but mere talk leads only to poverty.",
-      "reference": "Proverbs 14:23"
-    },
-    {
-      "verse": "The wealth of the wise is their crown, but the folly of fools yields folly.",
-      "reference": "Proverbs 14:24"
-    },
-    {
-      "verse": "A truthful witness saves lives, but a false witness is deceitful.",
-      "reference": "Proverbs 14:25"
-    },
-    {
-      "verse": "Whoever fears the Lord has a secure fortress, and for their children it will be a refuge.",
-      "reference": "Proverbs 14:26"
-    },
-    {
-      "verse": "The fear of the Lord is a fountain of life, turning a person from the snares of death.",
-      "reference": "Proverbs 14:27"
-    },
-    {
-      "verse": "A large population is a king’s glory, but without subjects a prince is ruined.",
-      "reference": "Proverbs 14:28"
-    },
-    {
-      "verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-      "reference": "Proverbs 14:29"
-    },
-    {
-      "verse": "A heart at peace gives life to the body, but envy rots the bones.",
-      "reference": "Proverbs 14:30"
-    },
-    {
-      "verse": "Whoever oppresses the poor shows contempt for their Maker, but whoever is kind to the needy honors God.",
-      "reference": "Proverbs 14:31"
-    },
-    {
-      "verse": "When calamity comes, the wicked are brought down, but even in death the righteous seek refuge in God.",
-      "reference": "Proverbs 14:32"
-    },
-    {
-      "verse": "Wisdom reposes in the heart of the discerning and even among fools she lets herself be known.",
-      "reference": "Proverbs 14:33"
-    },
-    {
-      "verse": "Righteousness exalts a nation, but sin condemns any people.",
-      "reference": "Proverbs 14:34"
-    },
-    {
-      "verse": "A king delights in a wise servant, but a shameful servant arouses his fury.",
-      "reference": "Proverbs 14:35"
-    },
-    {
-      "verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
-      "reference": "Proverbs 15:1"
-    },
-    {
-      "verse": "The tongue of the wise adorns knowledge, but the mouth of the fool gushes folly.",
-      "reference": "Proverbs 15:2"
-    },
-    {
-      "verse": "The eyes of the Lord are everywhere, keeping watch on the wicked and the good.",
-      "reference": "Proverbs 15:3"
-    },
-    {
-      "verse": "The soothing tongue is a tree of life, but a perverse tongue crushes the spirit.",
-      "reference": "Proverbs 15:4"
-    },
-    {
-      "verse": "A fool spurns a parent’s discipline, but whoever heeds correction shows prudence.",
-      "reference": "Proverbs 15:5"
-    },
-    {
-      "verse": "The house of the righteous contains great treasure, but the income of the wicked brings ruin.",
-      "reference": "Proverbs 15:6"
-    },
-    {
-      "verse": "The lips of the wise spread knowledge, but the hearts of fools are not upright.",
-      "reference": "Proverbs 15:7"
-    },
-    {
-      "verse": "The Lord detests the sacrifice of the wicked, but the prayer of the upright pleases him.",
-      "reference": "Proverbs 15:8"
-    },
-    {
-      "verse": "The Lord detests the way of the wicked, but he loves those who pursue righteousness.",
-      "reference": "Proverbs 15:9"
-    },
-    {
-      "verse": "Stern discipline awaits anyone who leaves the path; the one who hates correction will die.",
-      "reference": "Proverbs 15:10"
-    },
-    {
-      "verse": "Death and Destruction lie open before the Lord—how much more do human hearts!",
-      "reference": "Proverbs 15:11"
-    },
-    {
-      "verse": "Mockers resent correction, so they avoid the wise.",
-      "reference": "Proverbs 15:12"
-    },
-    {
-      "verse": "A happy heart makes the face cheerful, but heartache crushes the spirit.",
-      "reference": "Proverbs 15:13"
-    },
-    {
-      "verse": "The discerning heart seeks knowledge, but the mouth of a fool feeds on folly.",
-      "reference": "Proverbs 15:14"
-    },
-    {
-      "verse": "All the days of the oppressed are wretched, but the cheerful heart has a continual feast.",
-      "reference": "Proverbs 15:15"
-    },
-    {
-      "verse": "Better a little with the fear of the Lord than great wealth with turmoil.",
-      "reference": "Proverbs 15:16"
-    },
-    {
-      "verse": "Better a small serving of vegetables with love than a fattened calf with hatred.",
-      "reference": "Proverbs 15:17"
-    },
-    {
-      "verse": "A hot-tempered person stirs up conflict, but the one who is patient calms a quarrel.",
-      "reference": "Proverbs 15:18"
-    },
-    {
-      "verse": "The way of the sluggard is blocked with thorns, but the path of the upright is a highway.",
-      "reference": "Proverbs 15:19"
-    },
-    {
-      "verse": "A wise son brings joy to his father, but a foolish man despises his mother.",
-      "reference": "Proverbs 15:20"
-    },
-    {
-      "verse": "Folly brings joy to one who has no sense, but whoever has understanding keeps a straight course.",
-      "reference": "Proverbs 15:21"
-    },
-    {
-      "verse": "Plans fail for lack of counsel, but with many advisers they succeed.",
-      "reference": "Proverbs 15:22"
-    },
-    {
-      "verse": "A person finds joy in giving an apt reply—and how good is a timely word!",
-      "reference": "Proverbs 15:23"
-    },
-    {
-      "verse": "The path of life leads upward for the prudent to keep them from going down to the realm of the dead.",
-      "reference": "Proverbs 15:24"
-    },
-    {
-      "verse": "The Lord tears down the house of the proud, but he sets the widow’s boundary stones in place.",
-      "reference": "Proverbs 15:25"
-    },
-    {
-      "verse": "The Lord detests the thoughts of the wicked, but gracious words are pure in his sight.",
-      "reference": "Proverbs 15:26"
-    },
-    {
-      "verse": "The greedy bring ruin to their households, but the one who hates bribes will live.",
-      "reference": "Proverbs 15:27"
-    },
-    {
-      "verse": "The heart of the righteous weighs its answers, but the mouth of the wicked gushes evil.",
-      "reference": "Proverbs 15:28"
-    },
-    {
-      "verse": "The Lord is far from the wicked, but he hears the prayer of the righteous.",
-      "reference": "Proverbs 15:29"
-    },
-    {
-      "verse": "Light in a messenger’s eyes brings joy to the heart, and good news gives health to the bones.",
-      "reference": "Proverbs 15:30"
-    },
-    {
-      "verse": "Whoever heeds life-giving correction will be at home among the wise.",
-      "reference": "Proverbs 15:31"
-    },
-    {
-      "verse": "Those who disregard discipline despise themselves, but the one who heeds correction gains understanding.",
-      "reference": "Proverbs 15:32"
-    },
-    {
-      "verse": "Wisdom’s instruction is to fear the Lord, and humility comes before honor.",
-      "reference": "Proverbs 15:33"
-    },
-    {
-      "verse": "To humans belong the plans of the heart, but from the Lord comes the proper answer of the tongue.",
-      "reference": "Proverbs 16:1"
-    },
-    {
-      "verse": "All a person’s ways seem pure to them, but motives are weighed by the Lord.",
-      "reference": "Proverbs 16:2"
-    },
-    {
-      "verse": "Commit to the Lord whatever you do, and he will establish your plans.",
-      "reference": "Proverbs 16:3"
-    },
-    {
-      "verse": "The Lord works out everything to its proper end—even the wicked for a day of disaster.",
-      "reference": "Proverbs 16:4"
-    },
-    {
-      "verse": "The Lord detests all the proud of heart. Be sure of this: They will not go unpunished.",
-      "reference": "Proverbs 16:5"
-    },
-    {
-      "verse": "Through love and faithfulness sin is atoned for; through the fear of the Lord evil is avoided.",
-      "reference": "Proverbs 16:6"
-    },
-    {
-      "verse": "When the Lord takes pleasure in anyone’s way, he causes their enemies to make peace with them.",
-      "reference": "Proverbs 16:7"
-    },
-    {
-      "verse": "Better a little with righteousness than much gain with injustice.",
-      "reference": "Proverbs 16:8"
-    },
-    {
-      "verse": "In their hearts humans plan their course, but the Lord establishes their steps.",
-      "reference": "Proverbs 16:9"
-    },
-    {
-      "verse": "The lips of a king speak as an oracle, and his mouth does not betray justice.",
-      "reference": "Proverbs 16:10"
-    },
-    {
-      "verse": "Honest scales and balances belong to the Lord; all the weights in the bag are of his making.",
-      "reference": "Proverbs 16:11"
-    },
-    {
-      "verse": "Kings detest wrongdoing, for a throne is established through righteousness.",
-      "reference": "Proverbs 16:12"
-    },
-    {
-      "verse": "Kings take pleasure in honest lips; they value the one who speaks what is right.",
-      "reference": "Proverbs 16:13"
-    },
-    {
-      "verse": "A king’s wrath is a messenger of death, but the wise will appease it.",
-      "reference": "Proverbs 16:14"
-    },
-    {
-      "verse": "When a king’s face brightens, it means life; his favor is like a rain cloud in spring.",
-      "reference": "Proverbs 16:15"
-    },
-    {
-      "verse": "How much better to get wisdom than gold, to get insight rather than silver!",
-      "reference": "Proverbs 16:16"
-    },
-    {
-      "verse": "The highway of the upright avoids evil; those who guard their ways preserve their lives.",
-      "reference": "Proverbs 16:17"
-    },
-    {
-      "verse": "Pride goes before destruction, a haughty spirit before a fall.",
-      "reference": "Proverbs 16:18"
-    },
-    {
-      "verse": "Better to be lowly in spirit along with the oppressed than to share plunder with the proud.",
-      "reference": "Proverbs 16:19"
-    },
-    {
-      "verse": "Whoever gives heed to instruction prospers, and blessed is the one who trusts in the Lord.",
-      "reference": "Proverbs 16:20"
-    },
-    {
-      "verse": "The wise in heart are called discerning, and gracious words promote instruction.",
-      "reference": "Proverbs 16:21"
-    },
-    {
-      "verse": "Prudence is a fountain of life to the prudent, but folly brings punishment to fools.",
-      "reference": "Proverbs 16:22"
-    },
-    {
-      "verse": "The hearts of the wise make their mouths prudent, and their lips promote instruction.",
-      "reference": "Proverbs 16:23"
-    },
-    {
-      "verse": "Gracious words are a honeycomb, sweet to the soul and healing to the bones.",
-      "reference": "Proverbs 16:24"
-    },
-    {
-      "verse": "There is a way that appears to be right, but in the end it leads to death.",
-      "reference": "Proverbs 16:25"
-    },
-    {
-      "verse": "The appetite of laborers works for them; their hunger drives them on.",
-      "reference": "Proverbs 16:26"
-    },
-    {
-      "verse": "A scoundrel plots evil, and on their lips it is like a scorching fire.",
-      "reference": "Proverbs 16:27"
-    },
-    {
-      "verse": "A perverse person stirs up conflict, and a gossip separates close friends.",
-      "reference": "Proverbs 16:28"
-    },
-    {
-      "verse": "A violent person entices their neighbor and leads them down a path that is not good.",
-      "reference": "Proverbs 16:29"
-    },
-    {
-      "verse": "Whoever winks with their eye is plotting perversity; whoever purses their lips is bent on evil.",
-      "reference": "Proverbs 16:30"
-    },
-    {
-      "verse": "Gray hair is a crown of splendor; it is attained in the way of righteousness.",
-      "reference": "Proverbs 16:31"
-    },
-    {
-      "verse": "Better a patient person than a warrior, one with self-control than one who takes a city.",
-      "reference": "Proverbs 16:32"
-    },
-    {
-      "verse": "The lot is cast into the lap, but its every decision is from the Lord.",
-      "reference": "Proverbs 16:33"
-    },
-    {
-      "verse": "Better a dry crust with peace and quiet than a house full of feasting, with strife.",
-      "reference": "Proverbs 17:1"
-    },
-    {
-      "verse": "A prudent servant will rule over a disgraceful son and will share the inheritance as one of the family.",
-      "reference": "Proverbs 17:2"
-    },
-    {
-      "verse": "The crucible for silver and the furnace for gold, but the Lord tests the heart.",
-      "reference": "Proverbs 17:3"
-    },
-    {
-      "verse": "A wicked person listens to deceitful lips; a liar pays attention to a destructive tongue.",
-      "reference": "Proverbs 17:4"
-    },
-    {
-      "verse": "Whoever mocks the poor shows contempt for their Maker; whoever gloats over disaster will not go unpunished.",
-      "reference": "Proverbs 17:5"
-    },
-    {
-      "verse": "Children’s children are a crown to the aged, and parents are the pride of their children.",
-      "reference": "Proverbs 17:6"
-    },
-    {
-      "verse": "Eloquent lips are unsuited to a godless fool—how much worse lying lips to a ruler!",
-      "reference": "Proverbs 17:7"
-    },
-    {
-      "verse": "A bribe is seen as a charm by the one who gives it; they think success will come at every turn.",
-      "reference": "Proverbs 17:8"
-    },
-    {
-      "verse": "Whoever would foster love covers over an offense, but whoever repeats the matter separates close friends.",
-      "reference": "Proverbs 17:9"
-    }
-
-]
-},
+  "data": {
+    "category": "Proverbs",
+    "verses": [
+      {
+        "verse": "The fear of the LORD is the beginning of knowledge, but the foolish despise wisdom and instruction.",
+        "reference": "Proverbs 1:7"
+      },
+      {
+        "verse": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+        "reference": "Proverbs 3:5-6"
+      },
+      {
+        "verse": "Don’t be wise in your own eyes. Fear the LORD, and depart from evil.",
+        "reference": "Proverbs 3:7"
+      },
+      {
+        "verse": "Honor the LORD with your substance, with the first fruits of all your increase;",
+        "reference": "Proverbs 3:9"
+      },
+      {
+        "verse": "Happy is the man who finds wisdom, the man who gets understanding.",
+        "reference": "Proverbs 3:13"
+      },
+      {
+        "verse": "By wisdom the LORD founded the earth. By understanding, he established the heavens.",
+        "reference": "Proverbs 3:19"
+      },
+      {
+        "verse": "Keep your heart with all diligence, for out of it is the wellspring of life.",
+        "reference": "Proverbs 4:23"
+      },
+      {
+        "verse": "The lips of the righteous feed many, but the foolish die for lack of understanding.",
+        "reference": "Proverbs 10:21"
+      },
+      {
+        "verse": "Pride only breeds quarrels, but wisdom is with people who take advice.",
+        "reference": "Proverbs 13:10"
+      },
+      {
+        "verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
+        "reference": "Proverbs 15:1"
+      },
+      {
+        "verse": "The LORD’s eyes are everywhere, keeping watch on the evil and the good.",
+        "reference": "Proverbs 15:3"
+      },
+      {
+        "verse": "Better is little, with the fear of the LORD, than great treasure with trouble.",
+        "reference": "Proverbs 15:16"
+      },
+      {
+        "verse": "Commit your deeds to the LORD, and your plans shall succeed.",
+        "reference": "Proverbs 16:3"
+      },
+      {
+        "verse": "Pride goes before destruction, and an arrogant spirit before a fall.",
+        "reference": "Proverbs 16:18"
+      },
+      {
+        "verse": "Gray hair is a crown of glory. It is attained by a life of righteousness.",
+        "reference": "Proverbs 16:31"
+      },
+      {
+        "verse": "A friend loves at all times; and a brother is born for adversity.",
+        "reference": "Proverbs 17:17"
+      },
+      {
+        "verse": "Even a fool, when he keeps silent, is counted wise. When he shuts his lips, he is thought to be discerning.",
+        "reference": "Proverbs 17:28"
+      },
+      {
+        "verse": "The LORD’s name is a strong tower: the righteous run to him, and are safe.",
+        "reference": "Proverbs 18:10"
+      },
+      {
+        "verse": "A man of many companions may be ruined, but there is a friend who sticks closer than a brother.",
+        "reference": "Proverbs 18:24"
+      },
+      {
+        "verse": "Wealth adds many friends, but the poor is separated from his friend.",
+        "reference": "Proverbs 19:4"
+      },
+      {
+        "verse": "There are many plans in a man’s heart, but the LORD’s counsel will prevail.",
+        "reference": "Proverbs 19:21"
+      },
+      {
+        "verse": "He who has pity on the poor lends to the LORD; he will reward him.",
+        "reference": "Proverbs 19:17"
+      },
+      {
+        "verse": "Wine is a mocker and beer is a brawler. Whoever is led astray by them is not wise.",
+        "reference": "Proverbs 20:1"
+      },
+      {
+        "verse": "A man’s steps are from the LORD; how then can man understand his way?",
+        "reference": "Proverbs 20:24"
+      },
+      {
+        "verse": "The horse is prepared for the day of battle; but victory is with the LORD.",
+        "reference": "Proverbs 21:31"
+      },
+      {
+        "verse": "Train up a child in the way he should go, and when he is old he will not depart from it.",
+        "reference": "Proverbs 22:6"
+      },
+      {
+        "verse": "The rich and the poor have this in common: The LORD is the maker of them all.",
+        "reference": "Proverbs 22:2"
+      },
+      {
+        "verse": "Don’t say, “I will pay back evil.” Wait for the LORD, and he will save you.",
+        "reference": "Proverbs 20:22"
+      },
+      {
+        "verse": "Don’t be envious of evil men, neither desire to be with them;",
+        "reference": "Proverbs 24:1"
+      },
+      {
+        "verse": "Through wisdom a house is built; by understanding it is established;",
+        "reference": "Proverbs 24:3"
+      },
+      {
+        "verse": "Like a muddied spring and a polluted well, so is a righteous man who gives way before the wicked.",
+        "reference": "Proverbs 25:26"
+      },
+      {
+        "verse": "If your enemy is hungry, give him food to eat. If he is thirsty, give him water to drink;",
+        "reference": "Proverbs 25:21"
+      },
+      {
+        "verse": "Iron sharpens iron; so a man sharpens his friend’s countenance.",
+        "reference": "Proverbs 27:17"
+      },
+      {
+        "verse": "Don’t boast about tomorrow; for you don’t know what a day may bring.",
+        "reference": "Proverbs 27:1"
+      },
+      {
+        "verse": "The wicked flee when no one pursues; but the righteous are as bold as a lion.",
+        "reference": "Proverbs 28:1"
+      },
+      {
+        "verse": "He who conceals his sins doesn’t prosper, but whoever confesses and renounces them finds mercy.",
+        "reference": "Proverbs 28:13"
+      },
+      {
+        "verse": "Where there is no revelation, the people cast off restraint; but one who keeps the law is blessed.",
+        "reference": "Proverbs 29:18"
+      },
+      {
+        "verse": "The righteous care about justice for the poor. The wicked aren’t concerned about knowledge.",
+        "reference": "Proverbs 29:7"
+      },
+      {
+        "verse": "“Every word of God is flawless. He is a shield to those who take refuge in him.",
+        "reference": "Proverbs 30:5"
+      },
+      {
+        "verse": "Give her of the fruit of her hands! Let her works praise her in the gates!",
+        "reference": "Proverbs 31:31"
+      },
+      {
+        "verse": "Charm is deceitful, and beauty is vain; but a woman who fears the LORD, she shall be praised.",
+        "reference": "Proverbs 31:30"
+      },
+      {
+        "verse": "The fear of the LORD is the beginning of wisdom. The knowledge of the Holy One is understanding.",
+        "reference": "Proverbs 9:10"
+      },
+      {
+        "verse": "The proverbs of Solomon. A wise son makes a glad father; but a foolish son brings grief to his mother.",
+        "reference": "Proverbs 10:1"
+      },
+      {
+        "verse": "The LORD’s blessing brings wealth, and he adds no trouble to it.",
+        "reference": "Proverbs 10:22"
+      },
+      {
+        "verse": "The way of the LORD is a stronghold to the upright, but it is a destruction to the workers of iniquity.",
+        "reference": "Proverbs 10:29"
+      },
+      {
+        "verse": "He who walks blamelessly walks surely, but he who perverts his ways will be found out.",
+        "reference": "Proverbs 10:9"
+      },
+      {
+        "verse": "Wealth gained dishonestly dwindles away, but he who gathers by hand makes it grow.",
+        "reference": "Proverbs 13:11"
+      },
+      {
+        "verse": "Hope deferred makes the heart sick, but when longing is fulfilled, it is a tree of life.",
+        "reference": "Proverbs 13:12"
+      },
+      {
+        "verse": "One who spares the rod hates his son, but one who loves him is careful to discipline him.",
+        "reference": "Proverbs 13:24"
+      },
+      {
+        "verse": "Every wise woman builds her house, but the foolish one tears it down with her own hands.",
+        "reference": "Proverbs 14:1"
+      },
+      {
+        "verse": "There is a way which seems right to a man, but in the end it leads to death.",
+        "reference": "Proverbs 14:12"
+      },
+      {
+        "verse": "The life of the body is a heart at peace, but envy rots the bones.",
+        "reference": "Proverbs 14:30"
+      },
+      {
+        "verse": "The LORD is far from the wicked, but he hears the prayer of the righteous.",
+        "reference": "Proverbs 15:29"
+      },
+      {
+        "verse": "All the ways of a man are clean in his own eyes, but the LORD weighs the motives.",
+        "reference": "Proverbs 16:2"
+      },
+      {
+        "verse": "How much better it is to get wisdom than gold! Yes, to get understanding is to be chosen rather than silver.",
+        "reference": "Proverbs 16:16"
+      },
+      {
+        "verse": "He who heeds the Word finds prosperity. Whoever trusts in the LORD is blessed.",
+        "reference": "Proverbs 16:20"
+      },
+      {
+        "verse": "Better is a dry morsel with quietness, than a house full of feasting with strife.",
+        "reference": "Proverbs 17:1"
+      },
+      {
+        "verse": "The beginning of strife is like breaching a dam, therefore stop contention before quarreling breaks out.",
+        "reference": "Proverbs 17:14"
+      },
+      {
+        "verse": "A man who isolates himself pursues selfishness, and defies all sound judgment.",
+        "reference": "Proverbs 18:1"
+      },
+      {
+        "verse": "He who answers before he hears, that is folly and shame to him.",
+        "reference": "Proverbs 18:13"
+      },
+      {
+        "verse": "He who pleads his cause first seems right— until another comes and questions him.",
+        "reference": "Proverbs 18:17"
+      },
+      {
+        "verse": "A foolish son is the calamity of his father. A wife’s quarrels are a continual dripping.",
+        "reference": "Proverbs 19:13"
+      },
+      {
+        "verse": "Discipline your son, for there is hope; don’t be a willing party to his death.",
+        "reference": "Proverbs 19:18"
+      },
+      {
+        "verse": "Listen to counsel and receive instruction, that you may be wise in your latter end.",
+        "reference": "Proverbs 19:20"
+      },
+      {
+        "verse": "It is an honor for a man to keep aloof from strife, but every fool will be quarreling.",
+        "reference": "Proverbs 20:3"
+      },
+      {
+        "verse": "Counsel in the heart of man is like deep water, but a man of understanding will draw it out.",
+        "reference": "Proverbs 20:5"
+      },
+      {
+        "verse": "Who can say, “I have made my heart pure. I am clean and without sin”?",
+        "reference": "Proverbs 20:9"
+      },
+      {
+        "verse": "The glory of young men is their strength. The splendor of old men is their gray hair.",
+        "reference": "Proverbs 20:29"
+      },
+      {
+        "verse": "The king’s heart is in the LORD’s hand like the watercourses. He turns it wherever he desires.",
+        "reference": "Proverbs 21:1"
+      },
+      {
+        "verse": "A high look and a proud heart, the lamp of the wicked, is sin.",
+        "reference": "Proverbs 21:4"
+      },
+      {
+        "verse": "The plans of the diligent surely lead to profit; and everyone who is hasty surely rushes to poverty.",
+        "reference": "Proverbs 21:5"
+      },
+      {
+        "verse": "He who follows after righteousness and kindness finds life, righteousness, and honor.",
+        "reference": "Proverbs 21:21"
+      },
+      {
+        "verse": "There is precious treasure and oil in the dwelling of the wise, but a foolish man swallows it up.",
+        "reference": "Proverbs 21:20"
+      },
+      {
+        "verse": "A stingy man hurries after riches, and doesn’t know that poverty waits for him.",
+        "reference": "Proverbs 28:22"
+      },
+      {
+        "verse": "He who increases his wealth by excessive interest gathers it for one who has pity on the poor.",
+        "reference": "Proverbs 28:8"
+      },
+      {
+        "verse": "Evil men don’t understand justice; but those who seek the LORD understand it fully.",
+        "reference": "Proverbs 28:5"
+      },
+      {
+        "verse": "Better is the poor who walks in his integrity than he who is perverse in his ways, and he is rich.",
+        "reference": "Proverbs 28:6"
+      },
+      {
+        "verse": "He who robs his father and drives away his mother is a son who causes shame and brings reproach.",
+        "reference": "Proverbs 19:26"
+      },
+      {
+        "verse": "He who is greedy for gain troubles his own house, but he who hates bribes will live.",
+        "reference": "Proverbs 15:27"
+      },
+      {
+        "verse": "The way of the wicked is an abomination to the LORD, but he loves him who follows after righteousness.",
+        "reference": "Proverbs 15:9"
+      },
+      {
+        "verse": "A wise son listens to his father’s instruction, but a scoffer doesn’t listen to rebuke.",
+        "reference": "Proverbs 13:1"
+      },
+      {
+        "verse": "By the fruit of his lips, a man enjoys good things, but the unfaithful crave violence.",
+        "reference": "Proverbs 13:2"
+      },
+      {
+        "verse": "He who guards his mouth guards his soul. One who opens wide his lips comes to ruin.",
+        "reference": "Proverbs 13:3"
+      },
+      {
+        "verse": "The light of the righteous shines brightly, but the lamp of the wicked is snuffed out.",
+        "reference": "Proverbs 13:9"
+      },
+      {
+        "verse": "Whoever despises instruction will pay for it, but he who respects a command will be rewarded.",
+        "reference": "Proverbs 13:13"
+      },
+      {
+        "verse": "The teaching of the wise is a spring of life, to turn from the snares of death.",
+        "reference": "Proverbs 13:14"
+      },
+      {
+        "verse": "A wicked messenger falls into trouble, but a trustworthy envoy gains healing.",
+        "reference": "Proverbs 13:17"
+      },
+      {
+        "verse": "Poverty and shame come to him who refuses discipline, but he who heeds correction shall be honored.",
+        "reference": "Proverbs 13:18"
+      },
+      {
+        "verse": "One who walks with wise men grows wise, but a companion of fools suffers harm.",
+        "reference": "Proverbs 13:20"
+      },
+      {
+        "verse": "The righteous one eats to the satisfying of his soul, but the belly of the wicked goes hungry.",
+        "reference": "Proverbs 13:25"
+      },
+      {
+        "verse": "He who walks in his uprightness fears the LORD, but he who is perverse in his ways despises him.",
+        "reference": "Proverbs 14:2"
+      },
+      {
+        "verse": "The fool’s talk brings a rod to his back, but the lips of the wise protect them.",
+        "reference": "Proverbs 14:3"
+      },
+      {
+        "verse": "Where no oxen are, the crib is clean, but much increase is by the strength of the ox.",
+        "reference": "Proverbs 14:4"
+      },
+      {
+        "verse": "A truthful witness will not lie, but a false witness pours out lies.",
+        "reference": "Proverbs 14:5"
+      },
+      {
+        "verse": "A scoffer seeks wisdom, and doesn’t find it, but knowledge comes easily to a discerning person.",
+        "reference": "Proverbs 14:6"
+      },
+      {
+        "verse": "Stay away from a foolish man, for you won’t find knowledge on his lips.",
+        "reference": "Proverbs 14:7"
+      },
+      {
+        "verse": "The wisdom of the prudent is to think about his way, but the folly of fools is deceit.",
+        "reference": "Proverbs 14:8"
+      },
+      {
+        "verse": "Fools mock at making atonement for sins, but among the upright there is good will.",
+        "reference": "Proverbs 14:9"
+      },
+      {
+        "verse": "The heart knows its own bitterness and joy; he will not share these with a stranger.",
+        "reference": "Proverbs 14:10"
+      },
+      {
+        "verse": "The house of the wicked will be overthrown, but the tent of the upright will flourish.",
+        "reference": "Proverbs 14:11"
+      },
+      {
+        "verse": "Even in laughter the heart may be sorrowful, and mirth may end in heaviness.",
+        "reference": "Proverbs 14:13"
+      },
+      {
+        "verse": "The unfaithful will be repaid for his own ways; likewise a good man will be rewarded for his ways.",
+        "reference": "Proverbs 14:14"
+      },
+      {
+        "verse": "A simple man believes everything, but the prudent man carefully considers his ways.",
+        "reference": "Proverbs 14:15"
+      },
+      {
+        "verse": "A wise man fears and shuns evil, but the fool is hot headed and reckless.",
+        "reference": "Proverbs 14:16"
+      },
+      {
+        "verse": "He who is quick to become angry will commit folly, and a crafty man is hated.",
+        "reference": "Proverbs 14:17"
+      },
+      {
+        "verse": "The simple inherit folly, but the prudent are crowned with knowledge.",
+        "reference": "Proverbs 14:18"
+      },
+      {
+        "verse": "The evil bow down before the good, and the wicked at the gates of the righteous.",
+        "reference": "Proverbs 14:19"
+      },
+      {
+        "verse": "The poor person is shunned even by his own neighbor, but the rich person has many friends.",
+        "reference": "Proverbs 14:20"
+      },
+      {
+        "verse": "He who despises his neighbor sins, but he who has pity on the poor is blessed.",
+        "reference": "Proverbs 14:21"
+      },
+      {
+        "verse": "Don’t they go astray who plot evil? But love and faithfulness belong to those who plan good.",
+        "reference": "Proverbs 14:22"
+      },
+      {
+        "verse": "In all hard work there is profit, but the talk of the lips leads only to poverty.",
+        "reference": "Proverbs 14:23"
+      },
+      {
+        "verse": "The crown of the wise is their riches, but the folly of fools crowns them with folly.",
+        "reference": "Proverbs 14:24"
+      },
+      {
+        "verse": "A truthful witness saves souls, but a false witness is deceitful.",
+        "reference": "Proverbs 14:25"
+      },
+      {
+        "verse": "In the fear of the LORD is a secure fortress, and he will be a refuge for his children.",
+        "reference": "Proverbs 14:26"
+      },
+      {
+        "verse": "The fear of the LORD is a fountain of life, turning people from the snares of death.",
+        "reference": "Proverbs 14:27"
+      },
+      {
+        "verse": "In the multitude of people is the king’s glory, but in the lack of people is the destruction of the prince.",
+        "reference": "Proverbs 14:28"
+      },
+      {
+        "verse": "He who is slow to anger has great understanding, but he who has a quick temper displays folly.",
+        "reference": "Proverbs 14:29"
+      },
+      {
+        "verse": "He who oppresses the poor shows contempt for his Maker, but he who is kind to the needy honors him.",
+        "reference": "Proverbs 14:31"
+      },
+      {
+        "verse": "The wicked is brought down in his calamity, but in death, the righteous has a refuge.",
+        "reference": "Proverbs 14:32"
+      },
+      {
+        "verse": "Wisdom rests in the heart of one who has understanding, and is even made known in the inward part of fools.",
+        "reference": "Proverbs 14:33"
+      },
+      {
+        "verse": "Righteousness exalts a nation, but sin is a disgrace to any people.",
+        "reference": "Proverbs 14:34"
+      },
+      {
+        "verse": "The king’s favor is toward a servant who deals wisely, but his wrath is toward one who causes shame.",
+        "reference": "Proverbs 14:35"
+      },
+      {
+        "verse": "The tongue of the wise commends knowledge, but the mouths of fools gush out folly.",
+        "reference": "Proverbs 15:2"
+      },
+      {
+        "verse": "A gentle tongue is a tree of life, but deceit in it crushes the spirit.",
+        "reference": "Proverbs 15:4"
+      },
+      {
+        "verse": "A fool despises his father’s correction, but he who heeds reproof shows prudence.",
+        "reference": "Proverbs 15:5"
+      },
+      {
+        "verse": "In the house of the righteous is much treasure, but the income of the wicked brings trouble.",
+        "reference": "Proverbs 15:6"
+      },
+      {
+        "verse": "The lips of the wise spread knowledge; not so with the heart of fools.",
+        "reference": "Proverbs 15:7"
+      },
+      {
+        "verse": "The sacrifice made by the wicked is an abomination to the LORD, but the prayer of the upright is his delight.",
+        "reference": "Proverbs 15:8"
+      },
+      {
+        "verse": "There is stern discipline for one who forsakes the way. Whoever hates reproof shall die.",
+        "reference": "Proverbs 15:10"
+      },
+      {
+        "verse": "Sheol and Abaddon are before the LORD— how much more then the hearts of the children of men!",
+        "reference": "Proverbs 15:11"
+      },
+      {
+        "verse": "A scoffer doesn’t love to be reproved; he will not go to the wise.",
+        "reference": "Proverbs 15:12"
+      },
+      {
+        "verse": "A glad heart makes a cheerful face, but an aching heart breaks the spirit.",
+        "reference": "Proverbs 15:13"
+      },
+      {
+        "verse": "The heart of one who has understanding seeks knowledge, but the mouths of fools feed on folly.",
+        "reference": "Proverbs 15:14"
+      },
+      {
+        "verse": "All the days of the afflicted are wretched, but one who has a cheerful heart enjoys a continual feast.",
+        "reference": "Proverbs 15:15"
+      },
+      {
+        "verse": "Better is a dinner of herbs, where love is, than a fattened calf with hatred.",
+        "reference": "Proverbs 15:17"
+      },
+      {
+        "verse": "A wrathful man stirs up contention, but one who is slow to anger appeases strife.",
+        "reference": "Proverbs 15:18"
+      },
+      {
+        "verse": "The way of the sluggard is like a thorn patch, but the path of the upright is a highway.",
+        "reference": "Proverbs 15:19"
+      },
+      {
+        "verse": "A wise son makes a father glad, but a foolish man despises his mother.",
+        "reference": "Proverbs 15:20"
+      },
+      {
+        "verse": "Folly is joy to one who is void of wisdom, but a man of understanding keeps his way straight.",
+        "reference": "Proverbs 15:21"
+      },
+      {
+        "verse": "Where there is no counsel, plans fail; but in a multitude of counselors they are established.",
+        "reference": "Proverbs 15:22"
+      },
+      {
+        "verse": "Joy comes to a man with the reply of his mouth. How good is a word at the right time!",
+        "reference": "Proverbs 15:23"
+      },
+      {
+        "verse": "The path of life leads upward for the wise, to keep him from going downward to Sheol.",
+        "reference": "Proverbs 15:24"
+      },
+      {
+        "verse": "The LORD will uproot the house of the proud, but he will keep the widow’s borders intact.",
+        "reference": "Proverbs 15:25"
+      },
+      {
+        "verse": "The LORD detests the thoughts of the wicked, but the thoughts of the pure are pleasing.",
+        "reference": "Proverbs 15:26"
+      },
+      {
+        "verse": "The heart of the righteous weighs answers, but the mouth of the wicked gushes out evil.",
+        "reference": "Proverbs 15:28"
+      },
+      {
+        "verse": "The light of the eyes rejoices the heart. Good news gives health to the bones.",
+        "reference": "Proverbs 15:30"
+      },
+      {
+        "verse": "The ear that listens to reproof lives, and will be at home among the wise.",
+        "reference": "Proverbs 15:31"
+      },
+      {
+        "verse": "He who refuses correction despises his own soul, but he who listens to reproof gets understanding.",
+        "reference": "Proverbs 15:32"
+      },
+      {
+        "verse": "The fear of the LORD teaches wisdom. Before honor is humility.",
+        "reference": "Proverbs 15:33"
+      },
+      {
+        "verse": "The plans of the heart belong to man, but the answer of the tongue is from the LORD.",
+        "reference": "Proverbs 16:1"
+      },
+      {
+        "verse": "The LORD has made everything for its own end— yes, even the wicked for the day of evil.",
+        "reference": "Proverbs 16:4"
+      },
+      {
+        "verse": "Everyone who is proud in heart is an abomination to the LORD; they shall certainly not be unpunished.",
+        "reference": "Proverbs 16:5"
+      },
+      {
+        "verse": "By mercy and truth iniquity is atoned for. By the fear of the LORD men depart from evil.",
+        "reference": "Proverbs 16:6"
+      },
+      {
+        "verse": "When a man’s ways please the LORD, he makes even his enemies to be at peace with him.",
+        "reference": "Proverbs 16:7"
+      },
+      {
+        "verse": "Better is a little with righteousness, than great revenues with injustice.",
+        "reference": "Proverbs 16:8"
+      },
+      {
+        "verse": "A man’s heart plans his course, but the LORD directs his steps.",
+        "reference": "Proverbs 16:9"
+      },
+      {
+        "verse": "Inspired judgments are on the lips of the king. He shall not betray his mouth.",
+        "reference": "Proverbs 16:10"
+      },
+      {
+        "verse": "Honest balances and scales are the LORD’s; all the weights in the bag are his work.",
+        "reference": "Proverbs 16:11"
+      },
+      {
+        "verse": "It is an abomination for kings to do wrong, for the throne is established by righteousness.",
+        "reference": "Proverbs 16:12"
+      },
+      {
+        "verse": "Righteous lips are the delight of kings. They value one who speaks the truth.",
+        "reference": "Proverbs 16:13"
+      },
+      {
+        "verse": "The king’s wrath is a messenger of death, but a wise man will pacify it.",
+        "reference": "Proverbs 16:14"
+      },
+      {
+        "verse": "In the light of the king’s face is life. His favor is like a cloud of the spring rain.",
+        "reference": "Proverbs 16:15"
+      },
+      {
+        "verse": "The highway of the upright is to depart from evil. He who keeps his way preserves his soul.",
+        "reference": "Proverbs 16:17"
+      },
+      {
+        "verse": "It is better to be of a lowly spirit with the poor, than to divide the plunder with the proud.",
+        "reference": "Proverbs 16:19"
+      },
+      {
+        "verse": "The wise in heart shall be called prudent. Pleasantness of the lips promotes instruction.",
+        "reference": "Proverbs 16:21"
+      },
+      {
+        "verse": "Understanding is a fountain of life to one who has it, but the punishment of fools is their folly.",
+        "reference": "Proverbs 16:22"
+      },
+      {
+        "verse": "The heart of the wise instructs his mouth, and adds learning to his lips.",
+        "reference": "Proverbs 16:23"
+      },
+      {
+        "verse": "Pleasant words are a honeycomb, sweet to the soul, and health to the bones.",
+        "reference": "Proverbs 16:24"
+      },
+      {
+        "verse": "There is a way which seems right to a man, but in the end it leads to death.",
+        "reference": "Proverbs 16:25"
+      },
+      {
+        "verse": "The appetite of the laboring man labors for him, for his mouth urges him on.",
+        "reference": "Proverbs 16:26"
+      },
+      {
+        "verse": "A worthless man devises mischief. His speech is like a scorching fire.",
+        "reference": "Proverbs 16:27"
+      },
+      {
+        "verse": "A perverse man stirs up strife. A whisperer separates close friends.",
+        "reference": "Proverbs 16:28"
+      },
+      {
+        "verse": "A man of violence entices his neighbor, and leads him in a way that is not good.",
+        "reference": "Proverbs 16:29"
+      },
+      {
+        "verse": "One who winks his eyes to plot perversities, one who compresses his lips, is bent on evil.",
+        "reference": "Proverbs 16:30"
+      },
+      {
+        "verse": "One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city.",
+        "reference": "Proverbs 16:32"
+      },
+      {
+        "verse": "The lot is cast into the lap, but its every decision is from the LORD.",
+        "reference": "Proverbs 16:33"
+      },
+      {
+        "verse": "A servant who deals wisely will rule over a son who causes shame, and shall have a part in the inheritance among the brothers.",
+        "reference": "Proverbs 17:2"
+      },
+      {
+        "verse": "The refining pot is for silver, and the furnace for gold, but the LORD tests the hearts.",
+        "reference": "Proverbs 17:3"
+      },
+      {
+        "verse": "An evildoer heeds wicked lips. A liar gives ear to a mischievous tongue.",
+        "reference": "Proverbs 17:4"
+      },
+      {
+        "verse": "Whoever mocks the poor reproaches his Maker. He who is glad at calamity shall not be unpunished.",
+        "reference": "Proverbs 17:5"
+      },
+      {
+        "verse": "Children’s children are the crown of old men; the glory of children is their parents.",
+        "reference": "Proverbs 17:6"
+      },
+      {
+        "verse": "Excellent speech isn’t fitting for a fool, much less do lying lips fit a prince.",
+        "reference": "Proverbs 17:7"
+      },
+      {
+        "verse": "A bribe is a precious stone in the eyes of him who gives it; wherever he turns, he prospers.",
+        "reference": "Proverbs 17:8"
+      },
+      {
+        "verse": "He who covers an offense promotes love; but he who repeats a matter separates best friends.",
+        "reference": "Proverbs 17:9"
+      }
+    ]
+  },
   "error": []
 }
-
-
-
-

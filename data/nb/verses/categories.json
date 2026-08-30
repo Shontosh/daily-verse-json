@@ -5,87 +5,10 @@
   "data": {
     "categories": [
       {
-        "id": "peace",
-        "name": "Fred",
-        "slug": "peace",
-        "accent": "0xFFE0FBFC",
-        "free": true
-      },
-      {
-        "id": "love",
-        "name": "Kjærlighet",
-        "slug": "love",
-        "accent": "0xFFFAE1DD",
-        "free": true
-      },
-      {
-        "id": "hope",
-        "name": "Håp",
-        "slug": "hope",
-        "accent": "0xFFFFECB8",
-        "free": true
-      },
-      {
-        "id": "faith",
-        "name": "Tro",
-        "slug": "faith",
-        "accent": "0xFFD8E2DC",
-        "free": true
-      },
-      {
-        "id": "healing",
-        "name": "Helbredelse",
-        "slug": "healing",
-        "accent": "0xFFD6EBE4",
-        "free": true
-      },
-      {
-        "id": "psalm",
-        "name": "Salmene",
-        "slug": "psalm",
-        "accent": "0xFFDFE7FD",
-        "free": true
-      },
-      {
-        "id": "proverbs",
-        "name": "Ordspråkene",
-        "slug": "proverbs",
-        "accent": "0xFFF0EFEB",
-        "free": true
-      },
-      {
-        "id": "morning",
-        "name": "Morgen",
-        "slug": "morning",
-        "accent": "0xFFFBF8EC",
-        "free": true
-      },
-      {
-        "id": "evening",
-        "name": "Kveld",
-        "slug": "evening",
-        "accent": "0xFFEAE4E9",
-        "free": true
-      },
-      {
-        "id": "strength",
-        "name": "Styrke",
-        "slug": "strength",
-        "accent": "0xFFE6CCB2",
-        "free": true
-      },
-      {
-        "id": "wisdom",
-        "name": "Visdom",
-        "slug": "wisdom",
-        "accent": "0xFFECE4DB",
-        "free": true
-      },
-      {
-        "id": "gratitude",
-        "name": "Takknemlighet",
-        "slug": "gratitude",
-        "accent": "0xFFE8DAEF",
+        "id": "birthday",
+        "name": "Bursdag",
+        "slug": "birthday",
+        "accent": "0xFFFDE2E4",
         "free": true
       },
       {
@@ -103,10 +26,52 @@
         "free": true
       },
       {
-        "id": "birthday",
-        "name": "Bursdag",
-        "slug": "birthday",
-        "accent": "0xFFFDE2E4",
+        "id": "evening",
+        "name": "Kveld",
+        "slug": "evening",
+        "accent": "0xFFEAE4E9",
+        "free": true
+      },
+      {
+        "id": "faith",
+        "name": "Tro",
+        "slug": "faith",
+        "accent": "0xFFD8E2DC",
+        "free": true
+      },
+      {
+        "id": "gratitude",
+        "name": "Takknemlighet",
+        "slug": "gratitude",
+        "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "healing",
+        "name": "Helbredelse",
+        "slug": "healing",
+        "accent": "0xFFD6EBE4",
+        "free": true
+      },
+      {
+        "id": "hope",
+        "name": "Håp",
+        "slug": "hope",
+        "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "love",
+        "name": "Kjærlighet",
+        "slug": "love",
+        "accent": "0xFFFAE1DD",
+        "free": true
+      },
+      {
+        "id": "morning",
+        "name": "Morgen",
+        "slug": "morning",
+        "accent": "0xFFFBF8EC",
         "free": true
       },
       {
@@ -114,6 +79,41 @@
         "name": "Nyttår",
         "slug": "new-year",
         "accent": "0xFFCDE4DA",
+        "free": true
+      },
+      {
+        "id": "peace",
+        "name": "Fred",
+        "slug": "peace",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "proverbs",
+        "name": "Ordspråkene",
+        "slug": "proverbs",
+        "accent": "0xFFF0EFEB",
+        "free": true
+      },
+      {
+        "id": "psalm",
+        "name": "Salmene",
+        "slug": "psalm",
+        "accent": "0xFFDFE7FD",
+        "free": true
+      },
+      {
+        "id": "strength",
+        "name": "Styrke",
+        "slug": "strength",
+        "accent": "0xFFE6CCB2",
+        "free": true
+      },
+      {
+        "id": "wisdom",
+        "name": "Visdom",
+        "slug": "wisdom",
+        "accent": "0xFFECE4DB",
         "free": true
       }
     ]

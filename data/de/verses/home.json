@@ -3,43 +3,1155 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Luther 1912.",
+    "attribution": "Lutherbibel 1912 (gemeinfrei).",
     "daily_verse": {
-      "verse": "Sei getrost und unverzagt. Fürchte dich nicht; der HERR, dein Gott, ist mit dir.",
+      "verse": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst.",
       "reference": "Josua 1:9"
     },
     "weekly_verse": {
-      "verse": "Der HERR wird für euch streiten, und ihr werdet stille sein.",
+      "verse": "Der HERR wird für euch streiten, und ihr werdet still sein.",
       "reference": "2. Mose 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Sei getrost und unverzagt. Fürchte dich nicht; der HERR, dein Gott, ist mit dir.",
+        "verse": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst.",
         "reference": "Josua 1:9"
       },
       {
-        "verse": "Der HERR wird für euch streiten, und ihr werdet stille sein.",
+        "verse": "Der HERR wird für euch streiten, und ihr werdet still sein.",
         "reference": "2. Mose 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
+        "verse": "Ein Psalm Davids. Der HERR ist mein Hirte; mir wird nichts mangeln.",
         "reference": "Psalm 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Ich vermag alles durch den, der mich mächtig macht, Christus.",
+        "reference": "Philipper 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Alle Sorge werfet auf ihn; denn er sorgt für euch.",
+        "reference": "1. Petrus 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Du erhältst stets Frieden nach gewisser Zusage; denn man verläßt sich auf dich.",
+        "reference": "Jesaja 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet.",
+        "reference": "Jeremia 29:11"
+      },
+      {
+        "verse": "Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",
+        "reference": "Johannes 3:16"
+      },
+      {
+        "verse": "Wir wissen aber, daß denen, die Gott lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind.",
+        "reference": "Römer 8:28"
+      },
+      {
+        "verse": "Ein Lied der Kinder Korah, von der Jugend, vorzusingen. Gott ist unsre Zuversicht und Stärke. Eine Hilfe in den großen Nöten, die uns getroffen haben.",
+        "reference": "Psalm 46:1"
+      },
+      {
+        "verse": "fürchte dich nicht, ich bin mit dir; weiche nicht, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit.",
+        "reference": "Jesaja 41:10"
+      },
+      {
+        "verse": "Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken.",
+        "reference": "Matthäus 11:28"
+      },
+      {
+        "verse": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden. Und der Friede Gottes, welcher höher ist denn alle Vernunft, bewahre eure Herzen und Sinne in Christo Jesu!",
+        "reference": "Philipper 4:6-7"
+      },
+      {
+        "verse": "Ein Psalm Davids. Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich fürchten! Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen!",
+        "reference": "Psalm 27:1"
+      },
+      {
+        "verse": "Den Frieden lasse ich euch, meinen Frieden gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht.",
+        "reference": "Johannes 14:27"
+      },
+      {
+        "verse": "Der Gott aber der Hoffnung erfülle euch mit aller Freude und Frieden im Glauben, daß ihr völlige Hoffnung habet durch die Kraft des heiligen Geistes.",
+        "reference": "Römer 15:13"
+      },
+      {
+        "verse": "Denn Gott hat uns nicht gegeben den Geist der Furcht, sondern der Kraft und der Liebe und der Zucht.",
+        "reference": "2. Timotheus 1:7"
+      },
+      {
+        "verse": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn traut!",
+        "reference": "Psalm 34:8"
+      },
+      {
+        "verse": "aber die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden.",
+        "reference": "Jesaja 40:31"
+      },
+      {
+        "verse": "Verlaß dich auf den HERRN von ganzem Herzen und verlaß dich nicht auf deinen Verstand; sondern gedenke an ihn in allen deinen Wegen, so wird er dich recht führen.",
+        "reference": "Sprüche 3:5-6"
+      },
+      {
+        "verse": "Trachtet am ersten nach dem Reich Gottes und nach seiner Gerechtigkeit, so wird euch solches alles zufallen.",
+        "reference": "Matthäus 6:33"
+      },
+      {
+        "verse": "Solches habe ich mit euch geredet, daß ihr in mir Frieden habet. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden.",
+        "reference": "Johannes 16:33"
+      },
+      {
+        "verse": "Befiehl dem HERRN deine Wege und hoffe auf ihn; er wird's wohl machen",
+        "reference": "Psalm 37:5"
+      },
+      {
+        "verse": "Die Güte des HERRN ist's, daß wir nicht gar aus sind; seine Barmherzigkeit hat noch kein Ende, sondern sie ist alle Morgen neu, und deine Treue ist groß.",
+        "reference": "Klagelieder 3:22-23"
+      },
+      {
+        "verse": "Jesus Christus gestern und heute und derselbe auch in Ewigkeit.",
+        "reference": "Hebräer 13:8"
+      },
+      {
+        "verse": "Alle gute Gabe und alle vollkommene Gabe kommt von obenherab, von dem Vater des Lichts, bei welchem ist keine Veränderung noch Wechsel des Lichtes und der Finsternis.",
+        "reference": "Jakobus 1:17"
+      },
+      {
+        "verse": "Wer unter dem Schirm des Höchsten sitzt und unter dem Schatten des Allmächtigen bleibt, der spricht zu dem HERRN: Meine Zuversicht und meine Burg, mein Gott, auf den ich hoffe.",
+        "reference": "Psalm 91:1-2"
+      },
+      {
+        "verse": "Denn so du durch Wasser gehst, will ich bei dir sein, daß dich die Ströme nicht sollen ersäufen; und so du ins Feuer gehst, sollst du nicht brennen, und die Flamme soll dich nicht versengen.",
+        "reference": "Jesaja 43:2"
+      },
+      {
+        "verse": "Seid getrost und unverzagt, fürchtet euch nicht und laßt euch nicht vor ihnen grauen; denn der HERR, dein Gott, wird selber mit dir wandeln und wird die Hand nicht abtun noch dich verlassen.",
+        "reference": "5. Mose 31:6"
+      },
+      {
+        "verse": "Ein Lied im höhern Chor. Ich hebe meine Augen auf zu den Bergen von welchen mir Hilfe kommt. Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat.",
+        "reference": "Psalm 121:1-2"
+      },
+      {
+        "verse": "Was wollen wir nun hierzu sagen? Ist Gott für uns, wer mag wider uns sein?",
+        "reference": "Römer 8:31"
+      },
+      {
+        "verse": "Furcht ist nicht in der Liebe, sondern die völlige Liebe treibt die Furcht aus; denn die Furcht hat Pein. Wer sich aber fürchtet, der ist nicht völlig in der Liebe.",
+        "reference": "1. Johannes 4:18"
+      },
+      {
+        "verse": "Die Frucht aber des Geistes ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut, Keuschheit. Wider solche ist das Gesetz nicht.",
+        "reference": "Galater 5:22-23"
+      },
+      {
+        "verse": "Denn aus Gnade seid ihr selig geworden durch den Glauben, und das nicht aus euch: Gottes Gabe ist es, nicht aus den Werken, auf daß sich nicht jemand rühme.",
+        "reference": "Epheser 2:8-9"
+      },
+      {
+        "verse": "Es ist dir gesagt, Mensch, was gut ist und was der HERR von dir fordert, nämlich Gottes Wort halten und Liebe üben und demütig sein vor deinem Gott.",
+        "reference": "Micha 6:8"
+      },
+      {
+        "verse": "denn der HERR, dein Gott, ist bei dir, ein starker Heiland; er wird sich über dich freuen und dir freundlich sein und vergeben und wird über dir mit Schall fröhlich sein.",
+        "reference": "Zephanja 3:17"
+      },
+      {
+        "verse": "Ich danke dir dafür, daß ich wunderbar gemacht bin; wunderbar sind deine Werke, und das erkennt meine Seele wohl.",
+        "reference": "Psalm 139:14"
+      },
+      {
+        "verse": "Denn es sollen wohl Berge weichen und Hügel hinfallen; aber meine Gnade soll nicht von dir weichen, und der Bund meines Friedens soll nicht hinfallen, spricht der HERR, dein Erbarmer.",
+        "reference": "Jesaja 54:10"
+      },
+      {
+        "verse": "Da redete Jesus abermals zu ihnen und sprach: Ich bin das Licht der Welt; wer mir nachfolgt, der wird nicht wandeln in der Finsternis, sondern wir das Licht des Lebens haben.",
+        "reference": "Johannes 8:12"
+      },
+      {
+        "verse": "Ihr seid das Licht der Welt. Es kann die Stadt, die auf einem Berge liegt, nicht verborgen sein.",
+        "reference": "Matthäus 5:14"
+      },
+      {
+        "verse": "Laß dir wohl gefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Hort und mein Erlöser.",
+        "reference": "Psalm 19:14"
+      },
+      {
+        "verse": "Und der Friede Gottes regiere in euren Herzen, zu welchem ihr auch berufen seid in einem Leibe; und seid dankbar!",
+        "reference": "Kolosser 3:15"
+      },
+      {
+        "verse": "Seid allezeit fröhlich, betet ohne Unterlaß, seid dankbar in allen Dingen; denn das ist der Wille Gottes in Christo Jesu an euch.",
+        "reference": "1. Thessalonicher 5:16-18"
+      },
+      {
+        "verse": "Es ist aber der Glaube eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht.",
+        "reference": "Hebräer 11:1"
+      },
+      {
+        "verse": "nahet euch zu Gott, so naht er sich zu euch. Reiniget die Hände, ihr Sünder, und macht eure Herzen keusch, ihr Wankelmütigen.",
+        "reference": "Jakobus 4:8"
+      },
+      {
+        "verse": "So demütiget euch nun unter die gewaltige Hand Gottes, daß er euch erhöhe zu seiner Zeit.",
+        "reference": "1. Petrus 5:6"
+      },
+      {
+        "verse": "und Gott wird abwischen alle Tränen von ihren Augen, und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz wird mehr sein; denn das Erste ist vergangen.",
+        "reference": "Offenbarung 21:4"
+      },
+      {
+        "verse": "Du tust mir kund den Weg zum Leben; vor dir ist Freude die Fülle und liebliches Wesen zu deiner Rechten ewiglich.",
+        "reference": "Psalm 16:11"
+      },
+      {
+        "verse": "Suchet den HERRN, solange er zu finden ist; rufet ihn an, solange er nahe ist.",
+        "reference": "Jesaja 55:6"
+      },
+      {
+        "verse": "Und ich will euch die Jahre erstatten, welche die Heuschrecken, Käfer, Geschmeiß und Raupen, mein großes Heer, so ich unter euch schickte, gefressen haben;",
+        "reference": "Joel 2:25"
+      },
+      {
+        "verse": "Der HERR ist gütig und eine Feste zur Zeit der Not und kennt die, die auf ihn trauen.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "Denn der HERR ist meine Kraft und wird meine Füße machen wie Hirschfüße und wird mich auf meine Höhen führen. Vorzusingen auf meinem Saitenspiel.",
+        "reference": "Habakuk 3:19"
+      },
+      {
+        "verse": "und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der Welt Ende.",
+        "reference": "Matthäus 28:20"
+      },
+      {
+        "verse": "Denn bei Gott ist kein Ding unmöglich.",
+        "reference": "Lukas 1:37"
+      },
+      {
+        "verse": "Ein Dieb kommt nur, daß er stehle, würge und umbringe.",
+        "reference": "Johannes 10:10"
+      },
+      {
+        "verse": "sondern ihr werdet die Kraft des Heiligen Geistes empfangen, welcher auf euch kommen wird, und werdet meine Zeugen sein zu Jerusalem und in ganz Judäa und Samarien und bis an das Ende der Erde.",
+        "reference": "Apostelgeschichte 1:8"
+      },
+      {
+        "verse": "Und stellet euch nicht dieser Welt gleich, sondern verändert euch durch die Erneuerung eures Sinnes, auf daß ihr prüfen möget, welches da sei der gute, wohlgefällige und vollkommene Gotteswille.",
+        "reference": "Römer 12:2"
+      },
+      {
+        "verse": "Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; aber die Liebe ist die größte unter ihnen.",
+        "reference": "1. Korinther 13:13"
+      },
+      {
+        "verse": "Darum, ist jemand in Christo, so ist er eine neue Kreatur; das Alte ist vergangen, siehe, es ist alles neu geworden!",
+        "reference": "2. Korinther 5:17"
+      },
+      {
+        "verse": "Lasset uns aber Gutes tun und nicht müde werden; denn zu seiner Zeit werden wir auch ernten ohne Aufhören.",
+        "reference": "Galater 6:9"
+      },
+      {
+        "verse": "Dem aber, der überschwenglich tun kann über alles, das wir bitten oder verstehen, nach der Kraft, die da in uns wirkt,",
+        "reference": "Epheser 3:20"
+      },
+      {
+        "verse": "und bin desselben in guter Zuversicht, daß, der in euch angefangen hat das gute Werk, der wird's auch vollführen bis an den Tag Jesu Christi.",
+        "reference": "Philipper 1:6"
+      },
+      {
+        "verse": "Alles, was ihr tut, das tut von Herzen als dem HERRN und nicht den Menschen,",
+        "reference": "Kolosser 3:23"
+      },
+      {
+        "verse": "Denn alle Schrift, von Gott eingegeben, ist nütze zur Lehre, zur Strafe, zur Besserung, zur Züchtigung in der Gerechtigkeit,",
+        "reference": "2. Timotheus 3:16"
+      },
+      {
+        "verse": "Denn es ist erschienen die heilsame Gnade Gottes allen Menschen",
+        "reference": "Titus 2:11"
+      },
+      {
+        "verse": "Darum laßt uns hinzutreten mit Freudigkeit zu dem Gnadenstuhl, auf daß wir Barmherzigkeit empfangen und Gnade finden auf die Zeit, wenn uns Hilfe not sein wird.",
+        "reference": "Hebräer 4:16"
+      },
+      {
+        "verse": "So aber jemand unter euch Weisheit mangelt, der bitte Gott, der da gibt einfältig jedermann und rücket's niemand auf, so wird sie ihm gegeben werden.",
+        "reference": "Jakobus 1:5"
+      },
+      {
+        "verse": "So wir aber unsre Sünden bekennen, so ist er treu und gerecht, daß er uns die Sünden vergibt und reinigt uns von aller Untugend.",
+        "reference": "1. Johannes 1:9"
+      },
+      {
+        "verse": "Wohl dem, der nicht wandelt im Rat der Gottlosen noch tritt auf den Weg Sünder noch sitzt, da die Spötter sitzen, sondern hat Lust zum Gesetz des HERRN und redet von seinem Gesetz Tag und Nacht!",
+        "reference": "Psalm 1:1-2"
+      },
+      {
+        "verse": "Ich liege und schlafe ganz mit Frieden; denn allein du, HERR, hilfst mir, daß ich sicher wohne.",
+        "reference": "Psalm 4:8"
+      },
+      {
+        "verse": "HERR, mein Fels, meine Burg, mein Erretter, mein Gott, mein Hort, auf den ich traue, mein Schild und Horn meines Heils und mein Schutz!",
+        "reference": "Psalm 18:2"
+      },
+      {
+        "verse": "HERR, zeige mir deine Wege und lehre mich deine Steige; leite mich in deiner Wahrheit und lehre mich! Denn du bist der Gott, der mir hilft; täglich harre ich dein.",
+        "reference": "Psalm 25:4-5"
+      },
+      {
+        "verse": "“Ich will dich unterweisen und dir den Weg zeigen, den du wandeln sollst; ich will dich mit meinen Augen leiten.”",
+        "reference": "Psalm 32:8"
+      },
+      {
+        "verse": "Da ich den HERRN suchte, antwortete er mir und errettete mich aus aller meiner Furcht.",
+        "reference": "Psalm 34:4"
+      },
+      {
+        "verse": "Ein Psalm Davids, vorzusingen. Ich harrte des HERRN; und er neigte sich zu mir und hörte mein Schreien und zog mich aus der grausamen Grube und aus dem Schlamm und stellte meine Füße auf einen Fels, daß ich gewiß treten kann;",
+        "reference": "Psalm 40:1-2"
+      },
+      {
+        "verse": "Schaffe in mir, Gott, ein reines Herz und gib mir einen neuen, gewissen Geist.",
+        "reference": "Psalm 51:10"
+      },
+      {
+        "verse": "Wirf dein Anliegen auf den HERRN; der wird dich versorgen und wird den Gerechten nicht ewiglich in Unruhe lassen.",
+        "reference": "Psalm 55:22"
+      },
+      {
+        "verse": "Ein Psalm Davids für Jeduthun, vorzusingen. Meine Seele sei stille zu Gott, der mir hilft. Denn er ist mein Hort, meine Hilfe, meine Schutz, daß mich kein Fall stürzen wird, wie groß er ist.",
+        "reference": "Psalm 62:1-2"
+      },
+      {
+        "verse": "Wenn mir gleich Leib und Seele verschmachtet, so bist du doch, Gott, allezeit meines Herzens Trost und mein Teil.",
+        "reference": "Psalm 73:26"
+      },
+      {
+        "verse": "Denn Gott der HERR ist Sonne und Schild; der HERR gibt Gnade und Ehre: er wird kein Gutes mangeln lassen den Frommen.",
+        "reference": "Psalm 84:11"
+      },
+      {
+        "verse": "Lehre uns bedenken, daß wir sterben müssen, auf daß wir klug werden.",
+        "reference": "Psalm 90:12"
+      },
+      {
+        "verse": "Geht zu seinen Toren ein mit Danken, zu seinen Vorhöfen mit Loben; danket ihm, lobet seinen Namen! Denn der HERR ist freundlich, und seine Gnade währet ewig und seine Wahrheit für und für.",
+        "reference": "Psalm 100:4-5"
+      },
+      {
+        "verse": "Ein Psalm Davids. Lobe den HERRN, meine Seele, und was in mir ist, seinen heiligen Namen! Lobe den HERRN, meine Seele, und vergiß nicht, was er dir Gutes getan hat:",
+        "reference": "Psalm 103:1-2"
+      },
+      {
+        "verse": "Dies ist der Tag, den der HERR macht; lasset uns freuen und fröhlich darinnen sein.",
+        "reference": "Psalm 118:24"
+      },
+      {
+        "verse": "Dein Wort ist meine Fußes Leuchte und ein Licht auf meinem Wege.",
+        "reference": "Psalm 119:105"
+      },
+      {
+        "verse": "Ein Lied Salomos im Höhern Chor. Wo der HERR nicht das Haus baut, so arbeiten umsonst, die daran bauen. Wo der HERR nicht die Stadt behütet, so wacht der Wächter umsonst.",
+        "reference": "Psalm 127:1"
+      },
+      {
+        "verse": "Ein Lied Davids im höhern Chor. Siehe, wie fein und lieblich ist's, daß Brüder einträchtig beieinander wohnen!",
+        "reference": "Psalm 133:1"
+      },
+      {
+        "verse": "Der HERR ist nahe allen, die ihn anrufen, allen, die ihn mit Ernst anrufen.",
+        "reference": "Psalm 145:18"
+      },
+      {
+        "verse": "Befiehl dem HERRN deine Werke, so werden deine Anschläge fortgehen.",
+        "reference": "Sprüche 16:3"
+      },
+      {
+        "verse": "Des Menschen Herz erdenkt sich seinen Weg; aber der HERR allein gibt, daß er fortgehe.",
+        "reference": "Sprüche 16:9"
+      },
+      {
+        "verse": "Der Name des HERRN ist ein festes Schloß; der Gerechte läuft dahin und wird beschirmt.",
+        "reference": "Sprüche 18:10"
+      },
+      {
+        "verse": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, Ewig-Vater Friedefürst;",
+        "reference": "Jesaja 9:6"
+      },
+      {
+        "verse": "Siehe, Gott ist mein Heil, ich bin sicher und fürchte mich nicht; denn Gott der HERR ist meine Stärke und mein Psalm und ist mein Heil.",
+        "reference": "Jesaja 12:2"
+      },
+      {
+        "verse": "Das Gras verdorrt, die Blume verwelkt; aber das Wort unsres Gottes bleibt ewiglich.",
+        "reference": "Jesaja 40:8"
+      },
+      {
+        "verse": "Denn ich bin der HERR, dein Gott, der deine rechte Hand stärkt und zu dir spricht: Fürchte dich nicht, ich helfe dir!",
+        "reference": "Jesaja 41:13"
+      },
+      {
+        "verse": "Rufe mich an, so will ich dir antworten und will dir anzeigen große und gewaltige Dinge, die du nicht weißt.",
+        "reference": "Jeremia 33:3"
+      },
+      {
+        "verse": "Und ich will euch ein neues Herz und einen neuen Geist in euch geben und will das steinerne Herz aus eurem Fleische wegnehmen und euch ein fleischernes Herz geben;",
+        "reference": "Hesekiel 36:26"
+      },
+      {
+        "verse": "Darüber lobte Daniel den Gott des Himmels, fing an und sprach: Gelobt sei der Name Gottes von Ewigkeit zu Ewigkeit! denn sein ist beides, Weisheit und Stärke. Er ändert Zeit und Stunde; er setzt Könige ab und setzt Könige ein; er gibt den Weisen ihre Weisheit und den Verständigen ihren Verstand;",
+        "reference": "Daniel 2:20-21"
+      },
+      {
+        "verse": "Dann werden wir acht darauf haben und fleißig sein, daß wir den HERRN erkennen. Denn er wird hervorbrechen wie die schöne Morgenröte und wird zu uns kommen wie ein Regen, wie ein Spätregen, der das Land feuchtet.",
+        "reference": "Hosea 6:3"
+      },
+      {
+        "verse": "Es soll aber das Recht offenbart werden wie Wasser und die Gerechtigkeit wie ein starker Strom.",
+        "reference": "Amos 5:24"
+      },
+      {
+        "verse": "Also laßt euer Licht leuchten vor den Leuten, daß sie eure guten Werke sehen und euren Vater im Himmel preisen.",
+        "reference": "Matthäus 5:16"
+      },
+      {
+        "verse": "Darum sorgt nicht für den andern Morgen; denn der morgende Tag wird für das Seine sorgen. Es ist genug, daß ein jeglicher Tag seine eigene Plage habe.",
+        "reference": "Matthäus 6:34"
+      },
+      {
+        "verse": "Jesus aber sah sie an und sprach: Bei den Menschen ist's unmöglich, aber nicht bei Gott; denn alle Dinge sind möglich bei Gott.",
+        "reference": "Markus 10:27"
+      },
+      {
+        "verse": "Und wie ihr wollt, daß euch die Leute tun sollen, also tut ihnen gleich auch ihr.",
+        "reference": "Lukas 6:31"
+      },
+      {
+        "verse": "Wie viele ihn aber aufnahmen, denen gab er Macht, Kinder Gottes zu werden, die an seinen Namen glauben;",
+        "reference": "Johannes 1:12"
+      },
+      {
+        "verse": "Jesus aber sprach zu ihnen: Ich bin das Brot des Lebens. Wer zu mir kommt, den wird nicht hungern; und wer an mich glaubt, den wird nimmermehr dürsten.",
+        "reference": "Johannes 6:35"
+      },
+      {
+        "verse": "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viele Frucht, denn ohne mich könnt ihr nichts tun.",
+        "reference": "Johannes 15:5"
+      },
+      {
+        "verse": "Sie sprachen: Glaube an den HERRN Jesus Christus, so wirst du und dein Haus selig!",
+        "reference": "Apostelgeschichte 16:31"
+      },
+      {
+        "verse": "Darum preiset Gott seine Liebe gegen uns, daß Christus für uns gestorben ist, da wir noch Sünder waren.",
+        "reference": "Römer 5:8"
+      },
+      {
+        "verse": "Denn so du mit deinem Munde bekennst Jesum, daß er der HERR sei, und glaubst in deinem Herzen, daß ihn Gott von den Toten auferweckt hat, so wirst du selig.",
+        "reference": "Römer 10:9"
+      },
+      {
+        "verse": "Es hat euch noch keine denn menschliche Versuchung betreten; aber Gott ist getreu, der euch nicht läßt versuchen über euer Vermögen, sondern macht, daß die Versuchung so ein Ende gewinne, daß ihr's könnet ertragen.",
+        "reference": "1. Korinther 10:13"
+      },
+      {
+        "verse": "Und er hat zu mir gesagt: Laß dir an meiner Gnade genügen; denn meine Kraft ist in den Schwachen mächtig. Darum will ich mich am allerliebsten rühmen meiner Schwachheit, auf daß die Kraft Christi bei mir wohne.",
+        "reference": "2. Korinther 12:9"
+      },
+      {
+        "verse": "Seid aber untereinander freundlich, herzlich und vergebet einer dem andern, gleichwie Gott euch auch vergeben hat in Christo.",
+        "reference": "Epheser 4:32"
+      },
+      {
+        "verse": "Nichts tut durch Zank oder eitle Ehre; sondern durch Demut achte einer den andern höher denn sich selbst, und ein jeglicher sehe nicht auf das Seine, sondern auch auf das, was des andern ist.",
+        "reference": "Philipper 2:3-4"
+      },
+      {
+        "verse": "Und er ist vor allem, und es besteht alles in ihm.",
+        "reference": "Kolosser 1:17"
+      },
+      {
+        "verse": "Es ist aber ein großer Gewinn, wer gottselig ist und lässet sich genügen.",
+        "reference": "1. Timotheus 6:6"
+      },
+      {
+        "verse": "Darum wir auch, dieweil wir eine solche Wolke von Zeugen um uns haben, lasset uns ablegen die Sünde, so uns immer anklebt und träge macht, und lasset uns laufen durch Geduld in dem Kampf, der uns verordnet ist. und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes.",
+        "reference": "Hebräer 12:1-2"
+      },
+      {
+        "verse": "Meine lieben Brüder, achtet es für eitel Freude, wenn ihr in mancherlei Anfechtungen fallet, und wisset, daß euer Glaube, wenn er rechtschaffen ist, Geduld wirkt.",
+        "reference": "Jakobus 1:2-3"
+      },
+      {
+        "verse": "Ihr aber seid das auserwählte Geschlecht, das königliche Priestertum, das heilige Volk, das Volk des Eigentums, daß ihr verkündigen sollt die Tugenden des, der euch berufen hat von der Finsternis zu seinem wunderbaren Licht;",
+        "reference": "1. Petrus 2:9"
+      },
+      {
+        "verse": "Ihr Lieben, lasset uns untereinander liebhaben; denn die Liebe ist von Gott, und wer liebhat, der ist von Gott geboren und kennt Gott. Wer nicht liebhat, der kennt Gott nicht; denn Gott ist Liebe.",
+        "reference": "1. Johannes 4:7-8"
+      },
+      {
+        "verse": "Siehe, ich stehe vor der Tür und klopfe an. So jemand meine Stimme hören wird und die Tür auftun, zu dem werde ich eingehen und das Abendmahl mit ihm halten und er mit mir.",
+        "reference": "Offenbarung 3:20"
+      },
+      {
+        "verse": "Am Anfang schuf Gott Himmel und Erde.",
+        "reference": "1. Mose 1:1"
+      },
+      {
+        "verse": "Ihr gedachtet's böse mit mir zu machen; aber Gott gedachte es gut zu machen, daß er täte, wie es jetzt am Tage ist, zu erhalten viel Volks.",
+        "reference": "1. Mose 50:20"
+      },
+      {
+        "verse": "Der HERR segne dich und behüte dich; der HERR lasse sein Angesicht leuchten über dir und sei dir gnädig; der HERR hebe sein Angesicht über dich und gebe dir Frieden.",
+        "reference": "4. Mose 6:24-26"
+      },
+      {
+        "verse": "Und du sollst den HERRN, deinen Gott, liebhaben von ganzem Herzen, von ganzer Seele, von allem Vermögen.",
+        "reference": "5. Mose 6:5"
+      },
+      {
+        "verse": "Gefällt es euch aber nicht, daß ihr dem HERRN dient, so erwählt euch heute, wem ihr dienen wollt: den Göttern, denen eure Väter gedient haben jenseit des Stroms, oder den Göttern der Amoriter, in deren Land ihr wohnt. Ich aber und mein Haus wollen dem HERRN dienen.",
+        "reference": "Josua 24:15"
+      },
+      {
+        "verse": "Aber der HERR sprach zu Samuel: Sieh nicht an seine Gestalt noch seine große Person; ich habe ihn verworfen. Denn es geht nicht, wie ein Mensch sieht: ein Mensch sieht, was vor Augen ist; der HERR aber sieht das Herz an.",
+        "reference": "1. Samuel 16:7"
+      },
+      {
+        "verse": "Gottes Wege sind vollkommen; des HERRN Reden sind durchläutert. Er ist ein Schild allen, die ihm vertrauen.",
+        "reference": "2. Samuel 22:31"
+      },
+      {
+        "verse": "Gelobet sei der HERR, der seinem Volk Israel Ruhe gegeben hat, wie er geredet hat. Es ist nicht eins dahingefallen aus allen seinen guten Worten, die er geredet hat durch seinen Knecht Mose.",
+        "reference": "1. Könige 8:56"
+      },
+      {
+        "verse": "Danket dem HERRN; denn er ist freundlich, und seine Güte währet ewiglich.",
+        "reference": "1. Chronik 16:34"
+      },
+      {
+        "verse": "Darum sprach er zu ihnen: Geht hin und eßt das Fette und trinkt das Süße und sendet denen auch Teile, die nichts für sich bereitet haben; denn dieser Tag ist heilig unserm HERRN. Und bekümmert euch nicht; denn die Freude am HERRN ist eure Stärke.",
+        "reference": "Nehemia 8:10"
+      },
+      {
+        "verse": "Aber ich weiß, daß mein Erlöser lebt; und als der letzte wird er über dem Staube sich erheben.",
+        "reference": "Hiob 19:25"
+      },
+      {
+        "verse": "Ein jegliches hat seine Zeit, und alles Vornehmen unter dem Himmel hat seine Stunde.",
+        "reference": "Prediger 3:1"
+      },
+      {
+        "verse": "Und ich hörte die Stimme des Herrn, daß er sprach: Wen soll ich senden? Wer will unser Bote sein? Ich aber sprach: Hier bin ich; sende mich!",
+        "reference": "Jesaja 6:8"
+      },
+      {
+        "verse": "Er wird den Tod verschlingen ewiglich; und der Herr HERR wird die Tränen von allen Angesichtern abwischen und wird aufheben alle Schmach seines Volks in allen Landen; denn der HERR hat's gesagt.",
+        "reference": "Jesaja 25:8"
+      },
+      {
+        "verse": "Gesegnet aber ist der Mann, der sich auf den HERRN verläßt und des Zuversicht der HERR ist. Der ist wie ein Baum, am Wasser gepflanzt und am Bach gewurzelt. Denn obgleich eine Hitze kommt, fürchtet er sich doch nicht, sondern seine Blätter bleiben grün, und sorgt nicht, wenn ein dürres Jahr kommt sondern er bringt ohne Aufhören Früchte.",
+        "reference": "Jeremia 17:7-8"
+      },
+      {
+        "verse": "Und ich will euch ein einträchtiges Herz geben und einen neuen Geist in euch geben und will das steinerne Herz wegnehmen aus eurem Leibe und ein fleischernes Herz geben,",
+        "reference": "Hesekiel 11:19"
+      },
+      {
+        "verse": "Und er antwortete und sprach: Es steht geschrieben: “Der Mensch lebt nicht vom Brot allein, sondern von einem jeglichen Wort, das durch den Mund Gottes geht.”",
+        "reference": "Matthäus 4:4"
+      },
+      {
+        "verse": "Bittet, so wird euch gegeben; suchet, so werdet ihr finden; klopfet an, so wird euch aufgetan.",
+        "reference": "Matthäus 7:7"
+      },
+      {
+        "verse": "Fürchte dich nicht, du kleine Herde! denn es ist eures Vaters Wohlgefallen, euch das Reich zu geben.",
+        "reference": "Lukas 12:32"
+      },
+      {
+        "verse": "Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich stürbe;",
+        "reference": "Johannes 11:25"
+      },
+      {
+        "verse": "Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch mich.",
+        "reference": "Johannes 14:6"
+      },
+      {
+        "verse": "Denn es ist hier kein Unterschied: sie sind allzumal Sünder und mangeln des Ruhmes, den sie bei Gott haben sollten, und werden ohne Verdienst gerecht aus seiner Gnade durch die Erlösung, so durch Jesum Christum geschehen ist,",
+        "reference": "Römer 3:23-24"
+      },
+      {
+        "verse": "Denn der Tod ist der Sünde Sold; aber die Gabe Gottes ist das ewige Leben in Christo Jesu, unserm HERRN.",
+        "reference": "Römer 6:23"
+      },
+      {
+        "verse": "Gott aber sei Dank, der uns den Sieg gegeben hat durch unsern HERRN Jesus Christus!",
+        "reference": "1. Korinther 15:57"
+      },
+      {
+        "verse": "Darum werden wir nicht müde; sondern, ob unser äußerlicher Mensch verdirbt, so wird doch der innerliche von Tag zu Tag erneuert. Denn unsre Trübsal, die zeitlich und leicht ist, schafft eine ewige und über alle Maßen wichtige Herrlichkeit uns, die wir nicht sehen auf das Sichtbare, sondern auf das Unsichtbare. Denn was sichtbar ist, das ist zeitlich; was aber unsichtbar ist, das ist ewig.",
+        "reference": "2. Korinther 4:16-18"
+      },
+      {
+        "verse": "Ich lebe aber; doch nun nicht ich, sondern Christus lebt in mir. Denn was ich jetzt lebe im Fleisch, das lebe ich in dem Glauben des Sohnes Gottes, der mich geliebt hat und sich selbst für mich dargegeben.",
+        "reference": "Galater 2:20"
+      },
+      {
+        "verse": "Zuletzt, meine Brüder, seid stark in dem HERRN und in der Macht seiner Stärke.",
+        "reference": "Epheser 6:10"
+      },
+      {
+        "verse": "Mein Gott aber fülle aus alle eure Notdurft nach seinem Reichtum in der Herrlichkeit in Christo Jesu.",
+        "reference": "Philipper 4:19"
+      },
+      {
+        "verse": "Wie ihr nun angenommen habt den HERRN Christus Jesus, so wandelt in ihm und seid gewurzelt und erbaut in ihm und fest im Glauben, wie ihr gelehrt seid, und seid in demselben reichlich dankbar.",
+        "reference": "Kolosser 2:6-7"
+      },
+      {
+        "verse": "Getreu ist er, der euch ruft; er wird's auch tun.",
+        "reference": "1. Thessalonicher 5:24"
+      },
+      {
+        "verse": "So sei nun stark, mein Sohn, durch die Gnade in Christo Jesu.",
+        "reference": "2. Timotheus 2:1"
+      },
+      {
+        "verse": "und lasset uns halten an dem Bekenntnis der Hoffnung und nicht wanken; denn er ist treu, der sie verheißen hat;",
+        "reference": "Hebräer 10:23"
+      },
+      {
+        "verse": "Bekenne einer dem andern seine Sünden und betet füreinander, daß ihr gesund werdet. Des Gerechten Gebet vermag viel, wenn es ernstlich ist.",
+        "reference": "Jakobus 5:16"
+      },
+      {
+        "verse": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der uns nach seiner Barmherzigkeit wiedergeboren hat zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten,",
+        "reference": "1. Petrus 1:3"
+      },
+      {
+        "verse": "Nachdem allerlei seiner göttlichen Kraft, was zum Leben und göttlichen Wandel dient, uns geschenkt ist durch die Erkenntnis des, der uns berufen hat durch seine Herrlichkeit und Tugend,",
+        "reference": "2. Petrus 1:3"
+      },
+      {
+        "verse": "Und das ist die Freudigkeit, die wir haben zu ihm, daß, so wir etwas bitten nach seinem Willen, so hört er uns.",
+        "reference": "1. Johannes 5:14"
+      },
+      {
+        "verse": "Dem aber, der euch kann behüten ohne Fehl und stellen vor das Angesicht seiner Herrlichkeit unsträflich mit Freuden, dem Gott, der allein weise ist, unserm Heiland, sei Ehre und Majestät und Gewalt und Macht nun und zu aller Ewigkeit! Amen.",
+        "reference": "Judas 1:24-25"
+      },
+      {
+        "verse": "Die Gnade unsers HERRN Jesu Christi sei mit euch allen! Amen.",
+        "reference": "Offenbarung 22:21"
+      },
+      {
+        "verse": "Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und dein Stab trösten mich.",
+        "reference": "Psalm 23:4"
+      },
+      {
+        "verse": "Harre des HERRN! Sei getrost und unverzagt und harre des HERRN!",
+        "reference": "Psalm 27:14"
+      },
+      {
+        "verse": "Seid stille und erkennet, daß ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.",
+        "reference": "Psalm 46:10"
+      },
+      {
+        "verse": "Denn so spricht der Herr HERR, der Heilige in Israel: Wenn ihr umkehrtet und stillebliebet, so würde euch geholfen; durch Stillesein und Hoffen würdet ihr stark sein. Aber ihr wollt nicht",
+        "reference": "Jesaja 30:15"
+      },
+      {
+        "verse": "und der Gerechtigkeit Frucht wird Friede sein, und der Gerechtigkeit Nutzen wird ewige Stille und Sicherheit sein,",
+        "reference": "Jesaja 32:17"
+      },
+      {
+        "verse": "Selig sind die Friedfertigen; denn sie werden Gottes Kinder heißen.",
+        "reference": "Matthäus 5:9"
+      },
+      {
+        "verse": "Ein neu Gebot gebe ich euch, daß ihr euch untereinander liebet, wie ich euch geliebt habe, auf daß auch ihr einander liebhabet.",
+        "reference": "Johannes 13:34"
+      },
+      {
+        "verse": "Seid fröhlich in Hoffnung, geduldig in Trübsal, haltet an am Gebet.",
+        "reference": "Römer 12:12"
+      },
+      {
+        "verse": "Alle eure Dinge lasset in der Liebe geschehen!",
+        "reference": "1. Korinther 16:14"
+      },
+      {
+        "verse": "Gott aber kann machen, daß allerlei Gnade unter euch reichlich sei, daß ihr in allen Dingen volle Genüge habt und reich seid zu allerlei guten Werken;",
+        "reference": "2. Korinther 9:8"
+      },
+      {
+        "verse": "Weiter, liebe Brüder, was wahrhaftig ist, was ehrbar, was gerecht, was keusch, was lieblich, was wohllautet, ist etwa eine Tugend, ist etwa ein Lob, dem denket nach!",
+        "reference": "Philipper 4:8"
+      },
+      {
+        "verse": "Lasset das Wort Christi unter euch reichlich wohnen in aller Weisheit; lehret und vermahnet euch selbst mit Psalmen und Lobgesängen und geistlichen lieblichen Liedern und singt dem HERRN in eurem Herzen.",
+        "reference": "Kolosser 3:16"
+      },
+      {
+        "verse": "Der Wandel sei ohne Geiz; und laßt euch genügen an dem, was da ist. Denn er hat gesagt: “Ich will dich nicht verlassen noch versäumen”;",
+        "reference": "Hebräer 13:5"
+      },
+      {
+        "verse": "Seid aber Täter des Worts und nicht Hörer allein, wodurch ihr euch selbst betrügt.",
+        "reference": "Jakobus 1:22"
+      },
+      {
+        "verse": "So seid nun mäßig und nüchtern zum Gebet. Vor allen Dingen aber habt untereinander eine inbrünstige Liebe; denn die Liebe deckt auch der Sünden Menge.",
+        "reference": "1. Petrus 4:8"
+      },
+      {
+        "verse": "Meine Kindlein, laßt uns nicht lieben mit Worten noch mit der Zunge, sondern mit der Tat und mit der Wahrheit.",
+        "reference": "1. Johannes 3:18"
+      },
+      {
+        "verse": "denn das Lamm mitten im Stuhl wird sie weiden und leiten zu den lebendigen Wasserbrunnen, und Gott wird abwischen alle Tränen von ihren Augen.",
+        "reference": "Offenbarung 7:17"
+      },
+      {
+        "verse": "Der HERR ist nahe bei denen, die zerbrochnes Herzens sind, und hilft denen, die ein zerschlagen Gemüt haben.",
+        "reference": "Psalm 34:18"
+      },
+      {
+        "verse": "Habe Deine Lust am HERRN; der wird dir geben, was dein Herz wünschet.",
+        "reference": "Psalm 37:4"
+      },
+      {
+        "verse": "Der Geist des Herrn HERRN ist über mir, darum daß mich der HERR gesalbt hat. Er hat mich gesandt, den Elenden zu predigen, die zerbrochenen Herzen zu verbinden, zu verkündigen den Gefangenen die Freiheit, den Gebundenen, daß ihnen geöffnet werde,",
+        "reference": "Jesaja 61:1"
+      },
+      {
+        "verse": "Der HERR ist mir erschienen von ferne: Ich habe dich je und je geliebt; darum habe ich dich zu mir gezogen aus lauter Güte.",
+        "reference": "Jeremia 31:3"
+      },
+      {
+        "verse": "Jesus aber sah sie an und sprach zu ihnen: Bei den Menschen ist es unmöglich; aber bei Gott sind alle Dinge möglich.",
+        "reference": "Matthäus 19:26"
+      },
+      {
+        "verse": "Und der Engel sprach zu ihnen: Fürchtet euch nicht! siehe, ich verkündige euch große Freude, die allem Volk widerfahren wird; denn euch ist heute der Heiland geboren, welcher ist Christus, der HERR, in der Stadt Davids.",
+        "reference": "Lukas 2:10-11"
+      },
+      {
+        "verse": "Niemand hat größere Liebe denn die, daß er sein Leben läßt für seine Freunde.",
+        "reference": "Johannes 15:13"
+      },
+      {
+        "verse": "Und ist in keinem andern-Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen selig werden.",
+        "reference": "Apostelgeschichte 4:12"
+      },
+      {
+        "verse": "Denn ich bin gewiß, daß weder Tod noch Leben, weder Engel noch Fürstentümer noch Gewalten, weder Gegenwärtiges noch Zukünftiges, weder Hohes noch Tiefes noch keine andere Kreatur mag uns scheiden von der Liebe Gottes, die in Christo Jesu ist, unserm HERRN.",
+        "reference": "Römer 8:38-39"
+      },
+      {
+        "verse": "daß er euch Kraft gebe nach dem Reichtum seiner Herrlichkeit, stark zu werden durch seinen Geist an dem inwendigen Menschen, daß Christus wohne durch den Glauben in euren Herzen und ihr durch die Liebe eingewurzelt und gegründet werdet,",
+        "reference": "Epheser 3:16-17"
+      },
+      {
+        "verse": "Meine Brüder, ich schätze mich selbst noch nicht, daß ich's ergriffen habe. Eines aber sage ich: Ich vergesse, was dahinten ist, und strecke mich zu dem, was da vorne ist, und jage nach dem vorgesteckten Ziel, nach dem Kleinod, welches vorhält die himmlische Berufung Gottes in Christo Jesu.",
+        "reference": "Philipper 3:13-14"
+      },
+      {
+        "verse": "Trachtet nach dem, was droben ist, nicht nach dem, was auf Erden ist.",
+        "reference": "Kolosser 3:2"
+      },
+      {
+        "verse": "Niemand verachte deine Jugend; sondern sei ein Vorbild den Gläubigen im Wort, im Wandel, in der Liebe, im Geist, im Glauben, in der Keuschheit.",
+        "reference": "1. Timotheus 4:12"
+      },
+      {
+        "verse": "Aber ohne Glauben ist's unmöglich, Gott zu gefallen; denn wer zu Gott kommen will, der muß glauben, daß er sei und denen, die ihn suchen, ein Vergelter sein werde.",
+        "reference": "Hebräer 11:6"
+      },
+      {
+        "verse": "Die Weisheit von obenher ist auf's erste keusch, darnach friedsam, gelinde, läßt sich sagen, voll Barmherzigkeit und guter Früchte, unparteiisch, ohne Heuchelei.",
+        "reference": "Jakobus 3:17"
+      },
+      {
+        "verse": "heiligt aber Gott den HERRN in euren Herzen. Seid allezeit bereit zur Verantwortung jedermann, der Grund fordert der Hoffnung, die in euch ist,",
+        "reference": "1. Petrus 3:15"
+      },
+      {
+        "verse": "Wachset aber in der Gnade und Erkenntnis unsers HERRN und Heilandes Jesu Christi. Dem sei Ehre nun und zu ewigen Zeiten! Amen.",
+        "reference": "2. Petrus 3:18"
+      },
+      {
+        "verse": "Und die Welt vergeht mit ihrer Lust; wer aber den Willen Gottes tut, der bleibt in Ewigkeit.",
+        "reference": "1. Johannes 2:17"
+      },
+      {
+        "verse": "Und der auf dem Stuhl saß, sprach: Siehe, ich mache alles neu! Und er spricht zu mir: Schreibe; denn diese Worte sind wahrhaftig und gewiß!",
+        "reference": "Offenbarung 21:5"
+      },
+      {
+        "verse": "Ein Psalm Davids, von der schönen Jugend, vorzusingen. Ich danke dem HERRN von ganzem Herzen und erzähle alle deine Wunder.",
+        "reference": "Psalm 9:1"
+      },
+      {
+        "verse": "Ich habe den HERRN allezeit vor Augen; denn er ist mir zur Rechten, so werde ich fest bleiben.",
+        "reference": "Psalm 16:8"
+      },
+      {
+        "verse": "Denn du erleuchtest meine Leuchte; der HERR, mein Gott, macht meine Finsternis licht.",
+        "reference": "Psalm 18:28"
+      },
+      {
+        "verse": "Jene verlassen sich auf Wagen und Rosse; wir aber denken an den Namen des HERRN, unsers Gottes.",
+        "reference": "Psalm 20:7"
+      },
+      {
+        "verse": "Der HERR ist meine Stärke und mein Schild; auf ihn hofft mein Herz, und mir ist geholfen. Und mein Herz ist fröhlich, und ich will ihm danken mit meinem Lied.",
+        "reference": "Psalm 28:7"
+      },
+      {
+        "verse": "Der HERR wird seinem Volk Kraft geben; der HERR wird sein Volk segnen mit Frieden.",
+        "reference": "Psalm 29:11"
+      },
+      {
+        "verse": "Denn des HERRN Wort ist wahrhaftig; und was er zusagt, das hält er gewiß.",
+        "reference": "Psalm 33:4"
+      },
+      {
+        "verse": "HERR, deine Güte reicht, soweit der Himmel ist, und deine Wahrheit, soweit die Wolken gehen.",
+        "reference": "Psalm 36:5"
+      },
+      {
+        "verse": "Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er meines Angesichts Hilfe und mein Gott ist.",
+        "reference": "Psalm 42:11"
+      },
+      {
+        "verse": "Ein Psalm Davids, da er war in der Wüste Juda. Gott, du bist mein Gott; frühe wache ich zu dir. Es dürstet meine Seele nach dir; mein Fleisch verlangt nach dir in einem trockenen und dürren Land, wo kein Wasser ist.",
+        "reference": "Psalm 63:1"
+      },
+      {
+        "verse": "Und nun spricht der HERR, der dich geschaffen hat, Jakob, und dich gemacht hat, Israel: Fürchte dich nicht, denn ich habe dich erlöst; ich habe dich bei deinem Namen gerufen; du bist mein!",
+        "reference": "Jesaja 43:1"
+      },
+      {
+        "verse": "Siehe, in die Hände habe ich dich gezeichnet; deine Mauern sind immerdar vor mir.",
+        "reference": "Jesaja 49:16"
+      },
+      {
+        "verse": "Denn meine Gedanken sind nicht eure Gedanken, und eure Wege sind nicht meine Wege, spricht der HERR; sondern soviel der Himmel höher ist denn die Erde, so sind auch meine Wege höher denn eure Wege und meine Gedanken denn eure Gedanken.",
+        "reference": "Jesaja 55:8-9"
+      },
+      {
+        "verse": "Ach Herr HERR, siehe, du hast Himmel und Erde gemacht durch deine große Kraft und durch deinen ausgestreckten Arm, und ist kein Ding vor dir unmöglich;",
+        "reference": "Jeremia 32:17"
+      },
+      {
+        "verse": "Jesus aber sprach zu ihm: “Du sollst lieben Gott, deinen HERRN, von ganzem Herzen, von ganzer Seele und von ganzem Gemüte.”",
+        "reference": "Matthäus 22:37"
+      },
+      {
+        "verse": "und du sollst Gott, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von ganzem Gemüte und von allen deinen Kräften.” Das ist das vornehmste Gebot. Und das andere ist ihm gleich: “Du sollst deinen Nächsten lieben wie dich selbst.” Es ist kein anderes Gebot größer denn diese.",
+        "reference": "Markus 12:30-31"
+      },
+      {
+        "verse": "Und ich sage euch auch: Bittet, so wird euch gegeben; suchet, so werdet ihr finden; klopfet an, so wird euch aufgetan.",
+        "reference": "Lukas 11:9"
+      },
+      {
+        "verse": "wer aber von dem Wasser trinken wird, das ich ihm gebe, den wird ewiglich nicht dürsten; sondern das Wasser, das ich ihm geben werde, das wird in ihm ein Brunnen des Wassers werden, das in das ewige Leben quillt.",
+        "reference": "Johannes 4:14"
+      },
+      {
+        "verse": "Und soll geschehen, wer den Namen des HERRN anrufen wird, der soll selig werden.”",
+        "reference": "Apostelgeschichte 2:21"
+      },
+      {
+        "verse": "So ist nun nichts Verdammliches an denen, die in Christo Jesu sind, die nicht nach dem Fleisch wandeln, sondern nach dem Geist.",
+        "reference": "Römer 8:1"
+      },
+      {
+        "verse": "Denn das Wort vom Kreuz ist eine Torheit denen, die verloren werden; uns aber, die wir selig werden ist's eine Gotteskraft.",
+        "reference": "1. Korinther 1:18"
+      },
+      {
+        "verse": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der Vater der Barmherzigkeit und Gott alles Trostes, der uns tröstet in aller unsrer Trübsal, daß auch wir trösten können, die da sind in allerlei Trübsal, mit dem Trost, damit wir getröstet werden von Gott.",
+        "reference": "2. Korinther 1:3-4"
+      },
+      {
+        "verse": "Einer trage des andern Last, so werdet ihr das Gesetz Christi erfüllen.",
+        "reference": "Galater 6:2"
+      },
+      {
+        "verse": "So seid nun Gottes Nachfolger als die lieben Kinder und wandelt in der Liebe, gleichwie Christus uns hat geliebt und sich selbst dargegeben für uns als Gabe und Opfer, Gott zu einem süßen Geruch.",
+        "reference": "Epheser 5:1-2"
+      },
+      {
+        "verse": "Tut alles ohne Murren und ohne Zweifel, auf daß ihr seid ohne Tadel und lauter und Gottes Kinder, unsträflich mitten unter dem unschlachtigen und verkehrten Geschlecht, unter welchem ihr scheinet als Lichter in der Welt,",
+        "reference": "Philipper 2:14-15"
+      },
+      {
+        "verse": "denn er selbst, der HERR, wird mit einem Feldgeschrei und der Stimme des Erzengels und mit der Posaune Gottes herniederkommen vom Himmel, und die Toten in Christo werden auferstehen zuerst. Darnach wir, die wir leben und übrig bleiben, werden zugleich mit ihnen hingerückt werden in den Wolken, dem HERRN entgegen in der Luft, und werden also bei dem HERRN sein allezeit.",
+        "reference": "1. Thessalonicher 4:16-17"
+      },
+      {
+        "verse": "Ich habe einen guten Kampf gekämpft, ich habe den Lauf vollendet, ich habe Glauben gehalten; hinfort ist mir beigelegt die Krone der Gerechtigkeit, welche mir der HERR an jenem Tage, der gerechte Richter, geben wird, nicht aber mir allein, sondern auch allen, die seine Erscheinung liebhaben.",
+        "reference": "2. Timotheus 4:7-8"
+      },
+      {
+        "verse": "also daß wir dürfen sagen: “Der HERR ist mein Helfer, ich will mich nicht fürchten; was sollte mir ein Mensch tun?”",
+        "reference": "Hebräer 13:6"
+      },
+      {
+        "verse": "Demütiget euch vor Gott, so wir er euch erhöhen.",
+        "reference": "Jakobus 4:10"
+      },
+      {
+        "verse": "Seid nüchtern und wachet; denn euer Widersacher, der Teufel, geht umher wie ein brüllender Löwe und sucht, welchen er verschlinge. Dem widerstehet, fest im Glauben, und wisset, daß ebendieselben Leiden über eure Brüder in der Welt gehen.",
+        "reference": "1. Petrus 5:8-9"
+      },
+      {
+        "verse": "Und wir haben erkannt und geglaubt die Liebe, die Gott zu uns hat. Gott ist die Liebe; und wer in der Liebe bleibt, der bleibt in Gott und Gott in ihm.",
+        "reference": "1. Johannes 4:16"
+      },
+      {
+        "verse": "Ich bin das A und das O, der Anfang und das Ende, spricht Gott der HERR, der da ist und der da war und der da kommt, der Allmächtige.",
+        "reference": "Offenbarung 1:8"
+      },
+      {
+        "verse": "Denn du, Herr, bist gut und gnädig, von großer Güte allen, die dich anrufen.",
+        "reference": "Psalm 86:5"
+      },
+      {
+        "verse": "Ich hatte viel Bekümmernisse in meinem Herzen; aber deine Tröstungen ergötzten meine Seele.",
+        "reference": "Psalm 94:19"
+      },
+      {
+        "verse": "Wenn eine Plage kommen will, so fürchtet er sich nicht; sein Herz hofft unverzagt auf den HERRN.",
+        "reference": "Psalm 112:7"
+      },
+      {
+        "verse": "Legst du dich, so wirst du dich nicht fürchten, sondern süß schlafen,",
+        "reference": "Sprüche 3:24"
+      },
+      {
+        "verse": "Verlasset euch auf den HERRN ewiglich; denn Gott der HERR ist ein Fels ewiglich.",
+        "reference": "Jesaja 26:4"
+      },
+      {
+        "verse": "Er gibt den Müden Kraft, und Stärke genug dem Unvermögenden.",
+        "reference": "Jesaja 40:29"
+      },
+      {
+        "verse": "Ich aber sage euch: Liebet eure Feinde; segnet, die euch fluchen; tut wohl denen, die euch hassen; bittet für die, so euch beleidigen und verfolgen,",
+        "reference": "Matthäus 5:44"
+      },
+      {
+        "verse": "Vielmehr liebet eure Feinde; tut wohl und leihet, daß ihr nichts dafür hoffet, so wird euer Lohn groß sein, und ihr werdet Kinder des Allerhöchsten sein; denn er ist gütig über die Undankbaren und Bösen.",
+        "reference": "Lukas 6:35"
+      },
+      {
+        "verse": "Wahrlich, wahrlich ich sage euch: Wer an mich glaubt, der hat das ewige Leben.",
+        "reference": "Johannes 6:47"
+      },
+      {
+        "verse": "Ich habe es euch alles gezeigt, daß man also arbeiten müsse und die Schwachen aufnehmen und gedenken an das Wort des HERRN Jesus, daß er gesagt hat: “Geben ist seliger denn Nehmen!”",
+        "reference": "Apostelgeschichte 20:35"
+      },
+      {
+        "verse": "Leben wir, so leben wir dem HERRN; sterben wir, so sterben wir dem HERRN. Darum, wir leben oder sterben, so sind wir des HERRN.",
+        "reference": "Römer 14:8"
+      },
+      {
+        "verse": "Die Liebe ist langmütig und freundlich, die Liebe eifert nicht, die Liebe treibt nicht Mutwillen, sie blähet sich nicht, sie stellet sich nicht ungebärdig, sie suchet nicht das Ihre, sie läßt sich nicht erbittern, sie rechnet das Böse nicht zu, sie freut sich nicht der Ungerechtigkeit, sie freut sich aber der Wahrheit; sie verträgt alles, sie glaubet alles, sie hoffet alles, sie duldet alles.",
+        "reference": "1. Korinther 13:4-7"
+      },
+      {
+        "verse": "Denn der HERR ist der Geist; wo aber der Geist des HERRN ist, da ist Freiheit.",
+        "reference": "2. Korinther 3:17"
+      },
+      {
+        "verse": "So bestehet nun in der Freiheit, zu der uns Christus befreit hat, und lasset euch nicht wiederum in das knechtische Joch fangen.",
+        "reference": "Galater 5:1"
+      },
+      {
+        "verse": "mit aller Demut und Sanftmut, mit Geduld, und vertraget einer den andern in der Liebe und seid fleißig, zu halten die Einigkeit im Geist durch das Band des Friedens:",
+        "reference": "Epheser 4:2-3"
+      },
+      {
+        "verse": "Haltet an am Gebet und wachet in demselben mit Danksagung;",
+        "reference": "Kolosser 4:2"
+      },
+      {
+        "verse": "Das ist gewißlich wahr und ein teuer wertes Wort, daß Christus Jesus gekommen ist in die Welt, die Sünder selig zu machen, unter welchen ich der vornehmste bin.",
+        "reference": "1. Timotheus 1:15"
+      },
+      {
+        "verse": "Darum, dieweil wir empfangen ein unbeweglich Reich, haben wir Gnade, durch welche wir sollen Gott dienen, ihm zu gefallen, mit Zucht und Furcht;",
+        "reference": "Hebräer 12:28"
+      },
+      {
+        "verse": "Seid ihr auch geduldig und stärket eure Herzen; denn die Zukunft des HERRN ist nahe.",
+        "reference": "Jakobus 5:8"
+      },
+      {
+        "verse": "welchen ihr nicht gesehen und doch liebhabt und nun an ihn glaubet, wie wohl ihr ihn nicht sehet, und werdet euch freuen mit herrlicher und unaussprechlicher Freude",
+        "reference": "1. Petrus 1:8"
+      },
+      {
+        "verse": "Und das ist das Zeugnis, daß uns Gott das ewige Leben hat gegeben; und solches Leben ist in seinem Sohn. Wer den Sohn Gottes hat, der hat das Leben; wer den Sohn Gottes nicht hat, der hat das Leben nicht.",
+        "reference": "1. Johannes 5:11-12"
+      },
+      {
+        "verse": "Und der Geist und die Braut sprechen: Komm! Und wer es hört, der spreche: Komm! Und wen dürstet, der komme; und wer da will, der nehme das Wasser des Lebens umsonst.",
+        "reference": "Offenbarung 22:17"
+      },
+      {
+        "verse": "Ich behalte dein Wort in meinem Herzen, auf daß ich nicht wieder dich sündige.",
+        "reference": "Psalm 119:11"
+      },
+      {
+        "verse": "Das ist mein Trost in meinem Elend; denn dein Wort erquickt mich.",
+        "reference": "Psalm 119:50"
+      },
+      {
+        "verse": "Behüte dein Herz mit allem Fleiß; denn daraus geht das Leben.",
+        "reference": "Sprüche 4:23"
+      },
+      {
+        "verse": "Die Lehrer aber werden leuchten wie des Himmels Glanz, und die, so viele zur Gerechtigkeit weisen, wie die Sterne immer und ewiglich.",
+        "reference": "Daniel 12:3"
+      },
+      {
+        "verse": "Nehmet auf euch mein Joch und lernet von mir; denn ich bin sanftmütig und von Herzen demütig; so werdet ihr Ruhe finden für eure Seelen. Denn mein Joch ist sanft, und meine Last ist leicht.",
+        "reference": "Matthäus 11:29-30"
+      },
+      {
+        "verse": "Er antwortete und sprach: “Du sollst Gott, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von allen Kräften und von ganzem Gemüte und deinen Nächsten als dich selbst.”",
+        "reference": "Lukas 10:27"
+      },
+      {
+        "verse": "Das ist aber das ewige Leben, daß sie dich, der du allein wahrer Gott bist, und den du gesandt hast, Jesum Christum, erkennen.",
+        "reference": "Johannes 17:3"
+      },
+      {
+        "verse": "Nun wir denn sind gerecht geworden durch den Glauben, so haben wir Frieden mit Gott durch unsern HERRN Jesus Christus,",
+        "reference": "Römer 5:1"
+      },
+      {
+        "verse": "Darum, meine lieben Brüder, seid fest, unbeweglich, und nehmet immer zu in dem Werk des HERRN, sintemal ihr wisset, daß eure Arbeit nicht vergeblich ist in dem HERRN.",
+        "reference": "1. Korinther 15:58"
+      },
+      {
+        "verse": "Denn er hat den, der von keiner Sünde wußte, für uns zur Sünde gemacht, auf daß wir würden in ihm die Gerechtigkeit, die vor Gott gilt.",
+        "reference": "2. Korinther 5:21"
+      },
+      {
+        "verse": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der uns gesegnet hat mit allerlei geistlichem Segen in himmlischen Gütern durch Christum;",
+        "reference": "Epheser 1:3"
+      },
+      {
+        "verse": "Denn Christus ist mein Leben, und Sterben ist mein Gewinn.",
+        "reference": "Philipper 1:21"
+      },
+      {
+        "verse": "welcher uns errettet hat von der Obrigkeit der Finsternis und hat uns versetzt in das Reich seines lieben Sohnes, an welchem wir haben die Erlösung durch sein Blut, die Vergebung der Sünden;",
+        "reference": "Kolosser 1:13-14"
+      },
+      {
+        "verse": "Er aber, der Gott des Friedens, heilige euch durch und durch, und euer Geist ganz samt Seele und Leib müsse bewahrt werden unsträflich auf die Zukunft unsers HERRN Jesu Christi.",
+        "reference": "1. Thessalonicher 5:23"
+      },
+      {
+        "verse": "Um dieser Ursache willen leide ich auch solches; aber ich schäme mich dessen nicht; denn ich weiß, an wen ich glaube, und bin gewiß, er kann mir bewahren, was mir beigelegt ist, bis an jenen Tag.",
+        "reference": "2. Timotheus 1:12"
+      },
+      {
+        "verse": "welche wir haben als einen sichern und festen Anker unsrer Seele, der auch hineingeht in das Inwendige des Vorhangs,",
+        "reference": "Hebräer 6:19"
+      },
+      {
+        "verse": "Selig ist der Mann, der die Anfechtung erduldet; denn nachdem er bewährt ist, wird er die Krone des Lebens empfangen, welche Gott verheißen hat denen, die ihn liebhaben.",
+        "reference": "Jakobus 1:12"
+      },
+      {
+        "verse": "welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf daß wir, der Sünde abgestorben, der Gerechtigkeit leben; durch welches Wunden ihr seid heil geworden.",
+        "reference": "1. Petrus 2:24"
+      },
+      {
+        "verse": "Sehet, welch eine Liebe hat uns der Vater erzeigt, daß wir Gottes Kinder sollen heißen! Darum kennt euch die Welt nicht; denn sie kennt ihn nicht.",
+        "reference": "1. Johannes 3:1"
+      },
+      {
+        "verse": "Und ich hörte wie eine Stimme einer großen Schar und wie eine Stimme großer Wasser und wie eine Stimme starker Donner, die sprachen: Halleluja! denn der allmächtige Gott hat das Reich eingenommen.",
+        "reference": "Offenbarung 19:6"
+      },
+      {
+        "verse": "Der HERR wird's für mich vollführen. HERR, deine Güte ist ewig. Das Werk deiner Hände wollest du nicht lassen.",
+        "reference": "Psalm 138:8"
+      },
+      {
+        "verse": "Die Erlösten des HERRN werden wiederkommen und gen Zion kommen mit Jauchzen; ewige Freude wird über ihrem Haupte sein; Freude und Wonne werden sie ergreifen, und Schmerz und Seufzen wird entfliehen.",
+        "reference": "Jesaja 35:10"
+      },
+      {
+        "verse": "Ihr werdet mich suchen und finden. Denn so ihr mich von ganzem Herzen suchen werdet,",
+        "reference": "Jeremia 29:13"
+      },
+      {
+        "verse": "Und Jesus trat zu ihnen, redete mit ihnen und sprach: Mir ist gegeben alle Gewalt im Himmel und auf Erden. Darum gehet hin und lehret alle Völker und taufet sie im Namen des Vaters und des Sohnes und des heiligen Geistes,",
+        "reference": "Matthäus 28:18-19"
+      },
+      {
+        "verse": "Und er sprach zu seinen Jüngern: Euer Herz erschrecke nicht! Glaubet an Gott und glaubet an mich! In meines Vaters Hause sind viele Wohnungen. Wenn es nicht so wäre, so wollte ich zu euch sagen: Ich gehe hin euch die Stätte zu bereiten. Und wenn ich hingehe euch die Stätte zu bereiten, so will ich wiederkommen und euch zu mir nehmen, auf daß ihr seid, wo ich bin.",
+        "reference": "Johannes 14:1-3"
+      },
+      {
+        "verse": "Denn ich halte es dafür, daß dieser Zeit Leiden der Herrlichkeit nicht wert sei, die an uns soll offenbart werden.",
+        "reference": "Römer 8:18"
+      },
+      {
+        "verse": "Sondern wie geschrieben steht: “Was kein Auge gesehen hat und kein Ohr gehört hat und in keines Menschen Herz gekommen ist, was Gott bereitet hat denen, die ihn lieben.”",
+        "reference": "1. Korinther 2:9"
+      },
+      {
+        "verse": "Denn Gott, der da hieß das Licht aus der Finsternis hervorleuchten, der hat einen hellen Schein in unsere Herzen gegeben, daß durch uns entstünde die Erleuchtung von der Erkenntnis der Klarheit Gottes in dem Angesichte Jesu Christi.",
+        "reference": "2. Korinther 4:6"
+      },
+      {
+        "verse": "Ich sage aber: Wandelt im Geist, so werdet ihr die Lüste des Fleisches nicht vollbringen.",
+        "reference": "Galater 5:16"
+      },
+      {
+        "verse": "Um deswillen ergreifet den Harnisch Gottes, auf daß ihr an dem bösen Tage Widerstand tun und alles wohl ausrichten und das Feld behalten möget.",
+        "reference": "Epheser 6:13"
+      },
+      {
+        "verse": "Freuet euch in dem HERRN allewege! Und abermals sage ich: Freuet euch!",
+        "reference": "Philipper 4:4"
+      },
+      {
+        "verse": "und lasset uns untereinander unser selbst wahrnehmen mit Reizen zur Liebe und guten Werken und nicht verlassen unsere Versammlung, wie etliche pflegen, sondern einander ermahnen; und das so viel mehr, soviel ihr sehet, daß sich der Tag naht.",
+        "reference": "Hebräer 10:24-25"
+      },
+      {
+        "verse": "Denn gleichwie der Leib ohne Geist tot ist, also ist auch der Glaube ohne Werke tot.",
+        "reference": "Jakobus 2:26"
+      },
+      {
+        "verse": "Und dienet einander, ein jeglicher mit der Gabe, die er empfangen hat, als die guten Haushalter der mancherlei Gnade Gottes:",
+        "reference": "1. Petrus 4:10"
+      },
+      {
+        "verse": "Lasset uns ihn lieben; denn er hat uns zuerst geliebt.",
+        "reference": "1. Johannes 4:19"
+      },
+      {
+        "verse": "Und ich hörte eine große Stimme von dem Stuhl, die sprach: Siehe da, die Hütte Gottes bei den Menschen! und er wird bei ihnen wohnen, und sie werden sein Volk sein, und er selbst, Gott mit ihnen, wird ihr Gott sein;",
+        "reference": "Offenbarung 21:3"
       }
     ]
   },

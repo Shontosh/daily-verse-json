@@ -3,43 +3,1155 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Louis Segond 1910.",
+    "attribution": "Louis Segond 1910 (domaine public).",
     "daily_verse": {
-      "verse": "Fortifie-toi et prends courage. Ne crains point, car l’Éternel ton Dieu est avec toi.",
+      "verse": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Eternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
       "reference": "Josué 1:9"
     },
     "weekly_verse": {
-      "verse": "L’Éternel combattra pour vous; et vous, demeurez tranquilles.",
+      "verse": "L'Eternel combattra pour vous; et vous, gardez le silence.",
       "reference": "Exode 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Fortifie-toi et prends courage. Ne crains point, car l’Éternel ton Dieu est avec toi.",
+        "verse": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Eternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
         "reference": "Josué 1:9"
       },
       {
-        "verse": "L’Éternel combattra pour vous; et vous, demeurez tranquilles.",
+        "verse": "L'Eternel combattra pour vous; et vous, gardez le silence.",
         "reference": "Exode 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Cantique de David. L'Eternel est mon berger: je ne manquerai de rien.",
+        "reference": "Psaumes 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Je puis tout par celui qui me fortifie.",
+        "reference": "Philippiens 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "et déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.",
+        "reference": "1 Pierre 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "A celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu'il se confie en toi.",
+        "reference": "Ésaïe 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Car je connais les projets que j'ai formés sur vous, dit l'Eternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
+        "reference": "Jérémie 29:11"
+      },
+      {
+        "verse": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+        "reference": "Jean 3:16"
+      },
+      {
+        "verse": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+        "reference": "Romains 8:28"
+      },
+      {
+        "verse": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse.",
+        "reference": "Psaumes 46:1"
+      },
+      {
+        "verse": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
+        "reference": "Ésaïe 41:10"
+      },
+      {
+        "verse": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+        "reference": "Matthieu 11:28"
+      },
+      {
+        "verse": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+        "reference": "Philippiens 4:6-7"
+      },
+      {
+        "verse": "De David. L'Eternel est ma lumière et mon salut: De qui aurais-je crainte? L'Eternel est le soutien de ma vie: De qui aurais-je peur?",
+        "reference": "Psaumes 27:1"
+      },
+      {
+        "verse": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre coeur ne se trouble point, et ne s'alarme point.",
+        "reference": "Jean 14:27"
+      },
+      {
+        "verse": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+        "reference": "Romains 15:13"
+      },
+      {
+        "verse": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+        "reference": "2 Timothée 1:7"
+      },
+      {
+        "verse": "Sentez et voyez combien l'Eternel est bon! Heureux l'homme qui cherche en lui son refuge!",
+        "reference": "Psaumes 34:8"
+      },
+      {
+        "verse": "Mais ceux qui se confient en l'Eternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+        "reference": "Ésaïe 40:31"
+      },
+      {
+        "verse": "Confie-toi en l'Eternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+        "reference": "Proverbes 3:5-6"
+      },
+      {
+        "verse": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+        "reference": "Matthieu 6:33"
+      },
+      {
+        "verse": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+        "reference": "Jean 16:33"
+      },
+      {
+        "verse": "Recommande ton sort à l'Eternel, Mets en lui ta confiance, et il agira.",
+        "reference": "Psaumes 37:5"
+      },
+      {
+        "verse": "Les bontés de l'Eternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme; Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
+        "reference": "Lamentations 3:22-23"
+      },
+      {
+        "verse": "Jésus-Christ est le même hier, aujourd'hui, et éternellement.",
+        "reference": "Hébreux 13:8"
+      },
+      {
+        "verse": "toute grâce excellente et tout don parfait descendent d'en haut, du Père des lumières, chez lequel il n'y a ni changement ni ombre de variation.",
+        "reference": "Jacques 1:17"
+      },
+      {
+        "verse": "Celui qui demeure sous l'abri du Très-Haut Repose à l'ombre du Tout Puissant. Je dis à l'Eternel: Mon refuge et ma forteresse, Mon Dieu en qui je me confie!",
+        "reference": "Psaumes 91:1-2"
+      },
+      {
+        "verse": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas.",
+        "reference": "Ésaïe 43:2"
+      },
+      {
+        "verse": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Eternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point.",
+        "reference": "Deutéronome 31:6"
+      },
+      {
+        "verse": "Cantique des degrés. Je lève mes yeux vers les montagnes... D'où me viendra le secours? Le secours me vient de l'Eternel, Qui a fait les cieux et la terre.",
+        "reference": "Psaumes 121:1-2"
+      },
+      {
+        "verse": "Que dirons-nous donc à l'égard de ces choses? Si Dieu est pour nous, qui sera contre nous?",
+        "reference": "Romains 8:31"
+      },
+      {
+        "verse": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour.",
+        "reference": "1 Jean 4:18"
+      },
+      {
+        "verse": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance; la loi n'est pas contre ces choses.",
+        "reference": "Galates 5:22-23"
+      },
+      {
+        "verse": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les oeuvres, afin que personne ne se glorifie.",
+        "reference": "Éphésiens 2:8-9"
+      },
+      {
+        "verse": "On t'a fait connaître, ô homme, ce qui est bien; Et ce que l'Eternel demande de toi, C'est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu.",
+        "reference": "Michée 6:8"
+      },
+      {
+        "verse": "L'Eternel, ton Dieu, est au milieu de toi, comme un héros qui sauve; Il fera de toi sa plus grande joie; Il gardera le silence dans son amour; Il aura pour toi des transports d'allégresse.",
+        "reference": "Sophonie 3:17"
+      },
+      {
+        "verse": "Je te loue de ce que je suis une créature si merveilleuse. Tes oeuvres sont admirables, Et mon âme le reconnaît bien.",
+        "reference": "Psaumes 139:14"
+      },
+      {
+        "verse": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Eternel, qui a compassion de toi.",
+        "reference": "Ésaïe 54:10"
+      },
+      {
+        "verse": "Jésus leur parla de nouveau, et dit: Je suis la lumière du monde; celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie.",
+        "reference": "Jean 8:12"
+      },
+      {
+        "verse": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée;",
+        "reference": "Matthieu 5:14"
+      },
+      {
+        "verse": "Reçois favorablement les paroles de ma bouche Et les sentiments de mon coeur, O Eternel, mon rocher et mon libérateur!",
+        "reference": "Psaumes 19:14"
+      },
+      {
+        "verse": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos coeurs. Et soyez reconnaissants.",
+        "reference": "Colossiens 3:15"
+      },
+      {
+        "verse": "Soyez toujours joyeux. Priez sans cesse. Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ.",
+        "reference": "1 Thessaloniciens 5:16-18"
+      },
+      {
+        "verse": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+        "reference": "Hébreux 11:1"
+      },
+      {
+        "verse": "Approchez-vous de Dieu, et il s'approchera de vous. Nettoyez vos mains, pécheurs; purifiez vos coeurs, hommes irrésolus.",
+        "reference": "Jacques 4:8"
+      },
+      {
+        "verse": "Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;",
+        "reference": "1 Pierre 5:6"
+      },
+      {
+        "verse": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu.",
+        "reference": "Apocalypse 21:4"
+      },
+      {
+        "verse": "Tu me feras connaître le sentier de la vie; Il y a d'abondantes joies devant ta face, Des délices éternelles à ta droite.",
+        "reference": "Psaumes 16:11"
+      },
+      {
+        "verse": "Cherchez l'Eternel pendant qu'il se trouve; Invoquez-le, tandis qu'il est près.",
+        "reference": "Ésaïe 55:6"
+      },
+      {
+        "verse": "Je vous remplacerai les années Qu'ont dévorées la sauterelle, Le jélek, le hasil et le gazam, Ma grande armée que j'avais envoyée contre vous.",
+        "reference": "Joël 2:25"
+      },
+      {
+        "verse": "L'Eternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "L'Eternel, le Seigneur, est ma force; Il rend mes pieds semblables à ceux des biches, Et il me fait marcher sur mes lieux élevés. Au chef des chantres. Avec instruments à cordes.",
+        "reference": "Habacuc 3:19"
+      },
+      {
+        "verse": "et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu'à la fin du monde.",
+        "reference": "Matthieu 28:20"
+      },
+      {
+        "verse": "Car rien n'est impossible à Dieu.",
+        "reference": "Luc 1:37"
+      },
+      {
+        "verse": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance.",
+        "reference": "Jean 10:10"
+      },
+      {
+        "verse": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu'aux extrémités de la terre.",
+        "reference": "Actes 1:8"
+      },
+      {
+        "verse": "Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l'intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.",
+        "reference": "Romains 12:2"
+      },
+      {
+        "verse": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité.",
+        "reference": "1 Corinthiens 13:13"
+      },
+      {
+        "verse": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
+        "reference": "2 Corinthiens 5:17"
+      },
+      {
+        "verse": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+        "reference": "Galates 6:9"
+      },
+      {
+        "verse": "Or, à celui qui peut faire, par la puissance qui agit en nous, infiniment au delà de tout ce que nous demandons ou pensons,",
+        "reference": "Éphésiens 3:20"
+      },
+      {
+        "verse": "Je suis persuadé que celui qui a commencé en vous cette bonne oeuvre la rendra parfaite pour le jour de Jésus-Christ.",
+        "reference": "Philippiens 1:6"
+      },
+      {
+        "verse": "Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes,",
+        "reference": "Colossiens 3:23"
+      },
+      {
+        "verse": "Toute Ecriture est inspirée de Dieu, et utile pour enseigner, pour convaincre, pour corriger, pour instruire dans la justice,",
+        "reference": "2 Timothée 3:16"
+      },
+      {
+        "verse": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.",
+        "reference": "Tite 2:11"
+      },
+      {
+        "verse": "Approchons-nous donc avec assurance du trône de la grâce, afin d'obtenir miséricorde et de trouver grâce, pour être secourus dans nos besoins.",
+        "reference": "Hébreux 4:16"
+      },
+      {
+        "verse": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
+        "reference": "Jacques 1:5"
+      },
+      {
+        "verse": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité.",
+        "reference": "1 Jean 1:9"
+      },
+      {
+        "verse": "Heureux l'homme qui ne marche pas selon le conseil des méchants, Qui ne s'arrête pas sur la voie des pécheurs, Et qui ne s'assied pas en compagnie des moqueurs, Mais qui trouve son plaisir dans la loi de l'Eternel, Et qui la médite jour et nuit!",
+        "reference": "Psaumes 1:1-2"
+      },
+      {
+        "verse": "Je me couche et je m'endors en paix, Car toi seul, ô Eternel! tu me donnes la sécurité dans ma demeure.",
+        "reference": "Psaumes 4:8"
+      },
+      {
+        "verse": "Eternel, mon rocher, ma forteresse, mon libérateur! Mon Dieu, mon rocher, où je trouve un abri! Mon bouclier, la force qui me sauve, ma haute retraite!",
+        "reference": "Psaumes 18:2"
+      },
+      {
+        "verse": "Eternel! fais-moi connaître tes voies, Enseigne-moi tes sentiers. Conduis-moi dans ta vérité, et instruis-moi; Car tu es le Dieu de mon salut, Tu es toujours mon espérance.",
+        "reference": "Psaumes 25:4-5"
+      },
+      {
+        "verse": "Je t'instruirai et te montrerai la voie que tu dois suivre; Je te conseillerai, j'aurai le regard sur toi.",
+        "reference": "Psaumes 32:8"
+      },
+      {
+        "verse": "J'ai cherché l'Eternel, et il m'a répondu; Il m'a délivré de toutes mes frayeurs.",
+        "reference": "Psaumes 34:4"
+      },
+      {
+        "verse": "Au chef des chantres. De David. Psaume. J'avais mis en l'Eternel mon espérance; Et il s'est incliné vers moi, il a écouté mes cris. Il m'a retiré de la fosse de destruction, Du fond de la boue; Et il a dressé mes pieds sur le roc, Il a affermi mes pas.",
+        "reference": "Psaumes 40:1-2"
+      },
+      {
+        "verse": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé.",
+        "reference": "Psaumes 51:10"
+      },
+      {
+        "verse": "Remets ton sort à l'Eternel, et il te soutiendra, Il ne laissera jamais chanceler le juste.",
+        "reference": "Psaumes 55:22"
+      },
+      {
+        "verse": "Au chef des chantres. D'après Jeduthun. Psaume de David. Oui, c'est en Dieu que mon âme se confie; De lui vient mon salut. Oui, c'est lui qui est mon rocher et mon salut; Ma haute retraite: je ne chancellerai guère.",
+        "reference": "Psaumes 62:1-2"
+      },
+      {
+        "verse": "Ma chair et mon coeur peuvent se consumer: Dieu sera toujours le rocher de mon coeur et mon partage.",
+        "reference": "Psaumes 73:26"
+      },
+      {
+        "verse": "Car l'Eternel Dieu est un soleil et un bouclier, L'Eternel donne la grâce et la gloire, Il ne refuse aucun bien à ceux qui marchent dans l'intégrité.",
+        "reference": "Psaumes 84:11"
+      },
+      {
+        "verse": "Enseigne-nous à bien compter nos jours, Afin que nous appliquions notre coeur à la sagesse.",
+        "reference": "Psaumes 90:12"
+      },
+      {
+        "verse": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom! Car l'Eternel est bon; sa bonté dure toujours, Et sa fidélité de génération en génération.",
+        "reference": "Psaumes 100:4-5"
+      },
+      {
+        "verse": "De David. Mon âme, bénis l'Eternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Eternel, Et n'oublie aucun de ses bienfaits!",
+        "reference": "Psaumes 103:1-2"
+      },
+      {
+        "verse": "C'est ici la journée que l'Eternel a faite: Qu'elle soit pour nous un sujet d'allégresse et de joie!",
+        "reference": "Psaumes 118:24"
+      },
+      {
+        "verse": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+        "reference": "Psaumes 119:105"
+      },
+      {
+        "verse": "Cantique des degrés. De Salomon. Si l'Eternel ne bâtit la maison, Ceux qui la bâtissent travaillent en vain; Si l'Eternel ne garde la ville, Celui qui la garde veille en vain.",
+        "reference": "Psaumes 127:1"
+      },
+      {
+        "verse": "Cantique des degrés. De David. Voici, oh! qu'il est agréable, qu'il est doux Pour des frères de demeurer ensemble!",
+        "reference": "Psaumes 133:1"
+      },
+      {
+        "verse": "L'Eternel est près de tous ceux qui l'invoquent, De tous ceux qui l'invoquent avec sincérité;",
+        "reference": "Psaumes 145:18"
+      },
+      {
+        "verse": "Recommande à l'Eternel tes oeuvres, Et tes projets réussiront.",
+        "reference": "Proverbes 16:3"
+      },
+      {
+        "verse": "Le coeur de l'homme médite sa voie, Mais c'est l'Eternel qui dirige ses pas.",
+        "reference": "Proverbes 16:9"
+      },
+      {
+        "verse": "Le nom de l'Eternel est une tour forte; Le juste s'y réfugie, et se trouve en sûreté.",
+        "reference": "Proverbes 18:10"
+      },
+      {
+        "verse": "Car un enfant nous est né, un fils nous est donné, Et la domination reposera sur son épaule; On l'appellera Admirable, Conseiller, Dieu puissant, Père éternel, Prince de la paix.",
+        "reference": "Ésaïe 9:6"
+      },
+      {
+        "verse": "Voici, Dieu est ma délivrance, Je serai plein de confiance, et je ne craindrai rien; Car l'Eternel, l'Eternel est ma force et le sujet de mes louanges; C'est lui qui m'a sauvé.",
+        "reference": "Ésaïe 12:2"
+      },
+      {
+        "verse": "L'herbe sèche, la fleur tombe; Mais la parole de notre Dieu subsiste éternellement.",
+        "reference": "Ésaïe 40:8"
+      },
+      {
+        "verse": "Car je suis l'Eternel, ton Dieu, Qui fortifie ta droite, Qui te dis: Ne crains rien, Je viens à ton secours.",
+        "reference": "Ésaïe 41:13"
+      },
+      {
+        "verse": "Invoque-moi, et je te répondrai; Je t'annoncerai de grandes choses, des choses cachées, Que tu ne connais pas.",
+        "reference": "Jérémie 33:3"
+      },
+      {
+        "verse": "Je vous donnerai un coeur nouveau, et je mettrai en vous un esprit nouveau; j'ôterai de votre corps le coeur de pierre, et je vous donnerai un coeur de chair.",
+        "reference": "Ézéchiel 36:26"
+      },
+      {
+        "verse": "Daniel prit la parole et dit: Béni soit le nom de Dieu, d'éternité en éternité! A lui appartiennent la sagesse et la force. C'est lui qui change les temps et les circonstances, qui renverse et qui établit les rois, qui donne la sagesse aux sages et la science à ceux qui ont de l'intelligence.",
+        "reference": "Daniel 2:20-21"
+      },
+      {
+        "verse": "Connaissons, cherchons à connaître l'Eternel; Sa venue est aussi certaine que celle de l'aurore. Il viendra pour nous comme la pluie, Comme la pluie du printemps qui arrose la terre.",
+        "reference": "Osée 6:3"
+      },
+      {
+        "verse": "Mais que la droiture soit comme un courant d'eau, Et la justice comme un torrent qui jamais ne tarit.",
+        "reference": "Amos 5:24"
+      },
+      {
+        "verse": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes oeuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+        "reference": "Matthieu 5:16"
+      },
+      {
+        "verse": "Ne vous inquiétez donc pas du lendemain; car le lendemain aura soin de lui-même. A chaque jour suffit sa peine.",
+        "reference": "Matthieu 6:34"
+      },
+      {
+        "verse": "Jésus les regarda, et dit: Cela est impossible aux hommes, mais non à Dieu: car tout est possible à Dieu.",
+        "reference": "Marc 10:27"
+      },
+      {
+        "verse": "Ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux.",
+        "reference": "Luc 6:31"
+      },
+      {
+        "verse": "Mais à tous ceux qui l'ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu,",
+        "reference": "Jean 1:12"
+      },
+      {
+        "verse": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif.",
+        "reference": "Jean 6:35"
+      },
+      {
+        "verse": "Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.",
+        "reference": "Jean 15:5"
+      },
+      {
+        "verse": "Paul et Silas répondirent: Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille.",
+        "reference": "Actes 16:31"
+      },
+      {
+        "verse": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+        "reference": "Romains 5:8"
+      },
+      {
+        "verse": "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton coeur que Dieu l'a ressuscité des morts, tu seras sauvé.",
+        "reference": "Romains 10:9"
+      },
+      {
+        "verse": "Aucune tentation ne vous est survenue qui n'ait été humaine, et Dieu, qui est fidèle, ne permettra pas que vous soyez tentés au delà de vos forces; mais avec la tentation il préparera aussi le moyen d'en sortir, afin que vous puissiez la supporter.",
+        "reference": "1 Corinthiens 10:13"
+      },
+      {
+        "verse": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi.",
+        "reference": "2 Corinthiens 12:9"
+      },
+      {
+        "verse": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
+        "reference": "Éphésiens 4:32"
+      },
+      {
+        "verse": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres.",
+        "reference": "Philippiens 2:3-4"
+      },
+      {
+        "verse": "Il est avant toutes choses, et toutes choses subsistent en lui.",
+        "reference": "Colossiens 1:17"
+      },
+      {
+        "verse": "C'est, en effet, une grande source de gain que la piété avec le contentement;",
+        "reference": "1 Timothée 6:6"
+      },
+      {
+        "verse": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte, ayant les regards sur Jésus, le chef et le consommateur de la foi, qui, en vue de la joie qui lui était réservée, a souffert la croix, méprisé l'ignominie, et s'est assis à la droite du trône de Dieu.",
+        "reference": "Hébreux 12:1-2"
+      },
+      {
+        "verse": "Mes frères, regardez comme un sujet de joie complète les diverses épreuves auxquelles vous pouvez être exposés, sachant que l'épreuve de votre foi produit la patience.",
+        "reference": "Jacques 1:2-3"
+      },
+      {
+        "verse": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,",
+        "reference": "1 Pierre 2:9"
+      },
+      {
+        "verse": "Bien-aimés, aimons nous les uns les autres; car l'amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu. Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour.",
+        "reference": "1 Jean 4:7-8"
+      },
+      {
+        "verse": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi.",
+        "reference": "Apocalypse 3:20"
+      },
+      {
+        "verse": "Au commencement, Dieu créa les cieux et la terre.",
+        "reference": "Genèse 1:1"
+      },
+      {
+        "verse": "Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux.",
+        "reference": "Genèse 50:20"
+      },
+      {
+        "verse": "Que l'Eternel te bénisse, et qu'il te garde! Que l'Eternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Eternel tourne sa face vers toi, et qu'il te donne la paix!",
+        "reference": "Nombres 6:24-26"
+      },
+      {
+        "verse": "Tu aimeras l'Eternel, ton Dieu, de tout ton coeur, de toute ton âme et de toute ta force.",
+        "reference": "Deutéronome 6:5"
+      },
+      {
+        "verse": "Et si vous ne trouvez pas bon de servir l'Eternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Eternel.",
+        "reference": "Josué 24:15"
+      },
+      {
+        "verse": "Et l'Eternel dit à Samuel: Ne prends point garde à son apparence et à la hauteur de sa taille, car je l'ai rejeté. L'Eternel ne considère pas ce que l'homme considère; l'homme regarde à ce qui frappe les yeux, mais l'Eternel regarde au coeur.",
+        "reference": "1 Samuel 16:7"
+      },
+      {
+        "verse": "Les voies de Dieu sont parfaites, La parole de l'Eternel est éprouvée; Il est un bouclier pour tous ceux qui se confient en lui.",
+        "reference": "2 Samuel 22:31"
+      },
+      {
+        "verse": "Béni soit l'Eternel, qui a donné du repos à son peuple d'Israël, selon toutes ses promesses! De toutes les bonnes paroles qu'il avait prononcées par Moïse, son serviteur, aucune n'est restée sans effet.",
+        "reference": "1 Rois 8:56"
+      },
+      {
+        "verse": "Louez l'Eternel, car il est bon, Car sa miséricorde dure à toujours!",
+        "reference": "1 Chroniques 16:34"
+      },
+      {
+        "verse": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Eternel sera votre force.",
+        "reference": "Néhémie 8:10"
+      },
+      {
+        "verse": "Mais je sais que mon rédempteur est vivant, Et qu'il se lèvera le dernier sur la terre.",
+        "reference": "Job 19:25"
+      },
+      {
+        "verse": "Il y a un temps pour tout, un temps pour toute chose sous les cieux:",
+        "reference": "Ecclésiaste 3:1"
+      },
+      {
+        "verse": "J'entendis la voix du Seigneur, disant: Qui enverrai-je, et qui marchera pour nous? Je répondis: Me voici, envoie-moi.",
+        "reference": "Ésaïe 6:8"
+      },
+      {
+        "verse": "Il anéantit la mort pour toujours; Le Seigneur, l'Eternel, essuie les larmes de tous les visages, Il fait disparaître de toute la terre l'opprobre de son peuple; Car l'Eternel a parlé.",
+        "reference": "Ésaïe 25:8"
+      },
+      {
+        "verse": "Béni soit l'homme qui se confie dans l'Eternel, Et dont l'Eternel est l'espérance! Il est comme un arbre planté près des eaux, Et qui étend ses racines vers le courant; Il n'aperçoit point la chaleur quand elle vient, Et son feuillage reste vert; Dans l'année de la sécheresse, il n'a point de crainte, Et il ne cesse de porter du fruit.",
+        "reference": "Jérémie 17:7-8"
+      },
+      {
+        "verse": "Je leur donnerai un même coeur, Et je mettrai en vous un esprit nouveau; J'ôterai de leur corps le coeur de pierre, Et je leur donnerai un coeur de chair,",
+        "reference": "Ézéchiel 11:19"
+      },
+      {
+        "verse": "Jésus répondit: Il est écrit: L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu.",
+        "reference": "Matthieu 4:4"
+      },
+      {
+        "verse": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+        "reference": "Matthieu 7:7"
+      },
+      {
+        "verse": "Ne crains point, petit troupeau; car votre Père a trouvé bon de vous donner le royaume.",
+        "reference": "Luc 12:32"
+      },
+      {
+        "verse": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;",
+        "reference": "Jean 11:25"
+      },
+      {
+        "verse": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.",
+        "reference": "Jean 14:6"
+      },
+      {
+        "verse": "Car tous ont péché et sont privés de la gloire de Dieu; et ils sont gratuitement justifiés par sa grâce, par le moyen de la rédemption qui est en Jésus-Christ.",
+        "reference": "Romains 3:23-24"
+      },
+      {
+        "verse": "Car le salaire du péché, c'est la mort; mais le don gratuit de Dieu, c'est la vie éternelle en Jésus-Christ notre Seigneur.",
+        "reference": "Romains 6:23"
+      },
+      {
+        "verse": "Mais grâces soient rendues à Dieu, qui nous donne la victoire par notre Seigneur Jésus-Christ!",
+        "reference": "1 Corinthiens 15:57"
+      },
+      {
+        "verse": "C'est pourquoi nous ne perdons pas courage. Et lors même que notre homme extérieur se détruit, notre homme intérieur se renouvelle de jour en jour. Car nos légères afflictions du moment présent produisent pour nous, au delà de toute mesure, un poids éternel de gloire, parce que nous regardons, non point aux choses visibles, mais à celles qui sont invisibles; car les choses visibles sont passagères, et les invisibles sont éternelles.",
+        "reference": "2 Corinthiens 4:16-18"
+      },
+      {
+        "verse": "J'ai été crucifié avec Christ; et si je vis, ce n'est plus moi qui vis, c'est Christ qui vit en moi; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m'a aimé et qui s'est livré lui-même pour moi.",
+        "reference": "Galates 2:20"
+      },
+      {
+        "verse": "Au reste, fortifiez-vous dans le Seigneur, et par sa force toute-puissante.",
+        "reference": "Éphésiens 6:10"
+      },
+      {
+        "verse": "Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ.",
+        "reference": "Philippiens 4:19"
+      },
+      {
+        "verse": "Ainsi donc, comme vous avez reçu le Seigneur Jésus-Christ, marchez en lui, tant enracinés et fondés en lui, et affermis par la foi, d'après les instructions qui vous ont été données, et abondez en actions de grâces.",
+        "reference": "Colossiens 2:6-7"
+      },
+      {
+        "verse": "Celui qui vous a appelés est fidèle, et c'est lui qui le fera.",
+        "reference": "1 Thessaloniciens 5:24"
+      },
+      {
+        "verse": "Toi donc, mon enfant, fortifie-toi dans la grâce qui est en Jésus-Christ.",
+        "reference": "2 Timothée 2:1"
+      },
+      {
+        "verse": "Retenons fermement la profession de notre espérance, car celui qui a fait la promesse est fidèle.",
+        "reference": "Hébreux 10:23"
+      },
+      {
+        "verse": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.",
+        "reference": "Jacques 5:16"
+      },
+      {
+        "verse": "Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, par la résurrection de Jésus-Christ d'entre les morts,",
+        "reference": "1 Pierre 1:3"
+      },
+      {
+        "verse": "Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appelés par sa propre gloire et par sa vertu,",
+        "reference": "2 Pierre 1:3"
+      },
+      {
+        "verse": "Nous avons auprès de lui cette assurance, que si nous demandons quelque chose selon sa volonté, il nous écoute.",
+        "reference": "1 Jean 5:14"
+      },
+      {
+        "verse": "Or, à celui qui peut vous préserver de toute chute et vous faire paraître devant sa gloire irrépréhensibles et dans l'allégresse, Dieu seul, notre Sauveur, par Jésus-Christ notre Seigneur, soient gloire, majesté, force et puissance, dès avant tous les temps, et maintenant, et dans tous les siècles! Amen!",
+        "reference": "Jude 1:24-25"
+      },
+      {
+        "verse": "Que la grâce du Seigneur Jésus soit avec tous!",
+        "reference": "Apocalypse 22:21"
+      },
+      {
+        "verse": "Quand je marche dans la vallée de l'ombre de la mort, Je ne crains aucun mal, car tu es avec moi: Ta houlette et ton bâton me rassurent.",
+        "reference": "Psaumes 23:4"
+      },
+      {
+        "verse": "Espère en l'Eternel! Fortifie-toi et que ton coeur s'affermisse! Espère en l'Eternel!",
+        "reference": "Psaumes 27:14"
+      },
+      {
+        "verse": "Arrêtez, et sachez que je suis Dieu: Je domine sur les nations, je domine sur la terre. -",
+        "reference": "Psaumes 46:10"
+      },
+      {
+        "verse": "Car ainsi a parlé le Seigneur, l'Eternel, le Saint d'Israël: C'est dans la tranquillité et le repos que sera votre salut, C'est dans le calme et la confiance que sera votre force. Mais vous ne l'avez pas voulu!",
+        "reference": "Ésaïe 30:15"
+      },
+      {
+        "verse": "L'oeuvre de la justice sera la paix, Et le fruit de la justice le repos et la sécurité pour toujours.",
+        "reference": "Ésaïe 32:17"
+      },
+      {
+        "verse": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!",
+        "reference": "Matthieu 5:9"
+      },
+      {
+        "verse": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
+        "reference": "Jean 13:34"
+      },
+      {
+        "verse": "Réjouissez-vous en espérance. Soyez patients dans l'affliction. Persévérez dans la prière.",
+        "reference": "Romains 12:12"
+      },
+      {
+        "verse": "Que tout ce que vous faites se fasse avec charité!",
+        "reference": "1 Corinthiens 16:14"
+      },
+      {
+        "verse": "Et Dieu peut vous combler de toutes sortes de grâces, afin que, possédant toujours en toutes choses de quoi satisfaire à tous vos besoins, vous ayez encore en abondance pour toute bonne oeuvre,",
+        "reference": "2 Corinthiens 9:8"
+      },
+      {
+        "verse": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.",
+        "reference": "Philippiens 4:8"
+      },
+      {
+        "verse": "Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos coeurs sous l'inspiration de la grâce.",
+        "reference": "Colossiens 3:16"
+      },
+      {
+        "verse": "Ne vous livrez pas à l'amour de l'argent; contentez- vous de ce que vous avez; car Dieu lui-même a dit: Je ne te délaisserai point, et je ne t'abandonnerai point.",
+        "reference": "Hébreux 13:5"
+      },
+      {
+        "verse": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.",
+        "reference": "Jacques 1:22"
+      },
+      {
+        "verse": "Avant tout, ayez les uns pour les autres une ardente charité, car La charité couvre une multitude de péchés.",
+        "reference": "1 Pierre 4:8"
+      },
+      {
+        "verse": "Petits enfants, n'aimons pas en paroles et avec la langue, mais en actions et avec vérité.",
+        "reference": "1 Jean 3:18"
+      },
+      {
+        "verse": "Car l'agneau qui est au milieu du trône les paîtra et les conduira aux sources des eaux de la vie, et Dieu essuiera toute larme de leurs yeux.",
+        "reference": "Apocalypse 7:17"
+      },
+      {
+        "verse": "L'Eternel est près de ceux qui ont le coeur brisé, Et il sauve ceux qui ont l'esprit dans l'abattement.",
+        "reference": "Psaumes 34:18"
+      },
+      {
+        "verse": "Fais de l'Eternel tes délices, Et il te donnera ce que ton coeur désire.",
+        "reference": "Psaumes 37:4"
+      },
+      {
+        "verse": "L'esprit du Seigneur, l'Eternel, est sur moi, Car l'Eternel m'a oint pour porter de bonnes nouvelles aux malheureux; Il m'a envoyé pour guérir ceux qui ont le coeur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;",
+        "reference": "Ésaïe 61:1"
+      },
+      {
+        "verse": "De loin l'Eternel se montre à moi: Je t'aime d'un amour éternel; C'est pourquoi je te conserve ma bonté.",
+        "reference": "Jérémie 31:3"
+      },
+      {
+        "verse": "Jésus les regarda, et leur dit: Aux hommes cela est impossible, mais à Dieu tout est possible.",
+        "reference": "Matthieu 19:26"
+      },
+      {
+        "verse": "Mais l'ange leur dit: Ne craignez point; car je vous annonce une bonne nouvelle, qui sera pour tout le peuple le sujet d'une grande joie: c'est qu'aujourd'hui, dans la ville de David, il vous est né un Sauveur, qui est le Christ, le Seigneur.",
+        "reference": "Luc 2:10-11"
+      },
+      {
+        "verse": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
+        "reference": "Jean 15:13"
+      },
+      {
+        "verse": "Il n'y a de salut en aucun autre; car il n'y a sous le ciel aucun autre nom qui ait été donné parmi les hommes, par lequel nous devions être sauvés.",
+        "reference": "Actes 4:12"
+      },
+      {
+        "verse": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur.",
+        "reference": "Romains 8:38-39"
+      },
+      {
+        "verse": "afin qu'il vous donne, selon la richesse de sa gloire, d'être puissamment fortifiés par son Esprit dans l'homme intérieur, en sorte que Christ habite dans vos coeurs par la foi; afin qu'étant enracinés et fondés dans l'amour,",
+        "reference": "Éphésiens 3:16-17"
+      },
+      {
+        "verse": "Frères, je ne pense pas l'avoir saisi; mais je fais une chose: oubliant ce qui est en arrière et me portant vers ce qui est en avant, je cours vers le but, pour remporter le prix de la vocation céleste de Dieu en Jésus-Christ.",
+        "reference": "Philippiens 3:13-14"
+      },
+      {
+        "verse": "Affectionnez-vous aux choses d'en haut, et non à celles qui sont sur la terre.",
+        "reference": "Colossiens 3:2"
+      },
+      {
+        "verse": "Que personne ne méprise ta jeunesse; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté.",
+        "reference": "1 Timothée 4:12"
+      },
+      {
+        "verse": "Or sans la foi il est impossible de lui être agréable; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent.",
+        "reference": "Hébreux 11:6"
+      },
+      {
+        "verse": "La sagesse d'en haut est premièrement pure, ensuite pacifique, modérée, conciliante, pleine de miséricorde et de bons fruits, exempte de duplicité, d'hypocrisie.",
+        "reference": "Jacques 3:17"
+      },
+      {
+        "verse": "Mais sanctifiez dans vos coeurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,",
+        "reference": "1 Pierre 3:15"
+      },
+      {
+        "verse": "Mais croissez dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ. A lui soit la gloire, maintenant et pour l'éternité! Amen!",
+        "reference": "2 Pierre 3:18"
+      },
+      {
+        "verse": "Et le monde passe, et sa convoitise aussi; mais celui qui fait la volonté de Dieu demeure éternellement.",
+        "reference": "1 Jean 2:17"
+      },
+      {
+        "verse": "Et celui qui était assis sur le trône dit: Voici, je fais toutes choses nouvelles. Et il dit: Ecris; car ces paroles sont certaines et véritables.",
+        "reference": "Apocalypse 21:5"
+      },
+      {
+        "verse": "Au chef des chantres. Sur Meurs pour le fils. Psaume de David. Je louerai l'Eternel de tout mon coeur, Je raconterai toutes tes merveilles.",
+        "reference": "Psaumes 9:1"
+      },
+      {
+        "verse": "J'ai constamment l'Eternel sous mes yeux; Quand il est à ma droite, je ne chancelle pas.",
+        "reference": "Psaumes 16:8"
+      },
+      {
+        "verse": "Oui, tu fais briller ma lumière; L'Eternel, mon Dieu, éclaire mes ténèbres.",
+        "reference": "Psaumes 18:28"
+      },
+      {
+        "verse": "Ceux-ci s'appuient sur leurs chars, ceux-là sur leurs chevaux; Nous, nous invoquons le nom de l'Eternel, notre Dieu.",
+        "reference": "Psaumes 20:7"
+      },
+      {
+        "verse": "L'Eternel est ma force et mon bouclier; En lui mon coeur se confie, et je suis secouru; J'ai de l'allégresse dans le coeur, Et je le loue par mes chants.",
+        "reference": "Psaumes 28:7"
+      },
+      {
+        "verse": "L'Eternel donne la force à son peuple; L'Eternel bénit son peuple et le rend heureux.",
+        "reference": "Psaumes 29:11"
+      },
+      {
+        "verse": "Car la parole de l'Eternel est droite, Et toutes ses oeuvres s'accomplissent avec fidélité;",
+        "reference": "Psaumes 33:4"
+      },
+      {
+        "verse": "Eternel! ta bonté atteint jusqu'aux cieux, Ta fidélité jusqu'aux nues.",
+        "reference": "Psaumes 36:5"
+      },
+      {
+        "verse": "Pourquoi t'abats-tu, mon âme, et gémis-tu au dedans de moi? Espère en Dieu, car je le louerai encore; Il est mon salut et mon Dieu.",
+        "reference": "Psaumes 42:11"
+      },
+      {
+        "verse": "Psaume de David. Lorsqu'il était dans le désert de Juda. O Dieu! tu es mon Dieu, je te cherche; Mon âme a soif de toi, mon corps soupire après toi, Dans une terre aride, desséchée, sans eau.",
+        "reference": "Psaumes 63:1"
+      },
+      {
+        "verse": "Ainsi parle maintenant l'Eternel, qui t'a créé, ô Jacob! Celui qui t'a formé, ô Israël! Ne crains rien, car je te rachète, Je t'appelle par ton nom: tu es à moi!",
+        "reference": "Ésaïe 43:1"
+      },
+      {
+        "verse": "Voici, je t'ai gravée sur mes mains; Tes murs sont toujours devant mes yeux.",
+        "reference": "Ésaïe 49:16"
+      },
+      {
+        "verse": "Car mes pensées ne sont pas vos pensées, Et vos voies ne sont pas mes voies, Dit l'Eternel. Autant les cieux sont élevés au-dessus de la terre, Autant mes voies sont élevées au-dessus de vos voies, Et mes pensées au-dessus de vos pensées.",
+        "reference": "Ésaïe 55:8-9"
+      },
+      {
+        "verse": "Ah! Seigneur Eternel, Voici, tu as fait les cieux et la terre Par ta grande puissance et par ton bras étendu: Rien n'est étonnant de ta part.",
+        "reference": "Jérémie 32:17"
+      },
+      {
+        "verse": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton coeur, de toute ton âme, et de toute ta pensée.",
+        "reference": "Matthieu 22:37"
+      },
+      {
+        "verse": "et: Tu aimeras le Seigneur, ton Dieu, de tout ton coeur, de toute ton âme, de toute ta pensée, et de toute ta force. Voici le second: Tu aimeras ton prochain comme toi-même. Il n'y a pas d'autre commandement plus grand que ceux-là.",
+        "reference": "Marc 12:30-31"
+      },
+      {
+        "verse": "Et moi, je vous dis: Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+        "reference": "Luc 11:9"
+      },
+      {
+        "verse": "mais celui qui boira de l'eau que je lui donnerai n'aura jamais soif, et l'eau que je lui donnerai deviendra en lui une source d'eau qui jaillira jusque dans la vie éternelle.",
+        "reference": "Jean 4:14"
+      },
+      {
+        "verse": "Alors quiconque invoquera le nom du Seigneur sera sauvé.",
+        "reference": "Actes 2:21"
+      },
+      {
+        "verse": "Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ.",
+        "reference": "Romains 8:1"
+      },
+      {
+        "verse": "Car la prédication de la croix est une folie pour ceux qui périssent; mais pour nous qui sommes sauvés, elle est une puissance de Dieu.",
+        "reference": "1 Corinthiens 1:18"
+      },
+      {
+        "verse": "Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, le Père des miséricordes et le Dieu de toute consolation, qui nous console dans toutes nos afflictions, afin que, par la consolation dont nous sommes l'objet de la part de Dieu, nous puissions consoler ceux qui se trouvent dans quelque affliction!",
+        "reference": "2 Corinthiens 1:3-4"
+      },
+      {
+        "verse": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+        "reference": "Galates 6:2"
+      },
+      {
+        "verse": "Devenez donc les imitateurs de Dieu, comme des enfants bien-aimés; et marchez dans la charité, à l'exemple de Christ, qui nous a aimés, et qui s'est livré lui-même à Dieu pour nous comme une offrande et un sacrifice de bonne odeur.",
+        "reference": "Éphésiens 5:1-2"
+      },
+      {
+        "verse": "Faites toutes choses sans murmures ni hésitations, afin que vous soyez irréprochables et purs, des enfants de Dieu irrépréhensibles au milieu d'une génération perverse et corrompue, parmi laquelle vous brillez comme des flambeaux dans le monde,",
+        "reference": "Philippiens 2:14-15"
+      },
+      {
+        "verse": "Car le Seigneur lui-même, à un signal donné, à la voix d'un archange, et au son de la trompette de Dieu, descendra du ciel, et les morts en Christ ressusciteront premièrement. Ensuite, nous les vivants, qui serons restés, nous serons tous ensemble enlevés avec eux sur des nuées, à la rencontre du Seigneur dans les airs, et ainsi nous serons toujours avec le Seigneur.",
+        "reference": "1 Thessaloniciens 4:16-17"
+      },
+      {
+        "verse": "J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi. Désormais la couronne de justice m'est réservée; le Seigneur, le juste juge, me la donnera dans ce jour-là, et non seulement à moi, mais encore à tous ceux qui auront aimé son avènement.",
+        "reference": "2 Timothée 4:7-8"
+      },
+      {
+        "verse": "C'est donc avec assurance que nous pouvons dire: Le Seigneur est mon aide, je ne craindrai rien; Que peut me faire un homme?",
+        "reference": "Hébreux 13:6"
+      },
+      {
+        "verse": "Humiliez-vous devant le Seigneur, et il vous élèvera.",
+        "reference": "Jacques 4:10"
+      },
+      {
+        "verse": "Soyez sobres, veillez. Votre adversaire, le diable, rôde comme un lion rugissant, cherchant qui il dévorera. Résistez-lui avec une foi ferme, sachant que les mêmes souffrances sont imposées à vos frères dans le monde.",
+        "reference": "1 Pierre 5:8-9"
+      },
+      {
+        "verse": "Et nous, nous avons connu l'amour que Dieu a pour nous, et nous y avons cru. Dieu est amour; et celui qui demeure dans l'amour demeure en Dieu, et Dieu demeure en lui.",
+        "reference": "1 Jean 4:16"
+      },
+      {
+        "verse": "Je suis l'alpha et l'oméga, dit le Seigneur Dieu, celui qui est, qui était, et qui vient, le Tout-Puissant.",
+        "reference": "Apocalypse 1:8"
+      },
+      {
+        "verse": "Car tu es bon, Seigneur, tu pardonnes, Tu es plein d'amour pour tous ceux qui t'invoquent.",
+        "reference": "Psaumes 86:5"
+      },
+      {
+        "verse": "Quand les pensées s'agitent en foule au dedans de moi, Tes consolations réjouissent mon âme.",
+        "reference": "Psaumes 94:19"
+      },
+      {
+        "verse": "Il ne craint point les mauvaises nouvelles; Son coeur est ferme, confiant en l'Eternel.",
+        "reference": "Psaumes 112:7"
+      },
+      {
+        "verse": "Si tu te couches, tu seras sans crainte; Et quand tu seras couché, ton sommeil sera doux.",
+        "reference": "Proverbes 3:24"
+      },
+      {
+        "verse": "Confiez-vous en l'Eternel à perpétuité, Car l'Eternel, l'Eternel est le rocher des siècles.",
+        "reference": "Ésaïe 26:4"
+      },
+      {
+        "verse": "Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.",
+        "reference": "Ésaïe 40:29"
+      },
+      {
+        "verse": "Mais moi, je vous dis: Aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent,",
+        "reference": "Matthieu 5:44"
+      },
+      {
+        "verse": "Mais aimez vos ennemis, faites du bien, et prêtez sans rien espérer. Et votre récompense sera grande, et vous serez fils du Très-Haut, car il est bon pour les ingrats et pour les méchants.",
+        "reference": "Luc 6:35"
+      },
+      {
+        "verse": "En vérité, en vérité, je vous le dis, celui qui croit en moi a la vie éternelle.",
+        "reference": "Jean 6:47"
+      },
+      {
+        "verse": "Je vous ai montré de toutes manières que c'est en travaillant ainsi qu'il faut soutenir les faibles, et se rappeler les paroles du Seigneur, qui a dit lui-même: Il y a plus de bonheur à donner qu'à recevoir.",
+        "reference": "Actes 20:35"
+      },
+      {
+        "verse": "Car si nous vivons, nous vivons pour le Seigneur; et si nous mourons, nous mourons pour le Seigneur. Soit donc que nous vivions, soit que nous mourions, nous sommes au Seigneur.",
+        "reference": "Romains 14:8"
+      },
+      {
+        "verse": "La charité est patiente, elle est pleine de bonté; la charité n'est point envieuse; la charité ne se vante point, elle ne s'enfle point d'orgueil, elle ne fait rien de malhonnête, elle ne cherche point son intérêt, elle ne s'irrite point, elle ne soupçonne point le mal, elle ne se réjouit point de l'injustice, mais elle se réjouit de la vérité; elle excuse tout, elle croit tout, elle espère tout, elle supporte tout.",
+        "reference": "1 Corinthiens 13:4-7"
+      },
+      {
+        "verse": "Or, le Seigneur c'est l'Esprit; et là où est l'Esprit du Seigneur, là est la liberté.",
+        "reference": "2 Corinthiens 3:17"
+      },
+      {
+        "verse": "C'est pour la liberté que Christ nous a affranchis. Demeurez donc fermes, et ne vous laissez pas mettre de nouveau sous le joug de la servitude.",
+        "reference": "Galates 5:1"
+      },
+      {
+        "verse": "en toute humilité et douceur, avec patience, vous supportant les uns les autres avec charité, vous efforçant de conserver l'unité de l'esprit par le lien de la paix.",
+        "reference": "Éphésiens 4:2-3"
+      },
+      {
+        "verse": "Persévérez dans la prière, veillez-y avec actions de grâces.",
+        "reference": "Colossiens 4:2"
+      },
+      {
+        "verse": "C'est une parole certaine et entièrement digne d'être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je suis le premier.",
+        "reference": "1 Timothée 1:15"
+      },
+      {
+        "verse": "C'est pourquoi, recevant un royaume inébranlable, montrons notre reconnaissance en rendant à Dieu un culte qui lui soit agréable, avec piété et avec crainte,",
+        "reference": "Hébreux 12:28"
+      },
+      {
+        "verse": "Vous aussi, soyez patients, affermissez vos coeurs, car l'avènement du Seigneur est proche.",
+        "reference": "Jacques 5:8"
+      },
+      {
+        "verse": "lui que vous aimez sans l'avoir vu, en qui vous croyez sans le voir encore, vous réjouissant d'une joie ineffable et glorieuse,",
+        "reference": "1 Pierre 1:8"
+      },
+      {
+        "verse": "Et voici ce témoignage, c'est que Dieu nous a donné la vie éternelle, et que cette vie est dans son Fils. Celui qui a le Fils a la vie; celui qui n'a pas le Fils de Dieu n'a pas la vie.",
+        "reference": "1 Jean 5:11-12"
+      },
+      {
+        "verse": "Et l'Esprit et l'épouse disent: Viens. Et que celui qui entend dise: Viens. Et que celui qui a soif vienne; que celui qui veut, prenne de l'eau de la vie, gratuitement.",
+        "reference": "Apocalypse 22:17"
+      },
+      {
+        "verse": "Je serre ta parole dans mon coeur, Afin de ne pas pécher contre toi.",
+        "reference": "Psaumes 119:11"
+      },
+      {
+        "verse": "C'est ma consolation dans ma misère, Car ta promesse me rend la vie.",
+        "reference": "Psaumes 119:50"
+      },
+      {
+        "verse": "Garde ton coeur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+        "reference": "Proverbes 4:23"
+      },
+      {
+        "verse": "Ceux qui auront été intelligents brilleront comme la splendeur du ciel, et ceux qui auront enseigné la justice, à la multitude brilleront comme les étoiles, à toujours et à perpétuité.",
+        "reference": "Daniel 12:3"
+      },
+      {
+        "verse": "Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de coeur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger.",
+        "reference": "Matthieu 11:29-30"
+      },
+      {
+        "verse": "Il répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton coeur, de toute ton âme, de toute ta force, et de toute ta pensée; et ton prochain comme toi-même.",
+        "reference": "Luc 10:27"
+      },
+      {
+        "verse": "Or, la vie éternelle, c'est qu'ils te connaissent, toi, le seul vrai Dieu, et celui que tu as envoyé, Jésus-Christ.",
+        "reference": "Jean 17:3"
+      },
+      {
+        "verse": "Etant donc justifiés par la foi, nous avons la paix avec Dieu par notre Seigneur Jésus-Christ,",
+        "reference": "Romains 5:1"
+      },
+      {
+        "verse": "Ainsi, mes frères bien-aimés, soyez fermes, inébranlables, travaillant de mieux en mieux à l'oeuvre du Seigneur, sachant que votre travail ne sera pas vain dans le Seigneur.",
+        "reference": "1 Corinthiens 15:58"
+      },
+      {
+        "verse": "Celui qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu.",
+        "reference": "2 Corinthiens 5:21"
+      },
+      {
+        "verse": "Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui nous a bénis de toutes sortes de bénédictions spirituelles dans les lieux célestes en Christ!",
+        "reference": "Éphésiens 1:3"
+      },
+      {
+        "verse": "car Christ est ma vie, et la mort m'est un gain.",
+        "reference": "Philippiens 1:21"
+      },
+      {
+        "verse": "qui nous a délivrés de la puissance des ténèbres et nous a transportés dans le royaume du Fils de son amour, en qui nous avons la rédemption, la rémission des péchés.",
+        "reference": "Colossiens 1:13-14"
+      },
+      {
+        "verse": "Que le Dieu de paix vous sanctifie lui-même tout entiers, et que tout votre être, l'esprit, l'âme et le corps, soit conservé irrépréhensible, lors de l'avènement de notre Seigneur Jésus-Christ!",
+        "reference": "1 Thessaloniciens 5:23"
+      },
+      {
+        "verse": "Et c'est à cause de cela que je souffre ces choses; mais j'en ai point honte, car je sais en qui j'ai cru, et je suis persuadé qu'il a la puissance de garder mon dépôt jusqu'à ce jour-là.",
+        "reference": "2 Timothée 1:12"
+      },
+      {
+        "verse": "Cette espérance, nous la possédons comme une ancre de l'âme, sûre et solide; elle pénètre au delà du voile,",
+        "reference": "Hébreux 6:19"
+      },
+      {
+        "verse": "Heureux l'homme qui supporte patiemment la tentation; car, après avoir été éprouvé, il recevra la couronne de vie, que le Seigneur a promise à ceux qui l'aiment.",
+        "reference": "Jacques 1:12"
+      },
+      {
+        "verse": "lui qui a porté lui-même nos péchés en son corps sur le bois, afin que morts aux péchés nous vivions pour la justice; lui par les meurtrissures duquel vous avez été guéris.",
+        "reference": "1 Pierre 2:24"
+      },
+      {
+        "verse": "Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu! Et nous le sommes. Si le monde ne nous connaît pas, c'est qu'il ne l'a pas connu.",
+        "reference": "1 Jean 3:1"
+      },
+      {
+        "verse": "Et j'entendis comme une voix d'une foule nombreuse, comme un bruit de grosses eaux, et comme un bruit de forts tonnerres, disant: Alléluia! Car le Seigneur notre Dieu tout-puissant est entré dans son règne.",
+        "reference": "Apocalypse 19:6"
+      },
+      {
+        "verse": "L'Eternel agira en ma faveur. Eternel, ta bonté dure toujours, N'abandonne pas les oeuvres de tes mains!",
+        "reference": "Psaumes 138:8"
+      },
+      {
+        "verse": "Les rachetés de l'Eternel retourneront, Ils iront à Sion avec chants de triomphe, Et une joie éternelle couronnera leur tête; L'allégresse et la joie s'approcheront, La douleur et les gémissements s'enfuiront.",
+        "reference": "Ésaïe 35:10"
+      },
+      {
+        "verse": "Vous me chercherez, et vous me trouverez, si vous me cherchez de tout votre coeur.",
+        "reference": "Jérémie 29:13"
+      },
+      {
+        "verse": "Jésus, s'étant approché, leur parla ainsi: Tout pouvoir m'a été donné dans le ciel et sur la terre. Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit,",
+        "reference": "Matthieu 28:18-19"
+      },
+      {
+        "verse": "Que votre coeur ne se trouble point. Croyez en Dieu, et croyez en moi. Il y a plusieurs demeures dans la maison de mon Père. Si cela n'était pas, je vous l'aurais dit. Je vais vous préparer une place. Et, lorsque je m'en serai allé, et que je vous aurai préparé une place, je reviendrai, et je vous prendrai avec moi, afin que là où je suis vous y soyez aussi.",
+        "reference": "Jean 14:1-3"
+      },
+      {
+        "verse": "J'estime que les souffrances du temps présent ne sauraient être comparées à la gloire à venir qui sera révélée pour nous.",
+        "reference": "Romains 8:18"
+      },
+      {
+        "verse": "Mais, comme il est écrit, ce sont des choses que l'oeil n'a point vues, que l'oreille n'a point entendues, et qui ne sont point montées au coeur de l'homme, des choses que Dieu a préparées pour ceux qui l'aiment.",
+        "reference": "1 Corinthiens 2:9"
+      },
+      {
+        "verse": "Car Dieu, qui a dit: La lumière brillera du sein des ténèbres! a fait briller la lumière dans nos coeurs pour faire resplendir la connaissance de la gloire de Dieu sur la face de Christ.",
+        "reference": "2 Corinthiens 4:6"
+      },
+      {
+        "verse": "Je dis donc: Marchez selon l'Esprit, et vous n'accomplirez pas les désirs de la chair.",
+        "reference": "Galates 5:16"
+      },
+      {
+        "verse": "C'est pourquoi, prenez toutes les armes de Dieu, afin de pouvoir résister dans le mauvais jour, et tenir ferme après avoir tout surmonté.",
+        "reference": "Éphésiens 6:13"
+      },
+      {
+        "verse": "Réjouissez-vous toujours dans le Seigneur; je le répète, réjouissez-vous.",
+        "reference": "Philippiens 4:4"
+      },
+      {
+        "verse": "Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes oeuvres. N'abandonnons pas notre assemblée, comme c'est la coutume de quelques-uns; mais exhortons-nous réciproquement, et cela d'autant plus que vous voyez s'approcher le jour.",
+        "reference": "Hébreux 10:24-25"
+      },
+      {
+        "verse": "Comme le corps sans âme est mort, de même la foi sans les oeuvres est morte.",
+        "reference": "Jacques 2:26"
+      },
+      {
+        "verse": "Comme de bons dispensateurs des diverses grâces de Dieu, que chacun de vous mette au service des autres le don qu'il a reçu,",
+        "reference": "1 Pierre 4:10"
+      },
+      {
+        "verse": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
+        "reference": "1 Jean 4:19"
+      },
+      {
+        "verse": "Et j'entendis du trône une forte voix qui disait: Voici le tabernacle de Dieu avec les hommes! Il habitera avec eux, et ils seront son peuple, et Dieu lui-même sera avec eux.",
+        "reference": "Apocalypse 21:3"
       }
     ]
   },

@@ -3,43 +3,1155 @@
   "message": "homepage data",
   "meta": {},
   "data": {
-    "attribution": "Offentlig domene, bokmål.",
+    "attribution": "Norsk Bibel 1930 (offentlig eiendom).",
     "daily_verse": {
-      "verse": "Vær frimodig og sterk. Frykt ikke, for Herren din Gud er med deg.",
+      "verse": "Har jeg ikke befalt dig: Vær frimodig og sterk, frykt ikke og reddes ikke? For Herren din Gud er med dig i alt det du tar dig fore.",
       "reference": "Josva 1:9"
     },
     "weekly_verse": {
-      "verse": "Herren skal stride for dere, og dere skal være stille.",
-      "reference": "2 Mos 14:14"
+      "verse": "Herren skal stride for eder, og I skal være stille.",
+      "reference": "2 Mosebok 14:14"
     },
     "daily_pool": [
       {
-        "verse": "Vær frimodig og sterk. Frykt ikke, for Herren din Gud er med deg.",
+        "verse": "Har jeg ikke befalt dig: Vær frimodig og sterk, frykt ikke og reddes ikke? For Herren din Gud er med dig i alt det du tar dig fore.",
         "reference": "Josva 1:9"
       },
       {
-        "verse": "Herren skal stride for dere, og dere skal være stille.",
-        "reference": "2 Mos 14:14"
+        "verse": "Herren skal stride for eder, og I skal være stille.",
+        "reference": "2 Mosebok 14:14"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "En salme av David. Herren er min hyrde, mig fattes intet.",
+        "reference": "Salmene 23:1"
       },
       {
-        "verse": "I can do all things through Christ who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "jeg formår alt i ham som gjør mig sterk.",
+        "reference": "Filipperne 4:13"
       },
       {
-        "verse": "Cast all your anxiety on him because he cares for you.",
+        "verse": "og kast all eders sorg på ham! for han har omsorg for eder.",
         "reference": "1 Peter 5:7"
       },
       {
-        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
-        "reference": "Isaiah 26:3"
+        "verse": "Den som har et grunnfestet sinn, ham lar du alltid ha fred, for til dig setter han sin lit.",
+        "reference": "Esaias 26:3"
       },
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
-        "reference": "Jeremiah 29:11"
+        "verse": "For jeg vet de tanker jeg tenker om eder, sier Herren, fredstanker og ikke tanker til ulykke, å gi eder fremtid og håp.",
+        "reference": "Jeremias 29:11"
+      },
+      {
+        "verse": "For så har Gud elsket verden at han gav sin Sønn, den enbårne, forat hver den som tror på ham, ikke skal fortapes, men ha evig liv;",
+        "reference": "Johannes 3:16"
+      },
+      {
+        "verse": "Og vi vet at alle ting tjener dem til gode som elsker Gud, dem som efter hans råd er kalt.",
+        "reference": "Romerne 8:28"
+      },
+      {
+        "verse": "Til sangmesteren; av Korahs barn; efter Alamot; en sang.",
+        "reference": "Salmene 46:1"
+      },
+      {
+        "verse": "Frykt ikke, for jeg er med dig! Se dig ikke engstelig om, for jeg er din Gud! Jeg styrker dig og hjelper dig og holder dig oppe med min rettferds høire hånd.",
+        "reference": "Esaias 41:10"
+      },
+      {
+        "verse": "Kom til mig, alle I som strever og har tungt å bære, og jeg vil gi eder hvile!",
+        "reference": "Matteus 11:28"
+      },
+      {
+        "verse": "Vær ikke bekymret for noget, men la i alle ting eders begjæringer komme frem for Gud i påkallelse og bønn med takksigelse; og Guds fred, som overgår all forstand, skal bevare eders hjerter og eders tanker i Kristus Jesus.",
+        "reference": "Filipperne 4:6-7"
+      },
+      {
+        "verse": "Av David. Herren er mitt lys og min frelse, for hvem skal jeg frykte? Herren er mitt livs vern, for hvem skal jeg reddes?",
+        "reference": "Salmene 27:1"
+      },
+      {
+        "verse": "Fred efterlater jeg eder, min fred gir jeg eder; ikke som verden gir, gir jeg eder. Eders hjerte forferdes ikke og reddes ikke!",
+        "reference": "Johannes 14:27"
+      },
+      {
+        "verse": "Men håpets Gud fylle eder med all glede og fred i eders tro, så I kan være rike på håp ved den Hellige Ånds kraft!",
+        "reference": "Romerne 15:13"
+      },
+      {
+        "verse": "For Gud gav oss ikke motløshets ånd, men krafts og kjærlighets og sindighets ånd.",
+        "reference": "2 Timoteus 1:7"
+      },
+      {
+        "verse": "Herrens engel leirer sig rundt omkring dem som frykter ham, og han utfrir dem.",
+        "reference": "Salmene 34:8"
+      },
+      {
+        "verse": "Men de som venter på Herren, får ny kraft, løfter vingene som ørner; de løper og blir ikke trette, de går og blir ikke mødige.",
+        "reference": "Esaias 40:31"
+      },
+      {
+        "verse": "Sett din lit til Herren av hele ditt hjerte, og stol ikke på din forstand! Tenk på ham på alle dine veier! Så skal han gjøre dine stier rette.",
+        "reference": "Ordspråkene 3:5-6"
+      },
+      {
+        "verse": "Men søk først Guds rike og hans rettferdighet, så skal I få alt dette i tilgift!",
+        "reference": "Matteus 6:33"
+      },
+      {
+        "verse": "Dette har jeg talt til eder forat I skal ha fred i mig. I verden har I trengsel; men vær frimodige! jeg har overvunnet verden.",
+        "reference": "Johannes 16:33"
+      },
+      {
+        "verse": "Sett din vei i Herrens hånd og stol på ham! Han skal gjøre det;",
+        "reference": "Salmene 37:5"
+      },
+      {
+        "verse": "Herrens miskunnhet er det at det ikke er forbi med oss; for hans barmhjertighet har ennu ikke ende. Den er ny hver morgen, din trofasthet er stor.",
+        "reference": "Klagesangene 3:22-23"
+      },
+      {
+        "verse": "Jesus Kristus er igår og idag den samme, ja til evig tid.",
+        "reference": "Hebreerne 13:8"
+      },
+      {
+        "verse": "All god gave og all fullkommen gave kommer ovenfra, fra lysenes Fader, hos hvem det ikke er forandring eller skiftende skygge.",
+        "reference": "Jakob 1:17"
+      },
+      {
+        "verse": "Den som sitter i den Høiestes skjul, som bor i den Allmektiges skygge, han sier til Herren: Min tilflukt og min borg, min Gud som jeg setter min lit til!",
+        "reference": "Salmene 91:1-2"
+      },
+      {
+        "verse": "Når du går gjennem vann, så er jeg med dig, og gjennem elver, så skal de ikke overskylle dig; når du går gjennem ild, skal du ikke svies, og luen skal ikke brenne dig;",
+        "reference": "Esaias 43:2"
+      },
+      {
+        "verse": "Vær frimodige og sterke, frykt ikke og reddes ikke for dem! For Herren din Gud går selv med dig, han skal ikke slippe dig og ikke forlate dig.",
+        "reference": "5 Mosebok 31:6"
+      },
+      {
+        "verse": "En sang ved festreisene. Jeg løfter mine øine op til fjellene; hvor skal min hjelp komme fra? Min hjelp kommer fra Herren, himmelens og jordens skaper.",
+        "reference": "Salmene 121:1-2"
+      },
+      {
+        "verse": "Hvad skal vi da si til dette? Er Gud for oss, hvem er da imot oss?",
+        "reference": "Romerne 8:31"
+      },
+      {
+        "verse": "Frykt er ikke i kjærligheten, men den fullkomne kjærlighet driver frykten ut; for frykt har straffen i sig; men den som frykter, er ikke blitt fullkommen i kjærligheten.",
+        "reference": "1 Johannes 4:18"
+      },
+      {
+        "verse": "Men Åndens frukt er kjærlighet, glede, fred, langmodighet, mildhet, godhet, trofasthet, saktmodighet, avholdenhet; mot slike er loven ikke.",
+        "reference": "Galaterne 5:22-23"
+      },
+      {
+        "verse": "For av nåde er I frelst, ved tro, og det ikke av eder selv, det er Guds gave, ikke av gjerninger, forat ikke nogen skal rose sig.",
+        "reference": "Efeserne 2:8-9"
+      },
+      {
+        "verse": "Han har åpenbaret dig, menneske, hvad godt er; og hvad krever Herren av dig uten at du skal gjøre rett og gjerne vise kjærlighet og vandre ydmykt med din Gud?",
+        "reference": "Mika 6:8"
+      },
+      {
+        "verse": "Herren din Gud er i din midte, en kjempe som frelser; han fryder sig over dig med glede, han tier i sin kjærlighet, han jubler over dig med fryderop.",
+        "reference": "Sefanja 3:17"
+      },
+      {
+        "verse": "Jeg priser dig fordi jeg er virket på forferdelig underfull vis; underfulle er dine gjerninger, og min sjel kjenner det såre vel.",
+        "reference": "Salmene 139:14"
+      },
+      {
+        "verse": "For fjellene kan vei vike, og haugene rokkes, men min miskunnhet skal ikke vike fra dig, og min fredspakt skal ikke rokkes, sier Herren, han som forbarmer sig over dig.",
+        "reference": "Esaias 54:10"
+      },
+      {
+        "verse": "Atter talte da Jesus til dem og sa: Jeg er verdens lys; den som følger mig, skal ikke vandre i mørket, men ha livsens lys.",
+        "reference": "Johannes 8:12"
+      },
+      {
+        "verse": "I er verdens lys; en by som ligger på et fjell, kan ikke skjules;",
+        "reference": "Matteus 5:14"
+      },
+      {
+        "verse": "Bevar også din tjener fra skammelige synder, la dem ei herske over mig! Så blir jeg ulastelig og uten skyld for store overtredelser. La min munns ord og mitt hjertes tanke være til velbehag for ditt åsyn, Herre, min klippe og min gjenløser!",
+        "reference": "Salmene 19:14"
+      },
+      {
+        "verse": "Og Kristi fred råde i eders hjerter, den som I og blev kalt til i ett legeme, og vær takknemlige!",
+        "reference": "Kolosserne 3:15"
+      },
+      {
+        "verse": "Vær alltid glade, bed uavlatelig, takk for alt! for dette er Guds vilje i Kristus Jesus til eder.",
+        "reference": "1 Tessalonikerne 5:16-18"
+      },
+      {
+        "verse": "Men tro er full visshet om det som håpes, overbevisning om ting som ikke sees.",
+        "reference": "Hebreerne 11:1"
+      },
+      {
+        "verse": "hold eder nær til Gud, og han skal holde sig nær til eder! Tvett hendene, I syndere, og rens hjertene, I tvesinnede!",
+        "reference": "Jakob 4:8"
+      },
+      {
+        "verse": "Ydmyk eder derfor under Guds veldige hånd, forat han kan ophøie eder i sin tid,",
+        "reference": "1 Peter 5:6"
+      },
+      {
+        "verse": "og han skal tørke bort hver tåre av deres øine, og døden skal ikke være mere, og ikke sorg og ikke skrik og ikke pine skal være mere; for de første ting er veket bort.",
+        "reference": "Åpenbaringen 21:4"
+      },
+      {
+        "verse": "Du skal kunngjøre mig livets vei; gledes fylde er for ditt åsyn, livsalighet ved din høire hånd evindelig.",
+        "reference": "Salmene 16:11"
+      },
+      {
+        "verse": "Søk Herren mens han finnes, kall på ham den stund han er nær!",
+        "reference": "Esaias 55:6"
+      },
+      {
+        "verse": "Og jeg godtgjør eder de år da vrimleren åt op alt, og slikkeren og skaveren og gnageren, min store hær, som jeg sendte mot eder.",
+        "reference": "Joel 2:25"
+      },
+      {
+        "verse": "Herren er god, et vern på trengselens dag, og han kjenner dem som tar sin tilflukt til ham.",
+        "reference": "Nahum 1:7"
+      },
+      {
+        "verse": "Herren, Israels Gud, er min kraft, han gjør mine føtter som hindenes og lar mig skride frem over mine høider. Til sangmesteren, med min strengelek.",
+        "reference": "Habakkuk 3:19"
+      },
+      {
+        "verse": "og lærer dem å holde alt det jeg har befalt eder. Og se, jeg er med eder alle dager inntil verdens ende!",
+        "reference": "Matteus 28:20"
+      },
+      {
+        "verse": "For ingen ting er umulig for Gud.",
+        "reference": "Lukas 1:37"
+      },
+      {
+        "verse": "Tyven kommer bare for å stjele og myrde og ødelegge; jeg er kommet forat de skal ha liv og ha overflod.",
+        "reference": "Johannes 10:10"
+      },
+      {
+        "verse": "men I skal få kraft idet den Hellige Ånd kommer over eder, og I skal være mine vidner både i Jerusalem og i hele Judea og Samaria og like til jordens ende.",
+        "reference": "Apostlenes gjerninger 1:8"
+      },
+      {
+        "verse": "og skikk eder ikke like med denne verden, men bli forvandlet ved fornyelsen av eders sinn, så I kan prøve hvad som er Guds vilje: det gode og velbehagelige og fullkomne!",
+        "reference": "Romerne 12:2"
+      },
+      {
+        "verse": "Men nu blir de stående disse tre, tro, håp, kjærlighet, og størst blandt dem er kjærligheten.",
+        "reference": "1 Korintierne 13:13"
+      },
+      {
+        "verse": "Derfor, dersom nogen er i Kristus, da er han en ny skapning; det gamle er forganget, se, alt er blitt nytt!",
+        "reference": "2 Korintierne 5:17"
+      },
+      {
+        "verse": "Men la oss gjøre det gode og ikke bli trette! for vi skal høste i sin tid, såfremt vi ikke går trett.",
+        "reference": "Galaterne 6:9"
+      },
+      {
+        "verse": "Men ham som kan gjøre mere enn alt, langt ut over det som vi beder eller forstår, efter den kraft som ter sig virksom i oss,",
+        "reference": "Efeserne 3:20"
+      },
+      {
+        "verse": "Og jeg er fullt viss på dette at han som begynte en god gjerning i eder, vil fullføre den inntil Jesu Kristi dag,",
+        "reference": "Filipperne 1:6"
+      },
+      {
+        "verse": "Det I gjør, gjør det av hjertet, som for Herren og ikke for mennesker,",
+        "reference": "Kolosserne 3:23"
+      },
+      {
+        "verse": "Den hele Skrift er innblest av Gud av Gud og nyttig til lærdom, til overbevisning, til rettledning, til optuktelse i rettferdighet,",
+        "reference": "2 Timoteus 3:16"
+      },
+      {
+        "verse": "For Guds nåde er åpenbaret til frelse for alle mennesker,",
+        "reference": "Titus 2:11"
+      },
+      {
+        "verse": "La oss derfor trede frem med frimodighet for nådens trone, forat vi kan få miskunn og finne nåde til hjelp i rette tid.",
+        "reference": "Hebreerne 4:16"
+      },
+      {
+        "verse": "Men dersom nogen av eder mangler visdom, da bede han Gud, han som gir alle villig og uten onde ord, og den skal gis ham.",
+        "reference": "Jakob 1:5"
+      },
+      {
+        "verse": "dersom vi bekjenner våre synder, er han trofast og rettferdig, så han forlater oss syndene og renser oss fra all urettferdighet.",
+        "reference": "1 Johannes 1:9"
+      },
+      {
+        "verse": "Salig er den mann som ikke vandrer i ugudeliges råd og ikke står på synderes vei og ikke sitter i spotteres sete, men har sin lyst i Herrens lov og grunder på hans lov dag og natt.",
+        "reference": "Salmene 1:1-2"
+      },
+      {
+        "verse": "Du har gitt mig glede i mitt hjerte, større enn deres når deres korn og most er mangfoldig. I fred vil jeg både legge mig ned og sove inn; for du, Herre, lar mig bo for mig selv, i trygghet.",
+        "reference": "Salmene 4:8"
+      },
+      {
+        "verse": "Og han sa: Herre, jeg har dig hjertelig kjær, min styrke!",
+        "reference": "Salmene 18:2"
+      },
+      {
+        "verse": "Herre, la mig kjenne dine veier, lær mig dine stier! Led mig frem i din trofasthet og lær mig! for du er min frelses Gud, på dig bier jeg hele dagen.",
+        "reference": "Salmene 25:4-5"
+      },
+      {
+        "verse": "Jeg vil lære dig og vise dig den vei du skal vandre; jeg vil gi dig råd med mitt øie.",
+        "reference": "Salmene 32:8"
+      },
+      {
+        "verse": "Pris Herrens storhet med mig, og la oss sammen ophøie hans navn!",
+        "reference": "Salmene 34:4"
+      },
+      {
+        "verse": "Til sangmesteren; av David; en salme. Jeg bidde på Herren; da bøide han sig til mig og hørte mitt rop.",
+        "reference": "Salmene 40:1-2"
+      },
+      {
+        "verse": "La mig høre fryd og glede, la de ben fryde sig som du har sønderknust!",
+        "reference": "Salmene 51:10"
+      },
+      {
+        "verse": "Hans munns ord er glatte som smør, men hans hjertes tanke er strid; hans ord er bløtere enn olje, og dog er de dragne sverd.",
+        "reference": "Salmene 55:22"
+      },
+      {
+        "verse": "Til sangmesteren, for Jedutun; en salme av David. Bare i håp til Gud er min sjel stille; fra ham kommer min frelse.",
+        "reference": "Salmene 62:1-2"
+      },
+      {
+        "verse": "Vansmekter enn mitt kjød og mitt hjerte, så er dog Gud mitt hjertes klippe og min del evindelig.",
+        "reference": "Salmene 73:26"
+      },
+      {
+        "verse": "For en dag i dine forgårder er bedre enn ellers tusen; jeg vil heller stå ved dørtreskelen i min Guds hus enn bo i ugudelighets telt.",
+        "reference": "Salmene 84:11"
+      },
+      {
+        "verse": "Lær oss å telle våre dager, at vi kan få visdom i hjertet!",
+        "reference": "Salmene 90:12"
+      },
+      {
+        "verse": "Gå inn i hans porter med pris, i hans forgårder med lov, pris ham, lov hans navn! For Herren er god; hans miskunnhet varer til evig tid, og hans trofasthet fra slekt til slekt.",
+        "reference": "Salmene 100:4-5"
+      },
+      {
+        "verse": "Av David. Min sjel, lov Herren, og alt som i mig er, love hans hellige navn! Min sjel, lov Herren og glem ikke alle hans velgjerninger!",
+        "reference": "Salmene 103:1-2"
+      },
+      {
+        "verse": "Dette er dagen som Herren har gjort; la oss fryde oss og glede oss på den!",
+        "reference": "Salmene 118:24"
+      },
+      {
+        "verse": "Ditt ord er en lykte for min fot og et lys for min sti.",
+        "reference": "Salmene 119:105"
+      },
+      {
+        "verse": "En sang ved festreisene; av Salomo. Dersom Herren ikke bygger huset, arbeider de forgjeves som bygger på det; dersom Herren ikke vokter byen, våker vekteren forgjeves.",
+        "reference": "Salmene 127:1"
+      },
+      {
+        "verse": "En sang ved festreisene; av David. Se, hvor godt og hvor liflig det er at brødre også bor sammen!",
+        "reference": "Salmene 133:1"
+      },
+      {
+        "verse": "Herren er nær hos alle dem som kaller på ham, hos alle som kaller på ham i sannhet.",
+        "reference": "Salmene 145:18"
+      },
+      {
+        "verse": "Legg dine gjerninger på Herren, så skal dine råd ha fremgang.",
+        "reference": "Ordspråkene 16:3"
+      },
+      {
+        "verse": "Menneskets hjerte tenker ut sin vei, men Herren styrer hans gang.",
+        "reference": "Ordspråkene 16:9"
+      },
+      {
+        "verse": "Herrens navn er et fast tårn; til det løper den rettferdige og blir berget.",
+        "reference": "Ordspråkene 18:10"
+      },
+      {
+        "verse": "For et barn er oss født, en sønn er oss gitt, og herredømmet er på hans skulder, og han kalles under, rådgiver, veldig Gud, evig fader, fredsfyrste.",
+        "reference": "Esaias 9:6"
+      },
+      {
+        "verse": "Se, Gud er min frelse, jeg er trygg og frykter ikke; for Herren, Israels Gud, er min styrke og lovsang, og han blev mig til frelse.",
+        "reference": "Esaias 12:2"
+      },
+      {
+        "verse": "Gresset blir tørt, blomsten visner; men vår Guds ord står fast til evig tid.",
+        "reference": "Esaias 40:8"
+      },
+      {
+        "verse": "For jeg er Herren din Gud, som holder dig fast ved din høire hånd, som sier til dig: Frykt ikke! Jeg hjelper dig.",
+        "reference": "Esaias 41:13"
+      },
+      {
+        "verse": "Rop til mig, og jeg vil svare dig, og jeg vil forkynne dig store og ufattelige ting, ting som du ikke kjenner.",
+        "reference": "Jeremias 33:3"
+      },
+      {
+        "verse": "Jeg vil gi eder et nytt hjerte, og en ny ånd vil jeg gi inneni eder, og jeg vil ta bort stenhjertet av eders kjød og gi eder et kjødhjerte.",
+        "reference": "Esekiel 36:26"
+      },
+      {
+        "verse": "Daniel tok til orde og sa: Lovet være Guds navn fra evighet og til evighet! For visdommen og styrken hører ham til, og han omskifter tider og stunder, avsetter konger og innsetter konger; han gir de vise visdom og de forstandige forstand;",
+        "reference": "Daniel 2:20-21"
+      },
+      {
+        "verse": "Så la oss lære å kjenne Herren, la oss med iver søke å lære ham å kjenne! Hans opgang er så viss som morgenrøden, og han kommer til oss som regnet, som et vårregn som væter jorden.",
+        "reference": "Hosea 6:3"
+      },
+      {
+        "verse": "Men dommen skal komme veltende som vann, og rettferdigheten som en alltid strømmende bekk.",
+        "reference": "Amos 5:24"
+      },
+      {
+        "verse": "La således eders lys skinne for menneskene, forat de kan se eders gode gjerninger og prise eders Fader i himmelen!",
+        "reference": "Matteus 5:16"
+      },
+      {
+        "verse": "Vær altså ikke bekymret for den dag imorgen! for den dag imorgen skal bekymre sig for sig selv; hver dag har nok med sin egen plage.",
+        "reference": "Matteus 6:34"
+      },
+      {
+        "verse": "Jesus så på dem og sa: For mennesker er det umulig, men ikke for Gud; for alt er mulig for Gud.",
+        "reference": "Markus 10:27"
+      },
+      {
+        "verse": "Og som I vil at menneskene skal gjøre imot eder, så skal og I gjøre imot dem.",
+        "reference": "Lukas 6:31"
+      },
+      {
+        "verse": "Men alle dem som tok imot ham, dem gav han rett til å bli Guds barn, dem som tror på hans navn;",
+        "reference": "Johannes 1:12"
+      },
+      {
+        "verse": "Jesus sa til dem: Jeg er livsens brød; den som kommer til mig, skal ikke hungre, og den som tror på mig, skal aldri nogensinne tørste.",
+        "reference": "Johannes 6:35"
+      },
+      {
+        "verse": "Jeg er vintreet, I er grenene; den som blir i mig, og jeg i ham, han bærer megen frukt; for uten mig kan I intet gjøre.",
+        "reference": "Johannes 15:5"
+      },
+      {
+        "verse": "De sa da: Tro på den Herre Jesus, sa skal du bli frelst, du og ditt hus!",
+        "reference": "Apostlenes gjerninger 16:31"
+      },
+      {
+        "verse": "men Gud viser sin kjærlighet mot oss derved at Kristus døde for oss mens vi ennu var syndere.",
+        "reference": "Romerne 5:8"
+      },
+      {
+        "verse": "for dersom du med din munn bekjenner at Jesus er Herre, og i ditt hjerte tror at Gud opvakte ham fra de døde, da skal du bli frelst;",
+        "reference": "Romerne 10:9"
+      },
+      {
+        "verse": "Eder har ingen fristelse møtt som mennesker ikke kan bære; og Gud er trofast, som ikke skal la eder fristes over evne, men gjøre både fristelsen og dens utgang, så I kan tåle den.",
+        "reference": "1 Korintierne 10:13"
+      },
+      {
+        "verse": "og han sa til mig: Min nåde er dig nok; for min kraft fullendes i skrøpelighet. Derfor vil jeg helst rose mig av min skrøpelighet, forat Kristi kraft kan bo i mig.",
+        "reference": "2 Korintierne 12:9"
+      },
+      {
+        "verse": "men vær gode mot hverandre, barmhjertige, så I tilgir hverandre, likesom Gud har tilgitt eder i Kristus!",
+        "reference": "Efeserne 4:32"
+      },
+      {
+        "verse": "ikke gjør noget av trettesyke eller lyst til tom ære, men i ydmykhet akter hverandre høiere enn eder selv, og ikke ser hver på sitt eget, men enhver også på andres beste.",
+        "reference": "Filipperne 2:3-4"
+      },
+      {
+        "verse": "og han er før alle ting, og alle ting står ved ham.",
+        "reference": "Kolosserne 1:17"
+      },
+      {
+        "verse": "Ja, gudsfrykt med nøisomhet er en stor vinning;",
+        "reference": "1 Timoteus 6:6"
+      },
+      {
+        "verse": "Derfor, la og oss, da vi har så stor en sky av vidner omkring oss, avlegge alt som tynger, og synden som henger så fast ved oss, og med tålmodighet løpe i den kamp som er oss foresatt, idet vi ser på troens ophavsmann og fullender, Jesus, han som for den glede som ventet ham, led tålmodig korset, uten å akte vanæren, og nu sitter på høire side av Guds trone.",
+        "reference": "Hebreerne 12:1-2"
+      },
+      {
+        "verse": "Akt det for bare glede, mine brødre, når I kommer i allehånde fristelser, da I vet at prøvelsen av eders tro virker tålmodighet;",
+        "reference": "Jakob 1:2-3"
+      },
+      {
+        "verse": "Men I er en utvalgt ætt, et kongelig presteskap, et hellig folk, et folk til eiendom, forat I skal forkynne hans dyder som kalte eder fra mørke til sitt underfulle lys,",
+        "reference": "1 Peter 2:9"
+      },
+      {
+        "verse": "I elskede! la oss elske hverandre! for kjærligheten er av Gud, og hver den som elsker, er født av Gud og kjenner Gud. Den som ikke elsker, kjenner ikke Gud; for Gud er kjærlighet.",
+        "reference": "1 Johannes 4:7-8"
+      },
+      {
+        "verse": "Se, jeg står for døren og banker; om nogen hører min røst og åpner døren, da vil jeg gå inn til ham og holde nattverd med ham, og han med mig.",
+        "reference": "Åpenbaringen 3:20"
+      },
+      {
+        "verse": "I begynnelsen skapte Gud himmelen og jorden.",
+        "reference": "1 Mosebok 1:1"
+      },
+      {
+        "verse": "I tenkte ondt mot mig; men Gud tenkte det til det gode for å gjøre det han nu har gjort, og holde meget folk i live.",
+        "reference": "1 Mosebok 50:20"
+      },
+      {
+        "verse": "Herren velsigne dig og bevare dig! Herren la sitt åsyn lyse over dig og være dig nådig! Herren løfte sitt åsyn på dig og gi dig fred!",
+        "reference": "4 Mosebok 6:24-26"
+      },
+      {
+        "verse": "Og du skal elske Herren din Gud av alt ditt hjerte og av all din sjel og av all din makt.",
+        "reference": "5 Mosebok 6:5"
+      },
+      {
+        "verse": "Men synes I ikke om å tjene Herren, så velg idag hvem I vil tjene, enten de guder eders fedre dyrket på hin side elven, eller amorittenes guder, i hvis land I bor! Men jeg og mitt hus vi vil tjene Herren.",
+        "reference": "Josva 24:15"
+      },
+      {
+        "verse": "Men Herren sa til Samuel: Se ikke på hans utseende og på hans høie vekst! For jeg har forkastet ham; jeg ser ikke på hvad mennesket ser på, for mennesket ser på det utvortes, men Herren ser på hjertet.",
+        "reference": "1 Samuel 16:7"
+      },
+      {
+        "verse": "Gud, hans vei er fullkommen; Herrens ord er rent, han er et skjold for alle dem som setter sin lit til ham.",
+        "reference": "2 Samuel 22:31"
+      },
+      {
+        "verse": "Lovet være Herren, som har gitt sitt folk Israel ro, således som han lovte! Ikke et ord er blitt til intet av alle de gode ord han talte ved sin tjener Moses.",
+        "reference": "1 Kongebok 8:56"
+      },
+      {
+        "verse": "Lov Herren! For han er god, hans miskunnhet varer evindelig.",
+        "reference": "1 Krønikebok 16:34"
+      },
+      {
+        "verse": "Så sa han til dem: Gå nu og et fete retter og drikk søte drikker og send gaver derav til dem for hvem intet er tillaget, for dagen er helliget vår Herre, og sørg ikke, for glede i Herren er eders styrke!",
+        "reference": "Nehemja 8:10"
+      },
+      {
+        "verse": "Men jeg - jeg vet min gjenløser lever, og som den siste skal han stå frem på støvet.",
+        "reference": "Job 19:25"
+      },
+      {
+        "verse": "Alt har sin tid, og en tid er der satt for hvert foretagende under himmelen.",
+        "reference": "Predikeren 3:1"
+      },
+      {
+        "verse": "Da hørte jeg Herrens røst: Hvem skal jeg sende, og hvem vil gå for oss? Da sa jeg: Se, her er jeg, send mig!",
+        "reference": "Esaias 6:8"
+      },
+      {
+        "verse": "Han skal opsluke døden for evig, og Herren, Israels Gud, skal tørke gråten av alle ansikter, og sitt folks vanære skal han ta bort fra hele jorden; for Herren har talt.",
+        "reference": "Esaias 25:8"
+      },
+      {
+        "verse": "Velsignet er den mann som stoler på Herren, og hvis tillit Herren er. Han skal bli lik et tre som er plantet ved vann og skyter sine røtter ut ved en bekk, og som ikke frykter når heten kommer, men alltid har grønne blad, og som ikke sørger i tørre år og ikke holder op å bære frukt.",
+        "reference": "Jeremias 17:7-8"
+      },
+      {
+        "verse": "Og jeg vil gi dem ett hjerte, og en ny ånd vil jeg gi i deres indre; jeg vil ta bort stenhjertet av deres kjød og gi dem et kjødhjerte,",
+        "reference": "Esekiel 11:19"
+      },
+      {
+        "verse": "Men han svarte og sa: Det er skrevet: Mennesket lever ikke av brød alene, men av hvert ord som går ut av Guds munn.",
+        "reference": "Matteus 4:4"
+      },
+      {
+        "verse": "Bed, så skal eder gis, let, så skal I finne, bank på, så skal det lukkes op for eder!",
+        "reference": "Matteus 7:7"
+      },
+      {
+        "verse": "Frykt ikke, du lille hjord! for det har behaget eders Fader å gi eder riket.",
+        "reference": "Lukas 12:32"
+      },
+      {
+        "verse": "Jesus sa til henne: Jeg er opstandelsen og livet; den som tror på mig, om han enn dør, skal han dog leve,",
+        "reference": "Johannes 11:25"
+      },
+      {
+        "verse": "Jesus sier til ham: Jeg er veien og sannheten og livet; ingen kommer til Faderen uten ved mig.",
+        "reference": "Johannes 14:6"
+      },
+      {
+        "verse": "alle har syndet og fattes Guds ære, og de blir rettferdiggjort uforskyldt av hans nåde ved forløsningen i Kristus Jesus,",
+        "reference": "Romerne 3:23-24"
+      },
+      {
+        "verse": "For den lønn som synden gir, er døden, men Guds nådegave er evig liv i Kristus Jesus, vår Herre.",
+        "reference": "Romerne 6:23"
+      },
+      {
+        "verse": "men Gud være takk, som gir oss seier ved vår Herre Jesus Kristus!",
+        "reference": "1 Korintierne 15:57"
+      },
+      {
+        "verse": "Derfor taper vi ikke motet, men om og vårt utvortes menneske går til grunne, så fornyes dog det innvortes dag for dag. For vår trengsel, som er kortvarig og lett, virker for oss en evig fylde av herlighet i overmål på overmål, såsom vi ikke har det synlige for øie, men det usynlige; for det synlige er timelig, men det usynlige evig",
+        "reference": "2 Korintierne 4:16-18"
+      },
+      {
+        "verse": "jeg er korsfestet med Kristus, jeg lever ikke lenger selv, men Kristus lever i mig, og det liv jeg nu lever i kjødet, det lever jeg i troen på Guds Sønn, som elsket mig og gav sig selv for mig.",
+        "reference": "Galaterne 2:20"
+      },
+      {
+        "verse": "For øvrig - bli sterke i Herren og i hans veldes kraft!",
+        "reference": "Efeserne 6:10"
+      },
+      {
+        "verse": "Og min Gud skal efter sin rikdom fylle all eders trang i herlighet i Kristus Jesus.",
+        "reference": "Filipperne 4:19"
+      },
+      {
+        "verse": "Likesom I altså mottok Kristus Jesus som Herre, så vandre i ham, så I er rotfestet og blir opbygget i ham og faste i troen, således som I har lært, rike på den med takksigelse.",
+        "reference": "Kolosserne 2:6-7"
+      },
+      {
+        "verse": "Han er trofast som har kalt eder; han skal og gjøre det.",
+        "reference": "1 Tessalonikerne 5:24"
+      },
+      {
+        "verse": "Så bli da du, min sønn, sterk ved nåden i Kristus Jesus,",
+        "reference": "2 Timoteus 2:1"
+      },
+      {
+        "verse": "la oss holde uryggelig fast ved bekjennelsen av vårt håp - for han er trofast som gav løftet -",
+        "reference": "Hebreerne 10:23"
+      },
+      {
+        "verse": "Bekjenn derfor eders synder for hverandre og bed for hverandre, forat I kan bli lægt! En rettferdig manns bønn har stor kraft i sin virkning.",
+        "reference": "Jakob 5:16"
+      },
+      {
+        "verse": "Lovet være Gud og vår Herre Jesu Kristi Fader, han som efter sin store miskunn har gjenfødt oss til et levende håp ved Jesu Kristi opstandelse fra de døde,",
+        "reference": "1 Peter 1:3"
+      },
+      {
+        "verse": "Eftersom hans guddommelige makt har gitt oss alt som tjener til liv og gudsfrykt, ved kunnskapen om ham som kalte oss ved sin egen herlighet og kraft",
+        "reference": "2 Peter 1:3"
+      },
+      {
+        "verse": "Og dette er den frimodige tillit som vi har til ham, at dersom vi beder om noget efter hans vilje, da hører han oss;",
+        "reference": "1 Johannes 5:14"
+      },
+      {
+        "verse": "Men ham som er mektig til å verne om eder, så I ikke snubler, og å stille eder lyteløse frem for sin herlighet i fryd, den eneste Gud, vår frelser ved Jesus Kristus, vår Herre, ham tilhører herlighet, storhet, styrke og makt før all tid og nu og i all evighet. Amen.",
+        "reference": "Judas 1:24-25"
+      },
+      {
+        "verse": "Vår Herre Jesu Kristi nåde være med eder alle! Amen.",
+        "reference": "Åpenbaringen 22:21"
+      },
+      {
+        "verse": "Om jeg enn skulde vandre i dødsskyggens dal, frykter jeg ikke for ondt; for du er med mig, din kjepp og din stav de trøster mig.",
+        "reference": "Salmene 23:4"
+      },
+      {
+        "verse": "Bi på Herren, vær ved godt mot, og ditt hjerte være sterkt, ja, bi på Herren!",
+        "reference": "Salmene 27:14"
+      },
+      {
+        "verse": "Han gjør ende på krigene over hele jorden, bryter buen sønder og hugger spydet av; vognene brenner han op med ild.",
+        "reference": "Salmene 46:10"
+      },
+      {
+        "verse": "For så sa Herren, Israels Gud, Israels Hellige: Dersom I vender om og holder eder rolige, skal I frelses; i stillhet og i tillit skal eders styrke være. Men I vilde ikke.",
+        "reference": "Esaias 30:15"
+      },
+      {
+        "verse": "Og rettferdighetens verk skal være fred, og rettferdighetens frukt skal være ro og trygghet til evig tid.",
+        "reference": "Esaias 32:17"
+      },
+      {
+        "verse": "Salige er de fredsommelige; for de skal kalles Guds barn.",
+        "reference": "Matteus 5:9"
+      },
+      {
+        "verse": "Et nytt bud gir jeg eder, at I skal elske hverandre; likesom jeg har elsket eder, skal også I elske hverandre.",
+        "reference": "Johannes 13:34"
+      },
+      {
+        "verse": "Vær glade i håpet, tålmodige i trengselen, vedholdende i bønnen.",
+        "reference": "Romerne 12:12"
+      },
+      {
+        "verse": "La alt hos eder skje i kjærlighet!",
+        "reference": "1 Korintierne 16:14"
+      },
+      {
+        "verse": "Og Gud er mektig til å gi eder all nåde i rikelig mål, forat I alltid i alle ting kan ha alt det I trenger til, og således rikelig kan gjøre all god gjerning,",
+        "reference": "2 Korintierne 9:8"
+      },
+      {
+        "verse": "For øvrig, brødre, alt som er sant, alt som er ære verdt, alt som er rettferdig, alt som er rent, alt som er elskelig, alt som tales vel om, enhver dyd, og alt det som priselig er - gi akt på det!",
+        "reference": "Filipperne 4:8"
+      },
+      {
+        "verse": "La Kristi ord bo rikelig hos eder, så I lærer og formaner hverandre i all visdom med salmer og lovsanger og åndelige viser og synger yndig i eders hjerter for Gud,",
+        "reference": "Kolosserne 3:16"
+      },
+      {
+        "verse": "Eders ferd være uten pengekjærhet, så I nøies med det I har; for han har sagt: Jeg vil ingenlunde slippe dig og ingenlunde forlate dig,",
+        "reference": "Hebreerne 13:5"
+      },
+      {
+        "verse": "Men vær ordets gjørere, og ikke bare dets hørere, idet I dårer eder selv.",
+        "reference": "Jakob 1:22"
+      },
+      {
+        "verse": "og ha fremfor alle ting inderlig kjærlighet til hverandre! for kjærligheten skjuler en mangfoldighet av synder.",
+        "reference": "1 Peter 4:8"
+      },
+      {
+        "verse": "Mine barn! la oss ikke elske med ord eller med tunge, men i gjerning og sannhet!",
+        "reference": "1 Johannes 3:18"
+      },
+      {
+        "verse": "for Lammet, som er midt for tronen, skal vokte dem og føre dem til livsens vannkilder, og Gud skal tørke bort hver tåre av deres øine.",
+        "reference": "Åpenbaringen 7:17"
+      },
+      {
+        "verse": "Hine roper, og Herren hører, og av alle deres trengsler utfrir han dem.",
+        "reference": "Salmene 34:18"
+      },
+      {
+        "verse": "Og gled dig i Herren! Så skal han gi dig hvad ditt hjerte attrår.",
+        "reference": "Salmene 37:4"
+      },
+      {
+        "verse": "Herrens, Israels Guds Ånd er over mig, fordi Herren har salvet mig til å forkynne et godt budskap for de saktmodige; han har sendt mig til å forbinde dem som har et sønderbrutt hjerte, til å utrope frihet for de fangne og løslatelse for de bundne,",
+        "reference": "Esaias 61:1"
+      },
+      {
+        "verse": "Fra det fjerne har Herren åpenbaret sig for mig: Ja, med evig kjærlighet har jeg elsket dig; derfor har jeg latt min miskunnhet mot dig vare ved.",
+        "reference": "Jeremias 31:3"
+      },
+      {
+        "verse": "Men Jesus så på dem og sa til dem: For mennesker er dette umulig, men for Gud er alt mulig.",
+        "reference": "Matteus 19:26"
+      },
+      {
+        "verse": "Og engelen sa til dem: Forferdes ikke! for se, jeg forkynner eder en stor glede, som skal vederfares alt folket! Eder er idag en frelser født, som er Kristus, Herren, i Davids stad.",
+        "reference": "Lukas 2:10-11"
+      },
+      {
+        "verse": "Ingen har større kjærlighet enn denne at han setter sitt liv til for sine venner;",
+        "reference": "Johannes 15:13"
+      },
+      {
+        "verse": "Og det er ikke frelse i nogen annen; for det er heller ikke noget annet navn under himmelen, gitt blandt mennesker, ved hvilket vi skal bli frelst.",
+        "reference": "Apostlenes gjerninger 4:12"
+      },
+      {
+        "verse": "For jeg er viss på at hverken død eller liv, hverken engler eller krefter, hverken det som nu er eller det som komme skal, eller nogen makt, hverken høide eller dybde eller nogen annen skapning skal kunne skille oss fra Guds kjærlighet i Kristus Jesus, vår Herre.",
+        "reference": "Romerne 8:38-39"
+      },
+      {
+        "verse": "at han efter sin herlighets rikdom må gi eder å styrkes med kraft ved hans Ånd i eders innvortes menneske, at Kristus må bo ved troen i eders hjerter,",
+        "reference": "Efeserne 3:16-17"
+      },
+      {
+        "verse": "Brødre! jeg tror ikke om mig selv at jeg har grepet det. Men ett gjør jeg: idet jeg glemmer det som er bak, og strekker mig ut efter det som er foran, jager jeg mot målet, til den seierspris som Gud har kalt oss til der ovenfra i Kristus Jesus.",
+        "reference": "Filipperne 3:13-14"
+      },
+      {
+        "verse": "La eders hu stå til det som er der oppe, ikke til det som er på jorden!",
+        "reference": "Kolosserne 3:2"
+      },
+      {
+        "verse": "La ingen forakte dig for din ungdoms skyld, men vær et forbillede for de troende, i tale, i ferd, i kjærlighet, i tro, i renhet!",
+        "reference": "1 Timoteus 4:12"
+      },
+      {
+        "verse": "men uten tro er det umulig å tekkes Gud; for den som treder frem for Gud, må tro at han er til, og at han lønner dem som søker ham.",
+        "reference": "Hebreerne 11:6"
+      },
+      {
+        "verse": "Men den visdom som er ovenfra, er først og fremst ren, dernæst fredsommelig, rimelig, eftergivende, full av barmhjertighet og gode frukter, uten tvil, uten skrømt.",
+        "reference": "Jakob 3:17"
+      },
+      {
+        "verse": "og vær alltid rede til å forsvare eder for enhver som krever eder til regnskap for det håp som bor i eder, dog med saktmodighet og frykt,",
+        "reference": "1 Peter 3:15"
+      },
+      {
+        "verse": "men voks i nåde og kjennskap til vår Herre og frelser Jesus Kristus! Ham være æren både nu og til evig tid! Amen.",
+        "reference": "2 Peter 3:18"
+      },
+      {
+        "verse": "Og verden forgår og dens lyst; men den som gjør Guds vilje, blir til evig tid.",
+        "reference": "1 Johannes 2:17"
+      },
+      {
+        "verse": "Og han som satt på tronen, sa: Se, jeg gjør alle ting nye. Og han sier til mig: Skriv! for disse ord er troverdige og sanne.",
+        "reference": "Åpenbaringen 21:5"
+      },
+      {
+        "verse": "Til sangmesteren, efter Mutlabbén; en salme av David.",
+        "reference": "Salmene 9:1"
+      },
+      {
+        "verse": "Jeg setter alltid Herren for mig; for han er ved min høire hånd, jeg skal ikke rokkes.",
+        "reference": "Salmene 16:8"
+      },
+      {
+        "verse": "For du frelser elendige folk, og du fornedrer høie øine.",
+        "reference": "Salmene 18:28"
+      },
+      {
+        "verse": "Nu vet jeg at Herren frelser sin salvede; han svarer ham fra sin hellige himmel med frelsende storverk av sin høire hånd.",
+        "reference": "Salmene 20:7"
+      },
+      {
+        "verse": "Herren er min styrke og mitt skjold; til ham har mitt hjerte satt sin lit, og jeg blir hjulpet; derfor fryder mitt hjerte sig, og jeg vil prise ham med min sang.",
+        "reference": "Salmene 28:7"
+      },
+      {
+        "verse": "Herren skal gi sitt folk kraft, Herren skal velsigne sitt folk med fred.",
+        "reference": "Salmene 29:11"
+      },
+      {
+        "verse": "For Herrens ord er sant, og all hans gjerning er trofast.",
+        "reference": "Salmene 33:4"
+      },
+      {
+        "verse": "Han optenker urett på sitt leie, han stiller sig på en vei som ikke er god; det onde hater han ikke.",
+        "reference": "Salmene 36:5"
+      },
+      {
+        "verse": "Det er som om mine ben blev knust, når mine fiender håner mig, idet de hele dagen sier til mig: Hvor er din Gud? Hvorfor er du nedbøiet, min sjel, og hvorfor bruser du i mig? Bi efter Gud! for jeg skal ennu prise ham, mitt åsyns frelse og min Gud.",
+        "reference": "Salmene 42:11"
+      },
+      {
+        "verse": "En salme av David, da han var i Juda ørken.",
+        "reference": "Salmene 63:1"
+      },
+      {
+        "verse": "Og nu, så sier Herren, som skapte dig, Jakob, og som dannet dig, Israel: Frykt ikke! Jeg har gjenløst dig, kalt dig ved navn, du er min.",
+        "reference": "Esaias 43:1"
+      },
+      {
+        "verse": "Se, I begge mine hender har jeg tegnet dig, dine murer står alltid for mig.",
+        "reference": "Esaias 49:16"
+      },
+      {
+        "verse": "For mine tanker er ikke eders tanker, og eders veier er ikke mine veier, sier Herren; som himmelen er høiere enn jorden, således er mine veier høiere enn eders veier, og mine tanker høiere enn eders tanker.",
+        "reference": "Esaias 55:8-9"
+      },
+      {
+        "verse": "Akk, Herre, Herre! Se, du er den som har gjort himmelen og jorden ved din store kraft og ved din utrakte arm; ingen ting er for vanskelig for dig,",
+        "reference": "Jeremias 32:17"
+      },
+      {
+        "verse": "Han sa til ham: Du skal elske Herren din Gud av alt ditt hjerte og av all din sjel og av all din hu.",
+        "reference": "Matteus 22:37"
+      },
+      {
+        "verse": "og du skal elske Herren din Gud av alt ditt hjerte og av all din sjel og av all din hu og av all din makt; dette er det første bud. Det annet, som er like så stort, er dette: Du skal elske din næste som dig selv. Større enn disse er intet annet bud.",
+        "reference": "Markus 12:30-31"
+      },
+      {
+        "verse": "Og jeg sier eder: Bed, så skal eder gis; let, så skal I finne; bank på, så skal det lukkes op for eder!",
+        "reference": "Lukas 11:9"
+      },
+      {
+        "verse": "men den som drikker av det vann jeg vil gi ham, skal aldri i evighet tørste, men det vann jeg vil gi ham, blir i ham en kilde med vann som veller frem til evig liv.",
+        "reference": "Johannes 4:14"
+      },
+      {
+        "verse": "Og det skal skje: Hver den som påkaller Herrens navn, han skal bli frelst.",
+        "reference": "Apostlenes gjerninger 2:21"
+      },
+      {
+        "verse": "Så er det da ingen fordømmelse for dem som er i Kristus Jesus;",
+        "reference": "Romerne 8:1"
+      },
+      {
+        "verse": "For ordet om korset er vel en dårskap for dem som går fortapt, men for oss som blir frelst, er det en Guds kraft;",
+        "reference": "1 Korintierne 1:18"
+      },
+      {
+        "verse": "Lovet være Gud og vår Herre Jesu Kristi Fader, miskunns Fader og all trøsts Gud, han som trøster oss i all vår trengsel, forat vi skal kunne trøste dem som er i all slags trengsel, med den trøst hvormed vi selv blir trøstet av Gud!",
+        "reference": "2 Korintierne 1:3-4"
+      },
+      {
+        "verse": "Bær hverandres byrder, og opfyll på den måte Kristi lov!",
+        "reference": "Galaterne 6:2"
+      },
+      {
+        "verse": "Bli derfor Guds efterfølgere som hans elskede barn, og vandre i kjærlighet, likesom Kristus elsket eder og gav sig selv for oss som en gave og et offer, Gud til en velbehagelig duft.",
+        "reference": "Efeserne 5:1-2"
+      },
+      {
+        "verse": "Gjør alt uten knurr og tvil, forat I kan være ustraffelige og rene, Guds ulastelige barn midt iblandt en vanartet og vrang slekt, iblandt hvilken I viser eder som lys i verden,",
+        "reference": "Filipperne 2:14-15"
+      },
+      {
+        "verse": "for Herren selv skal komme ned fra himmelen med et bydende rop, med overengels røst og med Guds basun, og de døde i Kristus skal først opstå; derefter skal vi som lever, som blir tilbake, sammen med dem rykkes i skyer op i luften for å møte Herren, og så skal vi alltid være med Herren.",
+        "reference": "1 Tessalonikerne 4:16-17"
+      },
+      {
+        "verse": "Jeg har stridt den gode strid, fullendt løpet, bevart troen. Så ligger da rettferdighetens krans rede for mig, den som Herren, den rettferdige dommer, skal gi mig på hin dag, dog ikke mig alene, men alle som har elsket hans åpenbarelse.",
+        "reference": "2 Timoteus 4:7-8"
+      },
+      {
+        "verse": "så vi kan si med fritt mot: Herren er min hjelper, jeg vil ikke frykte; hvad kan et menneske gjøre mig?",
+        "reference": "Hebreerne 13:6"
+      },
+      {
+        "verse": "Ydmyk eder for Herren, og han skal ophøie eder!",
+        "reference": "Jakob 4:10"
+      },
+      {
+        "verse": "Vær edrue, våk! Eders motstander djevelen går omkring som en brølende løve og søker hvem han kan opsluke; stå ham imot, faste i troen, for I vet at de samme lidelser er lagt på eders brødre i verden.",
+        "reference": "1 Peter 5:8-9"
+      },
+      {
+        "verse": "Og vi har kjent og trodd den kjærlighet som Gud har til oss. Gud er kjærlighet, og den som blir i kjærligheten, han blir i Gud, og Gud blir i ham.",
+        "reference": "1 Johannes 4:16"
+      },
+      {
+        "verse": "Jeg er Alfa og Omega, sier Gud Herren, han som er og som var og som kommer, den Allmektige.",
+        "reference": "Åpenbaringen 1:8"
+      },
+      {
+        "verse": "For du, Herre, er god og villig til å forlate og rik på miskunnhet mot alle dem som påkaller dig.",
+        "reference": "Salmene 86:5"
+      },
+      {
+        "verse": "Når mine urolige tanker i mitt hjerte blir mange, da husvaler din trøst min sjel.",
+        "reference": "Salmene 94:19"
+      },
+      {
+        "verse": "Han skal ikke frykte for nogen ond tidende; hans hjerte er fast, det setter sin lit til Herren.",
+        "reference": "Salmene 112:7"
+      },
+      {
+        "verse": "Når du legger dig, skal du ikke frykte, og når du har lagt dig, skal din søvn være søt.",
+        "reference": "Ordspråkene 3:24"
+      },
+      {
+        "verse": "Sett eders lit til Herren til alle tider! For i Herren, Israels Gud, har vi en evig klippe.",
+        "reference": "Esaias 26:4"
+      },
+      {
+        "verse": "Han gir den trette kraft, og den som ingen krefter har, gir han stor styrke.",
+        "reference": "Esaias 40:29"
+      },
+      {
+        "verse": "Men jeg sier eder: Elsk eders fiender, velsign dem som forbanner eder, gjør vel imot dem som hater eder, og bed for dem som forfølger eder,",
+        "reference": "Matteus 5:44"
+      },
+      {
+        "verse": "Men elsk eders fiender, og gjør vel og lån uten å vente noget igjen! så skal eders lønn være stor, og I skal være den Høiestes barn; for han er god mot de utakknemlige og onde.",
+        "reference": "Lukas 6:35"
+      },
+      {
+        "verse": "Sannelig, sannelig sier jeg eder: Den som tror, har evig liv.",
+        "reference": "Johannes 6:47"
+      },
+      {
+        "verse": "I alle deler viste jeg eder at således bør vi ved strevsomt arbeid ta oss av de skrøpelige og komme den Herre Jesu ord i hu, som han selv har sagt: Det er saligere å gi enn å ta.",
+        "reference": "Apostlenes gjerninger 20:35"
+      },
+      {
+        "verse": "for om vi lever, så lever vi for Herren, og om vi dør, så dør vi for Herren; enten vi da lever eller vi dør, hører vi Herren til.",
+        "reference": "Romerne 14:8"
+      },
+      {
+        "verse": "Kjærligheten er langmodig, er velvillig; kjærligheten bærer ikke avind, kjærligheten brammer ikke, opblåses ikke, den gjør intet usømmelig, søker ikke sitt eget, blir ikke bitter, gjemmer ikke på det onde; den gleder sig ikke over urettferdighet, men gleder sig ved sannhet; den utholder alt, tror alt, håper alt, tåler alt.",
+        "reference": "1 Korintierne 13:4-7"
+      },
+      {
+        "verse": "Men Herren er Ånden, og hvor Herrens Ånd er, der er frihet.",
+        "reference": "2 Korintierne 3:17"
+      },
+      {
+        "verse": "Til frihet har Kristus frigjort oss; stå derfor fast, og la eder ikke atter legge under trældoms åk!",
+        "reference": "Galaterne 5:1"
+      },
+      {
+        "verse": "med all ydmykhet og saktmodighet, med langmodighet, så I tåler hverandre i kjærlighet, idet I legger vinn på å bevare Åndens enhet i fredens sambånd.",
+        "reference": "Efeserne 4:2-3"
+      },
+      {
+        "verse": "Vær vedholdende i bønnen, så I våker i den med takksigelse,",
+        "reference": "Kolosserne 4:2"
+      },
+      {
+        "verse": "Det er et troverdig ord og fullt verd å motta at Kristus Jesus kom til verden for å frelse syndere, og blandt dem er jeg den største;",
+        "reference": "1 Timoteus 1:15"
+      },
+      {
+        "verse": "Derfor, da vi får et rike som ikke kan rystes, så la oss være takknemlige og derved tjene Gud til hans velbehag, med blygsel og frykt!",
+        "reference": "Hebreerne 12:28"
+      },
+      {
+        "verse": "vær og I tålmodige, styrk eders hjerter! for Herrens komme er nær.",
+        "reference": "Jakob 5:8"
+      },
+      {
+        "verse": "han som I ikke har kjent og dog elsker, han som I nu ikke ser og dog tror på, og derfor fryder I eder med en usigelig og herliggjort glede,",
+        "reference": "1 Peter 1:8"
+      },
+      {
+        "verse": "Og dette er vidnesbyrdet at Gud har gitt oss evig liv, og dette liv er i hans Sønn. Den som har Sønnen, han har livet; den som ikke har Guds Sønn, han har ikke livet.",
+        "reference": "1 Johannes 5:11-12"
+      },
+      {
+        "verse": "Og Ånden og bruden sier: Kom! og den som hører det, si: Kom! og den som tørster, han komme, og den som vil, han ta livsens vann uforskyldt!",
+        "reference": "Åpenbaringen 22:17"
+      },
+      {
+        "verse": "I mitt hjerte har jeg gjemt ditt ord forat jeg ikke skal synde imot dig.",
+        "reference": "Salmene 119:11"
+      },
+      {
+        "verse": "Det er min trøst i min elendighet at ditt ord har holdt mig i live.",
+        "reference": "Salmene 119:50"
+      },
+      {
+        "verse": "Bevar ditt hjerte fremfor alt det som bevares; for livet utgår fra det.",
+        "reference": "Ordspråkene 4:23"
+      },
+      {
+        "verse": "Men de forstandige skal skinne som himmelhvelvingen skinner, og de som har ført de mange til rettferdighet, skal skinne som stjernene, evindelig og alltid.",
+        "reference": "Daniel 12:3"
+      },
+      {
+        "verse": "Ta mitt åk på eder og lær av mig! for jeg er saktmodig og ydmyk av hjertet; så skal I finne hvile for eders sjeler. For mitt åk er gagnlig, og min byrde er lett.",
+        "reference": "Matteus 11:29-30"
+      },
+      {
+        "verse": "Han svarte og sa: Du skal elske Herren din Gud av alt ditt hjerte og av all din sjel og av all din makt og av all din hu, og din næste som dig selv.",
+        "reference": "Lukas 10:27"
+      },
+      {
+        "verse": "og dette er det evige liv at de kjenner dig, den eneste sanne Gud, og ham du utsendte, Jesus Kristus.",
+        "reference": "Johannes 17:3"
+      },
+      {
+        "verse": "Da vi nu altså er rettferdiggjort av troen, har vi fred med Gud ved vår Herre Jesus Kristus,",
+        "reference": "Romerne 5:1"
+      },
+      {
+        "verse": "Derfor, mine elskede brødre, vær faste, urokkelige, alltid rike i Herrens gjerning, da I vet at eders arbeide ikke er unyttig i Herren!",
+        "reference": "1 Korintierne 15:58"
+      },
+      {
+        "verse": "Ham som ikke visste av synd, har han gjort til synd for oss, forat vi i ham skal bli rettferdige for Gud.",
+        "reference": "2 Korintierne 5:21"
+      },
+      {
+        "verse": "Lovet være Gud og vår Herre Jesu Kristi Fader, han som har velsignet oss med all åndelig velsignelse i himmelen i Kristus,",
+        "reference": "Efeserne 1:3"
+      },
+      {
+        "verse": "For mig er livet Kristus og døden en vinning;",
+        "reference": "Filipperne 1:21"
+      },
+      {
+        "verse": "han som fridde oss ut av mørkets makt og satte oss over i sin elskede Sønns rike, i hvem vi har forløsningen, syndenes forlatelse.",
+        "reference": "Kolosserne 1:13-14"
+      },
+      {
+        "verse": "Men han selv, fredens Gud, hellige eder helt igjennem, og gid eders ånd og sjel og legeme må bevares fullkomne, ulastelige ved vår Herre Jesu Kristi komme!",
+        "reference": "1 Tessalonikerne 5:23"
+      },
+      {
+        "verse": "Derfor lider jeg også dette, men jeg skammer mig ikke ved det; for jeg vet på hvem jeg tror, og jeg er viss på at han er mektig til å ta vare på det som er mig overgitt, inntil hin dag.",
+        "reference": "2 Timoteus 1:12"
+      },
+      {
+        "verse": "det vi har som et anker for sjelen, et som er trygt og fast og når innenfor forhenget,",
+        "reference": "Hebreerne 6:19"
+      },
+      {
+        "verse": "Salig er den mann som holder ut i fristelse; for når han har stått sin prøve, skal han få livsens krone, som Gud har lovt dem som elsker ham.",
+        "reference": "Jakob 1:12"
+      },
+      {
+        "verse": "han som bar våre synder på sitt legeme op på treet, forat vi skal avdø fra våre synder og leve for rettferdigheten, han ved hvis sår I er lægt.",
+        "reference": "1 Peter 2:24"
+      },
+      {
+        "verse": "Se, hvor stor kjærlighet Faderen har vist oss, at vi skal kalles Guds barn; og det er vi. Derfor kjenner verden ikke oss fordi den ikke kjenner ham.",
+        "reference": "1 Johannes 3:1"
+      },
+      {
+        "verse": "Og jeg hørte likesom en lyd av en stor skare og som en lyd av mange vann og som en lyd av sterke tordener, som sa: Halleluja! for Gud Herren, den allmektige, er blitt konge!",
+        "reference": "Åpenbaringen 19:6"
+      },
+      {
+        "verse": "Herren vil fullføre sin gjerning for mig. Herre, din miskunnhet varer evindelig; opgi ikke dine henders gjerninger!",
+        "reference": "Salmene 138:8"
+      },
+      {
+        "verse": "Og Herrens forløste skal vende tilbake og komme til Sion med frydesang, og evig glede er det over deres hode; fryd og glede skal de nå, og sorg og sukk skal fly.",
+        "reference": "Esaias 35:10"
+      },
+      {
+        "verse": "og I skal søke mig, og I skal finne mig når I søker mig av hele eders hjerte.",
+        "reference": "Jeremias 29:13"
+      },
+      {
+        "verse": "Og Jesus trådte frem, talte til dem og sa: Mig er gitt all makt i himmel og på jord; gå derfor ut og gjør alle folkeslag til disipler, idet I døper dem til Faderens og Sønnens og den Hellige Ånds navn,",
+        "reference": "Matteus 28:18-19"
+      },
+      {
+        "verse": "Eders hjerte forferdes ikke! Tro på Gud, og tro på mig! I min Faders hus er det mange rum; var det ikke så, da hadde jeg sagt eder det; for jeg går bort for å berede eder sted; og når jeg er gått bort og har beredt eder sted, kommer jeg igjen og vil ta eder til mig, forat også I skal være der jeg er.",
+        "reference": "Johannes 14:1-3"
+      },
+      {
+        "verse": "For jeg holder for at den nærværende tids lidelser ikke er å akte mot den herlighet som skal åpenbares på oss.",
+        "reference": "Romerne 8:18"
+      },
+      {
+        "verse": "men, som skrevet er: Hvad øie ikke så og øre ikke hørte, og hvad ikke opkom i noget menneskes hjerte, hvad Gud har beredt for dem som elsker ham.",
+        "reference": "1 Korintierne 2:9"
+      },
+      {
+        "verse": "For Gud, som bød at lys skulde skinne frem av mørke, han er den som også har latt det skinne i våre hjerter, forat kunnskapen om Guds herlighet i Jesu Kristi åsyn skulde stråle frem fra oss.",
+        "reference": "2 Korintierne 4:6"
+      },
+      {
+        "verse": "Men jeg sier: Vandre i Ånden, så skal I ikke fullbyrde kjødets begjæring.",
+        "reference": "Galaterne 5:16"
+      },
+      {
+        "verse": "Ta derfor Guds fulle rustning på, så I kan gjøre motstand på den onde dag og stå efter å ha overvunnet alt.",
+        "reference": "Efeserne 6:13"
+      },
+      {
+        "verse": "Gled eder i Herren alltid! atter vil jeg si: Gled eder!",
+        "reference": "Filipperne 4:4"
+      },
+      {
+        "verse": "og la oss gi akt på hverandre, så vi opgløder hverandre til kjærlighet og gode gjerninger, og ikke forlater vår egen forsamling, som nogen har for skikk, men formaner hverandre, og det så meget mere som I ser dagen nærme sig.",
+        "reference": "Hebreerne 10:24-25"
+      },
+      {
+        "verse": "For likesom legemet er dødt uten ånd, så er og troen død uten gjerninger.",
+        "reference": "Jakob 2:26"
+      },
+      {
+        "verse": "Efter som enhver har fått en nådegave, så tjen hverandre med den som gode husholdere over Guds mangehånde nåde:",
+        "reference": "1 Peter 4:10"
+      },
+      {
+        "verse": "Vi elsker fordi han elsket oss først.",
+        "reference": "1 Johannes 4:19"
+      },
+      {
+        "verse": "Og jeg hørte en høi røst fra tronen si: Se, Guds bolig er hos menneskene, og han skal bo hos dem; og de skal være hans folk, og Gud selv skal være hos dem og være deres Gud;",
+        "reference": "Åpenbaringen 21:3"
       }
     ]
   },

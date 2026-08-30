@@ -6,900 +6,360 @@
     "category": "Zi de naștere",
     "verses": [
       {
-        "verse": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-        "reference": "Jeremiah 29:11"
+        "verse": "Кэч Еу штиу гындуриле пе каре ле ам ку привире ла вой’, зиче Домнул, ‘гындурь де паче, ши ну де ненорочире, ка сэ вэ дау ун виитор ши о нэдежде.",
+        "reference": "Ieremia 29:11"
       },
       {
-        "verse": "The Lord bless you and keep you; the Lord make his face to shine upon you and be gracious to you.",
-        "reference": "Numbers 6:24-25"
+        "verse": "«Домнул сэ те бинекувынтезе ши сэ те пэзяскэ! Домнул сэ факэ сэ луминезе Фаца Луй песте тине ши сэ Се ындуре де тине!",
+        "reference": "Numeri 6:24-25"
       },
       {
-        "verse": "May he give you the desire of your heart and make all your plans succeed.",
-        "reference": "Psalm 20:4"
+        "verse": "Сэ-ць дя че-ць дореште инима ши сэ-ць ымплиняскэ тоате плануриле тале!",
+        "reference": "Psalmi 20:4"
       },
       {
-        "verse": "This is the day that the Lord has made; let us rejoice and be glad in it.",
-        "reference": "Psalm 118:24"
+        "verse": "Ачаста есте зиуа пе каре а фэкут-о Домнул: сэ не букурэм ши сэ не веселим ын еа!",
+        "reference": "Psalmi 118:24"
       },
       {
-        "verse": "The Lord is my strength and my shield; my heart trusts in him, and he helps me.",
-        "reference": "Psalm 28:7"
+        "verse": "Домнул есте тэрия мя ши скутул меу; ын Ел ми се ынкреде инима ши сунт ажутат. Де ачея ымь есте плинэ де веселие инима ши-Л лауд прин кынтэриле меле.",
+        "reference": "Psalmi 28:7"
       },
       {
-        "verse": "Delight yourself in the Lord, and he will give you the desires of your heart.",
-        "reference": "Psalm 37:4"
+        "verse": "Домнул сэ-ць фие десфэтаря ши Ел ыць ва да тот че-ць дореште инима.",
+        "reference": "Psalmi 37:4"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Домнул есте Пэсторул меу: ну вой дуче липсэ де нимик.",
+        "reference": "Psalmi 23:1"
       },
       {
-        "verse": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
-        "reference": "Proverbs 3:5"
+        "verse": "Ынкреде-те ын Домнул дин тоатэ инима та ши ну те бизуи пе ынцелепчуня та!",
+        "reference": "Proverbe 3:5"
       },
       {
-        "verse": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles.",
-        "reference": "Isaiah 40:31"
+        "verse": "дар чей че се ынкред ын Домнул ышь ынноеск путеря; ей збоарэ ка вултурий; аляргэ, ши ну обосеск, умблэ, ши ну остенеск.",
+        "reference": "Isaia 40:31"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
+        "verse": "Домнул есте лумина ши мынтуиря мя. Де чине сэ мэ тем? Домнул есте сприжиниторул веций меле. Де чине сэ-мь фие фрикэ?",
+        "reference": "Psalmi 27:1"
       },
       {
-        "verse": "I can do all things through him who strengthens me.",
-        "reference": "Philippians 4:13"
+        "verse": "Пот тотул ын Христос, каре мэ ынтэреште.",
+        "reference": "Filipeni 4:13"
       },
       {
-        "verse": "And we know that for those who love God all things work together for good.",
-        "reference": "Romans 8:28"
+        "verse": "Де алтэ парте, штим кэ тоате лукруриле лукрязэ ымпреунэ спре бинеле челор че юбеск пе Думнезеу, ши ануме спре бинеле челор че сунт кемаць дупэ планул Сэу.",
+        "reference": "Romani 8:28"
       },
       {
-        "verse": "The Lord will fight for you; you need only to be still.",
-        "reference": "Exodus 14:14"
+        "verse": "Домнул Се ва лупта пентру вой, дар вой стаць лиништиць.”",
+        "reference": "Exodul 14:14"
       },
       {
-        "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness.",
-        "reference": "Galatians 5:22"
+        "verse": "Роада Духулуй, димпотривэ, есте: драгостя, букурия, пачя, ынделунга рэбдаре, бунэтатя, фачеря де бине, крединчошия,",
+        "reference": "Galateni 5:22"
       },
       {
-        "verse": "Be strong and courageous. Do not fear or be in dread of them, for it is the Lord your God who goes with you.",
-        "reference": "Deuteronomy 31:6"
+        "verse": "Ынтэрици-вэ ши ымбэрбэтаци-вэ! Ну вэ темець ши ну вэ ынспэймынтаць де ей, кэч Домнул Думнезеул тэу ва мерӂе Ел Ынсушь ку тине, ну те ва пэрэси ши ну те ва лэса.”",
+        "reference": "Deuteronomul 31:6"
       },
       {
-        "verse": "The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness.",
-        "reference": "Zephaniah 3:17"
+        "verse": "Домнул Думнезеул тэу есте ын мижлокул тэу, ка ун витяз каре поате ажута; Се ва букура де тине ку маре букурие, ва тэчя ын драгостя Луй ши ну ва май путя де веселие пентру тине.”",
+        "reference": "Țefania 3:17"
       },
       {
-        "verse": "Cast all your anxieties on him, because he cares for you.",
-        "reference": "1 Peter 5:7"
+        "verse": "Ши арункаць асупра Луй тоате ынгрижорэриле воастре, кэч Ел Ынсушь ынгрижеште де вой.",
+        "reference": "1 Petru 5:7"
       },
       {
-        "verse": "Every good gift and every perfect gift is from above.",
-        "reference": "James 1:17"
+        "verse": "орьче ни се дэ бун ши орьче дар десэвыршит есте де сус, коборынду-се де ла Татэл луминилор, ын каре ну есте нич скимбаре, нич умбрэ де мутаре.",
+        "reference": "Iacov 1:17"
       },
       {
-        "verse": "The steadfast love of the Lord never ceases; his mercies never come to an end.",
-        "reference": "Lamentations 3:22"
+        "verse": "Бунэтэциле Домнулуй ну с-ау сфыршит, ындурэриле Луй ну сунт ла капэт,",
+        "reference": "Plângeri 3:22"
       },
       {
-        "verse": "Rejoice in the Lord always; again I will say, rejoice.",
-        "reference": "Philippians 4:4"
+        "verse": "Букураци-вэ тотдяуна ын Домнул! Ярэшь зик: Букураци-вэ!",
+        "reference": "Filipeni 4:4"
       },
       {
-        "verse": "But seek first the kingdom of God and his righteousness, and all these things will be added to you.",
-        "reference": "Matthew 6:33"
+        "verse": "Кэутацьмай ынтый Ымпэрэция луй Думнезеу ши неприхэниря Луй, ши тоате ачесте лукрурь ви се вор да пе дясупра.",
+        "reference": "Matei 6:33"
       },
       {
-        "verse": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-        "reference": "John 3:16"
+        "verse": "Фииндкэатыт де мулт а юбит Думнезеу лумя, кэ а дат пе сингурул Луй Фиу, пентру ка орьчине креде ын Ел сэ ну пярэ, чи сэ айбэ вяца вешникэ.",
+        "reference": "Ioan 3:16"
       },
       {
-        "verse": "Fear not, for I am with you; be not dismayed, for I am your God.",
-        "reference": "Isaiah 41:10"
+        "verse": "ну те теме, кэч Еу сунт ку тине; ну те уйта ку ынгрижораре, кэч Еу сунт Думнезеул тэу; Еу те ынтэреск, тот Еу ыць вин ын ажутор. Еу те сприжин ку дряпта Мя бируитоаре.",
+        "reference": "Isaia 41:10"
       },
       {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
+        "verse": "Домнул есте лынгэ тоць чей че-Л кямэ, лынгэ чей че-Л кямэ ку тоатэ инима.",
+        "reference": "Psalmi 145:18"
       },
       {
-        "verse": "And now, O Lord, for what do I wait? My hope is in you.",
-        "reference": "Psalm 39:7"
+        "verse": "Акум, Доамне, че май пот нэдэждуи еу? Ын Тине ымь есте нэдеждя.",
+        "reference": "Psalmi 39:7"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
+        "verse": "Домнул есте бун, Ел есте ун лок де скэпаре ын зиуа неказулуй ши куноаште пе чей че се ынкред ын Ел.",
+        "reference": "Naum 1:7"
       },
       {
-        "verse": "But you, O Lord, are a shield about me, my glory, and the lifter of my head.",
-        "reference": "Psalm 3:3"
+        "verse": "Дар Ту, Доамне, Ту ешть скутул меу, Ту ешть слава мя ши Ту ымь ыналць капул!",
+        "reference": "Psalmi 3:3"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Доамне, Ту ешть стынка мя, четэцуя мя, избэвиторул меу! Думнезеуле, Ту ешть стынка мя ын каре мэ аскунд, скутул меу, тэрия каре мэ скапэ ши ынтэритура мя!",
+        "reference": "Psalmi 18:2"
       },
       {
-        "verse": "He who began a good work in you will bring it to completion.",
-        "reference": "Philippians 1:6"
+        "verse": "Сунт ынкрединцат кэ Ачела каре а ынчепут ын вой ачастэ бунэ лукраре о ва испрэви пынэ ын зиуа луй Исус Христос.",
+        "reference": "Filipeni 1:6"
       },
       {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
+        "verse": "Домнул есте милостив ши плин де ындураре, ынделунг рэбдэтор ши плин де бунэтате.",
+        "reference": "Psalmi 145:8"
       },
       {
-        "verse": "For nothing will be impossible with God.",
-        "reference": "Luke 1:37"
+        "verse": "Кэч ничун кувынт де ла Думнезеу ну есте липсит де путере.”",
+        "reference": "Luca 1:37"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "„Домнул есте партя мя де моштенире”, зиче суфлетул меу, „де ачея нэдэждуеск ын Ел.”",
+        "reference": "Plângeri 3:24"
       },
       {
-        "verse": "But as for me, I will look to the Lord; I will wait for the God of my salvation.",
-        "reference": "Micah 7:7"
+        "verse": "Еу ынсэ вой приви спре Домнул, ымь вой пуне нэдеждя ын Думнезеул мынтуирий меле, Думнезеул меу мэ ва аскулта.",
+        "reference": "Mica 7:7"
       },
       {
-        "verse": "You make known to me the path of life; in your presence there is fullness of joy.",
-        "reference": "Psalm 16:11"
+        "verse": "Ымь вей арэта кэраря веций; ынаинтя Фецей Тале сунт букурий неспусе ши десфэтэрь вешниче, ын дряпта Та.",
+        "reference": "Psalmi 16:11"
       },
       {
-        "verse": "The Lord upholds all who are falling and raises up all who are bowed down.",
-        "reference": "Psalm 145:14"
+        "verse": "Домнул сприжинэ пе тоць чей че кад ши ындряптэ пе чей ынковояць.",
+        "reference": "Psalmi 145:14"
       },
       {
-        "verse": "The name of the Lord is a strong tower; the righteous man runs into it and is safe.",
-        "reference": "Proverbs 18:10"
+        "verse": "Нумеле Домнулуй есте ун турн таре; чел неприхэнит фуӂе ын ел ши стэ ла адэпост.",
+        "reference": "Proverbe 18:10"
       },
       {
-        "verse": "And my God will supply every need of yours according to his riches in glory in Christ Jesus.",
-        "reference": "Philippians 4:19"
+        "verse": "Ши Думнезеул меу сэ ынгрижяскэ де тоате требуинцеле воастре, дупэ богэция Са, ын славэ, ын Исус Христос.",
+        "reference": "Filipeni 4:19"
       },
       {
-        "verse": "For the Lord God is a sun and shield; the Lord bestows favor and honor.",
-        "reference": "Psalm 84:11"
+        "verse": "Кэч Домнул Думнезеу есте ун соаре ши ун скут, Домнул дэ ындураре ши славэ ши ну липсеште де ничун бине пе чей че дук о вяцэ фэрэ приханэ.",
+        "reference": "Psalmi 84:11"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Домнул есте тэрия мя ши причина лауделор меле; Ел м-а мынтуит.",
+        "reference": "Psalmi 118:14"
       },
       {
-        "verse": "Be still, and know that I am God.",
-        "reference": "Psalm 46:10"
+        "verse": "„Оприци-вэ ши сэ штиць кэ Еу сунт Думнезеу: Еу стэпынеск песте нямурь, Еу стэпынеск пе пэмынт.”",
+        "reference": "Psalmi 46:10"
       },
       {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
+        "verse": "Ымпэрэция Та есте о ымпэрэцие вешникэ ши стэпыниря Та рэмыне ын пичоаре ын тоате вякуриле.",
+        "reference": "Psalmi 145:13"
       },
       {
-        "verse": "For you formed my inward parts; you knitted me together in my mother's womb.",
-        "reference": "Psalm 139:13"
+        "verse": "Ту мь-ай ынтокмит рэрункий, Ту м-ай цесут ын пынтечеле мамей меле:",
+        "reference": "Psalmi 139:13"
       },
       {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
+        "verse": "Аша кэ путем зиче плинь де ынкредере: „Домнул есте ажуторул меу, ну мэ вой теме. Че мь-ар путя фаче омул?”",
+        "reference": "Evrei 13:6"
       },
       {
-        "verse": "Give thanks to the Lord, for he is good, for his steadfast love endures forever.",
-        "reference": "Psalm 136:1"
+        "verse": "Лэудаць пе Домнул, кэч есте бун, кэч ын вяк цине ындураря Луй!",
+        "reference": "Psalmi 136:1"
       },
       {
-        "verse": "The Lord preserves all who love him.",
-        "reference": "Psalm 145:20"
+        "verse": "Домнул пэзеште пе тоць чей че-Л юбеск ши нимичеште пе тоць чей рэй.",
+        "reference": "Psalmi 145:20"
       },
       {
-        "verse": "But the Lord is faithful. He will establish you and guard you.",
-        "reference": "2 Thessalonians 3:3"
+        "verse": "Крединчос есте Домнул: Ел вэ ва ынтэри ши вэ ва пэзи де чел рэу.",
+        "reference": "2 Tesaloniceni 3:3"
       },
       {
-        "verse": "Great peace have those who love your law; nothing can make them stumble.",
-        "reference": "Psalm 119:165"
+        "verse": "Мултэ паче ау чей че юбеск Леӂя Та ши ну ли се ынтымплэ ничо ненорочире.",
+        "reference": "Psalmi 119:165"
       },
       {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
+        "verse": "Домнул есте бун фацэ де тоць ши ындурэриле Луй се ынтинд песте тоате лукрэриле Луй.",
+        "reference": "Psalmi 145:9"
       },
       {
-        "verse": "Blessed is the man who trusts in the Lord, whose trust is the Lord.",
-        "reference": "Jeremiah 17:7"
+        "verse": "Бинекувынтат сэ фие омул каре се ынкреде ын Домнул ши а кэруй нэдежде есте Домнул!",
+        "reference": "Ieremia 17:7"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Домнул есте апроапе де чей ку инима ынфрынтэ ши мынтуеште пе чей ку духул здробит.",
+        "reference": "Psalmi 34:18"
       },
       {
-        "verse": "But the Lord is the true God; he is the living God and the everlasting King.",
-        "reference": "Jeremiah 10:10"
+        "verse": "Дар Домнул есте Думнезеу ку адевэрат, есте ун Думнезеу виу ши ун Ымпэрат вешник. Пэмынтул тремурэ де мыния Луй ши нямуриле ну пот сэ суфере урӂия луй.",
+        "reference": "Ieremia 10:10"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Ынвацэ-не сэ не нумэрэм бине зилеле, ка сэ кэпэтэм о инимэ ынцеляптэ!",
+        "reference": "Psalmi 90:12"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
+        "verse": "Ыл вой сэтура ку вяцэ лунгэ ши-й вой арэта мынтуиря Мя.”",
+        "reference": "Psalmi 91:16"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
+        "verse": "Сэ те бинекувынтезе Домнул дин Сион, сэ везь феричиря Иерусалимулуй ын тоате зилеле веций тале ши сэ везь пе копиий копиилор тэй! Пачя сэ фие песте Исраел!",
+        "reference": "Psalmi 128:5-6"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Ту мь-ай ынтокмит рэрункий, Ту м-ай цесут ын пынтечеле мамей меле: Те лауд кэ сунт о фэптурэ аша де минунатэ. Минунате сунт лукрэриле Тале ши че бине веде суфлетул меу лукрул ачеста!",
+        "reference": "Psalmi 139:13-14"
       },
       {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
+        "verse": "Фиуле, ну уйта ынвэцэтуриле меле ши пэстрязэ ын инима та сфатуриле меле! Кэч еле ыць вор лунӂи зилеле ши аний веций тале ши-ць вор адуче мултэ паче.",
+        "reference": "Proverbe 3:1-2"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
+        "verse": "Аскултэ, фиуле, примеште кувинтеле меле ши аний веций тале се вор ынмулци!",
+        "reference": "Proverbe 4:10"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Прин мине ци се вор ынмулци зилеле ши ци се вор мэри аний веций тале.",
+        "reference": "Proverbe 9:11"
       },
       {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
+        "verse": "Фрика де Домнул лунӂеште зилеле, дар аний челуй рэу сунт скуртаць.",
+        "reference": "Proverbe 10:27"
       },
       {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
+        "verse": "пынэ ла бэтрынеця воастрэ Еу вой фи Ачелашь, пынэ ла кэрунтецеле воастре вэ вой сприжини. В-ам пуртат ши тот вряу сэ вэ май порт, сэ вэ сприжин ши сэ вэ мынтуеск.",
+        "reference": "Isaia 46:4"
       },
       {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
+        "verse": "Бунэтэциле Домнулуй ну с-ау сфыршит, ындурэриле Луй ну сунт ла капэт, чи се ынноеск ын фиекаре диминяцэ. Ши крединчошия Та есте атыт де маре!",
+        "reference": "Plângeri 3:22-23"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Тот аша сэ луминезе ши лумина воастрэ ынаинтя оаменилор, ка ейсэ вадэ фаптеле воастре буне ши сэ слэвяскэпе Татэл востру, каре есте ын черурь.",
+        "reference": "Matei 5:16"
       },
       {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
+        "verse": "Ел ва фи пентру тине о причинэ де букурие ши веселие, ши мулць се вор букура де наштеря луй.",
+        "reference": "Luca 1:14"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Хоцул ну вине декыт сэ фуре, сэ ынжунгие ши сэ прэпэдяскэ. Еу ам венит ка оиле сэ айбэ вяцэ, ши с-о айбэ дин белшуг.",
+        "reference": "Ioan 10:10"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Дар, дупэ кум есте скрис: „Лукрурь пе каре окюл ну ле-а вэзут, урекя ну ле-а аузит ши ла инима омулуй ну с-ау суит, аша сунт лукруриле пе каре ле-а прегэтит Думнезеу пентру чей че-Л юбеск.”",
+        "reference": "1 Corinteni 2:9"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
+        "verse": "Ши Думнезеу поате сэ вэ умпле ку орьче хар, пентру ка, авынд тотдяуна ын тоате лукруриле дин дестул, сэ присосиць ын орьче фаптэ бунэ,",
+        "reference": "2 Corinteni 9:8"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
+        "verse": "Кэч ной сунтем лукраря Луй ши ам фост зидиць ын Христос Исус пентру фаптеле буне пе каре ле-а прегэтит Думнезеу май динаинте ка сэ умблэм ын еле.",
+        "reference": "Efeseni 2:10"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Мулцумеск Думнезеулуй меу пентру тоатэ адучеря аминте пе каре о пэстрез деспре вой.",
+        "reference": "Filipeni 1:3"
       },
       {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
+        "verse": "пентру ка астфел сэ вэ пуртаць ынтр-ун кип вредник де Домнул, ка сэ-Й фиць плэкуць ын орьче лукру, адукынд роаде ын тот фелул де фапте буне ши крескынд ын куноштинца луй Думнезеу,",
+        "reference": "Coloseni 1:10"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
+        "verse": "Пряюбитуле, дореск ка тоате лукруриле тале сэ-ць мяргэ бине ши сэнэтатя та сэ споряскэ тот аша кум спореште суфлетул тэу.",
+        "reference": "3 Ioan 1:2"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "«Домнул сэ те бинекувынтезе ши сэ те пэзяскэ! Домнул сэ факэ сэ луминезе Фаца Луй песте тине ши сэ Се ындуре де тине! Домнул сэ-Шь ыналце Фаца песте тине ши сэ-ць дя пачя!»",
+        "reference": "Numeri 6:24-26"
       },
       {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
+        "verse": "Домнул Думнезеул пэринцилор воштри сэ вэ мэряскэ де о мие де орь пе атыт ши сэ вэ бинекувынтезе, дупэ кум а фэгэдуит!",
+        "reference": "Deuteronomul 1:11"
       },
       {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
+        "verse": "Пентру копилул ачеста мэ ругам, ши Домнул а аскултат ругэчуня пе каре Й-о фэчям.",
+        "reference": "1 Samuel 1:27"
       },
       {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
+        "verse": "Иаебец а кемат пе Думнезеул луй Исраел ши а зис: „Дакэ мэ вей бинекувынта ши-мь вей ынтинде хотареле, дакэ мына Та ва фи ку мине ши дакэ мэ вей фери де ненорочире, аша ынкыт сэ ну фиу ын суферинцэ!…” Ши Думнезеу й-а дат че черусе.",
+        "reference": "1 Cronici 4:10"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Векя та пропэшире ва фи микэ фацэ де чя де май тырзиу.",
+        "reference": "Iov 8:7"
       },
       {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
+        "verse": "Ыць черя вяца ши й-ай дат-о: о вяцэ лунгэ пентру тотдяуна ши пе вечие.",
+        "reference": "Psalmi 21:4"
       },
       {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
+        "verse": "Да, феричиря ши ындураря мэ вор ынсоци ын тоате зилеле веций меле ши вой локуи ын Каса Домнулуй пынэ ла сфыршитул зилелор меле.",
+        "reference": "Psalmi 23:6"
       },
       {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
+        "verse": "Кыт де скумпэ есте бунэтатя Та, Думнезеуле! Ла умбра арипилор Тале гэсеск фиий оаменилор адэпост. Се сатурэ де белшугул Касей Тале ши-й адэпь дин шувоюл десфэтэрилор Тале.",
+        "reference": "Psalmi 36:7-8"
       },
       {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
+        "verse": "Ынкунунезь анул ку бунэтэциле Тале ши паший Тэй варсэ белшугул.",
+        "reference": "Psalmi 65:11"
       },
       {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
+        "verse": "Ну мэ пэрэси, Думнезеуле, кяр ла бэтрынеця кэрунтэ, ка сэ вестеск тэрия Та нямулуй де акум ши путеря Та нямулуй де оамень каре ва вени!",
+        "reference": "Psalmi 71:18"
       },
       {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Чел фэрэ приханэ ынверзеште ка финикул ши креште ка чедрул дин Либан. Чей сэдиць ын Каса Домнулуй ынверзеск ын курциле Думнезеулуй ностру. Ей адук роаде ши ла бэтрынеце; сунт плинь де сук ши верзь,",
+        "reference": "Psalmi 92:12-14"
       },
       {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
+        "verse": "Перий албь сунт о кунунэ де чинсте, еа се гэсеште пе каля неприхэнирий.",
+        "reference": "Proverbe 16:31"
       },
       {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
+        "verse": "дар ши фаптул кэ ун ом мэнынкэ ши бя ши дуче ун трай бун ын мижлокул ынтреӂий луй мунчь есте ун дар де ла Думнезеу.",
+        "reference": "Eclesiastul 3:13"
       },
       {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
+        "verse": "Домнул те ва кэлэузи неынчетат, ыць ва сэтура суфлетул кяр ын локурь фэрэ апэ ши ва да дин ноу путере мэдуларелор тале; вей фи ка о грэдинэ бине удатэ, ка ун извор але кэруй апе ну сякэ.",
+        "reference": "Isaia 58:11"
       },
       {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
+        "verse": "Бинекувынтат сэ фие омул каре се ынкреде ын Домнул ши а кэруй нэдежде есте Домнул! Кэч ел есте ка ун пом сэдит лынгэ апе, каре-шь ынтинде рэдэчиниле спре рыу; ну се теме де кэлдурэ, кынд вине, ши фрунзишул луй рэмыне верде; ын анул сечетей, ну се теме ши ну ынчетязэ сэ адукэ род.",
+        "reference": "Ieremia 17:7-8"
       },
       {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
+        "verse": "Ну те теме, турмэ микэ, пентру кэТатэл востру вэ дэ ку плэчере Ымпэрэция.",
+        "reference": "Luca 12:32"
       },
       {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
+        "verse": "В-ам спус ачесте лукрурь пентру ка букурия Мя сэ рэмынэ ын вой ши букуриявоастрэ сэ фие деплинэ.",
+        "reference": "Ioan 15:11"
       },
       {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
+        "verse": "Думнезеул нэдеждий сэ вэ умпле де тоатэ букурия ши пачя пе каре о дэ крединца, пентру ка, прин путеря Духулуй Сфынт, сэ фиць тарь ын нэдежде!",
+        "reference": "Romani 15:13"
       },
       {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
-      },
-      {
-        "verse": "The Lord is gracious and merciful, slow to anger and abounding in steadfast love.",
-        "reference": "Psalm 145:8"
-      },
-      {
-        "verse": "The Lord is good, a stronghold in the day of trouble.",
-        "reference": "Nahum 1:7"
-      },
-      {
-        "verse": "The Lord is my shepherd; I shall not want.",
-        "reference": "Psalm 23:1"
-      },
-      {
-        "verse": "The Lord is near to all who call on him.",
-        "reference": "Psalm 145:18"
-      },
-      {
-        "verse": "The Lord is my helper; I will not fear; what can man do to me?",
-        "reference": "Hebrews 13:6"
-      },
-      {
-        "verse": "The Lord is faithful in all his words and kind in all his works.",
-        "reference": "Psalm 145:13"
-      },
-      {
-        "verse": "The Lord is my strength and my song, and he has become my salvation.",
-        "reference": "Psalm 118:14"
-      },
-      {
-        "verse": "The Lord is good to all, and his mercy is over all that he has made.",
-        "reference": "Psalm 145:9"
-      },
-      {
-        "verse": "The Lord is near to the brokenhearted and saves the crushed in spirit.",
-        "reference": "Psalm 34:18"
-      },
-      {
-        "verse": "The Lord is my portion, says my soul, therefore I will hope in him.",
-        "reference": "Lamentations 3:24"
-      },
-      {
-        "verse": "The Lord is my strength and my shield; in him my heart trusts, and I am helped.",
-        "reference": "Psalm 28:7"
-      },
-      {
-        "verse": "The Lord is my light and my salvation; whom shall I fear?",
-        "reference": "Psalm 27:1"
-      },
-      {
-        "verse": "The Lord is my rock and my fortress and my deliverer.",
-        "reference": "Psalm 18:2"
+        "verse": "Яр а Челуй че, прин путеря каре лукрязэ ын ной, поате сэ факэ неспус май мулт декыт черем сау гындим ной,",
+        "reference": "Efeseni 3:20"
       }
     ]
   },
