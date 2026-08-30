@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "message": "homepage data",
+  "meta": {},
+  "data": {
+    "attribution": "Biblia Gdańska (domena publiczna).",
+    "daily_verse": {
+      "verse": "Bądź mężnym i mocnym. Nie bój się, bo Pan, Bóg twój, jest z tobą.",
+      "reference": "Jozuego 1:9"
+    },
+    "weekly_verse": {
+      "verse": "Pan będzie walczył za was, a wy milczeć będziecie.",
+      "reference": "Wj 14:14"
+    },
+    "daily_pool": [
+      {
+        "verse": "Bądź mężnym i mocnym. Nie bój się, bo Pan, Bóg twój, jest z tobą.",
+        "reference": "Jozuego 1:9"
+      },
+      {
+        "verse": "Pan będzie walczył za was, a wy milczeć będziecie.",
+        "reference": "Wj 14:14"
+      },
+      {
+        "verse": "The Lord is my shepherd; I shall not want.",
+        "reference": "Psalm 23:1"
+      },
+      {
+        "verse": "I can do all things through Christ who strengthens me.",
+        "reference": "Philippians 4:13"
+      },
+      {
+        "verse": "Cast all your anxiety on him because he cares for you.",
+        "reference": "1 Peter 5:7"
+      },
+      {
+        "verse": "You will keep in perfect peace those whose minds are steadfast, because they trust in you.",
+        "reference": "Isaiah 26:3"
+      },
+      {
+        "verse": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.",
+        "reference": "Jeremiah 29:11"
+      }
+    ]
+  },
+  "error": []
+}

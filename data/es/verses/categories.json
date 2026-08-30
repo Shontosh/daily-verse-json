@@ -1,0 +1,122 @@
+{
+  "status": "success",
+  "message": "categories",
+  "meta": {},
+  "data": {
+    "categories": [
+      {
+        "id": "peace",
+        "name": "Paz",
+        "slug": "peace",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "love",
+        "name": "Amor",
+        "slug": "love",
+        "accent": "0xFFFAE1DD",
+        "free": true
+      },
+      {
+        "id": "hope",
+        "name": "Esperanza",
+        "slug": "hope",
+        "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "faith",
+        "name": "Fe",
+        "slug": "faith",
+        "accent": "0xFFD8E2DC",
+        "free": true
+      },
+      {
+        "id": "healing",
+        "name": "Sanidad",
+        "slug": "healing",
+        "accent": "0xFFD6EBE4",
+        "free": true
+      },
+      {
+        "id": "psalm",
+        "name": "Salmos",
+        "slug": "psalm",
+        "accent": "0xFFDFE7FD",
+        "free": true
+      },
+      {
+        "id": "proverbs",
+        "name": "Proverbios",
+        "slug": "proverbs",
+        "accent": "0xFFF0EFEB",
+        "free": true
+      },
+      {
+        "id": "morning",
+        "name": "Mañana",
+        "slug": "morning",
+        "accent": "0xFFFBF8EC",
+        "free": true
+      },
+      {
+        "id": "evening",
+        "name": "Noche",
+        "slug": "evening",
+        "accent": "0xFFEAE4E9",
+        "free": true
+      },
+      {
+        "id": "strength",
+        "name": "Fuerza",
+        "slug": "strength",
+        "accent": "0xFFE6CCB2",
+        "free": true
+      },
+      {
+        "id": "wisdom",
+        "name": "Sabiduría",
+        "slug": "wisdom",
+        "accent": "0xFFECE4DB",
+        "free": true
+      },
+      {
+        "id": "gratitude",
+        "name": "Gratitud",
+        "slug": "gratitude",
+        "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "christmas",
+        "name": "Navidad",
+        "slug": "christmas",
+        "accent": "0xFFFFDAD6",
+        "free": true
+      },
+      {
+        "id": "easter",
+        "name": "Pascua",
+        "slug": "easter",
+        "accent": "0xFFFFF1E6",
+        "free": true
+      },
+      {
+        "id": "birthday",
+        "name": "Cumpleaños",
+        "slug": "birthday",
+        "accent": "0xFFFDE2E4",
+        "free": true
+      },
+      {
+        "id": "new-year",
+        "name": "Año nuevo",
+        "slug": "new-year",
+        "accent": "0xFFCDE4DA",
+        "free": true
+      }
+    ]
+  },
+  "error": []
+}

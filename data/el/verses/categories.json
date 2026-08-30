@@ -1,0 +1,122 @@
+{
+  "status": "success",
+  "message": "categories",
+  "meta": {},
+  "data": {
+    "categories": [
+      {
+        "id": "peace",
+        "name": "Ειρήνη",
+        "slug": "peace",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "love",
+        "name": "Αγάπη",
+        "slug": "love",
+        "accent": "0xFFFAE1DD",
+        "free": true
+      },
+      {
+        "id": "hope",
+        "name": "Ελπίδα",
+        "slug": "hope",
+        "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "faith",
+        "name": "Πίστη",
+        "slug": "faith",
+        "accent": "0xFFD8E2DC",
+        "free": true
+      },
+      {
+        "id": "healing",
+        "name": "Θεραπεία",
+        "slug": "healing",
+        "accent": "0xFFD6EBE4",
+        "free": true
+      },
+      {
+        "id": "psalm",
+        "name": "Ψαλμοί",
+        "slug": "psalm",
+        "accent": "0xFFDFE7FD",
+        "free": true
+      },
+      {
+        "id": "proverbs",
+        "name": "Παροιμίες",
+        "slug": "proverbs",
+        "accent": "0xFFF0EFEB",
+        "free": true
+      },
+      {
+        "id": "morning",
+        "name": "Πρωί",
+        "slug": "morning",
+        "accent": "0xFFFBF8EC",
+        "free": true
+      },
+      {
+        "id": "evening",
+        "name": "Βράδυ",
+        "slug": "evening",
+        "accent": "0xFFEAE4E9",
+        "free": true
+      },
+      {
+        "id": "strength",
+        "name": "Δύναμη",
+        "slug": "strength",
+        "accent": "0xFFE6CCB2",
+        "free": true
+      },
+      {
+        "id": "wisdom",
+        "name": "Σοφία",
+        "slug": "wisdom",
+        "accent": "0xFFECE4DB",
+        "free": true
+      },
+      {
+        "id": "gratitude",
+        "name": "Ευγνωμοσύνη",
+        "slug": "gratitude",
+        "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "christmas",
+        "name": "Χριστούγεννα",
+        "slug": "christmas",
+        "accent": "0xFFFFDAD6",
+        "free": true
+      },
+      {
+        "id": "easter",
+        "name": "Πάσχα",
+        "slug": "easter",
+        "accent": "0xFFFFF1E6",
+        "free": true
+      },
+      {
+        "id": "birthday",
+        "name": "Γενέθλια",
+        "slug": "birthday",
+        "accent": "0xFFFDE2E4",
+        "free": true
+      },
+      {
+        "id": "new-year",
+        "name": "Πρωτοχρονιά",
+        "slug": "new-year",
+        "accent": "0xFFCDE4DA",
+        "free": true
+      }
+    ]
+  },
+  "error": []
+}
