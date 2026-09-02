@@ -1,0 +1,331 @@
+{
+  "status": "success",
+  "message": "guidance verses",
+  "meta": {},
+  "data": {
+    "category": "guidance",
+    "verses": [
+      {
+        "verse": "Il principio della sapienza [è] il timor del Signore; E la scienza de' santi [è] la prudenza.",
+        "reference": "Proverbi 9:10"
+      },
+      {
+        "verse": "Confidati nel Signore con tutto il tuo cuore; E non appoggiarti in su la tua prudenza.",
+        "reference": "Proverbi 3:5"
+      },
+      {
+        "verse": "Che se alcun di voi manca di sapienza, chiegga[la] a Dio, che dona a tutti liberalmente, e non fa onta, e gli sarà donata.",
+        "reference": "Giacomo 1:5"
+      },
+      {
+        "verse": "La sapienza [è] la principal cosa; acquista la sapienza; Ed al prezzo di tutti i tuoi beni, acquista la prudenza.",
+        "reference": "Proverbi 4:7"
+      },
+      {
+        "verse": "Quant'[è] egli cosa migliore acquistar sapienza che oro! E [quant'è] egli cosa più eccellente acquistar prudenza che argento!",
+        "reference": "Proverbi 16:16"
+      },
+      {
+        "verse": "Il timor del Signore [è] ammaestramento di sapienza; E l'umiltà [va] davanti alla gloria.",
+        "reference": "Proverbi 15:33"
+      },
+      {
+        "verse": "Non reputarti savio appo te stesso; Temi il Signore, e ritratti dal male.",
+        "reference": "Proverbi 3:7"
+      },
+      {
+        "verse": "Chi va co' savi diventerà savio; Ma il compagno degli stolti diventerà malvagio.",
+        "reference": "Proverbi 13:20"
+      },
+      {
+        "verse": "L'uomo savio [è] forte; E l'uomo intendente è possente di forza.",
+        "reference": "Proverbi 24:5"
+      },
+      {
+        "verse": "Il savio di cuore riceve i comandamenti; Ma lo stolto di labbra andrà in precipizio.",
+        "reference": "Proverbi 10:8"
+      },
+      {
+        "verse": "La via dello stolto [è] diritta al suo parere; Ma chi ascolta consiglio [è] savio.",
+        "reference": "Proverbi 12:15"
+      },
+      {
+        "verse": "Hai tu veduto un uomo che si reputi savio? [Vi è] maggiore speranza d'uno stolto che di lui.",
+        "reference": "Proverbi 26:12"
+      },
+      {
+        "verse": "I savi possederanno la gloria; Ma gli stolti se ne portano ignominia.",
+        "reference": "Proverbi 3:35"
+      },
+      {
+        "verse": "Lo stolto sfoga tutta la sua ira; Ma il savio [la] racqueta [e la rattiene] indietro.",
+        "reference": "Proverbi 29:11"
+      },
+      {
+        "verse": "Il cuor del[l'uomo] savio rende avveduta la sua bocca, E aggiunge dottrina alle sue labbra.",
+        "reference": "Proverbi 16:23"
+      },
+      {
+        "verse": "I savi ripongono [appo loro] la scienza; Ma la bocca dello stolto [è] una ruina vicina.",
+        "reference": "Proverbi 10:14"
+      },
+      {
+        "verse": "La sapienza dell'uomo [è] di considerar la sua via; Ma la follia degli stolti [è] inganno.",
+        "reference": "Proverbi 14:8"
+      },
+      {
+        "verse": "Le donne savie edificano le lor case; Ma la stolta la sovverte con le sue mani.",
+        "reference": "Proverbi 14:1"
+      },
+      {
+        "verse": "Il savio di cuore sarà chiamato intendente; E la dolcezza delle labbra aggiugnerà dottrina.",
+        "reference": "Proverbi 16:21"
+      },
+      {
+        "verse": "LE sentenze di Salomone. Il figliuol savio rallegra il padre; Ma il figliuolo solto [è] il cordoglio di sua madre.",
+        "reference": "Proverbi 10:1"
+      },
+      {
+        "verse": "Il savio teme, e si ritrae dal male; Ma lo stolto trascorre, e si tien sicuro.",
+        "reference": "Proverbi 14:16"
+      },
+      {
+        "verse": "La scienza adorna la lingua de' savi; Ma la bocca degli stolti sgorga follia.",
+        "reference": "Proverbi 15:2"
+      },
+      {
+        "verse": "Le labbra de' savi spandono scienza; Ma non [fa già] così il cuor degli stolti.",
+        "reference": "Proverbi 15:7"
+      },
+      {
+        "verse": "Chi è lento all'ira [è] di gran prudenza; Ma chi è pronto al cruccio eccita la follia.",
+        "reference": "Proverbi 14:29"
+      },
+      {
+        "verse": "Lo stolto stesso è reputato savio, quando si tace; [E] prudente, quando tiene le labbra chiuse.",
+        "reference": "Proverbi 17:28"
+      },
+      {
+        "verse": "Nell'abitacolo del savio [vi è] un tesoro di cose rare, e d'olii [preziosi]; Ma l'uomo stolto dissipa [tutto] ciò.",
+        "reference": "Proverbi 21:20"
+      },
+      {
+        "verse": "La casa sarà edificata per sapienza, E sarà stabilita per prudenza.",
+        "reference": "Proverbi 24:3"
+      },
+      {
+        "verse": "Il re savio dissipa gli empi, E rimena la ruota sopra loro.",
+        "reference": "Proverbi 20:26"
+      },
+      {
+        "verse": "L'uomo avveduto copre la scienza; Ma il cuor degli stolti pubblica la follia.",
+        "reference": "Proverbi 12:23"
+      },
+      {
+        "verse": "Le labbra del giusto pascono molti; Ma gli stolti muoiono per mancamento di senno.",
+        "reference": "Proverbi 10:21"
+      },
+      {
+        "verse": "Confidati nel Signore con tutto il tuo cuore; E non appoggiarti in su la tua prudenza. Riconoscilo in tutte le tue vie, Ed egli addirizzerà i tuoi sentieri.",
+        "reference": "Proverbi 3:5-6"
+      },
+      {
+        "verse": "Perciocchè la sapienza [è] migliore che le perle; E tutte le cose le più care non l'agguagliano.",
+        "reference": "Proverbi 8:11"
+      },
+      {
+        "verse": "[Egli è] gloria all'uomo di rimanersi di contesa; Ma chiunque è stolto si fa schernire.",
+        "reference": "Proverbi 20:3"
+      },
+      {
+        "verse": "Chi fa risposta prima che abbia udito, Ciò gli [è] pazzia e vituperio.",
+        "reference": "Proverbi 18:13"
+      },
+      {
+        "verse": "Perciocchè la sapienza [è] all'ombra, [e] i danari [sono] all'ombra; ma la scienza della sapienza [ha questo] vantaggio, [ch]'ella fa vivere quelli che ne son dotati.",
+        "reference": "Ecclesiaste 7:12"
+      },
+      {
+        "verse": "[L'uomo] savio ha il suo cuore alla sua destra, e lo stolto l'ha alla sua sinistra.",
+        "reference": "Ecclesiaste 10:2"
+      },
+      {
+        "verse": "Più il Predicatore è stato savio, più ha insegnata scienza al popolo, e [gliel]'ha fatta intendere, ed ha investigate, [e] composte molte sentenze.",
+        "reference": "Ecclesiaste 12:11"
+      },
+      {
+        "verse": "La sapienza rinforza il savio, più che dieci rettori [non fanno] la città nella quale sono.",
+        "reference": "Ecclesiaste 7:19"
+      },
+      {
+        "verse": "CHI [è] come il savio? e chi conosce la dichiarazione delle cose? la sapienza dell'uomo gli rischiara il volto, e la durezza della sua faccia [ne] è mutata.",
+        "reference": "Ecclesiaste 8:1"
+      },
+      {
+        "verse": "Chi ama la correzione ama la scienza; Ma chi odia la riprensione [è] insensato.",
+        "reference": "Proverbi 12:1"
+      },
+      {
+        "verse": "L' [uomo] avveduto fa ogni cosa con conoscimento; Ma il pazzo spande follia.",
+        "reference": "Proverbi 13:16"
+      },
+      {
+        "verse": "Il figliuol savio [ascolta] l'ammaestramento di suo padre; Ma lo schernitore non ascolta riprensione.",
+        "reference": "Proverbi 13:1"
+      },
+      {
+        "verse": "Il cuor dell'[uomo] intendente cerca la scienza; Ma la bocca degli stolti si pasce di follia.",
+        "reference": "Proverbi 15:14"
+      },
+      {
+        "verse": "Chi si confida nelle sue ricchezze caderà; Ma i giusti germoglieranno a guisa di frondi.",
+        "reference": "Proverbi 11:28"
+      },
+      {
+        "verse": "La sapienza si trova nelle labbra dell'intendente; Ma il bastone [è] per lo dosso di chi [è] scemo di senno.",
+        "reference": "Proverbi 10:13"
+      },
+      {
+        "verse": "I disegni son renduti vani dove non [è] consiglio; Ma sono stabili dove [è] moltitudine di consiglieri.",
+        "reference": "Proverbi 15:22"
+      },
+      {
+        "verse": "Il commettere scelleratezza [è] allo stolto come uno scherzare; Così [è] la sapienza all'uomo d'intendimento.",
+        "reference": "Proverbi 10:23"
+      },
+      {
+        "verse": "Le parole della bocca del savio [non sono altro che] grazia; ma le labbra dello stolto lo distruggono.",
+        "reference": "Ecclesiaste 10:12"
+      },
+      {
+        "verse": "Non dire: Io renderò il male; Aspetta il Signore, ed egli ti salverà.",
+        "reference": "Proverbi 20:22"
+      },
+      {
+        "verse": "La sapienza val meglio che gli strumenti bellici; ma un sol peccatore fa perire un gran bene.",
+        "reference": "Ecclesiaste 9:18"
+      },
+      {
+        "verse": "Ella [è] un albero di vita a quelli che si appigliano ad essa; E beati coloro che la ritengono.",
+        "reference": "Proverbi 3:18"
+      },
+      {
+        "verse": "Il cruccio dello stolto è conosciuto lo stesso giorno; Ma l'avveduto copre il vituperio.",
+        "reference": "Proverbi 12:16"
+      },
+      {
+        "verse": "Non rispondere allo stolto secondo la sua follia; Che talora anche tu non gli sii agguagliato.",
+        "reference": "Proverbi 26:4"
+      },
+      {
+        "verse": "Le sapienze [son] troppo alte per lo stolto; Egli non aprirà la bocca nella porta.",
+        "reference": "Proverbi 24:7"
+      },
+      {
+        "verse": "Riconoscilo in tutte le tue vie, Ed egli addirizzerà i tuoi sentieri.",
+        "reference": "Proverbi 3:6"
+      },
+      {
+        "verse": "Tal [sarà] la conoscenza della sapienza all'anima tua, Quando tu l'avrai trovata; e vi sarà premio, E la tua speranza non sarà troncata.",
+        "reference": "Proverbi 24:14"
+      },
+      {
+        "verse": "Il cuor tuo non porti invidia a' peccatori; Anzi [attienti] sempre al timore del Signore.",
+        "reference": "Proverbi 23:17"
+      },
+      {
+        "verse": "Perciocchè il traffico di essa [è] migliore che il traffico dell'argento, E la sua rendita [è migliore] che l'oro.",
+        "reference": "Proverbi 3:14"
+      },
+      {
+        "verse": "Non accompagnarti con l'uomo collerico; E non andar con l'uomo iracondo;",
+        "reference": "Proverbi 22:24"
+      },
+      {
+        "verse": "Lunghezza di giorni è alla sua destra; Ricchezza e gloria alla sua sinistra.",
+        "reference": "Proverbi 3:16"
+      },
+      {
+        "verse": "Il cuor del giusto medita [ciò che ha] da rispondere; Ma la bocca degli empi sgorga cose malvage.",
+        "reference": "Proverbi 15:28"
+      },
+      {
+        "verse": "Il senno [è] una fonte di vita in coloro che ne son dotati; Ma l'ammaestramento degli stolti [è] stoltizia.",
+        "reference": "Proverbi 16:22"
+      },
+      {
+        "verse": "Il cavallo è apparecchiato per lo giorno della battaglia; Ma il salvare [appartiene] al Signore.",
+        "reference": "Proverbi 21:31"
+      },
+      {
+        "verse": "Il mangiar troppo miele non [è] bene, E l'investigar [colui che è] la gloria degli [uomini è] cosa gloriosa.",
+        "reference": "Proverbi 25:27"
+      },
+      {
+        "verse": "Chi schifa la correzione disdegna l'anima sua; Ma chi ascolta la riprensione acquista senno.",
+        "reference": "Proverbi 15:32"
+      },
+      {
+        "verse": "Egli riserba la ragione a' diritti; [Egli è] lo scudo di quelli che camminano in integrità;",
+        "reference": "Proverbi 2:7"
+      },
+      {
+        "verse": "Non si rallegra dell'ingiustizia, ma congioisce della verità.",
+        "reference": "1 Corinzi 13:6"
+      },
+      {
+        "verse": "Il Figliuol dell'uomo è venuto, mangiando, e bevendo; ed essi dicono: Ecco un mangiatore, e bevitor di vino; amico de' pubblicani, e de' peccatori; ma la Sapienza è stata giustificata da' suoi figliuoli.",
+        "reference": "Matteo 11:19"
+      },
+      {
+        "verse": "Acciocchè la vostra fede non sia in sapienza d'uomini, ma in potenza di Dio.",
+        "reference": "1 Corinzi 2:5"
+      },
+      {
+        "verse": "Allora io dissi: Meglio val sapienza che forza; benchè la sapienza del povero sia sprezzata, e che le sue parole non sieno ascoltate.",
+        "reference": "Ecclesiaste 9:16"
+      },
+      {
+        "verse": "Non gloriarti del giorno di domani; Perciocchè tu non sai ciò che il giorno partorirà.",
+        "reference": "Proverbi 27:1"
+      },
+      {
+        "verse": "Appo lui [è] la sapienza e la forza; A lui [appartiene] il consiglio e l'intelligenza.",
+        "reference": "Giobbe 12:13"
+      },
+      {
+        "verse": "Ma egli ha detto all'uomo: Ecco, il timor del Signore è la sapienza; E il ritrarsi dal male [è] l'intelligenza.",
+        "reference": "Giobbe 28:28"
+      },
+      {
+        "verse": "La Legge del Signore [è] perfetta, ella ristora l'anima; La testimonianza del Signore [è] verace, [e] rende savio il semplice.",
+        "reference": "Salmi 19:7"
+      },
+      {
+        "verse": "Ecco, ti è piaciuto insegnarmi verità nell'interiore, E sapienza nel di dentro.",
+        "reference": "Salmi 51:6"
+      },
+      {
+        "verse": "Insegna[ci] adunque a contare i nostri dì; Acciocchè acquistiamo un cuor savio.",
+        "reference": "Salmi 90:12"
+      },
+      {
+        "verse": "Il principio della sapienza [è] il timor del Signore; Ogni [uomo] che mette in opera i suoi comandamenti, ha buon senno; La sua lode dimora in perpetuo.",
+        "reference": "Salmi 111:10"
+      },
+      {
+        "verse": "IL timor del Signore [è] il capo della scienza; [Ma] gli stolti sprezzano la sapienza e l'ammaestramento.",
+        "reference": "Proverbi 1:7"
+      },
+      {
+        "verse": "Perciocchè il Signore dà la sapienza; Dalla sua bocca [procede] la scienza e l'intendimento.",
+        "reference": "Proverbi 2:6"
+      },
+      {
+        "verse": "Beato l'uomo che ha trovata sapienza, E l'uomo che ha ottenuto intendimento. Perciocchè il traffico di essa [è] migliore che il traffico dell'argento, E la sua rendita [è migliore] che l'oro.",
+        "reference": "Proverbi 3:13-14"
+      }
+    ]
+  },
+  "error": []
+}

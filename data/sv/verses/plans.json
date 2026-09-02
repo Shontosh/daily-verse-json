@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Den som är fast i sitt sinne bevarar du i frid, i frid; ty på dig förtröstar han.",
+            "reference": "Jesaja 26:3"
+          },
+          {
+            "verse": "HERREN välsigne dig och bevare dig. HERREN låte sitt ansikte lysa över dig och vare dig nådig. HERREN vände sitt ansikte till dig och give dig frid.",
+            "reference": "4 Mosebok 6:24-26"
+          },
+          {
+            "verse": "Detta har jag talat till eder, för att I skolen hava frid i mig. I världen liden i betryck; men varen vid gott mod, jag har övervunnit världen.» [1] ty jag går till Fadern.",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Gören eder intet bekymmer, utan låten i allting edra önskningar bliva kunniga inför Gud, genom åkallan och bön, med tacksägelse. Så skall Guds frid, som övergår allt förstånd, bevara edra hjärtan och edra tankar, i Kristus Jesus.",
+            "reference": "Filipperbrevet 4:6-7"
+          },
+          {
+            "verse": "Avhåll då din tunga från det som är ont och dina läppar från att tala svek.",
+            "reference": "Psaltaren 34:14"
+          },
+          {
+            "verse": "Men hoppets Gud uppfylle eder med all glädje och frid i tron, så att I haven ett överflödande hopp i den helige Andes kraft.",
+            "reference": "Romarbrevet 15:13"
+          },
+          {
+            "verse": "Stor frid äga de som hava din lag kär, och intet finnes, som bringar dem på fall.",
+            "reference": "Psaltaren 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Den som är fast i sitt sinne bevarar du i frid, i frid; ty på dig förtröstar han.",
+            "reference": "Jesaja 26:3"
+          },
+          {
+            "verse": "HERREN välsigne dig och bevare dig. HERREN låte sitt ansikte lysa över dig och vare dig nådig. HERREN vände sitt ansikte till dig och give dig frid.",
+            "reference": "4 Mosebok 6:24-26"
+          },
+          {
+            "verse": "Detta har jag talat till eder, för att I skolen hava frid i mig. I världen liden i betryck; men varen vid gott mod, jag har övervunnit världen.» [1] ty jag går till Fadern.",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Gören eder intet bekymmer, utan låten i allting edra önskningar bliva kunniga inför Gud, genom åkallan och bön, med tacksägelse. Så skall Guds frid, som övergår allt förstånd, bevara edra hjärtan och edra tankar, i Kristus Jesus.",
+            "reference": "Filipperbrevet 4:6-7"
+          },
+          {
+            "verse": "Avhåll då din tunga från det som är ont och dina läppar från att tala svek.",
+            "reference": "Psaltaren 34:14"
+          },
+          {
+            "verse": "Men hoppets Gud uppfylle eder med all glädje och frid i tron, så att I haven ett överflödande hopp i den helige Andes kraft.",
+            "reference": "Romarbrevet 15:13"
+          },
+          {
+            "verse": "Stor frid äga de som hava din lag kär, och intet finnes, som bringar dem på fall.",
+            "reference": "Psaltaren 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Jag vet väl vilka tankar jag har för eder, säger HERREN, nämligen fridens tankar och icke ofärdens, till att giva eder en framtid och ett hopp.",
+            "reference": "Jeremia 29:11"
+          },
+          {
+            "verse": "Men hoppets Gud uppfylle eder med all glädje och frid i tron, så att I haven ett överflödande hopp i den helige Andes kraft.",
+            "reference": "Romarbrevet 15:13"
+          },
+          {
+            "verse": "Men tron är en fast tillförsikt om det som man hoppas, en övertygelse om ting som man icke ser.",
+            "reference": "Hebreerbrevet 11:1"
+          },
+          {
+            "verse": "Varen glada i hoppet, tåliga i bedrövelsen, uthålliga i bönen.",
+            "reference": "Romarbrevet 12:12"
+          },
+          {
+            "verse": "men de som bida efter HERREN hämta ny kraft, de få nya vingfjädrar såsom örnarna. Så hasta de åstad utan att uppgivas, de färdas framåt utan att bliva trötta.",
+            "reference": "Jesaja 40:31"
+          },
+          {
+            "verse": "HERREN är min del, det säger min själ mig; därför vill jag hoppas på honom.",
+            "reference": "Klagovisorna 3:24"
+          },
+          {
+            "verse": "Såsom en drömbild allenast gå de fram, fåfänglighet allenast är deras ävlan; de samla tillhopa och veta icke vem som skall få det.",
+            "reference": "Psaltaren 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Men tron är en fast tillförsikt om det som man hoppas, en övertygelse om ting som man icke ser.",
+            "reference": "Hebreerbrevet 11:1"
+          },
+          {
+            "verse": "Ty av nåden ären I frälsta genom tro -- och det icke av eder själva, Guds gåva är det --",
+            "reference": "Efesierbrevet 2:8"
+          },
+          {
+            "verse": "men utan tro är det omöjligt att täckas Gud. Ty den som vill komma till Gud måste tro att han är till, och att han lönar dem som söka honom.",
+            "reference": "Hebreerbrevet 11:6"
+          },
+          {
+            "verse": "ty vi vandra här i tro och icke i åskådning.",
+            "reference": "2 Korintierbrevet 5:7"
+          },
+          {
+            "verse": "Då sade Jesus till honom: »Om jag förmår, säger du. Allt förmår den som tror.»",
+            "reference": "Markus 9:23"
+          },
+          {
+            "verse": "Förtrösta på HERREN av allt ditt hjärta, och förlita dig icke på ditt förstånd.",
+            "reference": "Ordspråksboken 3:5"
+          },
+          {
+            "verse": "Alltså kommer tron av predikan, men predikan i kraft av Kristi ord.",
+            "reference": "Romarbrevet 10:17"
+          },
+          {
+            "verse": "Allt förmår jag i honom som giver mig kraft.",
+            "reference": "Filipperbrevet 4:13"
+          },
+          {
+            "verse": "Men han bedje i tro, utan att tvivla; ty den som tvivlar är lik havets våg, som drives omkring av vinden och kastas hit och dit.",
+            "reference": "Jakobsbrevet 1:6"
+          },
+          {
+            "verse": "Ty allt som är fött av Gud, det övervinner världen; och detta är den seger som har övervunnit världen: vår tro.",
+            "reference": "1 Johannesbrevet 5:4"
+          },
+          {
+            "verse": "Då svarade Jesus och sade till dem: »Sannerligen säger jag eder: Om I haven tro och icke tvivlen, så skolen I icke allenast kunna göra sådant som skedde med fikonträdet, utan I skolen till och med kunna säga till detta berg: 'Häv dig upp och kasta dig i havet', och det skall ske.",
+            "reference": "Matteus 21:21"
+          },
+          {
+            "verse": "Rättfärdighet från Gud uppenbaras nämligen däri, av tro till tro; så är ock skrivet: »Den rättfärdige skall leva av tro.»",
+            "reference": "Romarbrevet 1:17"
+          },
+          {
+            "verse": "Och allt vad I med tro bedjen om i eder bön, det skolen I få.»",
+            "reference": "Matteus 21:22"
+          },
+          {
+            "verse": "Ty för Gud kan intet vara omöjligt.»",
+            "reference": "Lukas 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Detta är den dag som HERREN har gjort; låtom oss på den fröjdas och vara glada.",
+            "reference": "Psaltaren 118:24"
+          },
+          {
+            "verse": "HERRENS nåd är det att det icke är ute med oss, ty det är icke slut med hans barmhärtighet. Den är var morgon ny, ja, stor är din trofasthet.",
+            "reference": "Klagovisorna 3:22-23"
+          },
+          {
+            "verse": "Akta på mitt klagorop, du min konung och min Gud; ty till dig vill jag ställa min bön.",
+            "reference": "Psaltaren 5:3"
+          },
+          {
+            "verse": "Mitt hjärta är frimodigt, o Gud, mitt hjärta är frimodigt; jag vill sjunga och lova.",
+            "reference": "Psaltaren 57:8"
+          },
+          {
+            "verse": "Låt mig bittida förnimma din nåd, ty jag förtröstar på dig. Kungör mig den väg som jag bör vandra, ty till dig upplyfter jag min själ.",
+            "reference": "Psaltaren 143:8"
+          },
+          {
+            "verse": "Mätta oss med din nåd, när morgonen gryr, så att vi få jubla och vara glada i alla våra livsdagar.",
+            "reference": "Psaltaren 90:14"
+          },
+          {
+            "verse": "Av David. HERREN är mitt ljus och min frälsning; för vem skulle jag frukta? HERREN är mitt livs värn; för vem skulle jag rädas?",
+            "reference": "Psaltaren 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Tacken HERREN, ty han är god, ty hans nåd varar evinnerligen.",
+            "reference": "Psaltaren 107:1"
+          },
+          {
+            "verse": "Gören eder intet bekymmer, utan låten i allting edra önskningar bliva kunniga inför Gud, genom åkallan och bön, med tacksägelse.",
+            "reference": "Filipperbrevet 4:6"
+          },
+          {
+            "verse": "De må tacka HERREN för hans nåd och för hans under med människors barn,",
+            "reference": "Psaltaren 107:8"
+          },
+          {
+            "verse": "Tacken Gud i alla livets förhållanden. Ty att I så gören är Guds vilja i Kristus Jesus.",
+            "reference": "1 Tessalonikerbrevet 5:18"
+          },
+          {
+            "verse": "För sångmästaren, till Mutlabbén; en psalm av David.",
+            "reference": "Psaltaren 9:1"
+          },
+          {
+            "verse": "Idel goda gåvor och idel fullkomliga skänker komma ned ovanifrån, från himlaljusens Fader, hos vilken ingen förändring äger rum och ingen växling av ljus och mörker.",
+            "reference": "Jakobsbrevet 1:17"
+          },
+          {
+            "verse": "Tacken HERREN, ty han är god, ty hans nåd varar evinnerligen,",
+            "reference": "1 Krönikeboken 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Ty ett barn varder oss fött, en son bliver oss given, och på hans skuldror skall herradömet vila; och hans namn skall vara: Underbar i råd, Väldig Gud, Evig fader, Fridsfurste.",
+            "reference": "Jesaja 9:6"
+          },
+          {
+            "verse": "Men ängeln sade till dem: »Varen icke förskräckta. Se, jag bådar eder en stor glädje, som skall vederfaras allt folket. Ty i dag har en Frälsare blivit född åt eder i Davids stad, och han är Messias, Herren.",
+            "reference": "Lukas 2:10-11"
+          },
+          {
+            "verse": "Och hon födde sin förstfödde son och lindade honom och lade honom i en krubba, ty det fanns icke rum för dem i härbärget.",
+            "reference": "Lukas 2:7"
+          },
+          {
+            "verse": "»Ära vare Gud i höjden, och frid på jorden, bland människor till vilka han har behag!»",
+            "reference": "Lukas 2:14"
+          },
+          {
+            "verse": "»Se, jungfrun skall bliva havande och föda en son, och man skall giva honom namnet Emmanuel» (det betyder Gud med oss).",
+            "reference": "Matteus 1:23"
+          },
+          {
+            "verse": "Ty så älskade Gud världen, att han utgav sin enfödde Son, på det att var och en som tror på honom skall icke förgås, utan hava evigt liv.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Och Ordet vart kött och tog sin boning ibland oss, och vi sågo hans härlighet, vi sågo likasom en enfödd Sons härlighet från sin Fader, och han var full av nåd och sanning.",
+            "reference": "Johannes 1:14"
+          },
+          {
+            "verse": "Men när tiden var fullbordad, sände Gud sin Son, född av kvinna och ställd under lagen,",
+            "reference": "Galaterbrevet 4:4"
+          },
+          {
+            "verse": "Ty i dag har en Frälsare blivit född åt eder i Davids stad, och han är Messias, Herren.",
+            "reference": "Lukas 2:11"
+          },
+          {
+            "verse": "Det folk som vandrar i mörkret skall se ett stort ljus; ja, över dem som bo i dödsskuggans land skall ett ljus skina klart.",
+            "reference": "Jesaja 9:2"
+          },
+          {
+            "verse": "Och detta skall för eder vara tecknet: I skolen finna ett nyfött barn, som ligger lindat i en krubba.»",
+            "reference": "Lukas 2:12"
+          },
+          {
+            "verse": "Och herdarna vände tillbaka och prisade och lovade Gud för allt vad de hade fått höra och se, alldeles såsom det blivit dem sagt.",
+            "reference": "Lukas 2:20"
+          },
+          {
+            "verse": "Ja, Gud vare tack för hans outsägligt rika gåva!",
+            "reference": "2 Korintierbrevet 9:15"
+          },
+          {
+            "verse": "Ty Guds nåd har uppenbarats till frälsning för alla människor;",
+            "reference": "Titusbrevet 2:11"
+          },
+          {
+            "verse": "i honom som är den osynlige Gudens avbild och förstfödd före allt skapat.",
+            "reference": "Kolosserbrevet 1:15"
+          },
+          {
+            "verse": "I detsamma sågs där jämte ängeln en stor hop av den himmelska härskaran, och de lovade Gud och sade: »Ära vare Gud i höjden, och frid på jorden, bland människor till vilka han har behag!»",
+            "reference": "Lukas 2:13-14"
+          },
+          {
+            "verse": "Det sanna ljuset, det som lyser över alla människor, skulle nu komma i världen.",
+            "reference": "Johannes 1:9"
+          },
+          {
+            "verse": "Då sade Maria: »Min själ prisar storligen Herren, och min ande fröjdar sig i Gud, min Frälsare.",
+            "reference": "Lukas 1:46-47"
+          },
+          {
+            "verse": "Ängeln svarade och sade till henne: »Helig ande skall komma över dig, och kraft från den Högste skall överskygga dig; därför skall ock det heliga som varder fött kallas Guds Son.",
+            "reference": "Lukas 1:35"
+          },
+          {
+            "verse": "Och de skyndade åstad dit och funno Maria och Josef, och barnet som låg i krubban.",
+            "reference": "Lukas 2:16"
+          },
+          {
+            "verse": "Men du Bet-Lehem Efrata, som är så ringa för att vara bland Juda släkter, av dig skall åt mig utgå en som skall bliva en furste i Israel, en vilkens härkomst tillhör förgångna åldrar, forntidens dagar.",
+            "reference": "Mika 5:2"
+          },
+          {
+            "verse": "Men barnet växte upp och blev allt starkare och uppfylldes av vishet; och Guds nåd var över honom.",
+            "reference": "Lukas 2:40"
+          },
+          {
+            "verse": "Och vi hava själva sett, och vi vittna om att Fadern har sänt sin Son till att vara världens Frälsare.",
+            "reference": "1 Johannesbrevet 4:14"
+          },
+          {
+            "verse": "Därigenom har Guds kärlek blivit uppenbarad bland oss, att Gud har sänt sin enfödde Son i världen, för att vi skola leva genom honom.",
+            "reference": "1 Johannesbrevet 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Han är icke har, han är uppstånden. Kommen ihåg vad han talade till eder, medan han ännu var i Galileen, huru han sade:",
+            "reference": "Lukas 24:6"
+          },
+          {
+            "verse": "Ty så älskade Gud världen, att han utgav sin enfödde Son, på det att var och en som tror på honom skall icke förgås, utan hava evigt liv.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Jesus svarade till henne: »Jag är uppståndelsen och livet. Den som tror på mig, han skall leva, om han än dör;",
+            "reference": "Johannes 11:25"
+          },
+          {
+            "verse": "men Gud bevisar sin kärlek till oss däri att Kristus dog för oss, medan vi ännu voro syndare.",
+            "reference": "Romarbrevet 5:8"
+          },
+          {
+            "verse": "Lovad vare vår Herres, Jesu Kristi, Gud och Fader, som efter sin stora barmhärtighet har genom Jesu Kristi uppståndelse från de döda fött oss på nytt till ett levande hopp,",
+            "reference": "1 Petrusbrevet 1:3"
+          },
+          {
+            "verse": "Du död, var är din seger? Du död, var är din udd?",
+            "reference": "1 Korintierbrevet 15:55"
+          },
+          {
+            "verse": "Ty eftersom döden kom genom en människa, så kom ock genom en människa de dödas uppståndelse.",
+            "reference": "1 Korintierbrevet 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

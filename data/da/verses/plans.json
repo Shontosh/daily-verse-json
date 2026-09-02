@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "hvis Sind er fast, som vogter på Fred, thi det stoler på dig.",
+            "reference": "Esajas 26:3"
+          },
+          {
+            "verse": "HERREN velsigne dig og bevare dig, HERREN lade sit Ansigt lyse over dig og være dig nådig, HERREN løfte sit Åsyn på dig og give dig Fred!",
+            "reference": "4 Mosebog 6:24-26"
+          },
+          {
+            "verse": "Dette har jeg talt til eder, for at I skulle have Fred i mig. I Verden have I Trængsel; men værer frimodige, jeg har overvundet Verden.”",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Værer ikke bekymrede for noget, men lader i alle Ting eders Begæringer komme frem for Gud i Påkaldelse og Bøn med Taksigelse; og Guds Fred, som overgår al Forstand, skal bevare eders Hjerter og eders Tanker i Kristus Jesus.",
+            "reference": "Filipperne 4:6-7"
+          },
+          {
+            "verse": "så var din Tunge for ondt, dine Læber fra at tale Svig;",
+            "reference": "Salmerne 34:14"
+          },
+          {
+            "verse": "Men Håbets Gud fylde eder med al Glæde og Fred, idet I tro, for at I må blive rige i Håbet ved den Helligånds Kraft!",
+            "reference": "Romerne 15:13"
+          },
+          {
+            "verse": "Megen Fred har de, der elsker din Lov, og intet bliver til Anstød for dem.",
+            "reference": "Salmerne 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "hvis Sind er fast, som vogter på Fred, thi det stoler på dig.",
+            "reference": "Esajas 26:3"
+          },
+          {
+            "verse": "HERREN velsigne dig og bevare dig, HERREN lade sit Ansigt lyse over dig og være dig nådig, HERREN løfte sit Åsyn på dig og give dig Fred!",
+            "reference": "4 Mosebog 6:24-26"
+          },
+          {
+            "verse": "Dette har jeg talt til eder, for at I skulle have Fred i mig. I Verden have I Trængsel; men værer frimodige, jeg har overvundet Verden.”",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Værer ikke bekymrede for noget, men lader i alle Ting eders Begæringer komme frem for Gud i Påkaldelse og Bøn med Taksigelse; og Guds Fred, som overgår al Forstand, skal bevare eders Hjerter og eders Tanker i Kristus Jesus.",
+            "reference": "Filipperne 4:6-7"
+          },
+          {
+            "verse": "så var din Tunge for ondt, dine Læber fra at tale Svig;",
+            "reference": "Salmerne 34:14"
+          },
+          {
+            "verse": "Men Håbets Gud fylde eder med al Glæde og Fred, idet I tro, for at I må blive rige i Håbet ved den Helligånds Kraft!",
+            "reference": "Romerne 15:13"
+          },
+          {
+            "verse": "Megen Fred har de, der elsker din Lov, og intet bliver til Anstød for dem.",
+            "reference": "Salmerne 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Thi jeg ved, hvilke Tanker jeg tænker om eder, lyder det fra HERREN, Tanker om Fred og ikke om Ulykke, at jeg må give eder Fremtid og Håb.",
+            "reference": "Jeremias 29:11"
+          },
+          {
+            "verse": "Men Håbets Gud fylde eder med al Glæde og Fred, idet I tro, for at I må blive rige i Håbet ved den Helligånds Kraft!",
+            "reference": "Romerne 15:13"
+          },
+          {
+            "verse": "Men Tro er en Fortrøstning til det, som håbes, en Overbevisning om Ting, som ikke ses.",
+            "reference": "Hebræerne 11:1"
+          },
+          {
+            "verse": "værer glade i Håbet, udholdende i Trængselen, vedholdende i Bønnen!",
+            "reference": "Romerne 12:12"
+          },
+          {
+            "verse": "ny Kraft får de, der bier på HERREN, de får nye Svingfjer som Ørnen; de løber uden at mattes, vandrer uden at trættes.",
+            "reference": "Esajas 40:31"
+          },
+          {
+            "verse": "Min Del er HERREN, (siger min Sjæl,) derfor håber jeg på ham.",
+            "reference": "Klagesangene 3:24"
+          },
+          {
+            "verse": "Kun som en Skygge er Menneskets Vandring, kun Tomhed er deres Travlhed; de samler og ved ej, hvem der får det.",
+            "reference": "Salmerne 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Men Tro er en Fortrøstning til det, som håbes, en Overbevisning om Ting, som ikke ses.",
+            "reference": "Hebræerne 11:1"
+          },
+          {
+            "verse": "Thi af Nåden ere I frelste ved Tro, og det ikke af eder selv, Guds er Gaven;",
+            "reference": "Efeserne 2:8"
+          },
+          {
+            "verse": "Men uden Tro er det umuligt at behage ham; thi den, som kommer frem for Gud, bør tro, at han er til, og at han bliver deres Belønner, som søge ham.",
+            "reference": "Hebræerne 11:6"
+          },
+          {
+            "verse": "thi i Tro vandre vi, ikke i Beskuelse -",
+            "reference": "2 Korinther 5:7"
+          },
+          {
+            "verse": "Men Jesus sagde til ham: “Om du formår! Alle Ting ere mulige for den, som tror.”",
+            "reference": "Markus 9:23"
+          },
+          {
+            "verse": "Stol på HERREN af hele dit Hjerte, men forlad dig ikke på din Forstand;",
+            "reference": "Ordsprogene 3:5"
+          },
+          {
+            "verse": "Altså kommer Troen af det. som høres, men det, som høres, kommer igennem Kristi Ord.",
+            "reference": "Romerne 10:17"
+          },
+          {
+            "verse": "Alt formår jeg i ham, som gør mig stærk.",
+            "reference": "Filipperne 4:13"
+          },
+          {
+            "verse": "Men han bede i Tro, uden at tvivle; thi den, som tvivler, ligner en Havets Bølge, der drives og kastes af Vinden.",
+            "reference": "Jakob 1:6"
+          },
+          {
+            "verse": "thi alt det, som er født af Gud, overvinder Verden; og dette er den Sejr, som har overvundet Verden, vor Tro.",
+            "reference": "1 Johannes 5:4"
+          },
+          {
+            "verse": "Men Jesus svarede og sagde til dem: “Sandelig, siger jeg eder, dersom I have Tro og ikke tvivle, da skulle I ikke alene kunne gøre det med Figentræet, men dersom I endog sige til dette Bjerg: Løft dig op og kast dig i Havet, da skal det ske.",
+            "reference": "Matthæus 21:21"
+          },
+          {
+            "verse": "Thi deri åbenbares Guds Retfærdighed* af Tro for Tro, som der er skrevet: “Men den retfærdige skal leve af Tro.” { [*Retfærdigheden som en Gave fra Gud. Hab. 2, 4. Joh. 3, 36. Gal. 3, 11. hebr. 10, 38.] }",
+            "reference": "Romerne 1:17"
+          },
+          {
+            "verse": "Og alt, hvad I begære i Bønnen troende, det skulle I få.”",
+            "reference": "Matthæus 21:22"
+          },
+          {
+            "verse": "Thi intet vil være umuligt for Gud.”",
+            "reference": "Lukas 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Denne er Dagen, som HERREN har gjort, lad os juble og glæde os på den!",
+            "reference": "Salmerne 118:24"
+          },
+          {
+            "verse": "HERRENS Miskundhed er ikke til Ende, ikke brugt op, hans Nåde er ny hver Morgen, hans Trofasthed stor.",
+            "reference": "Klagesangene 3:22-23"
+          },
+          {
+            "verse": "lån Øre til mit Nødråb, min Konge og Gud, thi jeg beder til dig!",
+            "reference": "Salmerne 5:3"
+          },
+          {
+            "verse": "Mit Hjerte er trøstigt, Gud, mit Hjerte er trøstigt; jeg vil synge og lovprise dig,",
+            "reference": "Salmerne 57:8"
+          },
+          {
+            "verse": "Lad mig årle høre din Miskundhed, thi jeg stoler på dig. Lær mig den Vej, jeg skal gå, thi jeg løfter min Sjæl til dig.",
+            "reference": "Salmerne 143:8"
+          },
+          {
+            "verse": "mæt os årle med din Miskundhed, så vi kan fryde og glæde os alle vore Dage.",
+            "reference": "Salmerne 90:14"
+          },
+          {
+            "verse": "Af David. HERREN er mit Lys og min Frelse, hvem skal jeg frygte? HERREN er Værn for mit Liv, for hvem skal jeg ræddes?",
+            "reference": "Salmerne 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Halleluja! Lov Herren, thi han er god, thi hans Miskundhed varer evindelig!",
+            "reference": "Salmerne 107:1"
+          },
+          {
+            "verse": "Værer ikke bekymrede for noget, men lader i alle Ting eders Begæringer komme frem for Gud i Påkaldelse og Bøn med Taksigelse;",
+            "reference": "Filipperne 4:6"
+          },
+          {
+            "verse": "Lad dem takke HERREN for hans Miskundhed, for hans Underværker mod Menneskens Børn.",
+            "reference": "Salmerne 107:8"
+          },
+          {
+            "verse": "takker i alle Forhold; thi dette er Guds Villie med eder i Kristus Jesus.",
+            "reference": "1 Tessaloniker 5:18"
+          },
+          {
+            "verse": "Til Sangmesteren. Al-mut-labben*. En Salme af David. { [*måske et Musikudtryk; Betydningen er ukendt.] }",
+            "reference": "Salmerne 9:1"
+          },
+          {
+            "verse": "Al god Gave og al fuldkommen Gave er ovenfra og kommer ned fra Lysenes Fader, hos hvem der ikke er Forandring eller skiftende Skygge*. { [*som Tilfældet er med Himmellysene smlgn. Visd. 7, 17-19.] }",
+            "reference": "Jakob 1:17"
+          },
+          {
+            "verse": "Lov HERREN, thi han er god, og hans Miskundhed varer evindelig!",
+            "reference": "1 Krønikebog 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld-Rådgiver, Vældig-Gud, Evigheds-Fader, Fredsfyrste.",
+            "reference": "Esajas 9:6"
+          },
+          {
+            "verse": "Og Engelen sagde til dem: “Frygter ikke; thi se, jeg forkynder eder en stor Glæde, som skal være for hele Folket. Thi eder er i dag en Frelser født, som er den Herre Kristus i Davids By.",
+            "reference": "Lukas 2:10-11"
+          },
+          {
+            "verse": "Og hun fødte sin Søn, den førstefødte, og svøbte ham og lagde ham i en Krybbe; thi der var ikke Rum for dem i Herberget.",
+            "reference": "Lukas 2:7"
+          },
+          {
+            "verse": "“Ære være Gud i det højeste! og Fred på Jorden! i Mennesker Velbehag!”",
+            "reference": "Lukas 2:14"
+          },
+          {
+            "verse": "“Se, Jomfruen skal blive frugtsommelig og føde en Søn, og man skal kalde hans Navn Immanuel,” hvilket er udlagt: Gud med os.",
+            "reference": "Matthæus 1:23"
+          },
+          {
+            "verse": "Thi således elskede Gud Verden, at han gav sin Søn den enbårne, for at hver den, som tror på ham, ikke skal fortabes, men have et evigt Liv.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed, en Herlighed, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed.",
+            "reference": "Johannes 1:14"
+          },
+          {
+            "verse": "Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven,",
+            "reference": "Galaterne 4:4"
+          },
+          {
+            "verse": "Thi eder er i dag en Frelser født, som er den Herre Kristus i Davids By.",
+            "reference": "Lukas 2:11"
+          },
+          {
+            "verse": "Det Folk, som vandrer i Mørke, skal skue så stort et Lys; Lys stråler frem over dem, som bor i Mulmets Land.",
+            "reference": "Esajas 9:2"
+          },
+          {
+            "verse": "Og dette skulle I have til Tegn: I skulle finde et Barn svøbt, liggende i en Krybbe.”",
+            "reference": "Lukas 2:12"
+          },
+          {
+            "verse": "Og Hyrderne vendte tilbage, idet de priste og lovede Gud for alt, hvad de havde hørt og set, således som der var talt til dem.",
+            "reference": "Lukas 2:20"
+          },
+          {
+            "verse": "Gud ske Tak for hans uudsigelige Gave!",
+            "reference": "2 Korinther 9:15"
+          },
+          {
+            "verse": "Thi Guds Nåde er bleven åbenbaret til Frelse for alle Mennesker",
+            "reference": "Titus 2:11"
+          },
+          {
+            "verse": "han, som er den usynlige Guds Billede, al Skabnings førstefødte;",
+            "reference": "Kolossenserne 1:15"
+          },
+          {
+            "verse": "Og straks var der med Engelen en himmelsk Hærskares Mangfoldighed, som lovede Gud og sagde: “Ære være Gud i det højeste! og Fred på Jorden! i Mennesker Velbehag!”",
+            "reference": "Lukas 2:13-14"
+          },
+          {
+            "verse": "Det sande Lys, der oplyser hvert Menneske, var ved at komme til Verden.",
+            "reference": "Johannes 1:9"
+          },
+          {
+            "verse": "Og Maria sagde: “Min Sjæl ophøjer Herren; og min Ånd fryder sig over Gud, min Frelser;",
+            "reference": "Lukas 1:46-47"
+          },
+          {
+            "verse": "Og Engelen svarede og sagde til hende: “Den Helligånd skal komme over dig, og den Højestes Kraft skal overskygge dig; derfor skal også det hellige, som fødes, kaldes Guds Søn.",
+            "reference": "Lukas 1:35"
+          },
+          {
+            "verse": "Og de skyndte sig og kom og fandt både Maria og Josef, og Barnet liggende i Krybben.",
+            "reference": "Lukas 2:16"
+          },
+          {
+            "verse": "Derfor giver han dem hen, så længe til hun, som skal føde, føder, og Resten af hans Brødre vender hjem til Israelitterne.",
+            "reference": "Mikas 5:2"
+          },
+          {
+            "verse": "Men Barnet voksede og blev stærkt og blev fuldt af Visdom: og Guds Nåde var over det.",
+            "reference": "Lukas 2:40"
+          },
+          {
+            "verse": "Og vi have skuet og vidne, at Faderen bar udsendt Sønnen til Frelser for Verden.",
+            "reference": "1 Johannes 4:14"
+          },
+          {
+            "verse": "Deri blev Guds Kærlighed åbenbaret iblandt os, at Gud har sendt sin Søn, den enbårne, til Verden, for at vi skulle leve ved ham.",
+            "reference": "1 Johannes 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Han er ikke her, men han er opstanden; kommer i Hu, hvorledes han talte til eder, medens han endnu var i Galilæa, og sagde,",
+            "reference": "Lukas 24:6"
+          },
+          {
+            "verse": "Thi således elskede Gud Verden, at han gav sin Søn den enbårne, for at hver den, som tror på ham, ikke skal fortabes, men have et evigt Liv.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Jesus sagde til hende: “Jeg er Opstandelsen og Livet; den, som tror på mig, skal leve, om han end dør.",
+            "reference": "Johannes 11:25"
+          },
+          {
+            "verse": "men Gud beviser sin Kærlighed over for os, ved at Kristus døde for os, medens vi endnu vare Syndere.",
+            "reference": "Romerne 5:8"
+          },
+          {
+            "verse": "Lovet være Gud og vor Herres Jesu Kristi Fader, som efter sin store Barmhjertighed har genfødt os til et levende Håb ved Jesu Kristi Opstandelse fra de døde,",
+            "reference": "1 Peter 1:3"
+          },
+          {
+            "verse": "“Død, hvor er din Sejr? Død, hvor er din Brod?”",
+            "reference": "1 Korinther 15:55"
+          },
+          {
+            "verse": "Thi efterdi Død kom ved et Menneske, er også dødes Opstandelse kommen ved et Menneske.",
+            "reference": "1 Korinther 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

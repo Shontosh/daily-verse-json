@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "[Questo è] un pensiero fermo; tu [le] manterrai la pace, la pace, perciocchè si confida in te.",
+            "reference": "Isaia 26:3"
+          },
+          {
+            "verse": "Il Signore ti benedica e ti guardi. Il Signore faccia risplendere le sua faccia verso te, e ti sia propizio. Alzi il Signore la sua faccia verso te, e ti stabilisca la pace.",
+            "reference": "Numeri 6:24-26"
+          },
+          {
+            "verse": "Io vi ho dette queste cose, acciocchè abbiate pace in me; voi avrete tribolazione nel mondo; ma state di buon cuore, io ho vinto il mondo.",
+            "reference": "Giovanni 16:33"
+          },
+          {
+            "verse": "Non siate con ansietà solleciti di cosa alcuna; ma sieno in ogni cosa le vostre richieste notificate a Dio, per l'orazione e per la preghiera, con ringraziamento. E la pace di Dio, la qual sopravanza ogni intelletto, guarderà i vostri cuori, e le vostre menti, in Cristo Gesù.",
+            "reference": "Filippesi 4:6-7"
+          },
+          {
+            "verse": "Ritratti dal male, e fa' il bene; Cerca la pace, e procacciala.",
+            "reference": "Salmi 34:14"
+          },
+          {
+            "verse": "Or l'Iddio della speranza vi riempia d'ogni allegrezza e pace, credendo; acciocchè abbondiate nella speranza, per la forza dello Spirito Santo.",
+            "reference": "Romani 15:13"
+          },
+          {
+            "verse": "Quelli che amano la tua Legge godono di molta pace; E non [vi è] alcuno intoppo per loro.",
+            "reference": "Salmi 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "[Questo è] un pensiero fermo; tu [le] manterrai la pace, la pace, perciocchè si confida in te.",
+            "reference": "Isaia 26:3"
+          },
+          {
+            "verse": "Il Signore ti benedica e ti guardi. Il Signore faccia risplendere le sua faccia verso te, e ti sia propizio. Alzi il Signore la sua faccia verso te, e ti stabilisca la pace.",
+            "reference": "Numeri 6:24-26"
+          },
+          {
+            "verse": "Io vi ho dette queste cose, acciocchè abbiate pace in me; voi avrete tribolazione nel mondo; ma state di buon cuore, io ho vinto il mondo.",
+            "reference": "Giovanni 16:33"
+          },
+          {
+            "verse": "Non siate con ansietà solleciti di cosa alcuna; ma sieno in ogni cosa le vostre richieste notificate a Dio, per l'orazione e per la preghiera, con ringraziamento. E la pace di Dio, la qual sopravanza ogni intelletto, guarderà i vostri cuori, e le vostre menti, in Cristo Gesù.",
+            "reference": "Filippesi 4:6-7"
+          },
+          {
+            "verse": "Ritratti dal male, e fa' il bene; Cerca la pace, e procacciala.",
+            "reference": "Salmi 34:14"
+          },
+          {
+            "verse": "Or l'Iddio della speranza vi riempia d'ogni allegrezza e pace, credendo; acciocchè abbondiate nella speranza, per la forza dello Spirito Santo.",
+            "reference": "Romani 15:13"
+          },
+          {
+            "verse": "Quelli che amano la tua Legge godono di molta pace; E non [vi è] alcuno intoppo per loro.",
+            "reference": "Salmi 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Perciocchè io so i pensieri che io penso intorno a voi, dice il Signore; [che son] pensieri di pace, e non a male, per darvi uscita e speranza.",
+            "reference": "Geremia 29:11"
+          },
+          {
+            "verse": "Or l'Iddio della speranza vi riempia d'ogni allegrezza e pace, credendo; acciocchè abbondiate nella speranza, per la forza dello Spirito Santo.",
+            "reference": "Romani 15:13"
+          },
+          {
+            "verse": "OR la fede è una sussistenza delle cose che si sperano, ed una dimostrazione delle cose che non si veggono.",
+            "reference": "Ebrei 11:1"
+          },
+          {
+            "verse": "allegri nella speranza, pazienti nell'afflizione, perseveranti nell'orazione;",
+            "reference": "Romani 12:12"
+          },
+          {
+            "verse": "Ma quelli che sperano nel Signore acquistano [del continuo] nuove forze; salgono con l'ale, come l'aquile; corrono, e non si affaticano; camminano, e non si stancano.",
+            "reference": "Isaia 40:31"
+          },
+          {
+            "verse": "Il Signore [è] la mia parte, ha detto l'anima mia; Perciò spererò in lui.",
+            "reference": "Lamentazioni 3:24"
+          },
+          {
+            "verse": "Ma ora, Signore, che aspetto io? La mia speranza è in te.",
+            "reference": "Salmi 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "OR la fede è una sussistenza delle cose che si sperano, ed una dimostrazione delle cose che non si veggono.",
+            "reference": "Ebrei 11:1"
+          },
+          {
+            "verse": "Perciocchè voi siete salvati per la grazia, mediante la fede, e ciò non [è] da voi, [è] il dono di Dio.",
+            "reference": "Efesini 2:8"
+          },
+          {
+            "verse": "Ora, senza fede, è impossibile di piacer[gli]; perciocchè colui che si accosta a Dio deve credere ch'egli è, e che egli è premiatore di coloro che lo ricercano.",
+            "reference": "Ebrei 11:6"
+          },
+          {
+            "verse": "Poichè camminiamo per fede, e non per aspetto.",
+            "reference": "2 Corinzi 5:7"
+          },
+          {
+            "verse": "E Gesù gli disse: Se tu puoi credere, ogni cosa è possibile a chi crede.",
+            "reference": "Marco 9:23"
+          },
+          {
+            "verse": "Confidati nel Signore con tutto il tuo cuore; E non appoggiarti in su la tua prudenza.",
+            "reference": "Proverbi 3:5"
+          },
+          {
+            "verse": "La fede adunque [è] dall'udito, e l'udito [è] per la parola di Dio.",
+            "reference": "Romani 10:17"
+          },
+          {
+            "verse": "Io posso ogni cosa in Cristo, che mi fortifica.",
+            "reference": "Filippesi 4:13"
+          },
+          {
+            "verse": "Ma chiegga[la] in fede, senza star punto in dubbio; perciocchè chi sta in dubbio è simile al fiotto del mare, agitato dal vento e dimenato.",
+            "reference": "Giacomo 1:6"
+          },
+          {
+            "verse": "Poichè tutto quello che è nato da Dio vince il mondo; e questa è la vittoria che ha vinto il mondo, [cioè], la fede nostra.",
+            "reference": "1 Giovanni 5:4"
+          },
+          {
+            "verse": "E Gesù, rispondendo, disse loro: Io vi dico in verità, che, se avete fede e non dubitate, non sol farete la cosa del fico, ma ancora se dite a questo monte: Togliti [di là], e gettati nel mare, sarà fatto.",
+            "reference": "Matteo 21:21"
+          },
+          {
+            "verse": "Perciocchè la giustizia di Dio è rivelata in esso, di fede in fede; secondo ch'egli è scritto: E il giusto viverà per fede.",
+            "reference": "Romani 1:17"
+          },
+          {
+            "verse": "E tutte le cose, le quali con orazione richiederete, credendo, voi [le] riceverete.",
+            "reference": "Matteo 21:22"
+          },
+          {
+            "verse": "Poichè nulla è impossibile a Dio.",
+            "reference": "Luca 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Questo [è] il giorno [che] il Signore ha operato: Festeggiamo, e rallegriamoci in esso.",
+            "reference": "Salmi 118:24"
+          },
+          {
+            "verse": "Se non siamo stati del tutto consumati, [È per] le benignità del Signore; Perciocchè le sue misericordi non son venute meno; Si rinnovano ogni mattina; La tua lealtà [è] grande.",
+            "reference": "Lamentazioni 3:22-23"
+          },
+          {
+            "verse": "Signore, ascolta da mattina la mia voce; Da mattina io ti spiego [i miei desii], e sto aspettando.",
+            "reference": "Salmi 5:3"
+          },
+          {
+            "verse": "Gloria mia, destati; destati, saltero, e cetera; Io mi risveglierò all'alba.",
+            "reference": "Salmi 57:8"
+          },
+          {
+            "verse": "Fammi sentir la mattina la tua benignità, Perciocchè io mi confido in te; Fammi conoscer la via per la quale ho da camminare, Perciocchè io levo l'anima mia a te.",
+            "reference": "Salmi 143:8"
+          },
+          {
+            "verse": "Saziaci [ogni] mattina della tua benignità; Acciocchè giubiliamo, e ci rallegriamo tutti i dì nostri.",
+            "reference": "Salmi 90:14"
+          },
+          {
+            "verse": "Salmo di Davide IL Signore [è] la mia luce e la mia salute; Di chi temerò? Il Signore [è] la forza della mia vita; Di chi avrò paura?",
+            "reference": "Salmi 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "CELEBRATE il Signore; perciocchè [egli è] buono. Perciocchè la sua benignità [dura] in eterno.",
+            "reference": "Salmi 107:1"
+          },
+          {
+            "verse": "Non siate con ansietà solleciti di cosa alcuna; ma sieno in ogni cosa le vostre richieste notificate a Dio, per l'orazione e per la preghiera, con ringraziamento.",
+            "reference": "Filippesi 4:6"
+          },
+          {
+            "verse": "Celebrino [adunque] appo il Signore la sua benignità, E le sue maraviglie appo i figliuoli degli uomini.",
+            "reference": "Salmi 107:8"
+          },
+          {
+            "verse": "In ogni cosa rendete grazie, perciocchè tale [è] la volontà di Dio in Cristo Gesù inverso voi.",
+            "reference": "1 Tessalonicesi 5:18"
+          },
+          {
+            "verse": "Salmo di Davide, [dato] al Capo de' Musici sopra Almut-labben IO celebrerò, o Signore, con tutto il mio cuore; Io narrerò tutte le tue maraviglie.",
+            "reference": "Salmi 9:1"
+          },
+          {
+            "verse": "ogni buona donazione, ed ogni dono perfetto, è da alto, discendendo dal padre dei lumi, nel quale non vi è mutamento, nè ombra di cambiamento.",
+            "reference": "Giacomo 1:17"
+          },
+          {
+            "verse": "Celebrate il Signore; perciocchè [egli è] buono; Perciocchè la sua benignità [è] in eterno.",
+            "reference": "1 Cronache 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "[Vi sarà] senza fine accrescimento d'imperio e di pace, sopra il trono di Davide, e sopra il suo regno; per istabilirlo, e per fermarlo in giudicio, e in giustizia, da ora fino in eterno. La gelosia del Signor degli eserciti farà questo.",
+            "reference": "Isaia 9:6"
+          },
+          {
+            "verse": "Ma l'angelo disse loro: Non temiate; perciocchè io vi annunzio una grande allegrezza, che tutto il popolo avrà; [cioè] che oggi, nella città di Davide, vi è nato il Salvatore, che è Cristo, il Signore.",
+            "reference": "Luca 2:10-11"
+          },
+          {
+            "verse": "Ed ella partorì il suo figliuolo primogenito, e lo fasciò, e lo pose a giacer nella mangiatoia; perciocchè non vi era luogo per loro nell'albergo.",
+            "reference": "Luca 2:7"
+          },
+          {
+            "verse": "Gloria a Dio ne' luoghi altissimi, Pace in terra, Benivoglienza inverso gli uomini,",
+            "reference": "Luca 2:14"
+          },
+          {
+            "verse": "Ecco, la Vergine sarà gravida, e partorirà un figliuolo, il qual sarà chiamato Emmanuele; il che, interpretato, vuol dire: Dio con noi.",
+            "reference": "Matteo 1:23"
+          },
+          {
+            "verse": "Perciocchè Iddio ha tanto amato il mondo, ch'egli ha dato il suo unigenito Figliuolo, acciocchè chiunque crede in lui non perisca, ma abbia vita eterna.",
+            "reference": "Giovanni 3:16"
+          },
+          {
+            "verse": "E la Parola è stata fatta carne, ed è abitata fra noi (e noi abbiam contemplata la sua gloria, gloria, come dell'unigenito [proceduto] dal Padre), piena di grazia, e di verità.",
+            "reference": "Giovanni 1:14"
+          },
+          {
+            "verse": "Ma, quando è venuto il compimento del tempo, Iddio ha mandato il suo Figliuolo, fatto di donna, sottoposto alla legge;",
+            "reference": "Galati 4:4"
+          },
+          {
+            "verse": "[cioè] che oggi, nella città di Davide, vi è nato il Salvatore, che è Cristo, il Signore.",
+            "reference": "Luca 2:11"
+          },
+          {
+            "verse": "Tu hai moltiplicata la nazione, tu gli hai accresciuta l'allegrezza; essi si son rallegrati nel tuo cospetto, come l'uomo si rallegra nella ricolta, come altri festeggia quando si spartiscono le spoglie.",
+            "reference": "Isaia 9:2"
+          },
+          {
+            "verse": "E questo ve [ne sarà] il segno: voi troverete il fanciullino fasciato, coricato nella mangiatoia.",
+            "reference": "Luca 2:12"
+          },
+          {
+            "verse": "E i pastori se ne ritornarono, glorificando e lodando Iddio di tutte le cose che aveano udite e vedute, secondo ch'era loro stato parlato.",
+            "reference": "Luca 2:20"
+          },
+          {
+            "verse": "Or ringraziato sia Iddio del suo ineffabile dono.",
+            "reference": "2 Corinzi 9:15"
+          },
+          {
+            "verse": "PERCIOCCHÈ la grazia salutare di Dio è apparita a tutti gli uomini;",
+            "reference": "Tito 2:11"
+          },
+          {
+            "verse": "EGLI è l'immagine dell'Iddio invisibile, il primogenito d'ogni creatura.",
+            "reference": "Colossesi 1:15"
+          },
+          {
+            "verse": "E in quello stante vi fu con l'angelo una moltitudine dell'esercito celeste, lodando Iddio, e dicendo: Gloria a Dio ne' luoghi altissimi, Pace in terra, Benivoglienza inverso gli uomini,",
+            "reference": "Luca 2:13-14"
+          },
+          {
+            "verse": "[Colui, che è] la Luce vera, la quale illumina ogni uomo che viene nel mondo, era.",
+            "reference": "Giovanni 1:9"
+          },
+          {
+            "verse": "E Maria disse: L'ANIMA mia magnifica il Signore; E lo spirito mio festeggia in Dio, mio Salvatore.",
+            "reference": "Luca 1:46-47"
+          },
+          {
+            "verse": "E l'angelo, rispondendo, le disse: Lo Spirito Santo verrà sopra te, e la virtù dell'Altissimo ti adombrerà; per tanto ancora ciò che nascerà da te Santo sarà chiamato Figliuol di Dio.",
+            "reference": "Luca 1:35"
+          },
+          {
+            "verse": "E vennero in fretta, e trovarono Maria, e Giuseppe, e il fanciullino, che giaceva nella mangiatoia.",
+            "reference": "Luca 2:16"
+          },
+          {
+            "verse": "MA di te, o Betlehem Efrata, benchè tu sii il minimo de' migliai di Giuda, mi uscirà colui che sarà il Signore in Israele; le cui uscite [sono] ab antico, da' tempi eterni.",
+            "reference": "Michea 5:2"
+          },
+          {
+            "verse": "E il fanciullo cresceva, e si fortificava in ispirito, essendo ripieno di sapienza; e la grazia di Dio era sopra lui.",
+            "reference": "Luca 2:40"
+          },
+          {
+            "verse": "E noi siamo stati spettatori, e testimoniamo che il Padre ha mandato il Figliuolo, [per essere] Salvatore del mondo.",
+            "reference": "1 Giovanni 4:14"
+          },
+          {
+            "verse": "In questo si è manifestata la carità di Dio inverso noi: che Iddio ha mandato il suo Unigenito nel mondo, acciocchè per lui viviamo.",
+            "reference": "1 Giovanni 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Egli non è qui, ma è risuscitato; ricordatevi come egli vi parlò, mentre era ancora in Galilea;",
+            "reference": "Luca 24:6"
+          },
+          {
+            "verse": "Perciocchè Iddio ha tanto amato il mondo, ch'egli ha dato il suo unigenito Figliuolo, acciocchè chiunque crede in lui non perisca, ma abbia vita eterna.",
+            "reference": "Giovanni 3:16"
+          },
+          {
+            "verse": "Gesù le disse: Io son la risurrezione e la vita; chiunque crede in me, benchè sia morto, viverà.",
+            "reference": "Giovanni 11:25"
+          },
+          {
+            "verse": "Ma Iddio commenda l'amor suo verso noi, in ciò che mentre eravamo ancor peccatori, Cristo è morto per noi.",
+            "reference": "Romani 5:8"
+          },
+          {
+            "verse": "BENEDETTO [sia] Iddio, e Padre del Signor nostro Gesù Cristo, il quale, secondo la sua gran misericordia, ci ha rigenerati in isperanza viva, per la risurrezione di Gesù Cristo da' morti;",
+            "reference": "1 Pietro 1:3"
+          },
+          {
+            "verse": "O morte, ov' [è] il tuo dardo? o inferno, ov' [è] la tua vittoria?",
+            "reference": "1 Corinzi 15:55"
+          },
+          {
+            "verse": "Perciocchè, poichè per un uomo [è] la morte, per un uomo altresì [è] la risurrezione de' morti.",
+            "reference": "1 Corinzi 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

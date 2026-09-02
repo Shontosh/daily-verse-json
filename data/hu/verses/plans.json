@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Kinek szíve reád támaszkodik, megőrzöd azt teljes békében, mivel Te benned bízik;",
+            "reference": "Ézsaiás 26:3"
+          },
+          {
+            "verse": "Áldjon meg tégedet az Úr, és őrizzen meg tégedet. Világosítsa meg az Úr az ő orczáját te rajtad, és könyörüljön te rajtad. Fordítsa az Úr az ő orczáját te reád, és adjon békességet néked.",
+            "reference": "4 Mózes 6:24-26"
+          },
+          {
+            "verse": "Azért beszéltem ezeket néktek, hogy békességetek legyen én bennem. E világon nyomorúságtok lészen; de bízzatok: és meggyőztem a világot.",
+            "reference": "János 16:33"
+          },
+          {
+            "verse": "Semmi felől ne aggódjatok, hanem imádságotokban és könyörgéstekben minden alkalommal hálaadással tárjátok fel kívánságaitokat az Isten előtt. És az Istennek békessége, mely minden értelmet felül halad, meg fogja őrizni szíveiteket és gondolataitokat a Krisztus Jézusban.",
+            "reference": "Filippi 4:6-7"
+          },
+          {
+            "verse": "Tartóztasd meg nyelvedet a gonosztól, és ajkadat a csalárd beszédtől.",
+            "reference": "Zsoltárok 34:14"
+          },
+          {
+            "verse": "A reménységnek Istene pedig töltsön be titeket minden örömmel és békességgel a hivésben, hogy bővölködjetek a reménységben a Szent Lélek ereje által.",
+            "reference": "Róma 15:13"
+          },
+          {
+            "verse": "A te törvényed kedvelőinek nagy békességök van, és nincs bántódásuk.",
+            "reference": "Zsoltárok 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Kinek szíve reád támaszkodik, megőrzöd azt teljes békében, mivel Te benned bízik;",
+            "reference": "Ézsaiás 26:3"
+          },
+          {
+            "verse": "Áldjon meg tégedet az Úr, és őrizzen meg tégedet. Világosítsa meg az Úr az ő orczáját te rajtad, és könyörüljön te rajtad. Fordítsa az Úr az ő orczáját te reád, és adjon békességet néked.",
+            "reference": "4 Mózes 6:24-26"
+          },
+          {
+            "verse": "Azért beszéltem ezeket néktek, hogy békességetek legyen én bennem. E világon nyomorúságtok lészen; de bízzatok: és meggyőztem a világot.",
+            "reference": "János 16:33"
+          },
+          {
+            "verse": "Semmi felől ne aggódjatok, hanem imádságotokban és könyörgéstekben minden alkalommal hálaadással tárjátok fel kívánságaitokat az Isten előtt. És az Istennek békessége, mely minden értelmet felül halad, meg fogja őrizni szíveiteket és gondolataitokat a Krisztus Jézusban.",
+            "reference": "Filippi 4:6-7"
+          },
+          {
+            "verse": "Tartóztasd meg nyelvedet a gonosztól, és ajkadat a csalárd beszédtől.",
+            "reference": "Zsoltárok 34:14"
+          },
+          {
+            "verse": "A reménységnek Istene pedig töltsön be titeket minden örömmel és békességgel a hivésben, hogy bővölködjetek a reménységben a Szent Lélek ereje által.",
+            "reference": "Róma 15:13"
+          },
+          {
+            "verse": "A te törvényed kedvelőinek nagy békességök van, és nincs bántódásuk.",
+            "reference": "Zsoltárok 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Mert én tudom az én gondolatimat, a melyeket én felőletek gondolok, azt mondja az Úr; békességnek és nem háborúságnak gondolata, hogy kivánatos véget adjak néktek.",
+            "reference": "Jeremiás 29:11"
+          },
+          {
+            "verse": "A reménységnek Istene pedig töltsön be titeket minden örömmel és békességgel a hivésben, hogy bővölködjetek a reménységben a Szent Lélek ereje által.",
+            "reference": "Róma 15:13"
+          },
+          {
+            "verse": "A hit pedig a reménylett dolgoknak valósága, és a nem látott dolgokról való meggyőződés.",
+            "reference": "Zsidók 11:1"
+          },
+          {
+            "verse": "A reménységben örvendezők; a háborúságban tűrők; a könyörgésben állhatatosak;",
+            "reference": "Róma 12:12"
+          },
+          {
+            "verse": "De a kik az Úrban bíznak, erejök megújul, szárnyra kelnek, mint a saskeselyűk, futnak és nem lankadnak meg, járnak és nem fáradnak el!",
+            "reference": "Ézsaiás 40:31"
+          },
+          {
+            "verse": "Az Úr az én örökségem, mondja az én lelkem, azért benne bízom.",
+            "reference": "Jeremiás siralmai 3:24"
+          },
+          {
+            "verse": "Bizony árnyékként jár az ember; bizony csak hiába szorgalmatoskodik; rakásra gyűjt, de nem tudja, ki takarítja be azokat!",
+            "reference": "Zsoltárok 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "A hit pedig a reménylett dolgoknak valósága, és a nem látott dolgokról való meggyőződés.",
+            "reference": "Zsidók 11:1"
+          },
+          {
+            "verse": "Mert kegyelemből tartattatok meg, hit által; és ez nem tőletek van: Isten ajándéka ez;",
+            "reference": "Efézus 2:8"
+          },
+          {
+            "verse": "Hit nélkül pedig lehetetlen Istennek tetszeni; mert a ki Isten elé járul, hinnie kell, hogy ő létezik és megjutalmazza azokat, a kik őt keresik.",
+            "reference": "Zsidók 11:6"
+          },
+          {
+            "verse": "(Mert hitben járunk, nem látásban );",
+            "reference": "2 Korinthus 5:7"
+          },
+          {
+            "verse": "Jézus pedig monda néki: Ha hiheted azt, minden lehetséges a hívőnek.",
+            "reference": "Márk 9:23"
+          },
+          {
+            "verse": "Bizodalmad legyen az Úrban teljes elmédből; a magad értelmére pedig ne támaszkodjál.",
+            "reference": "Példabeszédek 3:5"
+          },
+          {
+            "verse": "Azért a hit hallásból van, a hallás pedig Isten ígéje által.",
+            "reference": "Róma 10:17"
+          },
+          {
+            "verse": "Mindenre van erőm a Krisztusban, a ki engem megerősít.",
+            "reference": "Filippi 4:13"
+          },
+          {
+            "verse": "De kérje hittel, semmit sem kételkedvén: mert a ki kételkedik, hasonlatos a tenger habjához, a melyet a szél hajt és ide s tova hány.",
+            "reference": "Jakab 1:6"
+          },
+          {
+            "verse": "Mert mindaz, a mi az Istentől született, legyőzi a világot; és az a győzedelem, a mely legyőzte a világot, a mi hitünk.",
+            "reference": "1 János 5:4"
+          },
+          {
+            "verse": "Jézus pedig felelvén, monda nékik: Bizony mondom néktek, ha van hitetek és nem kételkedtek, nemcsak azt cselekszitek, a mi e fügefán esett, hanem ha azt mondjátok e hegynek: Kelj fel és zuhanj a tengerbe, az is meglészen;",
+            "reference": "Máté 21:21"
+          },
+          {
+            "verse": "Mert az Istennek igazsága jelentetik ki abban hitből hitbe, miképen meg van írva: Az igaz ember pedig hitből él.",
+            "reference": "Róma 1:17"
+          },
+          {
+            "verse": "És a mit könyörgéstekben kértek, mindazt meg is kapjátok, ha hisztek.",
+            "reference": "Máté 21:22"
+          },
+          {
+            "verse": "Mert az Istennél semmi sem lehetetlen.",
+            "reference": "Lukács 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Ez a nap az, a melyet az Úr rendelt; örvendezzünk és vígadjunk ezen!",
+            "reference": "Zsoltárok 118:24"
+          },
+          {
+            "verse": "Az Úr kegyelmessége az, hogy még nincsen végünk; mivel nem fogyatkozik el az ő irgalmassága! Minden reggel meg-megújul; nagy a te hűséged!",
+            "reference": "Jeremiás siralmai 3:22-23"
+          },
+          {
+            "verse": "Ügyelj az én kiáltásom szavára, én Királyom és én Istenem; mert én hozzád imádkozom!",
+            "reference": "Zsoltárok 5:3"
+          },
+          {
+            "verse": "Kész az én szívem, oh Isten, kész az én szívem; hadd énekeljek és zengedezzek!",
+            "reference": "Zsoltárok 57:8"
+          },
+          {
+            "verse": "Korán hallasd velem kegyelmedet, mert bízom benned! Mutasd meg nékem az útat, melyen járjak, mert hozzád emelem lelkemet!",
+            "reference": "Zsoltárok 143:8"
+          },
+          {
+            "verse": "Jó reggel elégíts meg minket a te kegyelmeddel, hogy örvendezzünk és vígadjunk minden mi időnkben.",
+            "reference": "Zsoltárok 90:14"
+          },
+          {
+            "verse": "Dávidé. Az Úr az én világosságom és üdvösségem: kitől féljek? Az Úr az én életemnek erőssége: kitől remegjek?",
+            "reference": "Zsoltárok 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Magasztaljátok az Urat, mert jó, mert örökkévaló az ő kegyelme.",
+            "reference": "Zsoltárok 107:1"
+          },
+          {
+            "verse": "Semmi felől ne aggódjatok, hanem imádságotokban és könyörgéstekben minden alkalommal hálaadással tárjátok fel kívánságaitokat az Isten előtt.",
+            "reference": "Filippi 4:6"
+          },
+          {
+            "verse": "Adjanak hálát az Úrnak az ő kegyelméért, és az emberek fiai iránt való csodadolgaiért,",
+            "reference": "Zsoltárok 107:8"
+          },
+          {
+            "verse": "Mindenben hálákat adjatok; mert ez az Isten akarata a Krisztus Jézus által ti hozzátok.",
+            "reference": "1 Thesszalonika 5:18"
+          },
+          {
+            "verse": "Az éneklőmesternek a múthlabbén szerint; Dávid zsoltára.",
+            "reference": "Zsoltárok 9:1"
+          },
+          {
+            "verse": "Minden jó adomány és minden tökéletes ajándék felülről való, és a világosságok Atyjától száll alá, a kinél nincs változás, vagy változásnak árnyéka.",
+            "reference": "Jakab 1:17"
+          },
+          {
+            "verse": "Tiszteljétek az Urat, mert igen jó, mert örökkévaló az ő irgalmassága.",
+            "reference": "1 Krónika 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Mert egy gyermek születik nékünk, fiú adatik nékünk, és az uralom az ő vállán lészen, és hívják nevét: csodálatosnak, tanácsosnak, erős Istennek, örökkévalóság atyjának, békesség fejedelmének!",
+            "reference": "Ézsaiás 9:6"
+          },
+          {
+            "verse": "És monda az angyal nékik: Ne féljetek, mert ímé hirdetek néktek nagy örömet, mely az egész népnek öröme lészen: Mert született néktek ma a Megtartó, ki az Úr Krisztus, a Dávid városában.",
+            "reference": "Lukács 2:10-11"
+          },
+          {
+            "verse": "És szülé az ő elsőszülött fiát; és bepólyálá őt, és helyhezteté őt a jászolba, mivelhogy nem vala nékik helyök a vendégfogadó háznál.",
+            "reference": "Lukács 2:7"
+          },
+          {
+            "verse": "Dicsőség a magasságos mennyekben az Istennek, és e földön békesség, és az emberekhez jó akarat!",
+            "reference": "Lukács 2:14"
+          },
+          {
+            "verse": "Ímé a szűz fogan méhében és szűl fiat, és annak nevét Immanuelnek nevezik, a mi azt jelenti: Velünk az Isten.",
+            "reference": "Máté 1:23"
+          },
+          {
+            "verse": "Mert úgy szerette Isten e világot, hogy az ő egyszülött Fiát adta, hogy valaki hiszen ő benne, el ne vesszen, hanem örök élete legyen.",
+            "reference": "János 3:16"
+          },
+          {
+            "verse": "És az Íge testté lett és lakozék mi közöttünk (és láttuk az ő dicsőségét, mint az Atya egyszülöttjének dicsőségét), a ki teljes vala kegyelemmel és igazsággal.",
+            "reference": "János 1:14"
+          },
+          {
+            "verse": "Mikor pedig eljött az időnek teljessége, kibocsátotta Isten az ő Fiát, a ki asszonytól lett, a ki törvény alatt lett,",
+            "reference": "Galata 4:4"
+          },
+          {
+            "verse": "Mert született néktek ma a Megtartó, ki az Úr Krisztus, a Dávid városában.",
+            "reference": "Lukács 2:11"
+          },
+          {
+            "verse": "A nép, a mely sötétségben jár vala, lát nagy világosságot; a kik lakoznak a halál árnyékának földében, fény ragyog fel fölöttök!",
+            "reference": "Ézsaiás 9:2"
+          },
+          {
+            "verse": "Ez pedig néktek a jele: találtok egy kis gyermeket bepólyálva feküdni a jászolban.",
+            "reference": "Lukács 2:12"
+          },
+          {
+            "verse": "A pásztorok pedig visszatérének, dicsőítvén és dícsérvén az Istent mind azok felől, a miket hallottak és láttak, a mint nékik megmondatott.",
+            "reference": "Lukács 2:20"
+          },
+          {
+            "verse": "Az Istennek pedig legyen hála az ő kimondhatatlan ajándékáért.",
+            "reference": "2 Korinthus 9:15"
+          },
+          {
+            "verse": "Mert megjelent az Isten idvezítő kegyelme minden embernek,",
+            "reference": "Titusz 2:11"
+          },
+          {
+            "verse": "A ki képe a láthatatlan Istennek, minden teremtménynek előtte született;",
+            "reference": "Kolossé 1:15"
+          },
+          {
+            "verse": "És hirtelenséggel jelenék az angyallal mennyei seregek sokasága, a kik az Istent dícsérik és ezt mondják vala: Dicsőség a magasságos mennyekben az Istennek, és e földön békesség, és az emberekhez jó akarat!",
+            "reference": "Lukács 2:13-14"
+          },
+          {
+            "verse": "Az igazi világosság eljött volt már a világba, a mely megvilágosít minden embert.",
+            "reference": "János 1:9"
+          },
+          {
+            "verse": "Akkor monda Mária: Magasztalja az én lelkem az Urat, És örvendez az én lelkem az én megtartó Istenemben.",
+            "reference": "Lukács 1:46-47"
+          },
+          {
+            "verse": "És felelvén az angyal, monda néki: A Szent Lélek száll te reád, és a Magasságosnak ereje árnyékoz meg téged; azért a mi születik is szentnek hivatik, Isten Fiának.",
+            "reference": "Lukács 1:35"
+          },
+          {
+            "verse": "Elmenének azért sietséggel, és megtalálák Máriát és Józsefet, és a kis gyermeket, ki a jászolban fekszik vala.",
+            "reference": "Lukács 2:16"
+          },
+          {
+            "verse": "De te, Efratának Bethleheme, bár kicsiny vagy a Júda ezrei között: belőled származik nékem, a ki uralkodó az Izráelen; a kinek származása eleitől fogva, öröktől fogva van.",
+            "reference": "Mikeás 5:2"
+          },
+          {
+            "verse": "A kis gyermek pedig növekedék, és erősödék lélekben, teljesedve bölcsességgel; és az Istennek kegyelme vala ő rajta.",
+            "reference": "Lukács 2:40"
+          },
+          {
+            "verse": "És mi láttuk és bizonyságot teszünk, hogy az Atya elküldte a Fiút a világ üdvözítőjéül.",
+            "reference": "1 János 4:14"
+          },
+          {
+            "verse": "Az által lett nyilvánvalóvá az Isten szeretete bennünk, hogy az ő egyszülött Fiát elküldte az Isten e világra, hogy éljünk általa.",
+            "reference": "1 János 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Nincs itt, hanem feltámadott: emlékezzetek rá, mint beszélt néktek, még mikor Galileában volt,",
+            "reference": "Lukács 24:6"
+          },
+          {
+            "verse": "Mert úgy szerette Isten e világot, hogy az ő egyszülött Fiát adta, hogy valaki hiszen ő benne, el ne vesszen, hanem örök élete legyen.",
+            "reference": "János 3:16"
+          },
+          {
+            "verse": "Monda néki Jézus: Én vagyok a feltámadás és az élet: a ki hisz én bennem, ha meghal is, él;",
+            "reference": "János 11:25"
+          },
+          {
+            "verse": "Az Isten pedig a mi hozzánk való szerelmét abban mutatta meg, hogy mikor még bűnösök voltunk, Krisztus érettünk meghalt.",
+            "reference": "Róma 5:8"
+          },
+          {
+            "verse": "Áldott az Isten és a mi Urunk Jézus Krisztusnak Atyja, a ki az ő nagy irgalmassága szerint újonnan szűlt minket élő reménységre Jézus Krisztusnak a halálból való feltámadása által,",
+            "reference": "1 Péter 1:3"
+          },
+          {
+            "verse": "Halál! hol a te fullánkod? Pokol! hol a te diadalmad?",
+            "reference": "1 Korinthus 15:55"
+          },
+          {
+            "verse": "Miután ugyanis ember által van a halál, szintén ember által van a halottak feltámadása is.",
+            "reference": "1 Korinthus 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

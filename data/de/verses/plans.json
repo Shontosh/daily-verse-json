@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Du erhältst stets Frieden nach gewisser Zusage; denn man verläßt sich auf dich.",
+            "reference": "Jesaja 26:3"
+          },
+          {
+            "verse": "Der HERR segne dich und behüte dich; der HERR lasse sein Angesicht leuchten über dir und sei dir gnädig; der HERR hebe sein Angesicht über dich und gebe dir Frieden.",
+            "reference": "4. Mose 6:24-26"
+          },
+          {
+            "verse": "Solches habe ich mit euch geredet, daß ihr in mir Frieden habet. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden.",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden. Und der Friede Gottes, welcher höher ist denn alle Vernunft, bewahre eure Herzen und Sinne in Christo Jesu!",
+            "reference": "Philipper 4:6-7"
+          },
+          {
+            "verse": "Laß vom Bösen und tue Gutes; suche Frieden und jage ihm nach.",
+            "reference": "Psalm 34:14"
+          },
+          {
+            "verse": "Der Gott aber der Hoffnung erfülle euch mit aller Freude und Frieden im Glauben, daß ihr völlige Hoffnung habet durch die Kraft des heiligen Geistes.",
+            "reference": "Römer 15:13"
+          },
+          {
+            "verse": "Großen Frieden haben, die dein Gesetz lieben; sie werden nicht straucheln.",
+            "reference": "Psalm 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Du erhältst stets Frieden nach gewisser Zusage; denn man verläßt sich auf dich.",
+            "reference": "Jesaja 26:3"
+          },
+          {
+            "verse": "Der HERR segne dich und behüte dich; der HERR lasse sein Angesicht leuchten über dir und sei dir gnädig; der HERR hebe sein Angesicht über dich und gebe dir Frieden.",
+            "reference": "4. Mose 6:24-26"
+          },
+          {
+            "verse": "Solches habe ich mit euch geredet, daß ihr in mir Frieden habet. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden.",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden. Und der Friede Gottes, welcher höher ist denn alle Vernunft, bewahre eure Herzen und Sinne in Christo Jesu!",
+            "reference": "Philipper 4:6-7"
+          },
+          {
+            "verse": "Laß vom Bösen und tue Gutes; suche Frieden und jage ihm nach.",
+            "reference": "Psalm 34:14"
+          },
+          {
+            "verse": "Der Gott aber der Hoffnung erfülle euch mit aller Freude und Frieden im Glauben, daß ihr völlige Hoffnung habet durch die Kraft des heiligen Geistes.",
+            "reference": "Römer 15:13"
+          },
+          {
+            "verse": "Großen Frieden haben, die dein Gesetz lieben; sie werden nicht straucheln.",
+            "reference": "Psalm 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet.",
+            "reference": "Jeremia 29:11"
+          },
+          {
+            "verse": "Der Gott aber der Hoffnung erfülle euch mit aller Freude und Frieden im Glauben, daß ihr völlige Hoffnung habet durch die Kraft des heiligen Geistes.",
+            "reference": "Römer 15:13"
+          },
+          {
+            "verse": "Es ist aber der Glaube eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht.",
+            "reference": "Hebräer 11:1"
+          },
+          {
+            "verse": "Seid fröhlich in Hoffnung, geduldig in Trübsal, haltet an am Gebet.",
+            "reference": "Römer 12:12"
+          },
+          {
+            "verse": "aber die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden.",
+            "reference": "Jesaja 40:31"
+          },
+          {
+            "verse": "Der HERR ist mein Teil, spricht meine Seele; darum will ich auf ihn hoffen.",
+            "reference": "Klagelieder 3:24"
+          },
+          {
+            "verse": "Nun, Herr, wes soll ich mich trösten? Ich hoffe auf dich.",
+            "reference": "Psalm 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Es ist aber der Glaube eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht.",
+            "reference": "Hebräer 11:1"
+          },
+          {
+            "verse": "Denn aus Gnade seid ihr selig geworden durch den Glauben, und das nicht aus euch: Gottes Gabe ist es,",
+            "reference": "Epheser 2:8"
+          },
+          {
+            "verse": "Aber ohne Glauben ist's unmöglich, Gott zu gefallen; denn wer zu Gott kommen will, der muß glauben, daß er sei und denen, die ihn suchen, ein Vergelter sein werde.",
+            "reference": "Hebräer 11:6"
+          },
+          {
+            "verse": "denn wir wandeln im Glauben, und nicht im Schauen.",
+            "reference": "2. Korinther 5:7"
+          },
+          {
+            "verse": "Jesus aber sprach zu ihm: Wenn du könntest Glauben! Alle Dinge sind möglich dem, der da glaubt.",
+            "reference": "Markus 9:23"
+          },
+          {
+            "verse": "Verlaß dich auf den HERRN von ganzem Herzen und verlaß dich nicht auf deinen Verstand;",
+            "reference": "Sprüche 3:5"
+          },
+          {
+            "verse": "So kommt der Glaube aus der Predigt, das Predigen aber aus dem Wort Gottes.",
+            "reference": "Römer 10:17"
+          },
+          {
+            "verse": "Ich vermag alles durch den, der mich mächtig macht, Christus.",
+            "reference": "Philipper 4:13"
+          },
+          {
+            "verse": "Er bitte aber im Glauben und zweifle nicht; denn wer da zweifelt, der ist wie die Meereswoge, die vom Winde getrieben und gewebt wird.",
+            "reference": "Jakobus 1:6"
+          },
+          {
+            "verse": "Denn alles, was von Gott geboren ist, überwindet die Welt; und unser Glaube ist der Sieg, der die Welt überwunden hat.",
+            "reference": "1. Johannes 5:4"
+          },
+          {
+            "verse": "Jesus aber antwortete und sprach zu ihnen: Wahrlich ich sage euch: So ihr Glauben habt und nicht zweifelt, so werdet ihr nicht allein solches mit dem Feigenbaum tun, sondern, so ihr werdet sagen zu diesem Berge: Hebe dich auf und wirf dich ins Meer! so wird's geschehen.",
+            "reference": "Matthäus 21:21"
+          },
+          {
+            "verse": "Sintemal darin offenbart wird die Gerechtigkeit, die vor Gott gilt, welche kommt aus Glauben in Glauben; wie denn geschrieben steht: “Der Gerechte wird seines Glaubens leben.”",
+            "reference": "Römer 1:17"
+          },
+          {
+            "verse": "Und alles, was ihr bittet im Gebet, so ihr glaubet, werdet ihr's empfangen.",
+            "reference": "Matthäus 21:22"
+          },
+          {
+            "verse": "Denn bei Gott ist kein Ding unmöglich.",
+            "reference": "Lukas 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Dies ist der Tag, den der HERR macht; lasset uns freuen und fröhlich darinnen sein.",
+            "reference": "Psalm 118:24"
+          },
+          {
+            "verse": "Die Güte des HERRN ist's, daß wir nicht gar aus sind; seine Barmherzigkeit hat noch kein Ende, sondern sie ist alle Morgen neu, und deine Treue ist groß.",
+            "reference": "Klagelieder 3:22-23"
+          },
+          {
+            "verse": "HERR, frühe wollest du meine Stimme hören; frühe will ich mich zu dir schicken und aufmerken.",
+            "reference": "Psalm 5:3"
+          },
+          {
+            "verse": "Wache auf, meine Ehre, wache auf, Psalter und Harfe! Mit der Frühe will ich aufwachen.",
+            "reference": "Psalm 57:8"
+          },
+          {
+            "verse": "Laß mich frühe hören deine Gnade; denn ich hoffe auf dich. Tue mir kund den Weg, darauf ich gehen soll; denn mich verlangt nach dir.",
+            "reference": "Psalm 143:8"
+          },
+          {
+            "verse": "Fülle uns früh mit deiner Gnade, so wollen wir rühmen und fröhlich sein unser Leben lang.",
+            "reference": "Psalm 90:14"
+          },
+          {
+            "verse": "Ein Psalm Davids. Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich fürchten! Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen!",
+            "reference": "Psalm 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Danket dem HERRN; denn er ist freundlich, und seine Güte währet ewiglich.",
+            "reference": "Psalm 107:1"
+          },
+          {
+            "verse": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden.",
+            "reference": "Philipper 4:6"
+          },
+          {
+            "verse": "die sollen dem HERRN danken für seine Güte und für seine Wunder, die er an den Menschenkindern tut,",
+            "reference": "Psalm 107:8"
+          },
+          {
+            "verse": "seid dankbar in allen Dingen; denn das ist der Wille Gottes in Christo Jesu an euch.",
+            "reference": "1. Thessalonicher 5:18"
+          },
+          {
+            "verse": "Ein Psalm Davids, von der schönen Jugend, vorzusingen. Ich danke dem HERRN von ganzem Herzen und erzähle alle deine Wunder.",
+            "reference": "Psalm 9:1"
+          },
+          {
+            "verse": "Alle gute Gabe und alle vollkommene Gabe kommt von obenherab, von dem Vater des Lichts, bei welchem ist keine Veränderung noch Wechsel des Lichtes und der Finsternis.",
+            "reference": "Jakobus 1:17"
+          },
+          {
+            "verse": "Danket dem HERRN; denn er ist freundlich, und seine Güte währet ewiglich.",
+            "reference": "1. Chronik 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, Ewig-Vater Friedefürst;",
+            "reference": "Jesaja 9:6"
+          },
+          {
+            "verse": "Und der Engel sprach zu ihnen: Fürchtet euch nicht! siehe, ich verkündige euch große Freude, die allem Volk widerfahren wird; denn euch ist heute der Heiland geboren, welcher ist Christus, der HERR, in der Stadt Davids.",
+            "reference": "Lukas 2:10-11"
+          },
+          {
+            "verse": "Und sie gebar ihren ersten Sohn und wickelte ihn in Windeln und legte ihn in eine Krippe; denn sie hatten sonst keinen Raum in der Herberge.",
+            "reference": "Lukas 2:7"
+          },
+          {
+            "verse": "Ehre sei Gott in der Höhe und Frieden auf Erden und den Menschen ein Wohlgefallen.",
+            "reference": "Lukas 2:14"
+          },
+          {
+            "verse": "“Siehe, eine Jungfrau wird schwanger sein und einen Sohn gebären, und sie werden seinen Namen Immanuel heißen”, das ist verdolmetscht: Gott mit uns.",
+            "reference": "Matthäus 1:23"
+          },
+          {
+            "verse": "Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine Herrlichkeit, eine Herrlichkeit als des eingeborenen Sohnes vom Vater, voller Gnade und Wahrheit.",
+            "reference": "Johannes 1:14"
+          },
+          {
+            "verse": "Da aber die Zeit erfüllet ward, sandte Gott seinen Sohn, geboren von einem Weibe und unter das Gesetz getan,",
+            "reference": "Galater 4:4"
+          },
+          {
+            "verse": "denn euch ist heute der Heiland geboren, welcher ist Christus, der HERR, in der Stadt Davids.",
+            "reference": "Lukas 2:11"
+          },
+          {
+            "verse": "Das Volk das im Finstern wandelt, sieht ein großes Licht; und über die da wohnen im finstern Lande, scheint es hell.",
+            "reference": "Jesaja 9:2"
+          },
+          {
+            "verse": "Und das habt zum Zeichen: ihr werdet finden das Kind in Windeln gewickelt und in einer Krippe liegen.",
+            "reference": "Lukas 2:12"
+          },
+          {
+            "verse": "Und die Hirten kehrten wieder um, priesen und lobten Gott um alles, was sie gehört und gesehen hatten, wie denn zu ihnen gesagt war.",
+            "reference": "Lukas 2:20"
+          },
+          {
+            "verse": "Gott aber sei Dank für seine unaussprechliche Gabe!",
+            "reference": "2. Korinther 9:15"
+          },
+          {
+            "verse": "Denn es ist erschienen die heilsame Gnade Gottes allen Menschen",
+            "reference": "Titus 2:11"
+          },
+          {
+            "verse": "welcher ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor allen Kreaturen.",
+            "reference": "Kolosser 1:15"
+          },
+          {
+            "verse": "Und alsbald war da bei dem Engel die Menge der himmlischen Heerscharen, die lobten Gott und sprachen: Ehre sei Gott in der Höhe und Frieden auf Erden und den Menschen ein Wohlgefallen.",
+            "reference": "Lukas 2:13-14"
+          },
+          {
+            "verse": "Das war das wahrhaftige Licht, welches alle Menschen erleuchtet, die in diese Welt kommen.",
+            "reference": "Johannes 1:9"
+          },
+          {
+            "verse": "Und Maria sprach: Meine Seele erhebt den HERRN, und mein Geist freuet sich Gottes, meines Heilands;",
+            "reference": "Lukas 1:46-47"
+          },
+          {
+            "verse": "Der Engel antwortete und sprach zu ihr: Der heilige Geist wird über dich kommen, und die Kraft des Höchsten wird dich überschatten; darum wird auch das Heilige, das von dir geboren wird, Gottes Sohn genannt werden.",
+            "reference": "Lukas 1:35"
+          },
+          {
+            "verse": "Und sie kamen eilend und fanden beide, Maria und Joseph, dazu das Kind in der Krippe liegen.",
+            "reference": "Lukas 2:16"
+          },
+          {
+            "verse": "Und du Bethlehem Ephrata, die du klein bist unter den Städten in Juda, aus dir soll mir kommen, der in Israel HERR sei, welches Ausgang von Anfang und von Ewigkeit her gewesen ist.",
+            "reference": "Micha 5:2"
+          },
+          {
+            "verse": "Aber das Kind wuchs und ward stark im Geist, voller Weisheit, und Gottes Gnade war bei ihm.",
+            "reference": "Lukas 2:40"
+          },
+          {
+            "verse": "Und wir haben gesehen und zeugen, daß der Vater den Sohn gesandt hat zum Heiland der Welt.",
+            "reference": "1. Johannes 4:14"
+          },
+          {
+            "verse": "Daran ist erschienen die Liebe Gottes gegen uns, daß Gott seinen eingeborenen Sohn gesandt hat in die Welt, daß wir durch ihn leben sollen.",
+            "reference": "1. Johannes 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Er ist nicht hier; er ist auferstanden. Gedenket daran, wie er euch sagte, da er noch in Galiläa war",
+            "reference": "Lukas 24:6"
+          },
+          {
+            "verse": "Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich stürbe;",
+            "reference": "Johannes 11:25"
+          },
+          {
+            "verse": "Darum preiset Gott seine Liebe gegen uns, daß Christus für uns gestorben ist, da wir noch Sünder waren.",
+            "reference": "Römer 5:8"
+          },
+          {
+            "verse": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der uns nach seiner Barmherzigkeit wiedergeboren hat zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten,",
+            "reference": "1. Petrus 1:3"
+          },
+          {
+            "verse": "“Der Tod ist verschlungen in den Sieg. Tod, wo ist dein Stachel? Hölle, wo ist dein Sieg?”",
+            "reference": "1. Korinther 15:55"
+          },
+          {
+            "verse": "Sintemal durch einen Menschen der Tod und durch einen Menschen die Auferstehung der Toten kommt.",
+            "reference": "1. Korinther 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

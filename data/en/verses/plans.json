@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
+            "reference": "Isaiah 26:3"
+          },
+          {
+            "verse": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+            "reference": "Numbers 6:24-26"
+          },
+          {
+            "verse": "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”",
+            "reference": "John 16:33"
+          },
+          {
+            "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+            "reference": "Philippians 4:6-7"
+          },
+          {
+            "verse": "Depart from evil, and do good. Seek peace, and pursue it.",
+            "reference": "Psalm 34:14"
+          },
+          {
+            "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+            "reference": "Romans 15:13"
+          },
+          {
+            "verse": "Those who love your law have great peace. Nothing causes them to stumble.",
+            "reference": "Psalm 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
+            "reference": "Isaiah 26:3"
+          },
+          {
+            "verse": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+            "reference": "Numbers 6:24-26"
+          },
+          {
+            "verse": "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”",
+            "reference": "John 16:33"
+          },
+          {
+            "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+            "reference": "Philippians 4:6-7"
+          },
+          {
+            "verse": "Depart from evil, and do good. Seek peace, and pursue it.",
+            "reference": "Psalm 34:14"
+          },
+          {
+            "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+            "reference": "Romans 15:13"
+          },
+          {
+            "verse": "Those who love your law have great peace. Nothing causes them to stumble.",
+            "reference": "Psalm 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.",
+            "reference": "Jeremiah 29:11"
+          },
+          {
+            "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+            "reference": "Romans 15:13"
+          },
+          {
+            "verse": "Now faith is assurance of things hoped for, proof of things not seen.",
+            "reference": "Hebrews 11:1"
+          },
+          {
+            "verse": "rejoicing in hope, enduring in troubles, continuing steadfastly in prayer,",
+            "reference": "Romans 12:12"
+          },
+          {
+            "verse": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+            "reference": "Isaiah 40:31"
+          },
+          {
+            "verse": "“The LORD is my portion,” says my soul. “Therefore I will hope in him.”",
+            "reference": "Lamentations 3:24"
+          },
+          {
+            "verse": "Now, Lord, what do I wait for? My hope is in you.",
+            "reference": "Psalm 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Now faith is assurance of things hoped for, proof of things not seen.",
+            "reference": "Hebrews 11:1"
+          },
+          {
+            "verse": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,",
+            "reference": "Ephesians 2:8"
+          },
+          {
+            "verse": "Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him.",
+            "reference": "Hebrews 11:6"
+          },
+          {
+            "verse": "for we walk by faith, not by sight.",
+            "reference": "2 Corinthians 5:7"
+          },
+          {
+            "verse": "Jesus said to him, “If you can believe, all things are possible to him who believes.”",
+            "reference": "Mark 9:23"
+          },
+          {
+            "verse": "Trust in the LORD with all your heart, and don’t lean on your own understanding.",
+            "reference": "Proverbs 3:5"
+          },
+          {
+            "verse": "So faith comes by hearing, and hearing by the word of God.",
+            "reference": "Romans 10:17"
+          },
+          {
+            "verse": "I can do all things through Christ who strengthens me.",
+            "reference": "Philippians 4:13"
+          },
+          {
+            "verse": "But let him ask in faith, without any doubting, for he who doubts is like a wave of the sea, driven by the wind and tossed.",
+            "reference": "James 1:6"
+          },
+          {
+            "verse": "For whatever is born of God overcomes the world. This is the victory that has overcome the world: your faith.",
+            "reference": "1 John 5:4"
+          },
+          {
+            "verse": "Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done.",
+            "reference": "Matthew 21:21"
+          },
+          {
+            "verse": "For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”",
+            "reference": "Romans 1:17"
+          },
+          {
+            "verse": "All things, whatever you ask in prayer, believing, you will receive.”",
+            "reference": "Matthew 21:22"
+          },
+          {
+            "verse": "For nothing spoken by God is impossible.”",
+            "reference": "Luke 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "This is the day that the LORD has made. We will rejoice and be glad in it!",
+            "reference": "Psalm 118:24"
+          },
+          {
+            "verse": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+            "reference": "Lamentations 3:22-23"
+          },
+          {
+            "verse": "LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.",
+            "reference": "Psalm 5:3"
+          },
+          {
+            "verse": "Wake up, my glory! Wake up, lute and harp! I will wake up the dawn.",
+            "reference": "Psalm 57:8"
+          },
+          {
+            "verse": "Cause me to hear your loving kindness in the morning, for I trust in you. Cause me to know the way in which I should walk, for I lift up my soul to you.",
+            "reference": "Psalm 143:8"
+          },
+          {
+            "verse": "Satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days.",
+            "reference": "Psalm 90:14"
+          },
+          {
+            "verse": "By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+            "reference": "Psalm 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+            "reference": "Psalm 107:1"
+          },
+          {
+            "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+            "reference": "Philippians 4:6"
+          },
+          {
+            "verse": "Let them praise the LORD for his loving kindness, for his wonderful deeds to the children of men!",
+            "reference": "Psalm 107:8"
+          },
+          {
+            "verse": "In everything give thanks, for this is the will of God in Christ Jesus toward you.",
+            "reference": "1 Thessalonians 5:18"
+          },
+          {
+            "verse": "For the Chief Musician. Set to “The Death of the Son.” A Psalm by David. I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.",
+            "reference": "Psalm 9:1"
+          },
+          {
+            "verse": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+            "reference": "James 1:17"
+          },
+          {
+            "verse": "Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+            "reference": "1 Chronicles 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+            "reference": "Isaiah 9:6"
+          },
+          {
+            "verse": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+            "reference": "Luke 2:10-11"
+          },
+          {
+            "verse": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.",
+            "reference": "Luke 2:7"
+          },
+          {
+            "verse": "“Glory to God in the highest, on earth peace, good will toward men.”",
+            "reference": "Luke 2:14"
+          },
+          {
+            "verse": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”",
+            "reference": "Matthew 1:23"
+          },
+          {
+            "verse": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+            "reference": "John 3:16"
+          },
+          {
+            "verse": "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
+            "reference": "John 1:14"
+          },
+          {
+            "verse": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law,",
+            "reference": "Galatians 4:4"
+          },
+          {
+            "verse": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+            "reference": "Luke 2:11"
+          },
+          {
+            "verse": "The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death.",
+            "reference": "Isaiah 9:2"
+          },
+          {
+            "verse": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”",
+            "reference": "Luke 2:12"
+          },
+          {
+            "verse": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.",
+            "reference": "Luke 2:20"
+          },
+          {
+            "verse": "Now thanks be to God for his unspeakable gift!",
+            "reference": "2 Corinthians 9:15"
+          },
+          {
+            "verse": "For the grace of God has appeared, bringing salvation to all men,",
+            "reference": "Titus 2:11"
+          },
+          {
+            "verse": "He is the image of the invisible God, the firstborn of all creation.",
+            "reference": "Colossians 1:15"
+          },
+          {
+            "verse": "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying, “Glory to God in the highest, on earth peace, good will toward men.”",
+            "reference": "Luke 2:13-14"
+          },
+          {
+            "verse": "The true light that enlightens everyone was coming into the world.",
+            "reference": "John 1:9"
+          },
+          {
+            "verse": "Mary said, “My soul magnifies the Lord. My spirit has rejoiced in God my Savior,",
+            "reference": "Luke 1:46-47"
+          },
+          {
+            "verse": "The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God.",
+            "reference": "Luke 1:35"
+          },
+          {
+            "verse": "They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough.",
+            "reference": "Luke 2:16"
+          },
+          {
+            "verse": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.",
+            "reference": "Micah 5:2"
+          },
+          {
+            "verse": "The child was growing, and was becoming strong in spirit, being filled with wisdom, and the grace of God was upon him.",
+            "reference": "Luke 2:40"
+          },
+          {
+            "verse": "We have seen and testify that the Father has sent the Son as the Savior of the world.",
+            "reference": "1 John 4:14"
+          },
+          {
+            "verse": "By this God’s love was revealed in us, that God has sent his only born Son into the world that we might live through him.",
+            "reference": "1 John 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "He isn’t here, but is risen. Remember what he told you when he was still in Galilee,",
+            "reference": "Luke 24:6"
+          },
+          {
+            "verse": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+            "reference": "John 3:16"
+          },
+          {
+            "verse": "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.",
+            "reference": "John 11:25"
+          },
+          {
+            "verse": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+            "reference": "Romans 5:8"
+          },
+          {
+            "verse": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,",
+            "reference": "1 Peter 1:3"
+          },
+          {
+            "verse": "“Death, where is your sting? Hades, where is your victory?”",
+            "reference": "1 Corinthians 15:55"
+          },
+          {
+            "verse": "For since death came by man, the resurrection of the dead also came by man.",
+            "reference": "1 Corinthians 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

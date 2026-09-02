@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Het is een bevestigd voornemen, Gij zult allerlei vrede bewaren, want men heeft op U vertrouwd.",
+            "reference": "Jesaja 26:3"
+          },
+          {
+            "verse": "De HEERE zegene u, en behoede u! De HEERE doe Zijn aangezicht over u lichten, en zij u genadig! De HEERE verheffe Zijn aangezicht over u, en geve u vrede!",
+            "reference": "Numeri 6:24-26"
+          },
+          {
+            "verse": "Deze dingen heb Ik tot u gesproken, opdat gij in Mij vrede hebt. In de wereld zult gij verdrukking hebben, maar hebt goeden moed, Ik heb de wereld overwonnen.",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Weest in geen ding bezorgd; maar laat uw begeerten in alles, door bidden en smeken, met dankzegging bekend worden bij God; En de vrede Gods, die alle verstand te boven gaat, zal uw harten en uw zinnen bewaren in Christus Jezus.",
+            "reference": "Filippenzen 4:6-7"
+          },
+          {
+            "verse": "(34:15) Samech. Wijk af van het kwaad, en doe het goede; zoek den vrede, en jaag dien na.",
+            "reference": "Psalmen 34:14"
+          },
+          {
+            "verse": "De God nu der hoop vervulle ulieden met alle blijdschap en vrede in het geloven, opdat gij overvloedig moogt zijn in de hoop, door de kracht des Heiligen Geestes.",
+            "reference": "Romeinen 15:13"
+          },
+          {
+            "verse": "Die Uw wet beminnen, hebben groten vrede, en zij hebben geen aanstoot.",
+            "reference": "Psalmen 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Het is een bevestigd voornemen, Gij zult allerlei vrede bewaren, want men heeft op U vertrouwd.",
+            "reference": "Jesaja 26:3"
+          },
+          {
+            "verse": "De HEERE zegene u, en behoede u! De HEERE doe Zijn aangezicht over u lichten, en zij u genadig! De HEERE verheffe Zijn aangezicht over u, en geve u vrede!",
+            "reference": "Numeri 6:24-26"
+          },
+          {
+            "verse": "Deze dingen heb Ik tot u gesproken, opdat gij in Mij vrede hebt. In de wereld zult gij verdrukking hebben, maar hebt goeden moed, Ik heb de wereld overwonnen.",
+            "reference": "Johannes 16:33"
+          },
+          {
+            "verse": "Weest in geen ding bezorgd; maar laat uw begeerten in alles, door bidden en smeken, met dankzegging bekend worden bij God; En de vrede Gods, die alle verstand te boven gaat, zal uw harten en uw zinnen bewaren in Christus Jezus.",
+            "reference": "Filippenzen 4:6-7"
+          },
+          {
+            "verse": "(34:15) Samech. Wijk af van het kwaad, en doe het goede; zoek den vrede, en jaag dien na.",
+            "reference": "Psalmen 34:14"
+          },
+          {
+            "verse": "De God nu der hoop vervulle ulieden met alle blijdschap en vrede in het geloven, opdat gij overvloedig moogt zijn in de hoop, door de kracht des Heiligen Geestes.",
+            "reference": "Romeinen 15:13"
+          },
+          {
+            "verse": "Die Uw wet beminnen, hebben groten vrede, en zij hebben geen aanstoot.",
+            "reference": "Psalmen 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Want Ik weet de gedachten, die Ik over u denk, spreekt de HEERE, gedachten des vredes, en niet des kwaads, dat Ik u geve het einde en de verwachting.",
+            "reference": "Jeremia 29:11"
+          },
+          {
+            "verse": "De God nu der hoop vervulle ulieden met alle blijdschap en vrede in het geloven, opdat gij overvloedig moogt zijn in de hoop, door de kracht des Heiligen Geestes.",
+            "reference": "Romeinen 15:13"
+          },
+          {
+            "verse": "Het geloof nu is een vaste grond der dingen, die men hoopt, en een bewijs der zaken, die men niet ziet.",
+            "reference": "Hebreeën 11:1"
+          },
+          {
+            "verse": "Verblijdt u in de hoop. Zijt geduldig in de verdrukking. Volhardt in het gebed.",
+            "reference": "Romeinen 12:12"
+          },
+          {
+            "verse": "Maar dien den HEERE verwachten, zullen de kracht vernieuwen; zij zullen opvaren met vleugelen, gelijk de arenden; zij zullen lopen, en niet moede worden; zij zullen wandelen, en niet mat worden.",
+            "reference": "Jesaja 40:31"
+          },
+          {
+            "verse": "Cheth. De HEERE is mijn Deel, zegt mijn ziel, daarom zal ik op Hem hopen.",
+            "reference": "Klaagliederen 3:24"
+          },
+          {
+            "verse": "(39:8) En nu, wat verwacht ik, o HEERE! Mijn hoop, die is op U.",
+            "reference": "Psalmen 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Het geloof nu is een vaste grond der dingen, die men hoopt, en een bewijs der zaken, die men niet ziet.",
+            "reference": "Hebreeën 11:1"
+          },
+          {
+            "verse": "Want uit genade zijt gij zalig geworden door het geloof; en dat niet uit u, het is Gods gave;",
+            "reference": "Efeze 2:8"
+          },
+          {
+            "verse": "Maar zonder geloof is het onmogelijk Gode te behagen. Want die tot God komt, moet geloven, dat Hij is, en een Beloner is dergenen, die Hem zoeken.",
+            "reference": "Hebreeën 11:6"
+          },
+          {
+            "verse": "(Want wij wandelen door geloof en niet door aanschouwen.)",
+            "reference": "2 Korinthe 5:7"
+          },
+          {
+            "verse": "En Jezus zeide tot hem: Zo gij kunt geloven, alle dingen zijn mogelijk dengene, die gelooft.",
+            "reference": "Markus 9:23"
+          },
+          {
+            "verse": "Vertrouw op den HEERE met uw ganse hart, en steun op uw verstand niet.",
+            "reference": "Spreuken 3:5"
+          },
+          {
+            "verse": "Zo is dan het geloof uit het gehoor, en het gehoor door het Woord Gods,",
+            "reference": "Romeinen 10:17"
+          },
+          {
+            "verse": "Ik vermag alle dingen door Christus, Die mij kracht geeft.",
+            "reference": "Filippenzen 4:13"
+          },
+          {
+            "verse": "Maar dat hij ze begere in geloof, niet twijfelende; want die twijfelt, is een baar der zee gelijk, die van den wind gedreven en op- en nedergeworpen wordt.",
+            "reference": "Jakobus 1:6"
+          },
+          {
+            "verse": "Want al wat uit God geboren is, overwint de wereld; en dit is de overwinning, die de wereld overwint, namelijk ons geloof.",
+            "reference": "1 Johannes 5:4"
+          },
+          {
+            "verse": "Doch Jezus, antwoordende, zeide tot hen: Voorwaar zeg Ik u: Indien gij geloof hadt, en niet twijfeldet, gij zoudt niet alleenlijk doen, hetgeen den vijgeboom is geschied; maar indien gij ook tot dezen berg zeidet: Word opgeheven en in de zee geworpen! het zou geschieden.",
+            "reference": "Mattheüs 21:21"
+          },
+          {
+            "verse": "Want de rechtvaardigheid Gods wordt in hetzelve geopenbaard uit geloof tot geloof; gelijk geschreven is: Maar de rechtvaardige zal uit het geloof leven.",
+            "reference": "Romeinen 1:17"
+          },
+          {
+            "verse": "En al wat gij zult begeren in het gebed, gelovende, zult gij ontvangen.",
+            "reference": "Mattheüs 21:22"
+          },
+          {
+            "verse": "Want geen ding zal bij God onmogelijk zijn.",
+            "reference": "Lukas 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Dit is de dag, dien de HEERE gemaakt heeft; laat ons op denzelven ons verheugen, en verblijd zijn.",
+            "reference": "Psalmen 118:24"
+          },
+          {
+            "verse": "Cheth. Het zijn de goedertierenheden des HEEREN, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben; Cheth. Zij zijn allen morgen nieuw, Uw trouw is groot.",
+            "reference": "Klaagliederen 3:22-23"
+          },
+          {
+            "verse": "(5:4) Des morgens, HEERE, zult Gij mijn stem horen; des morgens zal ik mij tot U schikken, en wacht houden.",
+            "reference": "Psalmen 5:3"
+          },
+          {
+            "verse": "(57:9) Waak op, mijn eer! waak op, gij, luit en harp! ik zal in den dageraad opwaken.",
+            "reference": "Psalmen 57:8"
+          },
+          {
+            "verse": "Doe mij Uw goedertierenheid in den morgenstond horen, want ik betrouw op U; maak mij bekend den weg, dien ik te gaan heb, want ik hef mijn ziel tot U op.",
+            "reference": "Psalmen 143:8"
+          },
+          {
+            "verse": "Verzadig ons in den morgenstond met Uw goedertierenheid, zo zullen wij juichen, en verblijd zijn in al onze dagen.",
+            "reference": "Psalmen 90:14"
+          },
+          {
+            "verse": "Een psalm van David. De HEERE is mijn Licht en mijn Heil, voor wien zou ik vrezen? De HEERE is mijns levens kracht, voor wien zou ik vervaard zijn?",
+            "reference": "Psalmen 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Looft den HEERE, want Hij is goed; want Zijn goedertierenheid is in der eeuwigheid.",
+            "reference": "Psalmen 107:1"
+          },
+          {
+            "verse": "Weest in geen ding bezorgd; maar laat uw begeerten in alles, door bidden en smeken, met dankzegging bekend worden bij God;",
+            "reference": "Filippenzen 4:6"
+          },
+          {
+            "verse": "Laat hen voor den HEERE Zijn goedertierenheid loven, en Zijn wonderwerken voor de kinderen der mensen;",
+            "reference": "Psalmen 107:8"
+          },
+          {
+            "verse": "Dankt God in alles; want dit is de wil van God in Christus Jezus over u.",
+            "reference": "1 Thessalonicenzen 5:18"
+          },
+          {
+            "verse": "Een psalm van David, voor den opperzangmeester, op Muth-Labben. (9:2) Ik zal den HEERE loven met mijn ganse hart; ik zal al Uw wonderen vertellen.",
+            "reference": "Psalmen 9:1"
+          },
+          {
+            "verse": "Alle goede gave, en alle volmaakte gifte is van boven, van den Vader der lichten afkomende, bij Welken geen verandering is, of schaduw van omkering.",
+            "reference": "Jakobus 1:17"
+          },
+          {
+            "verse": "Looft den HEERE, want Hij is goed, want Zijn goedertierenheid is tot in eeuwigheid.",
+            "reference": "1 Kronieken 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "(9:5) Want een Kind is ons geboren, een Zoon is ons gegeven, en de heerschappij is op Zijn schouder; en men noemt Zijn naam Wonderlijk, Raad, Sterke God, Vader der eeuwigheid, Vredevorst;",
+            "reference": "Jesaja 9:6"
+          },
+          {
+            "verse": "En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal; Namelijk dat u heden geboren is de Zaligmaker, welke is Christus, de Heere, in de stad Davids.",
+            "reference": "Lukas 2:10-11"
+          },
+          {
+            "verse": "En zij baarde haar eerstgeboren Zoon, en wond Hem in doeken, en leide Hem neder in de kribbe, omdat voor henlieden geen plaats was in de herberg.",
+            "reference": "Lukas 2:7"
+          },
+          {
+            "verse": "Ere zij God in de hoogste hemelen, en vrede op aarde, in de mensen een welbehagen.",
+            "reference": "Lukas 2:14"
+          },
+          {
+            "verse": "Ziet, de maagd zal zwanger worden, en een Zoon baren, en gij zult Zijn naam heten Emmanuel; hetwelk is, overgezet zijnde, God met ons.",
+            "reference": "Mattheüs 1:23"
+          },
+          {
+            "verse": "Want alzo lief heeft God de wereld gehad, dat Hij Zijn eniggeboren Zoon gegeven heeft, opdat een iegelijk die in Hem gelooft, niet verderve, maar het eeuwige leven hebbe.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "En het Woord is vlees geworden, en heeft onder ons gewoond (en wij hebben Zijn heerlijkheid aanschouwd, een heerlijkheid als des Eniggeborenen van den Vader), vol van genade en waarheid.",
+            "reference": "Johannes 1:14"
+          },
+          {
+            "verse": "Maar wanneer de volheid des tijds gekomen is, heeft God Zijn Zoon uitgezonden, geworden uit een vrouw, geworden onder de wet;",
+            "reference": "Galaten 4:4"
+          },
+          {
+            "verse": "Namelijk dat u heden geboren is de Zaligmaker, welke is Christus, de Heere, in de stad Davids.",
+            "reference": "Lukas 2:11"
+          },
+          {
+            "verse": "(9:1) Het volk, dat in duisternis wandelt, zal een groot licht zien; degenen, die wonen in het land van de schaduw des doods, over dezelve zal een licht schijnen.",
+            "reference": "Jesaja 9:2"
+          },
+          {
+            "verse": "En dit zal u het teken zijn: gij zult het Kindeken vinden in doeken gewonden, en liggende in de kribbe.",
+            "reference": "Lukas 2:12"
+          },
+          {
+            "verse": "En de herders keerde wederom, verheerlijkende en prijzende God over alles, wat zij gehoord en gezien hadden, gelijk tot hen gesproken was.",
+            "reference": "Lukas 2:20"
+          },
+          {
+            "verse": "Doch Gode zij dank voor Zijn onuitsprekelijke gave.",
+            "reference": "2 Korinthe 9:15"
+          },
+          {
+            "verse": "Want de zaligmakende genade Gods is verschenen aan alle mensen.",
+            "reference": "Titus 2:11"
+          },
+          {
+            "verse": "Dewelke het Beeld is des onzienlijken Gods, de Eerstgeborene aller kreaturen.",
+            "reference": "Kolossenzen 1:15"
+          },
+          {
+            "verse": "En van stonde aan was er met den engel een menigte des hemelsen heirlegers, prijzende God en zeggende: Ere zij God in de hoogste hemelen, en vrede op aarde, in de mensen een welbehagen.",
+            "reference": "Lukas 2:13-14"
+          },
+          {
+            "verse": "Dit was het waarachtige Licht, Hetwelk verlicht een iegelijk mens, komende in de wereld.",
+            "reference": "Johannes 1:9"
+          },
+          {
+            "verse": "En Maria zeide: Mijn ziel maakt groot den Heere; En mijn geest verheugt zich in God, mijn Zaligmaker;",
+            "reference": "Lukas 1:46-47"
+          },
+          {
+            "verse": "En de engel, antwoordende, zeide tot haar: De Heilige Geest zal over u komen, en de kracht des Allerhoogsten zal u overschaduwen; daarom ook, dat Heilige, Dat uit u geboren zal worden, zal Gods Zoon genaamd worden.",
+            "reference": "Lukas 1:35"
+          },
+          {
+            "verse": "En zij kwamen met haast, en vonden Maria en Jozef, en het Kindeken liggende in de kribbe.",
+            "reference": "Lukas 2:16"
+          },
+          {
+            "verse": "(5:1) En gij, Bethlehem Efratha! zijt gij klein om te wezen onder de duizenden van Juda? Uit u zal Mij voortkomen, Die een Heerser zal zijn in Israel, en Wiens uitgangen zijn van ouds, van de dagen der eeuwigheid.",
+            "reference": "Micha 5:2"
+          },
+          {
+            "verse": "En het Kindeken wies op, en werd gesterkt in den geest, en vervuld met wijsheid; en de genade Gods was over Hem.",
+            "reference": "Lukas 2:40"
+          },
+          {
+            "verse": "En wij hebben het aanschouwd, en getuigen, dat de Vader Zijn Zoon gezonden heeft tot een Zaligmaker der wereld.",
+            "reference": "1 Johannes 4:14"
+          },
+          {
+            "verse": "Hierin is de liefde Gods jegens ons geopenbaard, dat God Zijn eniggeboren Zoon gezonden heeft in de wereld, opdat wij zouden leven door Hem.",
+            "reference": "1 Johannes 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Hij is hier niet, maar Hij is opgestaan. Gedenkt, hoe Hij tot u gesproken heeft, als Hij nog in Galilea was,",
+            "reference": "Lukas 24:6"
+          },
+          {
+            "verse": "Want alzo lief heeft God de wereld gehad, dat Hij Zijn eniggeboren Zoon gegeven heeft, opdat een iegelijk die in Hem gelooft, niet verderve, maar het eeuwige leven hebbe.",
+            "reference": "Johannes 3:16"
+          },
+          {
+            "verse": "Jezus zeide tot haar: Ik ben de Opstanding en het Leven; die in Mij gelooft zal leven, al ware hij ook gestorven;",
+            "reference": "Johannes 11:25"
+          },
+          {
+            "verse": "Maar God bevestigt Zijn liefde jegens ons, dat Christus voor ons gestorven is, als wij nog zondaars waren.",
+            "reference": "Romeinen 5:8"
+          },
+          {
+            "verse": "Geloofd zij de God en Vader van onzen Heere Jezus Christus, Die naar Zijn grote barmhartigheid ons heeft wedergeboren, tot een levende hoop, door de opstanding van Jezus Christus uit de doden.",
+            "reference": "1 Petrus 1:3"
+          },
+          {
+            "verse": "Dood, waar is uw prikkel? Hel, waar is uw overwinning?",
+            "reference": "1 Korinthe 15:55"
+          },
+          {
+            "verse": "Want dewijl de dood door een mens is, zo is ook de opstanding der doden door een Mens.",
+            "reference": "1 Korinthe 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

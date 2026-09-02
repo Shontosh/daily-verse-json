@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Tu guardarás em completa paz aquele que tem firme entendimento, pois ele confia em ti.",
+            "reference": "Isaías 26:3"
+          },
+          {
+            "verse": "O SENHOR te abençoe, e te guarde: Faça resplandecer o SENHOR seu rosto sobre ti, e tenha de ti misericórdia: O SENHOR levante a ti seu rosto, e ponha em ti paz.",
+            "reference": "Números 6:24-26"
+          },
+          {
+            "verse": "Estas coisas tenho vos dito para que tenhais paz em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo.",
+            "reference": "João 16:33"
+          },
+          {
+            "verse": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus; e a paz de Deus, que excede todo entendimento, guardará os vossos corações e as vossas mentes em Cristo Jesus.",
+            "reference": "Filipenses 4:6-7"
+          },
+          {
+            "verse": "Desvia-te do mal, e faze o bem; busca a paz, e segue-a.",
+            "reference": "Salmos 34:14"
+          },
+          {
+            "verse": "O Deus da esperança vos encha de toda alegria e paz na fé, para que abundeis em esperança no poder do Espírito Santo.",
+            "reference": "Romanos 15:13"
+          },
+          {
+            "verse": "Muita paz têm aqueles que amam a tua lei; e para eles não há tropeço.",
+            "reference": "Salmos 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Tu guardarás em completa paz aquele que tem firme entendimento, pois ele confia em ti.",
+            "reference": "Isaías 26:3"
+          },
+          {
+            "verse": "O SENHOR te abençoe, e te guarde: Faça resplandecer o SENHOR seu rosto sobre ti, e tenha de ti misericórdia: O SENHOR levante a ti seu rosto, e ponha em ti paz.",
+            "reference": "Números 6:24-26"
+          },
+          {
+            "verse": "Estas coisas tenho vos dito para que tenhais paz em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo.",
+            "reference": "João 16:33"
+          },
+          {
+            "verse": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus; e a paz de Deus, que excede todo entendimento, guardará os vossos corações e as vossas mentes em Cristo Jesus.",
+            "reference": "Filipenses 4:6-7"
+          },
+          {
+            "verse": "Desvia-te do mal, e faze o bem; busca a paz, e segue-a.",
+            "reference": "Salmos 34:14"
+          },
+          {
+            "verse": "O Deus da esperança vos encha de toda alegria e paz na fé, para que abundeis em esperança no poder do Espírito Santo.",
+            "reference": "Romanos 15:13"
+          },
+          {
+            "verse": "Muita paz têm aqueles que amam a tua lei; e para eles não há tropeço.",
+            "reference": "Salmos 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança.",
+            "reference": "Jeremias 29:11"
+          },
+          {
+            "verse": "O Deus da esperança vos encha de toda alegria e paz na fé, para que abundeis em esperança no poder do Espírito Santo.",
+            "reference": "Romanos 15:13"
+          },
+          {
+            "verse": "Ora, a fé é a certeza das coisas que se esperam, e a prova das coisas que não se veem.",
+            "reference": "Hebreus 11:1"
+          },
+          {
+            "verse": "Alegrai-vos na esperança. Sede pacientes na aflição. Perseverai na oração.",
+            "reference": "Romanos 12:12"
+          },
+          {
+            "verse": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão.",
+            "reference": "Isaías 40:31"
+          },
+          {
+            "verse": "O SENHOR é minha porção, diz a minha alma; portanto nele esperarei.",
+            "reference": "Lamentações 3:24"
+          },
+          {
+            "verse": "E agora, SENHOR, o que eu espero? Minha esperança [está] em ti.",
+            "reference": "Salmos 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Ora, a fé é a certeza das coisas que se esperam, e a prova das coisas que não se veem.",
+            "reference": "Hebreus 11:1"
+          },
+          {
+            "verse": "Porque pela graça sois salvos, por meio da fé; e isto não [vem] de vós; [é] dom de Deus;",
+            "reference": "Efésios 2:8"
+          },
+          {
+            "verse": "Ora, sem fé é impossível agradar [a Deus] . Pois é necessário que aquele que se aproxima de Deus creia que ele existe, e que ele é recompensador dos que o buscam.",
+            "reference": "Hebreus 11:6"
+          },
+          {
+            "verse": "(Pois andamos pela fé, e não pela vista).",
+            "reference": "2 Coríntios 5:7"
+          },
+          {
+            "verse": "E Jesus lhe disse: Se podes crer, tudo é possível ao que crê.",
+            "reference": "Marcos 9:23"
+          },
+          {
+            "verse": "Confia no SENHOR com todo o teu coração; e não te apoies em teu [próprio] entendimento.",
+            "reference": "Provérbios 3:5"
+          },
+          {
+            "verse": "Portanto, a fé [vem] pelo ouvir, e o ouvir pela palavra de Deus.",
+            "reference": "Romanos 10:17"
+          },
+          {
+            "verse": "Posso todas as coisas em Cristo que me fortalece.",
+            "reference": "Filipenses 4:13"
+          },
+          {
+            "verse": "Porém deves pedi-la em fé, duvidando em nada; pois quem duvida é semelhante à onda do mar que é levada pelo vento, e lançada.",
+            "reference": "Tiago 1:6"
+          },
+          {
+            "verse": "Pois todo aquele que é nascido de Deus vence o mundo; e esta é a vitória que vence o mundo: a nossa fé.",
+            "reference": "1 João 5:4"
+          },
+          {
+            "verse": "Porém Jesus lhes respondeu: Em verdade vos digo: se tiverdes fé, e não duvidardes, vós não somente fareis isto à figueira, mas até se disserdes a este monte: “Levanta-te, e lança-te no mar”, isso se fará.",
+            "reference": "Mateus 21:21"
+          },
+          {
+            "verse": "Pois no Evangelho se revela a justiça de Deus de fé em fé; como está escrito: O justo viverá pela fé.",
+            "reference": "Romanos 1:17"
+          },
+          {
+            "verse": "E tudo o que pedirdes em oração, crendo, recebereis.",
+            "reference": "Mateus 21:22"
+          },
+          {
+            "verse": "Pois para Deus nada será impossível.",
+            "reference": "Lucas 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Este é o dia em que o SENHOR agiu; alegremos e enchamos de alegria nele.",
+            "reference": "Salmos 118:24"
+          },
+          {
+            "verse": "É pelas bondades do SENHOR que não somos consumidos, porque suas misericórdias não têm fim. Elas são novas a cada manhã; grande é a tua fidelidade.",
+            "reference": "Lamentações 3:22-23"
+          },
+          {
+            "verse": "SENHOR, pela manhã ouvirás minha voz; pela manhã apresentarei [meu clamor] a ti, e ficarei esperando.",
+            "reference": "Salmos 5:3"
+          },
+          {
+            "verse": "Desperta-te, ó glória minha! Desperta, lira e harpa; despertarei ao amanhecer.",
+            "reference": "Salmos 57:8"
+          },
+          {
+            "verse": "De madrugada faze com que eu ouça tua bondade, porque em ti confio; faze-me saber o caminho que devo seguir, porque a ti levanto minha alma.",
+            "reference": "Salmos 143:8"
+          },
+          {
+            "verse": "Farta-nos de manhã com tua bondade; e nos alegraremos e seremos cheios de alegria por todos os nossos dias.",
+            "reference": "Salmos 90:14"
+          },
+          {
+            "verse": "Salmo de Davi: O SENHOR é minha luz e minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem terei medo?",
+            "reference": "Salmos 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Agradecei ao SENHOR, porque ele é bom; porque sua bondade [dura] para sempre.",
+            "reference": "Salmos 107:1"
+          },
+          {
+            "verse": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus;",
+            "reference": "Filipenses 4:6"
+          },
+          {
+            "verse": "Agradeçam ao SENHOR por sua bondade, e suas maravilhas perante os filhos dos homens.",
+            "reference": "Salmos 107:8"
+          },
+          {
+            "verse": "Agradecei em tudo, pois essa é a vontade de Deus em Cristo Jesus para vós mesmos.",
+            "reference": "1 Tessalonicenses 5:18"
+          },
+          {
+            "verse": "Salmo de Davi, para o regente, em “Mute-Laben”: Louvarei a [ti] , SENHOR com todo o meu coração; contarei todas as tuas maravilhas.",
+            "reference": "Salmos 9:1"
+          },
+          {
+            "verse": "Toda boa dádiva e todo dom perfeito vem do alto, e desce do Pai das luzes, em quem não há mudança nem sombra de variação.",
+            "reference": "Tiago 1:17"
+          },
+          {
+            "verse": "Celebrai a o SENHOR, porque é bom; Porque sua misericórdia é eterna.",
+            "reference": "1 Crônicas 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
+            "reference": "Isaías 9:6"
+          },
+          {
+            "verse": "E o anjo lhes disse: Não temais; pois eis que vos dou notícias de grande alegria, que será para todo o povo: que hoje na cidade de Davi vos nasceu o Salvador, que é Cristo, o Senhor.",
+            "reference": "Lucas 2:10-11"
+          },
+          {
+            "verse": "E deu à luz seu filho primogênito, e o envolveu em panos, e o deitou numa manjedoura; porque não havia lugar para eles na hospedaria.",
+            "reference": "Lucas 2:7"
+          },
+          {
+            "verse": "Glória nas alturas a Deus, paz na terra, [e] aos seres humanos boa vontade.",
+            "reference": "Lucas 2:14"
+          },
+          {
+            "verse": "Eis que a virgem conceberá, e dará à luz um filho, e chamarão seu nome Emanuel, que traduzido é: Deus conosco.",
+            "reference": "Mateus 1:23"
+          },
+          {
+            "verse": "Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
+            "reference": "João 3:16"
+          },
+          {
+            "verse": "E aquela Palavra se fez carne, e habitou entre nós; (e vimos sua glória, como glória do unigênito do Pai) cheio de graça e de verdade.",
+            "reference": "João 1:14"
+          },
+          {
+            "verse": "Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei,",
+            "reference": "Gálatas 4:4"
+          },
+          {
+            "verse": "que hoje na cidade de Davi vos nasceu o Salvador, que é Cristo, o Senhor.",
+            "reference": "Lucas 2:11"
+          },
+          {
+            "verse": "O povo que andava em trevas viu uma grande luz; os que habitavam em terra de sombra de morte, uma luz brilhou sobre eles.",
+            "reference": "Isaías 9:2"
+          },
+          {
+            "verse": "E isto vos será por sinal: achareis o menino envolto em panos, deitado numa manjedoura.",
+            "reference": "Lucas 2:12"
+          },
+          {
+            "verse": "Os pastores voltaram glorificando e louvando a Deus por tudo o que haviam ouvido e visto, como lhes havia sido dito.",
+            "reference": "Lucas 2:20"
+          },
+          {
+            "verse": "E graças a Deus por seu dom indescritível.",
+            "reference": "2 Coríntios 9:15"
+          },
+          {
+            "verse": "Porque a graça salvadora de Deus se manifestou a todos os homens.",
+            "reference": "Tito 2:11"
+          },
+          {
+            "verse": "Ele é a imagem do Deus invisível, o primogênito de toda a criação;",
+            "reference": "Colossenses 1:15"
+          },
+          {
+            "verse": "E no mesmo instante apareceu com o anjo uma multidão de exércitos celestiais, louvando a Deus, e dizendo: Glória nas alturas a Deus, paz na terra, [e] aos seres humanos boa vontade.",
+            "reference": "Lucas 2:13-14"
+          },
+          {
+            "verse": "[Esta] era a luz verdadeira, que ilumina a todo ser humano que vem ao mundo.",
+            "reference": "João 1:9"
+          },
+          {
+            "verse": "Então Maria disse: A minha alma engrandece ao Senhor, e o meu espírito se alegra em Deus meu Salvador.",
+            "reference": "Lucas 1:46-47"
+          },
+          {
+            "verse": "O anjo lhe respondeu: O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá de ti será chamado Filho de Deus.",
+            "reference": "Lucas 1:35"
+          },
+          {
+            "verse": "Então foram apressadamente, e acharam Maria, e José, e o menino deitado na manjedoura.",
+            "reference": "Lucas 2:16"
+          },
+          {
+            "verse": "Porém tu, Belém Efrata, [ainda que] sejas pequena entre as famílias de Judá, de ti me sairá o que será governador em Israel; e suas saídas são desde o princípio, desde os dias antigos.",
+            "reference": "Miqueias 5:2"
+          },
+          {
+            "verse": "E o menino crescia e se fortalecia em espírito, e cheio de sabedoria; e a graça de Deus estava sobre ele.",
+            "reference": "Lucas 2:40"
+          },
+          {
+            "verse": "E vimos e damos testemunho de que o Pai enviou o Filho [para ser] Salvador do mundo.",
+            "reference": "1 João 4:14"
+          },
+          {
+            "verse": "Nisto se manifestou o amor de Deus por nós: que Deus enviou o seu Filho unigênito ao mundo, para que por meio dele vivamos.",
+            "reference": "1 João 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Ele não está aqui, mas já ressuscitou. Lembrai-vos de como ele vos falou, quando ainda estava na Galileia,",
+            "reference": "Lucas 24:6"
+          },
+          {
+            "verse": "Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
+            "reference": "João 3:16"
+          },
+          {
+            "verse": "Disse-lhe Jesus: Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, viverá.",
+            "reference": "João 11:25"
+          },
+          {
+            "verse": "Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos pecadores.",
+            "reference": "Romanos 5:8"
+          },
+          {
+            "verse": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo. Segundo sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos.",
+            "reference": "1 Pedro 1:3"
+          },
+          {
+            "verse": "Onde está, ó morte, o teu aguilhão? Onde está, ó Xeol, a tua vitória?",
+            "reference": "1 Coríntios 15:55"
+          },
+          {
+            "verse": "Pois dado que a morte [veio] por um homem, também por um homem [veio] a ressurreição dos mortos.",
+            "reference": "1 Coríntios 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "A celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu'il se confie en toi.",
+            "reference": "Ésaïe 26:3"
+          },
+          {
+            "verse": "Que l'Eternel te bénisse, et qu'il te garde! Que l'Eternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Eternel tourne sa face vers toi, et qu'il te donne la paix!",
+            "reference": "Nombres 6:24-26"
+          },
+          {
+            "verse": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+            "reference": "Jean 16:33"
+          },
+          {
+            "verse": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+            "reference": "Philippiens 4:6-7"
+          },
+          {
+            "verse": "Eloigne-toi du mal, et fais le bien; Recherche et poursuis la paix.",
+            "reference": "Psaumes 34:14"
+          },
+          {
+            "verse": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+            "reference": "Romains 15:13"
+          },
+          {
+            "verse": "Il y a beaucoup de paix pour ceux qui aiment ta loi, Et il ne leur arrive aucun malheur.",
+            "reference": "Psaumes 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "A celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu'il se confie en toi.",
+            "reference": "Ésaïe 26:3"
+          },
+          {
+            "verse": "Que l'Eternel te bénisse, et qu'il te garde! Que l'Eternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Eternel tourne sa face vers toi, et qu'il te donne la paix!",
+            "reference": "Nombres 6:24-26"
+          },
+          {
+            "verse": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+            "reference": "Jean 16:33"
+          },
+          {
+            "verse": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+            "reference": "Philippiens 4:6-7"
+          },
+          {
+            "verse": "Eloigne-toi du mal, et fais le bien; Recherche et poursuis la paix.",
+            "reference": "Psaumes 34:14"
+          },
+          {
+            "verse": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+            "reference": "Romains 15:13"
+          },
+          {
+            "verse": "Il y a beaucoup de paix pour ceux qui aiment ta loi, Et il ne leur arrive aucun malheur.",
+            "reference": "Psaumes 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Car je connais les projets que j'ai formés sur vous, dit l'Eternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
+            "reference": "Jérémie 29:11"
+          },
+          {
+            "verse": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+            "reference": "Romains 15:13"
+          },
+          {
+            "verse": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+            "reference": "Hébreux 11:1"
+          },
+          {
+            "verse": "Réjouissez-vous en espérance. Soyez patients dans l'affliction. Persévérez dans la prière.",
+            "reference": "Romains 12:12"
+          },
+          {
+            "verse": "Mais ceux qui se confient en l'Eternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+            "reference": "Ésaïe 40:31"
+          },
+          {
+            "verse": "L'Eternel est mon partage, dit mon âme; C'est pourquoi je veux espérer en lui.",
+            "reference": "Lamentations 3:24"
+          },
+          {
+            "verse": "Maintenant, Seigneur, que puis-je espérer? En toi est mon espérance.",
+            "reference": "Psaumes 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+            "reference": "Hébreux 11:1"
+          },
+          {
+            "verse": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu.",
+            "reference": "Éphésiens 2:8"
+          },
+          {
+            "verse": "Or sans la foi il est impossible de lui être agréable; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent.",
+            "reference": "Hébreux 11:6"
+          },
+          {
+            "verse": "car nous marchons par la foi et non par la vue,",
+            "reference": "2 Corinthiens 5:7"
+          },
+          {
+            "verse": "Jésus lui dit: Si tu peux!... Tout est possible à celui qui croit.",
+            "reference": "Marc 9:23"
+          },
+          {
+            "verse": "Confie-toi en l'Eternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse;",
+            "reference": "Proverbes 3:5"
+          },
+          {
+            "verse": "Ainsi la foi vient de ce qu'on entend, et ce qu'on entend vient de la parole de Christ.",
+            "reference": "Romains 10:17"
+          },
+          {
+            "verse": "Je puis tout par celui qui me fortifie.",
+            "reference": "Philippiens 4:13"
+          },
+          {
+            "verse": "Mais qu'il la demande avec foi, sans douter; car celui qui doute est semblable au flot de la mer, agité par le vent et poussé de côté et d'autre.",
+            "reference": "Jacques 1:6"
+          },
+          {
+            "verse": "parce que tout ce qui est né de Dieu triomphe du monde; et la victoire qui triomphe du monde, c'est notre foi.",
+            "reference": "1 Jean 5:4"
+          },
+          {
+            "verse": "Jésus leur répondit: Je vous le dis en vérité, si vous aviez de la foi et que vous ne doutiez point, non seulement vous feriez ce qui a été fait à ce figuier, mais quand vous diriez à cette montagne: Ote-toi de là et jette-toi dans la mer, cela se ferait.",
+            "reference": "Matthieu 21:21"
+          },
+          {
+            "verse": "parce qu'en lui est révélée la justice de Dieu par la foi et pour la foi, selon qu'il est écrit: Le juste vivra par la foi.",
+            "reference": "Romains 1:17"
+          },
+          {
+            "verse": "Tout ce que vous demanderez avec foi par la prière, vous le recevrez.",
+            "reference": "Matthieu 21:22"
+          },
+          {
+            "verse": "Car rien n'est impossible à Dieu.",
+            "reference": "Luc 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "C'est ici la journée que l'Eternel a faite: Qu'elle soit pour nous un sujet d'allégresse et de joie!",
+            "reference": "Psaumes 118:24"
+          },
+          {
+            "verse": "Les bontés de l'Eternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme; Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
+            "reference": "Lamentations 3:22-23"
+          },
+          {
+            "verse": "Eternel! le matin tu entends ma voix; Le matin je me tourne vers toi, et je regarde.",
+            "reference": "Psaumes 5:3"
+          },
+          {
+            "verse": "Réveille-toi, mon âme! réveillez-vous, mon luth et ma harpe! Je réveillerai l'aurore.",
+            "reference": "Psaumes 57:8"
+          },
+          {
+            "verse": "Fais-moi dès le matin entendre ta bonté! Car je me confie en toi. Fais-moi connaître le chemin où je dois marcher! Car j'élève à toi mon âme.",
+            "reference": "Psaumes 143:8"
+          },
+          {
+            "verse": "Rassasie-nous chaque matin de ta bonté, Et nous serons toute notre vie dans la joie et l'allégresse.",
+            "reference": "Psaumes 90:14"
+          },
+          {
+            "verse": "De David. L'Eternel est ma lumière et mon salut: De qui aurais-je crainte? L'Eternel est le soutien de ma vie: De qui aurais-je peur?",
+            "reference": "Psaumes 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Louez l'Eternel, car il est bon, Car sa miséricorde dure à toujours!",
+            "reference": "Psaumes 107:1"
+          },
+          {
+            "verse": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+            "reference": "Philippiens 4:6"
+          },
+          {
+            "verse": "Qu'ils louent l'Eternel pour sa bonté, Et pour ses merveilles en faveur des fils de l'homme!",
+            "reference": "Psaumes 107:8"
+          },
+          {
+            "verse": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ.",
+            "reference": "1 Thessaloniciens 5:18"
+          },
+          {
+            "verse": "Au chef des chantres. Sur Meurs pour le fils. Psaume de David. Je louerai l'Eternel de tout mon coeur, Je raconterai toutes tes merveilles.",
+            "reference": "Psaumes 9:1"
+          },
+          {
+            "verse": "toute grâce excellente et tout don parfait descendent d'en haut, du Père des lumières, chez lequel il n'y a ni changement ni ombre de variation.",
+            "reference": "Jacques 1:17"
+          },
+          {
+            "verse": "Louez l'Eternel, car il est bon, Car sa miséricorde dure à toujours!",
+            "reference": "1 Chroniques 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Car un enfant nous est né, un fils nous est donné, Et la domination reposera sur son épaule; On l'appellera Admirable, Conseiller, Dieu puissant, Père éternel, Prince de la paix.",
+            "reference": "Ésaïe 9:6"
+          },
+          {
+            "verse": "Mais l'ange leur dit: Ne craignez point; car je vous annonce une bonne nouvelle, qui sera pour tout le peuple le sujet d'une grande joie: c'est qu'aujourd'hui, dans la ville de David, il vous est né un Sauveur, qui est le Christ, le Seigneur.",
+            "reference": "Luc 2:10-11"
+          },
+          {
+            "verse": "et elle enfanta son fils premier-né. Elle l'emmaillota, et le coucha dans une crèche, parce qu'il n'y avait pas de place pour eux dans l'hôtellerie.",
+            "reference": "Luc 2:7"
+          },
+          {
+            "verse": "Gloire à Dieu dans les lieux très hauts, Et paix sur la terre parmi les hommes qu'il agrée!",
+            "reference": "Luc 2:14"
+          },
+          {
+            "verse": "Voici, la vierge sera enceinte, elle enfantera un fils, et on lui donnera le nom d'Emmanuel, ce qui signifie Dieu avec nous.",
+            "reference": "Matthieu 1:23"
+          },
+          {
+            "verse": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+            "reference": "Jean 3:16"
+          },
+          {
+            "verse": "Et la parole a été faite chair, et elle a habité parmi nous, pleine de grâce et de vérité; et nous avons contemplé sa gloire, une gloire comme la gloire du Fils unique venu du Père.",
+            "reference": "Jean 1:14"
+          },
+          {
+            "verse": "mais, lorsque les temps ont été accomplis, Dieu a envoyé son Fils, né d'une femme, né sous la loi,",
+            "reference": "Galates 4:4"
+          },
+          {
+            "verse": "c'est qu'aujourd'hui, dans la ville de David, il vous est né un Sauveur, qui est le Christ, le Seigneur.",
+            "reference": "Luc 2:11"
+          },
+          {
+            "verse": "Le peuple qui marchait dans les ténèbres Voit une grande lumière; Sur ceux qui habitaient le pays de l'ombre de la mort Une lumière resplendit.",
+            "reference": "Ésaïe 9:2"
+          },
+          {
+            "verse": "Et voici à quel signe vous le reconnaîtrez: vous trouverez un enfant emmailloté et couché dans une crèche.",
+            "reference": "Luc 2:12"
+          },
+          {
+            "verse": "Et les bergers s'en retournèrent, glorifiant et louant Dieu pour tout ce qu'ils avaient entendu et vu, et qui était conforme à ce qui leur avait été annoncé.",
+            "reference": "Luc 2:20"
+          },
+          {
+            "verse": "Grâces soient rendues à Dieu pour son don ineffable!",
+            "reference": "2 Corinthiens 9:15"
+          },
+          {
+            "verse": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.",
+            "reference": "Tite 2:11"
+          },
+          {
+            "verse": "Il est l'image du Dieu invisible, le premier-né de toute la création.",
+            "reference": "Colossiens 1:15"
+          },
+          {
+            "verse": "Et soudain il se joignit à l'ange une multitude de l'armée céleste, louant Dieu et disant: Gloire à Dieu dans les lieux très hauts, Et paix sur la terre parmi les hommes qu'il agrée!",
+            "reference": "Luc 2:13-14"
+          },
+          {
+            "verse": "Cette lumière était la véritable lumière, qui, en venant dans le monde, éclaire tout homme.",
+            "reference": "Jean 1:9"
+          },
+          {
+            "verse": "Et Marie dit: Mon âme exalte le Seigneur, Et mon esprit se réjouit en Dieu, mon Sauveur,",
+            "reference": "Luc 1:46-47"
+          },
+          {
+            "verse": "L'ange lui répondit: Le Saint-Esprit viendra sur toi, et la puissance du Très-Haut te couvrira de son ombre. C'est pourquoi le saint enfant qui naîtra de toi sera appelé Fils de Dieu.",
+            "reference": "Luc 1:35"
+          },
+          {
+            "verse": "Ils y allèrent en hâte, et ils trouvèrent Marie et Joseph, et le petit enfant couché dans la crèche.",
+            "reference": "Luc 2:16"
+          },
+          {
+            "verse": "Et toi, Bethléhem Ephrata, Petite entre les milliers de Juda, De toi sortira pour moi Celui qui dominera sur Israël, Et dont l'origine remonte aux temps anciens, Aux jours de l'éternité.",
+            "reference": "Michée 5:2"
+          },
+          {
+            "verse": "Or, l'enfant croissait et se fortifiait. Il était rempli de sagesse, et la grâce de Dieu était sur lui.",
+            "reference": "Luc 2:40"
+          },
+          {
+            "verse": "Et nous, nous avons vu et nous attestons que le Père a envoyé le Fils comme Sauveur du monde.",
+            "reference": "1 Jean 4:14"
+          },
+          {
+            "verse": "L'amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui.",
+            "reference": "1 Jean 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Il n'est point ici, mais il est ressuscité. Souvenez-vous de quelle manière il vous a parlé, lorsqu'il était encore en Galilée,",
+            "reference": "Luc 24:6"
+          },
+          {
+            "verse": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+            "reference": "Jean 3:16"
+          },
+          {
+            "verse": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;",
+            "reference": "Jean 11:25"
+          },
+          {
+            "verse": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+            "reference": "Romains 5:8"
+          },
+          {
+            "verse": "Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, par la résurrection de Jésus-Christ d'entre les morts,",
+            "reference": "1 Pierre 1:3"
+          },
+          {
+            "verse": "O mort, où est ta victoire? O mort, où est ton aiguillon?",
+            "reference": "1 Corinthiens 15:55"
+          },
+          {
+            "verse": "Car, puisque la mort est venue par un homme, c'est aussi par un homme qu'est venue la résurrection des morts.",
+            "reference": "1 Corinthiens 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

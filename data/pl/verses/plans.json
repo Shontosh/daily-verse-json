@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Człowieka spolegającego na tobie zachowywasz w pokoju, w pokoju mówię: bo w tobie ufa.",
+            "reference": "Izajasza 26:3"
+          },
+          {
+            "verse": "Niech ci błogosławi Pan, a niechaj cię strzeże; Niech rozjaśni Pan oblicze swoje nad tobą, a niech ci miłościw będzie; Niech obróci Pan twarz swoję ku tobie, a niechaj ci da pokój.",
+            "reference": "Liczb 6:24-26"
+          },
+          {
+            "verse": "Tomci wam powiedział, abyście we mnie pokój mieli. Na świecie ucisk mieć będziecie; ale ufajcie, jam zwyciężył świat.",
+            "reference": "Jana 16:33"
+          },
+          {
+            "verse": "Nie troszczcie się o żadną rzecz, ale we wszystkiem przez modlitwę i prośbę z dziękowaniem żądności wasze niech będą znajome u Boga. A pokój Boży, który przewyższa wszelki rozum, będzie strzegł serc waszych i myśli waszych w Chrystusie Jezusie.",
+            "reference": "Filipian 4:6-7"
+          },
+          {
+            "verse": "Strzeż języka twego od złego, a warg twoich, aby nie mówiły zdrady.",
+            "reference": "Psalmów 34:14"
+          },
+          {
+            "verse": "A Bóg nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadziei przez moc Ducha Świętego.",
+            "reference": "Rzymian 15:13"
+          },
+          {
+            "verse": "Pokój wielki dajesz tym, którzy miłują zakon twój, a nie doznawają żadnego obrażenia.",
+            "reference": "Psalmów 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Człowieka spolegającego na tobie zachowywasz w pokoju, w pokoju mówię: bo w tobie ufa.",
+            "reference": "Izajasza 26:3"
+          },
+          {
+            "verse": "Niech ci błogosławi Pan, a niechaj cię strzeże; Niech rozjaśni Pan oblicze swoje nad tobą, a niech ci miłościw będzie; Niech obróci Pan twarz swoję ku tobie, a niechaj ci da pokój.",
+            "reference": "Liczb 6:24-26"
+          },
+          {
+            "verse": "Tomci wam powiedział, abyście we mnie pokój mieli. Na świecie ucisk mieć będziecie; ale ufajcie, jam zwyciężył świat.",
+            "reference": "Jana 16:33"
+          },
+          {
+            "verse": "Nie troszczcie się o żadną rzecz, ale we wszystkiem przez modlitwę i prośbę z dziękowaniem żądności wasze niech będą znajome u Boga. A pokój Boży, który przewyższa wszelki rozum, będzie strzegł serc waszych i myśli waszych w Chrystusie Jezusie.",
+            "reference": "Filipian 4:6-7"
+          },
+          {
+            "verse": "Strzeż języka twego od złego, a warg twoich, aby nie mówiły zdrady.",
+            "reference": "Psalmów 34:14"
+          },
+          {
+            "verse": "A Bóg nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadziei przez moc Ducha Świętego.",
+            "reference": "Rzymian 15:13"
+          },
+          {
+            "verse": "Pokój wielki dajesz tym, którzy miłują zakon twój, a nie doznawają żadnego obrażenia.",
+            "reference": "Psalmów 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Bo Ja najlepiej wiem myśli, które myślę o was, mówi Pan: myśli o pokoju, a nie o utrapieniu, abym uczynił koniec pożądany biedom waszym.",
+            "reference": "Jeremiasza 29:11"
+          },
+          {
+            "verse": "A Bóg nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadziei przez moc Ducha Świętego.",
+            "reference": "Rzymian 15:13"
+          },
+          {
+            "verse": "A wiara jest gruntem tych rzeczy, których się spodziewamy i dowodem rzeczy niewidzialnych.",
+            "reference": "Hebrajczyków 11:1"
+          },
+          {
+            "verse": "W nadziei się weselący, w ucisku cierpliwi, w modlitwie ustawiczni;",
+            "reference": "Rzymian 12:12"
+          },
+          {
+            "verse": "Ale którzy oczekują Pana, nabywają nowej siły; podnoszą się piórami jako orły, bieżą a nie spracują się, chodzą a nie ustawają.",
+            "reference": "Izajasza 40:31"
+          },
+          {
+            "verse": "Pan jest działem moim, mówi dusza moja, dlatego mam w nim nadzieję.",
+            "reference": "Lamentacje 3:24"
+          },
+          {
+            "verse": "Zaprawdę pomija człowiek jako cień; zaprawdę próżno się kłopocze, zgromadza, a nie wie, kto to pobierze.",
+            "reference": "Psalmów 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "A wiara jest gruntem tych rzeczy, których się spodziewamy i dowodem rzeczy niewidzialnych.",
+            "reference": "Hebrajczyków 11:1"
+          },
+          {
+            "verse": "Albowiem łaską jesteście zbawieni przez wiarę, i to nie jest z was, dar to Boży jest;",
+            "reference": "Efezjan 2:8"
+          },
+          {
+            "verse": "A bez wiary nie można podobać się Bogu; albowiem ten, co przystępuje do Boga, wierzyć musi, że jest Bóg, a że nagrodę daje tym, którzy go szukają.",
+            "reference": "Hebrajczyków 11:6"
+          },
+          {
+            "verse": "(Bo przez wiarę chodzimy, a nie przez widzenie).",
+            "reference": "2 Korintian 5:7"
+          },
+          {
+            "verse": "Ale mu Jezus rzekł: Jeźli możesz temu wierzyć? Wszystko jest możno wierzącemu.",
+            "reference": "Marka 9:23"
+          },
+          {
+            "verse": "Ufaj w Panu ze wszystkiego serca twego, a na rozumie twoim nie spolegaj.",
+            "reference": "Przypowieści 3:5"
+          },
+          {
+            "verse": "Wiara tedy jest z słuchania, a słuchanie przez słowo Boże.",
+            "reference": "Rzymian 10:17"
+          },
+          {
+            "verse": "Wszystko mogę w Chrystusie, który mię posila.",
+            "reference": "Filipian 4:13"
+          },
+          {
+            "verse": "Ale niech prosi z wiarą, nic nie wątpiąc; albowiem kto wątpi, jest podobny wałowi morskiemu, który od wiatru pędzony i miotany bywa.",
+            "reference": "Jakuba 1:6"
+          },
+          {
+            "verse": "Bo wszystko, co się narodziło z Boga, zwycięża świat; a to jest zwycięstwo, które zwyciężyło świat, wiara nasza.",
+            "reference": "1 Jana 5:4"
+          },
+          {
+            "verse": "Tedy odpowiadając Jezus, rzekł im: Zaprawdę powiadam wam: Jeźlibyście mieli wiarę, a nie wątpilibyście, nie tylko to, co się stało z figowem drzewem, uczynicie, ale gdybyście i tej górze rzekli: Podnieś się, a rzuć się w morze, stanie się.",
+            "reference": "Mateusza 21:21"
+          },
+          {
+            "verse": "Bo sprawiedliwość Boża w niej bywa objawiona z wiary w wiarę, jako napisano: Że sprawiedliwy z wiary żyć będzie.",
+            "reference": "Rzymian 1:17"
+          },
+          {
+            "verse": "I wszystko, o cobyściekolwiek prosili w modlitwie wierząc, weźmiecie.",
+            "reference": "Mateusza 21:22"
+          },
+          {
+            "verse": "Bo nie będzie niemożne u Boga żadne słowo.",
+            "reference": "Łukasza 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Tenci to dzień, który uczynił Pan; rozweselmyż się, a rozradujmy się weń.",
+            "reference": "Psalmów 118:24"
+          },
+          {
+            "verse": "Wielkie jest miłosierdzie Pańskie, żeśmy do szczętu nie zginęli; nie ustawają zaiste litości jego. Ale się na każdy poranek odnawiają; wielka jest prawda twoja.",
+            "reference": "Lamentacje 3:22-23"
+          },
+          {
+            "verse": "Słuchaj pilnie głosu wołania mego; królu mój, i Boże mój! boć się modlę tobie.",
+            "reference": "Psalmów 5:3"
+          },
+          {
+            "verse": "Gotowe jest serce moje, Boże! gotowe jest serce moje; śpiewać i wychwalać cię będę.",
+            "reference": "Psalmów 57:8"
+          },
+          {
+            "verse": "Spraw, abym rano słyszał miłosierdzie twoje, bo w tobie ufam; oznajmij mi drogę, którąbym miał chodzić; bo do ciebie podnoszę duszę moję.",
+            "reference": "Psalmów 143:8"
+          },
+          {
+            "verse": "Nasyćże nas z poranku miłosierdziem twojem; tak, abyśmy wesoło śpiewać i radować się mogli po wszystkie dni nasze.",
+            "reference": "Psalmów 90:14"
+          },
+          {
+            "verse": "Psalm Dawidowy. Pan jest światłością moją, i zbawieniem mojem, kogóż się bać będę? Pan jest mocą żywota mego, kogóż się mam lękać?",
+            "reference": "Psalmów 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Wysławiajcie Pana: albowiem dobry; albowiem na wieki miłosierdzie jego.",
+            "reference": "Psalmów 107:1"
+          },
+          {
+            "verse": "Nie troszczcie się o żadną rzecz, ale we wszystkiem przez modlitwę i prośbę z dziękowaniem żądności wasze niech będą znajome u Boga.",
+            "reference": "Filipian 4:6"
+          },
+          {
+            "verse": "Niechajże wysławiają przed Panem miłosierdzie jego, a dziwne sprawy jego przed synami ludzkimi:",
+            "reference": "Psalmów 107:8"
+          },
+          {
+            "verse": "Za wszystko dziękujcie; albowiem tać jest wola Boża w Chrystusie Jezusie przeciwko wam.",
+            "reference": "1 Tesaloniczan 5:18"
+          },
+          {
+            "verse": "Przedniejszemu śpiewakowi, na Halmutlabben pieśń Dawidowa.",
+            "reference": "Psalmów 9:1"
+          },
+          {
+            "verse": "Wszelki datek dobry i wszelki dar doskonały z góry jest, zstępujący od Ojca światłości, u którego nie masz odmiany, ani zaćmienia na wstecz się wracającego.",
+            "reference": "Jakuba 1:17"
+          },
+          {
+            "verse": "Wysłwiajcie Pana; albowiem dobry, bo na wieki trwa miłosierdzie jego.",
+            "reference": "1 Kronik 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Albowiem dziecię narodziło się nam, a syn dany jest nam; i będzie panowanie na ramieniu jego, a nazwią imię jego: Dziwny, Radny, Bóg mocny, Ojciec wieczności, Książę pokoju;",
+            "reference": "Izajasza 9:6"
+          },
+          {
+            "verse": "I rzekł do nich Anioł: Nie bójcie się; bo oto zwiastuję wam radość wielką, która będzie wszystkiemu ludowi: Iż się wam dziś narodził zbawiciel, który jest Chrystus Pan, w mieście Dawidowem.",
+            "reference": "Łukasza 2:10-11"
+          },
+          {
+            "verse": "I porodziła syna swego pierworodnego; a uwinęła go w pieluszki, i położyła go w żłobie, przeto iż miejsca nie mieli w gospodzie.",
+            "reference": "Łukasza 2:7"
+          },
+          {
+            "verse": "Chwała na wysokościach Bogu, a na ziemi pokój, w ludziach dobre upodobanie.",
+            "reference": "Łukasza 2:14"
+          },
+          {
+            "verse": "Oto panna będzie brzemienna i porodzi syna, a nazowią imię jego Emanuel, co się wykłada: Bóg z nami.",
+            "reference": "Mateusza 1:23"
+          },
+          {
+            "verse": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby każdy, kto weń wierzy, nie zginął, ale miał żywot wieczny.",
+            "reference": "Jana 3:16"
+          },
+          {
+            "verse": "A to Słowo ciałem się stało, i mieszkało między nami, i widzieliśmy chwałę jego, chwałę jako jednorodzonego od Ojca, pełne łaski i prawdy.",
+            "reference": "Jana 1:14"
+          },
+          {
+            "verse": "Lecz gdy przyszło wypełnienie czasu, posłał Bóg onego Syna swego, który się urodził z niewiasty, który się stał pod zakonem,",
+            "reference": "Galatów 4:4"
+          },
+          {
+            "verse": "Iż się wam dziś narodził zbawiciel, który jest Chrystus Pan, w mieście Dawidowem.",
+            "reference": "Łukasza 2:11"
+          },
+          {
+            "verse": "Bo lud on, który chodzi w ciemności, ujrzy światłość wielką, a tym, którzy mieszkają w ziemi cienia śmierci, światłość świecić będzie.",
+            "reference": "Izajasza 9:2"
+          },
+          {
+            "verse": "A to wam będzie za znak: znajdziecie niemowlątko uwinione w pieluszki, leżące w żłobie.",
+            "reference": "Łukasza 2:12"
+          },
+          {
+            "verse": "I wrócili się pasterze, wielbiąc i chwaląc Boga ze wszystkiego, co słyszeli i widzieli, tak jako im było powiedziano.",
+            "reference": "Łukasza 2:20"
+          },
+          {
+            "verse": "Lecz Bogu niech będzie chwała za niewypowiedziany dar jego.",
+            "reference": "2 Korintian 9:15"
+          },
+          {
+            "verse": "Albowiem okazała się łaska Boża, zbawienna wszystkim ludziom,",
+            "reference": "Tytusa 2:11"
+          },
+          {
+            "verse": "Który jest obrazem Boga niewidzialnego i pierworodny wszystkich rzeczy stworzonych.",
+            "reference": "Kolosan 1:15"
+          },
+          {
+            "verse": "A zaraz z onym Aniołem przybyło mnóstwo wojsk niebieskich, chwalących Boga i mówiących: Chwała na wysokościach Bogu, a na ziemi pokój, w ludziach dobre upodobanie.",
+            "reference": "Łukasza 2:13-14"
+          },
+          {
+            "verse": "Tenci był tą prawdziwą światłością, która oświeca każdego człowieka, przychodzącego na świat.",
+            "reference": "Jana 1:9"
+          },
+          {
+            "verse": "Tedy rzekła Maryja: Wielbi dusza moja Pana; I rozradował się duch mój w Bogu, zbawicielu moim,",
+            "reference": "Łukasza 1:46-47"
+          },
+          {
+            "verse": "A odpowiadając Anioł, rzekł jej: Duch Święty zstąpi na cię, a moc Najwyższego zacieni cię; przetoż i to, co się z ciebie święte narodzi, nazwane będzie Synem Bożym.",
+            "reference": "Łukasza 1:35"
+          },
+          {
+            "verse": "A tak spiesząc się, przyszli i znaleźli Maryję i Józefa, i ono niemowlątko leżące w żłobie.",
+            "reference": "Łukasza 2:16"
+          },
+          {
+            "verse": "Ale ty, Betlehemie Efrata! acześ najmniejszy między tysiącami Judzkimi, z ciebie mi jednak wyjdzie ten, który będzie panującym w Izraelu, a wyjścia jego są z dawna, ode dni wiecznych.",
+            "reference": "Micheasza 5:2"
+          },
+          {
+            "verse": "A dzieciątko ono rosło, i umacniało się w Duchu, pełne będąc mądrości, a łaska Boża była nad niem.",
+            "reference": "Łukasza 2:40"
+          },
+          {
+            "verse": "A myśmy widzieli i świadczymy, iż Ojciec posłał Syna, aby był Zbawicielem świata.",
+            "reference": "1 Jana 4:14"
+          },
+          {
+            "verse": "Przez to objawiona jest miłość Boża ku nam, iż Syna swego jednorodzonego posłał Bóg na świat, abyśmy żyli przez niego.",
+            "reference": "1 Jana 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Nie maszci go tu, ale wstał: wspomnijcie, jako wam powiadał, gdy jeszcze był w Galilei,",
+            "reference": "Łukasza 24:6"
+          },
+          {
+            "verse": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby każdy, kto weń wierzy, nie zginął, ale miał żywot wieczny.",
+            "reference": "Jana 3:16"
+          },
+          {
+            "verse": "I rzekł jej Jezus: Jam jest zmartwychwstanie i żywot; kto w mię wierzy, choćby też umarł, żyć będzie.",
+            "reference": "Jana 11:25"
+          },
+          {
+            "verse": "Lecz zaleca Bóg miłość swoję ku nam, że gdy jeszcze byliśmy grzesznymi, Chrystus za nas umarł.",
+            "reference": "Rzymian 5:8"
+          },
+          {
+            "verse": "Błogosławiony niech będzie Bóg i Ojciec Pana naszego, Jezusa Chrystusa, który według wielkiego miłosierdzia swego odrodził nas ku nadziei żywej przez zmartwychwstanie Jezusa Chrystusa od umarłych,",
+            "reference": "1 Piotra 1:3"
+          },
+          {
+            "verse": "Gdzież jest, o śmierci! bodziec twój? Gdzież jest, piekło! zwycięstwo twoje?",
+            "reference": "1 Korintian 15:55"
+          },
+          {
+            "verse": "Bo ponieważ przez człowieka śmierć, przez człowieka też powstanie umarłych.",
+            "reference": "1 Korintian 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}

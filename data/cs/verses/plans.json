@@ -1,0 +1,394 @@
+{
+  "status": "success",
+  "message": "Reading plans",
+  "meta": {},
+  "data": {
+    "plans": [
+      {
+        "id": "peace-7",
+        "title": "Peace for 7 days",
+        "description": "A short week of verses on peace.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Èlověka spoléhajícího na tě ostříháš v pokoji; v pokoji, nebo v tebe doufá.",
+            "reference": "Izajáš 26:3"
+          },
+          {
+            "verse": "Požehnejž tobě Hospodin, a ostříhejž tebe. Osvěť Hospodin tvář svou nad tebou, a buď milostiv tobě. Obratiž Hospodin tvář svou k tobě, a dejž tobě pokoj.",
+            "reference": "Numeri 6:24-26"
+          },
+          {
+            "verse": "Tyto věci mluvil jsem vám, abyste ve mně pokoj měli. Na světě soužení míti budete, ale doufejtež, jáť jsem přemohl svět.",
+            "reference": "Jan 16:33"
+          },
+          {
+            "verse": "O nic nebuďte pečliví, ale ve všech věcech skrze modlitbu a poníženou žádost s díků činěním prosby vaše známy buďte Bohu. A pokoj Boží, kterýž převyšuje všeliký rozum, hájiti bude srdcí vašich i smyslů vašich v Kristu Ježíši.",
+            "reference": "Filipským 4:6-7"
+          },
+          {
+            "verse": "Zdržuj jazyk svůj od zlého, a rty své od mluvení lsti.",
+            "reference": "Žalmy 34:14"
+          },
+          {
+            "verse": "Bůh pak naděje naplňujž vás všelikou radostí a pokojem u víře, tak abyste se rozhojnili v naději skrze moc Ducha svatého.",
+            "reference": "Římanům 15:13"
+          },
+          {
+            "verse": "Pokoj mnohý těm, kteříž milují zákon tvůj, a nemají žádné urážky.",
+            "reference": "Žalmy 119:165"
+          }
+        ]
+      },
+      {
+        "id": "anxiety-7",
+        "title": "When you are anxious",
+        "description": "Seven verses for a restless mind.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Èlověka spoléhajícího na tě ostříháš v pokoji; v pokoji, nebo v tebe doufá.",
+            "reference": "Izajáš 26:3"
+          },
+          {
+            "verse": "Požehnejž tobě Hospodin, a ostříhejž tebe. Osvěť Hospodin tvář svou nad tebou, a buď milostiv tobě. Obratiž Hospodin tvář svou k tobě, a dejž tobě pokoj.",
+            "reference": "Numeri 6:24-26"
+          },
+          {
+            "verse": "Tyto věci mluvil jsem vám, abyste ve mně pokoj měli. Na světě soužení míti budete, ale doufejtež, jáť jsem přemohl svět.",
+            "reference": "Jan 16:33"
+          },
+          {
+            "verse": "O nic nebuďte pečliví, ale ve všech věcech skrze modlitbu a poníženou žádost s díků činěním prosby vaše známy buďte Bohu. A pokoj Boží, kterýž převyšuje všeliký rozum, hájiti bude srdcí vašich i smyslů vašich v Kristu Ježíši.",
+            "reference": "Filipským 4:6-7"
+          },
+          {
+            "verse": "Zdržuj jazyk svůj od zlého, a rty své od mluvení lsti.",
+            "reference": "Žalmy 34:14"
+          },
+          {
+            "verse": "Bůh pak naděje naplňujž vás všelikou radostí a pokojem u víře, tak abyste se rozhojnili v naději skrze moc Ducha svatého.",
+            "reference": "Římanům 15:13"
+          },
+          {
+            "verse": "Pokoj mnohý těm, kteříž milují zákon tvůj, a nemají žádné urážky.",
+            "reference": "Žalmy 119:165"
+          }
+        ]
+      },
+      {
+        "id": "grief-7",
+        "title": "Comfort in grief",
+        "description": "Seven verses for a heavy day.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Nebo já nejlépe znám myšlení, kteráž myslím o vás, dí Hospodin, myšlení o pokoji, a ne o trápení, abych učinil vašemu očekávání konec přežádostivý.",
+            "reference": "Jeremiáš 29:11"
+          },
+          {
+            "verse": "Bůh pak naděje naplňujž vás všelikou radostí a pokojem u víře, tak abyste se rozhojnili v naději skrze moc Ducha svatého.",
+            "reference": "Římanům 15:13"
+          },
+          {
+            "verse": "Víra pak jest nadějných věcí podstata, a důvod neviditelných.",
+            "reference": "Židům 11:1"
+          },
+          {
+            "verse": "Nadějí se radující, v souženích trpěliví, na modlitbě ustaviční,",
+            "reference": "Římanům 12:12"
+          },
+          {
+            "verse": "Ale ti, jenž očekávají na Hospodina, nabývají nové síly. Vznášejí se peřím jako orlice; běží, a však neumdlévají, chodí, a neustávají.",
+            "reference": "Izajáš 40:31"
+          },
+          {
+            "verse": "Díl můj jest Hospodin, říká duše má; protož naději mám v něm.",
+            "reference": "Pláč 3:24"
+          },
+          {
+            "verse": "Jistě tak pomíjí člověk jako stín, nadarmo zajisté kvaltuje se; shromažďuje, a neví, kdo to pobéře.",
+            "reference": "Žalmy 39:7"
+          }
+        ]
+      },
+      {
+        "id": "faith-14",
+        "title": "Fourteen days of faith",
+        "description": "A two-week walk through faith.",
+        "days": 14,
+        "verses": [
+          {
+            "verse": "Víra pak jest nadějných věcí podstata, a důvod neviditelných.",
+            "reference": "Židům 11:1"
+          },
+          {
+            "verse": "Nebo milostí spaseni jste skrze víru, a to ne sami z sebe: darť jest to Boží,",
+            "reference": "Efezským 2:8"
+          },
+          {
+            "verse": "Bez víry pak nemožné jest líbiti se Bohu; nebo přistupující k Bohu věřiti musí, že jest Bůh, a těm, kteříž ho hledají, že odplatu dává.",
+            "reference": "Židům 11:6"
+          },
+          {
+            "verse": "(Nebo skrze víru chodíme, a ne skrze vidění tváři Páně,)",
+            "reference": "2 Korintským 5:7"
+          },
+          {
+            "verse": "A Ježíš řekl jemu: Můžeš-li tomu věřiti; všeckoť jest možné věřícímu.",
+            "reference": "Marek 9:23"
+          },
+          {
+            "verse": "Doufej v Hospodina celým srdcem svým, na rozumnost pak svou nezpoléhej.",
+            "reference": "Přísloví 3:5"
+          },
+          {
+            "verse": "Tedy víra z slyšení, a slyšení skrze slovo Boží.",
+            "reference": "Římanům 10:17"
+          },
+          {
+            "verse": "Všecko mohu v Kristu, kterýž mne posiluje.",
+            "reference": "Filipským 4:13"
+          },
+          {
+            "verse": "Žádejž pak důvěrně, nic nepochybuje. Nebo kdož pochybuje, podoben jest vlnám mořským, kteréž vítr sem i tam žene, a jimi zmítá.",
+            "reference": "Jakub 1:6"
+          },
+          {
+            "verse": "Všecko zajisté, což se narodilo z Boha, přemáhá svět; a toť jest to vítězství, kteréž přemáhá svět, víra naše.",
+            "reference": "1 Jan 5:4"
+          },
+          {
+            "verse": "I odpověděv Ježíš, řekl jim: Amen pravím vám: Budete-li míti víru, a nebudete-li pochybovati, netoliko to, co se stalo fíkovému dřevu, učiníte, a kdybyste i této hoře řekli: Zdvihni se a vrz sebou do moře, staneť se.",
+            "reference": "Matouš 21:21"
+          },
+          {
+            "verse": "Nebo spravedlnost Boží zjevuje se skrze ně z víry u víru, jakož psáno jest: Spravedlivý pak z víry živ bude.",
+            "reference": "Římanům 1:17"
+          },
+          {
+            "verse": "A všecko, zač byste koli prosili na modlitbě, věříce, vezmete.",
+            "reference": "Matouš 21:22"
+          },
+          {
+            "verse": "Neboť nebude nemožné u Boha všeliké slovo.",
+            "reference": "Lukáš 1:37"
+          }
+        ]
+      },
+      {
+        "id": "morning-7",
+        "title": "Morning light",
+        "description": "Start seven mornings with Scripture.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Tentoť jest den, kterýž učinil Hospodin, a protož radujme se a veselme se v něm.",
+            "reference": "Žalmy 118:24"
+          },
+          {
+            "verse": "Že veliké jest milosrdenství Hospodinovo, když jsme do konce nevyhynuli. Nepřestávajíť zajisté slitování jeho, Ale nová jsou každého jitra; převeliká jest pravda tvá.",
+            "reference": "Pláč 3:22-23"
+          },
+          {
+            "verse": "Pozoruj hlasu volání mého, králi můj a Bože můj; nebo se tobě modlím.",
+            "reference": "Žalmy 5:3"
+          },
+          {
+            "verse": "Hotovo jest srdce mé, Bože, hotovo jest srdce mé, zpívati a oslavovati tě budu.",
+            "reference": "Žalmy 57:8"
+          },
+          {
+            "verse": "Učiň to, ať v jitře slyším milosrdenství tvé, neboť v tobě naději mám; oznam mi cestu, po kteréž bych choditi měl, neboť k tobě pozdvihuji duše své.",
+            "reference": "Žalmy 143:8"
+          },
+          {
+            "verse": "Nasyť nás hned v jitře svým milosrdenstvím, tak abychom prozpěvovati, a veseliti se mohli po všecky dny naše.",
+            "reference": "Žalmy 90:14"
+          },
+          {
+            "verse": "Davidův. Hospodin světlo mé a spasení mé, kohož se budu báti? Hospodin síla života mého, kohož se budu strašiti?",
+            "reference": "Žalmy 27:1"
+          }
+        ]
+      },
+      {
+        "id": "grateful-7",
+        "title": "Seven days of thanks",
+        "description": "A week of gratitude.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Oslavujte Hospodina, nebo jest dobrý, nebo na věky milosrdenství jeho.",
+            "reference": "Žalmy 107:1"
+          },
+          {
+            "verse": "O nic nebuďte pečliví, ale ve všech věcech skrze modlitbu a poníženou žádost s díků činěním prosby vaše známy buďte Bohu.",
+            "reference": "Filipským 4:6"
+          },
+          {
+            "verse": "Nechať oslavují před Hospodinem milosrdenství jeho, a divné skutky jeho před syny lidskými,",
+            "reference": "Žalmy 107:8"
+          },
+          {
+            "verse": "Ze všeho díky čiňte; nebo ta jest vůle Boží v Kristu Ježíši, aby se tak dálo od vás.",
+            "reference": "1 Tesalonickým 5:18"
+          },
+          {
+            "verse": "Přednímu zpěváku na al mutlabben, žalm Davidův.",
+            "reference": "Žalmy 9:1"
+          },
+          {
+            "verse": "Všeliké dání dobré a každý dar dokonalý shůry jest sstupující od Otce světel, u něhožto není proměnění, ani jakého pro obrácení se někam jinam zastínění.",
+            "reference": "Jakub 1:17"
+          },
+          {
+            "verse": "Oslavujte Hospodina, neb dobrý jest, nebo na věky milosrdenství jeho.",
+            "reference": "1 Paralipomenon 16:34"
+          }
+        ]
+      },
+      {
+        "id": "advent-24",
+        "title": "Advent",
+        "description": "Twenty-four days toward Christmas.",
+        "days": 24,
+        "verses": [
+          {
+            "verse": "Nebo dítě narodilo se nám, syn dán jest nám, i bude knížetství na rameni jeho, a nazváno bude jméno jeho: Předivný, Rádce, Bůh silný, Rek udatný, Otec věčnosti, Kníže pokoje.",
+            "reference": "Izajáš 9:6"
+          },
+          {
+            "verse": "Tedy řekl jim anděl: Nebojtež se; nebo aj, zvěstuji vám radost velikou, kteráž bude všemu lidu. Nebo narodil se vám dnes Spasitel, jenž jest Kristus Pán, v městě Davidově.",
+            "reference": "Lukáš 2:10-11"
+          },
+          {
+            "verse": "I porodila Syna svého prvorozeného, a plénkami ho obvinula, a položila jej v jeslech, neb neměli jinde místa v hospodě.",
+            "reference": "Lukáš 2:7"
+          },
+          {
+            "verse": "Sláva na výsostech Bohu, a na zemi pokoj, lidem dobrá vůle.",
+            "reference": "Lukáš 2:14"
+          },
+          {
+            "verse": "Aj, panna těhotná bude, a porodí syna, a nazůveš jméno jeho Emmanuel, jenž se vykládá: S námi Bůh.",
+            "reference": "Matouš 1:23"
+          },
+          {
+            "verse": "Nebo tak Bůh miloval svět, že Syna svého jednorozeného dal, aby každý, kdož věří v něho, nezahynul, ale měl život věčný.",
+            "reference": "Jan 3:16"
+          },
+          {
+            "verse": "A Slovo to tělo učiněno jest, a přebývalo mezi námi, (a viděli jsme slávu jeho, slávu jakožto jednorozeného od Otce,) plné milosti a pravdy.",
+            "reference": "Jan 1:14"
+          },
+          {
+            "verse": "Ale když přišla plnost času, poslal Bůh Syna svého učiněného z ženy, učiněného pod Zákonem,",
+            "reference": "Galatským 4:4"
+          },
+          {
+            "verse": "Nebo narodil se vám dnes Spasitel, jenž jest Kristus Pán, v městě Davidově.",
+            "reference": "Lukáš 2:11"
+          },
+          {
+            "verse": "Nebo lid tento chodě v temnostech, uzří světlo veliké, a bydlícím v zemi stínu smrti světlo zastkví se.",
+            "reference": "Izajáš 9:2"
+          },
+          {
+            "verse": "A toto vám bude za znamení: Naleznete nemluvňátko plénkami obvinuté, a ležící v jeslech.",
+            "reference": "Lukáš 2:12"
+          },
+          {
+            "verse": "I navrátili se pastýři, velebíce a chválíce Boha ze všeho, což slyšeli a viděli, tak jakž bylo povědíno jim.",
+            "reference": "Lukáš 2:20"
+          },
+          {
+            "verse": "Díka pak budiž Bohu z nevymluvného daru jeho.",
+            "reference": "2 Korintským 9:15"
+          },
+          {
+            "verse": "Zjevilať se jest zajisté ta milost Boží spasitelná všechněm lidem,",
+            "reference": "Titovi 2:11"
+          },
+          {
+            "verse": "Kterýž jest obraz Boha neviditelného a prvorozený všeho stvoření.",
+            "reference": "Koloským 1:15"
+          },
+          {
+            "verse": "A hned s andělem zjevilo se množství rytířstva nebeského, chválících Boha a řkoucích: Sláva na výsostech Bohu, a na zemi pokoj, lidem dobrá vůle.",
+            "reference": "Lukáš 2:13-14"
+          },
+          {
+            "verse": "Tenť byl to pravé Světlo, jenž osvěcuje každého člověka přicházejícího na svět.",
+            "reference": "Jan 1:9"
+          },
+          {
+            "verse": "Tedy řekla Maria: Velebí duše má Hospodina, A veselí se duch můj v Bohu, Spasiteli mém,",
+            "reference": "Lukáš 1:46-47"
+          },
+          {
+            "verse": "A odpověděv anděl, řekl jí: Duch svatý sstoupí v tě, a moc Nejvyššího zastíní tobě; a protož, což se z tebe svatého narodí, slouti bude Syn Boží.",
+            "reference": "Lukáš 1:35"
+          },
+          {
+            "verse": "I přišli, chvátajíce, a nalezli Mariji a Jozefa, a nemluvňátko ležící v jeslech.",
+            "reference": "Lukáš 2:16"
+          },
+          {
+            "verse": "A ty Betléme Efrata, jakžkoli jsi nejmenší mezi tisíci Judskými, z tebe mi vyjde ten, kterýž má býti Panovníkem v Izraeli, a jehož východové jsou od starodávna, ode dnů věčných.",
+            "reference": "Micheáš 5:2"
+          },
+          {
+            "verse": "Dítě pak rostlo a posilovalo se v duchu, plné moudrosti, a milost Boží byla v něm.",
+            "reference": "Lukáš 2:40"
+          },
+          {
+            "verse": "A myť jsme viděli, a svědčíme, že Otec poslal Syna svého spasitele světa.",
+            "reference": "1 Jan 4:14"
+          },
+          {
+            "verse": "V tomť zjevena jest láska Boží k nám, že Syna svého toho jednorozeného poslal Bůh na svět, abychom živi byli skrze něho.",
+            "reference": "1 Jan 4:9"
+          }
+        ]
+      },
+      {
+        "id": "easter-7",
+        "title": "Easter week",
+        "description": "Seven verses of resurrection hope.",
+        "days": 7,
+        "verses": [
+          {
+            "verse": "Neníť ho tuto, ale vstalť jest. Rozpomeňte se, kterak mluvil vám, když ještě v Galilei byl,",
+            "reference": "Lukáš 24:6"
+          },
+          {
+            "verse": "Nebo tak Bůh miloval svět, že Syna svého jednorozeného dal, aby každý, kdož věří v něho, nezahynul, ale měl život věčný.",
+            "reference": "Jan 3:16"
+          },
+          {
+            "verse": "Řekl jí Ježíš: Já jsem vzkříšení i život. Kdo věří ve mne, byť pak i umřel, živ bude.",
+            "reference": "Jan 11:25"
+          },
+          {
+            "verse": "Dokazujeť pak Bůh lásky své k nám; nebo když jsme ještě hříšníci byli, Kristus umřel za nás.",
+            "reference": "Římanům 5:8"
+          },
+          {
+            "verse": "Požehnaný Bůh a Otec Pána našeho Ježíše Krista, kterýžto podle mnohého milosrdenství svého znovu zplodil nás v naději živou skrze vzkříšení Ježíše Krista z mrtvých,",
+            "reference": "1 Petr 1:3"
+          },
+          {
+            "verse": "Kde jest, ó smrti, osten tvůj? Kde jest, ó peklo, vítězství tvé?",
+            "reference": "1 Korintským 15:55"
+          },
+          {
+            "verse": "Nebo poněvadž skrze člověka smrt, také i skrze člověka vzkříšení z mrtvých.",
+            "reference": "1 Korintským 15:21"
+          }
+        ]
+      }
+    ]
+  },
+  "error": []
+}
