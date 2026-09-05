@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path
 
+from build_multilingual import BOOK_NAMES, BOOKS
+
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = "en es pt fr de it pl nl ro sv nb da cs hu el".split()
 FLUTTER_EN = Path(__file__).resolve().parents[2] / "bibleverses-new-flutter/assets/data/en"
@@ -31,13 +33,66 @@ SLUGS = [
 ]
 
 MOOD_SOURCES = {
-    "anxiety": ["peace", "healing", "strength"],
-    "grief": ["hope", "healing", "peace"],
+    "anxiety": ["strength", "healing", "evening"],
+    "grief": ["psalm", "hope", "healing"],
     "forgiveness": ["love", "faith", "hope"],
     "patience": ["wisdom", "proverbs", "faith"],
     "guidance": ["wisdom", "proverbs", "psalm"],
     "work": ["wisdom", "strength", "proverbs"],
     "family": ["love", "gratitude", "peace"],
+}
+
+# Same WEB references in every locale. Rank these first so moods/plans
+# match the theme instead of copying the first verses of a source file.
+MOOD_PREFERRED = {
+    "anxiety": [
+        "Isaiah 41:10",
+        "Joshua 1:9",
+        "Psalm 46:1",
+        "Psalm 27:1",
+        "Psalm 28:7",
+        "Philippians 4:13",
+        "Ephesians 6:10",
+        "2 Timothy 1:7",
+        "Psalm 56:3",
+        "1 Peter 5:7",
+        "Matthew 6:34",
+        "John 14:27",
+    ],
+    "grief": [
+        "Psalm 147:3",
+        "Psalm 34:18",
+        "Psalm 23:4",
+        "Psalm 30:11",
+        "Revelation 21:4",
+        "Luke 4:18",
+        "Matthew 11:28",
+        "Lamentations 3:21-23",
+        "Psalm 42:11",
+        "Romans 8:18",
+        "Psalm 73:26",
+    ],
+}
+
+PLAN_PREFERRED = {
+    "anxiety-7": [
+        "Isaiah 41:10",
+        "Joshua 1:9",
+        "Psalm 46:1",
+        "Psalm 27:1",
+        "Psalm 28:7",
+        "Philippians 4:13",
+        "Ephesians 6:10",
+    ],
+    "grief-7": [
+        "Psalm 147:3",
+        "Psalm 34:18",
+        "Psalm 23:4",
+        "Psalm 30:11",
+        "Revelation 21:4",
+        "Luke 4:18",
+        "Matthew 11:28",
+    ],
 }
 
 PLAN_SPECS = [
@@ -78,6 +133,13 @@ TAG_BY_SLUG = {
 }
 
 BOOK_RE = re.compile(r"^(.+?)\s+\d")
+REF_PARTS = re.compile(r"^(.*)\s+(\d+:\d+(?:-\d+)?)\s*$")
+
+CANON_BOOKS = [name for name, _ in BOOKS]
+BOOK_CANON: dict[str, str] = {"psalms": "Psalm", "psalm": "Psalm"}
+for names in BOOK_NAMES.values():
+    for i, name in enumerate(names):
+        BOOK_CANON[name.casefold()] = CANON_BOOKS[i]
 
 
 def load_verses(path: Path) -> list[dict]:
@@ -97,18 +159,50 @@ def book_of(reference: str) -> str:
     return match.group(1).strip() if match else reference
 
 
-def unique_from(sources: list[list[dict]], limit: int) -> list[dict]:
-    seen: set[str] = set()
-    out: list[dict] = []
+def canon_key(reference: str) -> str:
+    match = REF_PARTS.match(reference.strip())
+    if not match:
+        return reference.strip().casefold()
+    book, nums = match.group(1).strip(), match.group(2)
+    canon = BOOK_CANON.get(book.casefold(), book.casefold())
+    return f"{canon}|{nums}"
+
+
+def unique_from(
+    sources: list[list[dict]],
+    limit: int,
+    preferred: list[str] | None = None,
+) -> list[dict]:
+    by_key: dict[str, dict] = {}
+    order: list[str] = []
     for group in sources:
         for item in group:
             ref = item.get("reference") or ""
-            if not ref or ref in seen:
+            if not ref:
                 continue
-            seen.add(ref)
-            out.append({"verse": item.get("verse") or "", "reference": ref})
-            if len(out) >= limit:
-                return out
+            key = canon_key(ref)
+            if key in by_key:
+                continue
+            by_key[key] = {"verse": item.get("verse") or "", "reference": ref}
+            order.append(key)
+    out: list[dict] = []
+    seen: set[str] = set()
+    for ref in preferred or []:
+        key = canon_key(ref)
+        rec = by_key.get(key)
+        if rec is None or key in seen:
+            continue
+        seen.add(key)
+        out.append(rec)
+        if len(out) >= limit:
+            return out
+    for key in order:
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(by_key[key])
+        if len(out) >= limit:
+            return out
     return out
 
 
@@ -122,7 +216,11 @@ def build_locale(locale: str) -> None:
     by_slug: dict[str, list[dict]] = {slug: load_verses(folder / f"{slug}.json") for slug in SLUGS}
 
     for mood, sources in MOOD_SOURCES.items():
-        verses = unique_from([by_slug.get(s, []) for s in sources], 80)
+        verses = unique_from(
+            [by_slug.get(s, []) for s in sources],
+            80,
+            MOOD_PREFERRED.get(mood),
+        )
         write_json(
             folder / f"{mood}.json",
             envelope(f"{mood} verses", {"category": mood, "verses": verses}),
@@ -158,8 +256,20 @@ def build_locale(locale: str) -> None:
     write_json(folder / "index.json", envelope("Search index", {"verses": index}))
 
     plans = []
+    used_keys: set[str] = set()
     for plan_id, title, description, slug, days in PLAN_SPECS:
-        verses = unique_from([by_slug.get(slug, [])], days)
+        verses: list[dict] = []
+        pool = by_slug.get(slug, [])
+        ranked = unique_from([pool], len(pool), PLAN_PREFERRED.get(plan_id))
+        for item in ranked:
+            ref = item.get("reference") or ""
+            key = canon_key(ref) if ref else ""
+            if not key or key in used_keys:
+                continue
+            used_keys.add(key)
+            verses.append({"verse": item.get("verse") or "", "reference": ref})
+            if len(verses) >= days:
+                break
         if len(verses) < min(3, days):
             continue
         plans.append(

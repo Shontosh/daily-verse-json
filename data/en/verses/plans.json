@@ -47,32 +47,32 @@
         "days": 7,
         "verses": [
           {
-            "verse": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
-            "reference": "Isaiah 26:3"
+            "verse": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+            "reference": "Isaiah 41:10"
           },
           {
-            "verse": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
-            "reference": "Numbers 6:24-26"
+            "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+            "reference": "Joshua 1:9"
           },
           {
-            "verse": "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”",
-            "reference": "John 16:33"
+            "verse": "For the Chief Musician. By the sons of Korah. According to Alamoth. God is our refuge and strength, a very present help in trouble.",
+            "reference": "Psalm 46:1"
           },
           {
-            "verse": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
-            "reference": "Philippians 4:6-7"
+            "verse": "By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+            "reference": "Psalm 27:1"
           },
           {
-            "verse": "Depart from evil, and do good. Seek peace, and pursue it.",
-            "reference": "Psalm 34:14"
+            "verse": "The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.",
+            "reference": "Psalm 28:7"
           },
           {
-            "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
-            "reference": "Romans 15:13"
+            "verse": "I can do all things through Christ who strengthens me.",
+            "reference": "Philippians 4:13"
           },
           {
-            "verse": "Those who love your law have great peace. Nothing causes them to stumble.",
-            "reference": "Psalm 119:165"
+            "verse": "Finally, be strong in the Lord and in the strength of his might.",
+            "reference": "Ephesians 6:10"
           }
         ]
       },
@@ -83,32 +83,32 @@
         "days": 7,
         "verses": [
           {
-            "verse": "For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.",
-            "reference": "Jeremiah 29:11"
+            "verse": "He heals the broken in heart, and binds up their wounds.",
+            "reference": "Psalm 147:3"
           },
           {
-            "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
-            "reference": "Romans 15:13"
+            "verse": "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.",
+            "reference": "Psalm 34:18"
           },
           {
-            "verse": "Now faith is assurance of things hoped for, proof of things not seen.",
-            "reference": "Hebrews 11:1"
+            "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.",
+            "reference": "Psalm 23:4"
           },
           {
-            "verse": "rejoicing in hope, enduring in troubles, continuing steadfastly in prayer,",
-            "reference": "Romans 12:12"
+            "verse": "You have turned my mourning into dancing for me. You have removed my sackcloth, and clothed me with gladness,",
+            "reference": "Psalm 30:11"
           },
           {
-            "verse": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
-            "reference": "Isaiah 40:31"
+            "verse": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more. The first things have passed away.”",
+            "reference": "Revelation 21:4"
           },
           {
-            "verse": "“The LORD is my portion,” says my soul. “Therefore I will hope in him.”",
-            "reference": "Lamentations 3:24"
+            "verse": "“The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed,",
+            "reference": "Luke 4:18"
           },
           {
-            "verse": "Now, Lord, what do I wait for? My hope is in you.",
-            "reference": "Psalm 39:7"
+            "verse": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+            "reference": "Matthew 11:28"
           }
         ]
       },
@@ -147,10 +147,6 @@
             "reference": "Romans 10:17"
           },
           {
-            "verse": "I can do all things through Christ who strengthens me.",
-            "reference": "Philippians 4:13"
-          },
-          {
             "verse": "But let him ask in faith, without any doubting, for he who doubts is like a wave of the sea, driven by the wind and tossed.",
             "reference": "James 1:6"
           },
@@ -173,6 +169,10 @@
           {
             "verse": "For nothing spoken by God is impossible.”",
             "reference": "Luke 1:37"
+          },
+          {
+            "verse": "Fight the good fight of faith. Take hold of the eternal life to which you were called, and you confessed the good confession in the sight of many witnesses.",
+            "reference": "1 Timothy 6:12"
           }
         ]
       },
@@ -207,8 +207,8 @@
             "reference": "Psalm 90:14"
           },
           {
-            "verse": "By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
-            "reference": "Psalm 27:1"
+            "verse": "But I will sing of your strength. Yes, I will sing aloud of your loving kindness in the morning. For you have been my high tower, a refuge in the day of my distress.",
+            "reference": "Psalm 59:16"
           }
         ]
       },
@@ -363,10 +363,6 @@
             "reference": "Luke 24:6"
           },
           {
-            "verse": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
-            "reference": "John 3:16"
-          },
-          {
             "verse": "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.",
             "reference": "John 11:25"
           },
@@ -385,6 +381,10 @@
           {
             "verse": "For since death came by man, the resurrection of the dead also came by man.",
             "reference": "1 Corinthians 15:21"
+          },
+          {
+            "verse": "But now Christ has been raised from the dead. He became the first fruit of those who are asleep.",
+            "reference": "1 Corinthians 15:20"
           }
         ]
       }
