@@ -7,25 +7,80 @@
   <style>
     body { font-family: Georgia, serif; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.55; color: #1b2838; }
     h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.8rem; }
     a { color: #3D5A80; }
+    li { margin: 0.3rem 0; }
   </style>
 </head>
 <body>
   <h1>Privacy Policy — Daily Bible Verse</h1>
-  <p>Last updated: 5 September 2026</p>
-  <p>Daily Bible Verse does not require an account to read Scripture.</p>
+  <p>Last updated: 21 December 2026</p>
+  <p>Daily Bible Verse (package <code>com.noryviq.bibleverses</code>) does not require an account to read Scripture. This page explains what data the app uses, where it goes, and the choices you have. We do not sell your data.</p>
+
+  <h2>Stays on your device</h2>
   <ul>
-    <li>Verses are loaded from public GitHub JSON. English is also bundled on the device.</li>
-    <li>Favorites, streak, journal, and history stay on this device unless you sign in with Google or Apple. Then they sync to Firebase under your user id.</li>
-    <li>The optional leaderboard shows only a display name and numbers. You can hide yourself.</li>
-    <li>Notifications are local reminders you can turn off.</li>
-    <li>Home-screen widgets and text-to-speech stay on the device.</li>
-    <li>Church finder uses OpenStreetMap (Overpass and Nominatim). We do not use Google Places and we do not ping live GPS. You type a city; we save that point.</li>
-    <li>Ads are shown through AppLovin MAX unless you buy Premium. Share, favorite, copy, check-in, and card export never show an ad.</li>
-    <li>Purchases go through Google Play or the App Store.</li>
-    <li>We do not sell your data.</li>
-    <li>Apple Hide My Email is accepted.</li>
-    <li>You can delete a signed-in account in Settings. Local verses remain readable.</li>
+    <li>Prayers on your prayer list, mood check-ins, Bible highlights and Bible notes.</li>
+    <li>Favorites, journal notes, streaks, reading history and memory cards, unless you sign in (see below).</li>
+    <li>The offline Bible you download, and your reading position.</li>
+    <li>Home-screen widgets, wallpapers you create, and text-to-speech (read aloud).</li>
+    <li>Reminders are local notifications that you can turn off at any time.</li>
   </ul>
+
+  <h2>Verses</h2>
+  <ul>
+    <li>Verses and the offline Bible are downloaded from public files on GitHub (served through jsDelivr). English verses are also bundled in the app. These downloads do not include anything about you.</li>
+  </ul>
+
+  <h2>AI features: Explain and Ask the Bible</h2>
+  <ul>
+    <li>These features are optional. The first time you use one, the app asks you to agree.</li>
+    <li>When you use them, the verse you chose or the question you typed (plus the last few messages of the chat and a few related verses) is sent to our server, which runs on Cloudflare, and from there to Google Gemini to write the answer.</li>
+    <li>To apply fair daily limits, our server receives an anonymous app user id and, for a short time, a one-way hash of your internet address. Counters are deleted after a few days.</li>
+    <li>Explanations of verses are stored on our server and shared with other readers, so each passage is only generated once. They contain no personal data. Your chat questions and answers are not stored on our server; your chat history stays on your device.</li>
+    <li>If you tap <em>Report</em> on an AI answer, that answer, your question and the reason you chose are saved so we can review it.</li>
+    <li>Please don't type private details (such as your full name, address or health information) into the AI. AI answers can be wrong; they are not professional advice.</li>
+    <li>Google processes these requests under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Cloudflare's policy is at <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</li>
+  </ul>
+
+  <h2>Signing in (optional)</h2>
+  <ul>
+    <li>The app signs you in anonymously in the background (Firebase Authentication). This creates a random user id with no name or email, used for the AI limits and purchase checks.</li>
+    <li>If you choose to sign in with Google or Apple, your favorites, streaks and check-ins sync to Firebase (Google Cloud) under your user id, so you can use them on another device. Apple "Hide My Email" addresses are accepted.</li>
+    <li>You can delete a signed-in account in Settings. This removes your synced data; verses stay readable on the device.</li>
+  </ul>
+
+  <h2>Friends, church groups and the leaderboard (optional)</h2>
+  <ul>
+    <li>The leaderboard shows only a display name and numbers (points and streaks). You can hide yourself in Settings.</li>
+    <li>Friends see only your display name and streak, and only after you both add each other's code.</li>
+    <li>Church groups store the group name, its code, an optional meeting place you type, and members' display names.</li>
+    <li>The church finder uses OpenStreetMap (Nominatim and Overpass). You type a city or area; we save that point. We do not use live GPS or Google Places.</li>
+  </ul>
+
+  <h2>Ads and purchases</h2>
+  <ul>
+    <li>Ads are shown through AppLovin MAX unless you buy Premium. AppLovin and its ad partners may use your device's advertising ID and similar data, based on your consent where the law requires it. See <a href="https://www.applovin.com/privacy/">AppLovin's privacy policy</a>. Sharing, favoriting, copying, checking in and exporting cards never show an ad.</li>
+    <li>Purchases go through Google Play or the App Store. We never see your payment details. To confirm a Google Play purchase, our server sends the purchase token to Google and stores the result (premium or not, the product and its expiry) with your anonymous user id.</li>
+  </ul>
+
+  <h2>App quality</h2>
+  <ul>
+    <li>Firebase Crashlytics collects crash reports (device model, OS version and what went wrong) so we can fix bugs.</li>
+    <li>Firebase Analytics records basic app events (for example, that an ad was requested or a screen was used) to improve the app.</li>
+    <li>If you allow notifications, Firebase Cloud Messaging gives your device a token so we can send occasional messages; it is stored with your user id.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is for a general audience and is not directed at children under 13. We do not knowingly collect personal data from children.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Don't use the AI features, or turn off notifications, at any time.</li>
+    <li>Delete your signed-in account in Settings, or uninstall the app to remove everything stored on the device.</li>
+    <li>Reset your advertising ID or opt out of personalised ads in your phone's settings.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions or deletion requests: please open an issue at <a href="https://github.com/Shontosh/daily-verse-json/issues">github.com/Shontosh/daily-verse-json/issues</a>.</p>
 </body>
 </html>

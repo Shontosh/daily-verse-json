@@ -288,10 +288,12 @@ SOURCES = {
     "it": ("midvash", "it/diodati/diodati.json", "Diodati 1649 (pubblico dominio)."),
     "pl": ("midvash", "pl/bg/bg.json", "Biblia Gdańska (domena publiczna)."),
     "nl": ("midvash", "nl/dutch1917/dutch1917.json", "De Heilige Schrift 1917 (publiek domein)."),
-    "ro": ("midvash", "ro/vdc/vdc.json", "Biblia Cornilescu 1924 (domeniu public)."),
+    # midvash ro/vdc is Cornilescu written in Moldovan Cyrillic; getBible has it in Latin script.
+    "ro": ("getbible", "cornilescu.json", "Biblia Cornilescu 1924 (domeniu public)."),
     "sv": ("midvash", "sv/sv1917/sv1917.json", "Bibeln 1917 (public domain)."),
     "nb": ("midvash", "nb/nb1930/nb1930.json", "Norsk Bibel 1930 (offentlig eiendom)."),
-    "da": ("midvash", "da/dansk1931/dansk1931.json", "Dansk Bibel 1931 (offentligt domæne)."),
+    # midvash removed dansk1931 (404); getBible "danish" = OT 1931 + NT 1907, public domain.
+    "da": ("getbible", "danish.json", "Dansk Bibel 1931/1907 (offentligt domæne)."),
     "cs": ("midvash", "cs/bkr/bkr.json", "Bible kralická (volné dílo)."),
     "hu": ("midvash", "hu/kar/kar.json", "Károli Biblia (közkincs)."),
     "el": ("getbible", "moderngreek.json", "Νεόφυτος Βάμβας 1850 (κοινό κτήμα)."),
@@ -641,17 +643,31 @@ def index_getbible(data: dict) -> dict:
     return index
 
 
+LETTER_FIXES = {
+    # Old cedilla letters ş/ţ → standard Romanian comma-below ș/ț.
+    "ro": str.maketrans("şţŞŢ", "șțȘȚ"),
+    # The Kralice source has two capitals mis-decoded (cp1250 read as Latin-1):
+    # È is Č ("Èí jsi dcera?") and Ï is Ď ("Ïáblové"). Neither letter is Czech.
+    "cs": str.maketrans("ÈÏ", "ČĎ"),
+}
+
+
 def load_index(locale: str) -> dict:
     kind, path, _attr = SOURCES[locale]
     if kind == "midvash":
         url = f"https://raw.githubusercontent.com/midvash/bible-data/main/versions/{path}"
         dest = CACHE / f"{locale}-midvash.json"
         download(url, dest)
-        return index_midvash(json.loads(dest.read_text(encoding="utf-8")))
-    url = f"https://api.getbible.net/v2/{path}"
-    dest = CACHE / f"{locale}-getbible.json"
-    download(url, dest)
-    return index_getbible(json.loads(dest.read_text(encoding="utf-8")))
+        index = index_midvash(json.loads(dest.read_text(encoding="utf-8")))
+    else:
+        url = f"https://api.getbible.net/v2/{path}"
+        dest = CACHE / f"{locale}-getbible.json"
+        download(url, dest)
+        index = index_getbible(json.loads(dest.read_text(encoding="utf-8")))
+    fix = LETTER_FIXES.get(locale)
+    if fix:
+        index = {k: v.translate(fix) for k, v in index.items()}
+    return index
 
 
 def lookup(index: dict, parsed) -> str | None:

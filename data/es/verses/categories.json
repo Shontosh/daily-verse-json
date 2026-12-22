@@ -5,6 +5,13 @@
   "data": {
     "categories": [
       {
+        "id": "anxiety",
+        "name": "anxiety",
+        "slug": "anxiety",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
         "id": "birthday",
         "name": "Cumpleaños",
         "slug": "birthday",
@@ -40,10 +47,38 @@
         "free": true
       },
       {
+        "id": "family",
+        "name": "family",
+        "slug": "family",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "forgiveness",
+        "name": "forgiveness",
+        "slug": "forgiveness",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
         "id": "gratitude",
         "name": "Gratitud",
         "slug": "gratitude",
         "accent": "0xFFE8DAEF",
+        "free": true
+      },
+      {
+        "id": "grief",
+        "name": "grief",
+        "slug": "grief",
+        "accent": "0xFFE0FBFC",
+        "free": true
+      },
+      {
+        "id": "guidance",
+        "name": "guidance",
+        "slug": "guidance",
+        "accent": "0xFFE0FBFC",
         "free": true
       },
       {
@@ -58,6 +93,13 @@
         "name": "Esperanza",
         "slug": "hope",
         "accent": "0xFFFFECB8",
+        "free": true
+      },
+      {
+        "id": "index",
+        "name": "index",
+        "slug": "index",
+        "accent": "0xFFE0FBFC",
         "free": true
       },
       {
@@ -79,6 +121,13 @@
         "name": "Año nuevo",
         "slug": "new-year",
         "accent": "0xFFCDE4DA",
+        "free": true
+      },
+      {
+        "id": "patience",
+        "name": "patience",
+        "slug": "patience",
+        "accent": "0xFFE0FBFC",
         "free": true
       },
       {
@@ -114,6 +163,13 @@
         "name": "Sabiduría",
         "slug": "wisdom",
         "accent": "0xFFECE4DB",
+        "free": true
+      },
+      {
+        "id": "work",
+        "name": "work",
+        "slug": "work",
+        "accent": "0xFFE0FBFC",
         "free": true
       }
     ]
