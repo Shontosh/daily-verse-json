@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "olive_branch",
+      "name": "Olive branch",
+      "group": "simple",
+      "from": "2026-12-26",
+      "wash": [
+        "#2B4037",
+        "#17241F"
+      ],
+      "ink": "#FFFAF0",
+      "mute": "#F0E2C8"
+    },
+    {
+      "id": "quiet_dunes",
+      "name": "Quiet dunes",
+      "group": "simple",
+      "from": "2026-12-26",
+      "wash": [
+        "#6C7A7A",
+        "#624E42"
+      ],
+      "ink": "#FFFAF0",
+      "mute": "#F0E2C8"
+    },
+    {
+      "id": "first_light",
+      "name": "First light",
+      "group": "simple",
+      "from": "2026-12-26",
+      "wash": [
+        "#292F41",
+        "#543F43"
+      ],
+      "ink": "#FFFAF0",
+      "mute": "#F0E2C8"
+    },
+    {
+      "id": "evening_arch",
+      "name": "Evening arch",
+      "group": "simple",
+      "from": "2026-12-26",
+      "wash": [
+        "#193038",
+        "#3E3C3A"
+      ],
+      "ink": "#FFFAF0",
+      "mute": "#F0E2C8"
+    }
+  ]
+}

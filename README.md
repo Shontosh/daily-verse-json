@@ -16,6 +16,16 @@ data/{locale}/verses/{slug}.json
 
 `https://raw.githubusercontent.com/Shontosh/daily-verse-json/main/data/{locale}/verses/{file}.json`
 
+## Wallpapers
+
+```
+data/wallpapers/catalog.json     the list the app reads (checked twice a day)
+data/wallpapers/{id}.jpg         1080 x 1920
+data/wallpapers/{id}_t.jpg       540 x 960 preview
+```
+
+New ones appear in the app without an app update. Add, remove and check them with `scripts/wallpapers.py`; the top of that file explains how.
+
 ## Slugs
 
 `peace` `love` `hope` `faith` `healing` `psalm` `proverbs` `morning` `evening` `strength` `wisdom` `gratitude` `christmas` `easter` `birthday` `new-year`
